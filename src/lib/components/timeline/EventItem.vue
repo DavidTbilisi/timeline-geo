@@ -8,6 +8,7 @@ import { formatDateRange } from '../../layout'
 import { htmlToPlainText } from '../../utils/htmlText'
 import { resolveAsset } from '../../theme'
 import { log } from '../../utils/log'
+import { useTimelineStore } from '../../stores/timeline'
 
 const props = defineProps<{
   event: LaidOutEvent
@@ -27,8 +28,12 @@ function onClick() {
 const { locale, t } = useI18n()
 const { l, pick } = useLocalized()
 const config = useTimelineConfig()
+const tlStore = useTimelineStore()
 
 const imageError = ref(false)
+
+/** The event whose detail overlay is open: the design's "Selected" state. */
+const selected = computed(() => tlStore.activeEventSlug === props.event.slug)
 
 const title = computed(() => l(props.event.title))
 // Localize the BC/AD suffix in the date subtitle. A label authored in the
@@ -80,7 +85,8 @@ function onImageError() {
   <div
     v-if="event.type === 'major'"
     class="tl-event major group"
-    :class="{ small: event.size === 'small' }"
+    :class="{ small: event.size === 'small', selected }"
+    :aria-current="selected ? 'true' : undefined"
     :style="{
       '--period-color': periodColor,
       left: event.left + 'px',
@@ -125,6 +131,8 @@ function onImageError() {
   <div
     v-else
     class="tl-event minor group"
+    :class="{ selected }"
+    :aria-current="selected ? 'true' : undefined"
     :style="{
       '--period-color': periodColor,
       left: event.left + 'px',

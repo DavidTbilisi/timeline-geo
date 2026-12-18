@@ -5,7 +5,8 @@ import { resolveAsset } from './assetUrl'
  * Emit the CSS custom properties the engine stylesheet reads, from the
  * resolved config: one `--period-<id>` per period, the layout sizes as
  * `--tl-*`, the font stacks, the paper/grid textures and any extra
- * `theme.cssVars`. Idempotent; call again after changing the config.
+ * `theme.cssVars`, plus `data-tl-look` for the card style. Idempotent;
+ * call again after changing the config.
  */
 export function applyThemeVars(config: ResolvedTimelineConfig, root: HTMLElement = document.documentElement): void {
   const s = root.style
@@ -45,4 +46,7 @@ export function applyThemeVars(config: ResolvedTimelineConfig, root: HTMLElement
   setOrClear('--tl-grid-lines', url(config.assets.gridLines))
 
   for (const [name, value] of Object.entries(config.theme.cssVars)) s.setProperty(name, value)
+
+  // Card style switch read by engine.css ([data-tl-look="explorer"] …).
+  root.dataset.tlLook = config.theme.look
 }

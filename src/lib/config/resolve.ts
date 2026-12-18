@@ -110,7 +110,7 @@ export function resolveConfig(config: TimelineConfig): ResolvedTimelineConfig {
       gridLines: config.assets?.gridLines,
       detailImageBase: config.assets?.detailImageBase ?? 'media/images/original/',
     },
-    theme: { fonts: config.theme?.fonts ?? {}, pageBackground: config.theme?.pageBackground, cssVars: config.theme?.cssVars ?? {} },
+    theme: { fonts: config.theme?.fonts ?? {}, pageBackground: config.theme?.pageBackground, cssVars: config.theme?.cssVars ?? {}, look: config.theme?.look ?? 'classic' },
     i18n: { messages: config.i18n?.messages ?? {} },
     content: { welcome: config.content?.welcome, faq: config.content?.faq ?? [] },
     storage: {

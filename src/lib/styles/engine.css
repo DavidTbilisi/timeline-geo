@@ -471,6 +471,9 @@ body { font-weight: 300; }
   line-height: 1.05;
 }
 .landing-period h4 { display: none; }
+/* Date and call to action belong to the explorer look (see the end of this file). */
+.landing-period .card-dates,
+.landing-period .card-explore { display: none; }
 .landing-period.hoverable:hover .image {
   left: -10px;
   top: -17px;
@@ -511,6 +514,8 @@ body { font-weight: 300; }
   position: absolute;
   bottom: 34px;
 }
+/* With no footer panel under it (welcome is the last child), sit on the bottom edge. */
+.landing-footer .welcome:last-child { bottom: 0; }
 .landing-footer .welcome h3 {
   font-family: var(--tl-font-script, Georgia, serif);
   font-size: 16px;
@@ -621,4 +626,178 @@ body { font-weight: 300; }
   padding-top: 14px;
   column-count: 3;
   column-gap: 30px;
+}
+
+/* ==========================================================================
+   Explorer look — theme.look: 'explorer' (data-tl-look on the root)
+   --------------------------------------------------------------------------
+   Card styling from the Explorer design file (06 · Components: Timeline
+   event, Card / Period overview). Only colour, type, borders and radii
+   change: every size and position still comes from the layout config, so
+   rows, bars and the landing arches line up exactly as in the classic look.
+   Hover keeps the classic period-colour fill so periods stay recognisable.
+   Colours read the --tl-color-* tokens, with the design values as fallbacks.
+   ========================================================================== */
+
+/* ── Major event: Type=Major / Selected ── */
+[data-tl-look="explorer"] .tl-event.major {
+  background: var(--tl-color-surface-card, #fffcf5);
+  color: var(--tl-color-text-primary, #2a211c);
+  border: 1px solid var(--tl-color-border-default, #dccdb8);
+  border-radius: var(--tl-radius-medium, 12px);
+  box-shadow: none;
+}
+[data-tl-look="explorer"] .tl-event.major.selected {
+  background: var(--tl-color-surface-selected, #ddeee8);
+  border-color: var(--tl-color-border-accent, #176a65);
+}
+
+/* Date above title (the DOM keeps the title first, for heading order). */
+[data-tl-look="explorer"] .tl-event .info {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  bottom: 14px;
+  padding: 0 13px;
+}
+[data-tl-look="explorer"] .tl-event.small .info { bottom: 16px; }
+[data-tl-look="explorer"] .tl-event .info h3 {
+  margin: 0;
+  padding: 0;
+  border-bottom: 0;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+[data-tl-look="explorer"] .tl-event .info h4 {
+  font-size: 10px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 14px;
+  color: var(--tl-color-text-accent, #176a65);
+}
+[data-tl-look="explorer"] .tl-event .ev-thumb {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* ── Minor event: Type=Minor ── */
+[data-tl-look="explorer"] .tl-event.minor {
+  background: var(--tl-color-surface-minor, #46352c);
+  color: var(--tl-color-text-inverse, #fffcf5);
+  border: 1px solid transparent;
+  border-radius: var(--tl-radius-medium, 12px);
+  box-shadow: none;
+  padding-left: 12px;
+}
+[data-tl-look="explorer"] .tl-event.minor h3 {
+  color: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+[data-tl-look="explorer"] .tl-event.minor.selected {
+  background: var(--tl-color-surface-selected, #ddeee8);
+  border-color: var(--tl-color-border-accent, #176a65);
+  color: var(--tl-color-text-primary, #2a211c);
+}
+
+/* Hover (last, so it also wins over Selected): the period colour fill. */
+[data-tl-look="explorer"] .tl-event.major:hover,
+[data-tl-look="explorer"] .tl-event.minor:hover {
+  background: var(--period-color, #555);
+  border-color: transparent;
+  color: var(--tl-color-text-inverse, #fffcf5);
+}
+[data-tl-look="explorer"] .tl-event.major:hover .info h4 { color: inherit; }
+
+/* ── Landing period card: Card / Period overview / Current ── */
+[data-tl-look="explorer"] .landing-period {
+  display: flex;
+  flex-direction: column;
+  background: var(--tl-color-surface-card, #fffcf5);
+  border: 1px solid var(--tl-color-border-subtle, #e9e1d9);
+  border-radius: var(--tl-radius-medium, 12px);
+  box-shadow: 0 3px 6px rgba(69, 48, 31, 0.1);
+  overflow: hidden;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+[data-tl-look="explorer"] .landing-period .image,
+[data-tl-look="explorer"] .landing-period.hoverable:hover .image {
+  left: 0;
+  top: 0;
+  width: auto;
+  height: 140px;
+  border-radius: 0;
+}
+/* 173px + the 2px border keeps the card at the classic 315px. */
+[data-tl-look="explorer"] .landing-period .info,
+[data-tl-look="explorer"] .landing-period.hoverable:hover .info {
+  left: 0;
+  top: 0;
+  width: auto;
+  height: 173px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 15px;
+  text-align: left;
+  background: transparent;
+  box-shadow: none;
+}
+[data-tl-look="explorer"] .landing-period h3,
+[data-tl-look="explorer"] .landing-period.hoverable:hover .info h3 {
+  padding-top: 0;
+  font-family: var(--tl-font-heading, var(--tl-font-serif, Georgia, serif));
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+  text-transform: none;
+  color: var(--tl-color-text-primary, #2a211c);
+}
+[data-tl-look="explorer"] .landing-period .card-dates {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--tl-color-text-secondary, #6f5d50);
+}
+[data-tl-look="explorer"] .landing-period .dash-line { display: none; }
+[data-tl-look="explorer"] .landing-period h4 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 15px;
+  color: var(--tl-color-text-muted, #786657);
+}
+[data-tl-look="explorer"] .landing-period .card-explore {
+  display: block;
+  margin-top: auto;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 14px;
+  text-transform: uppercase;
+  color: var(--tl-color-text-accent, #176a65);
+}
+
+/* Hover: lift the card and fill the text panel with the period colour. */
+[data-tl-look="explorer"] .landing-period.hoverable:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(69, 48, 31, 0.18);
+}
+[data-tl-look="explorer"] .landing-period.hoverable:hover .info {
+  background: var(--period-color, #222);
+}
+[data-tl-look="explorer"] .landing-period.hoverable:hover .info h3,
+[data-tl-look="explorer"] .landing-period.hoverable:hover .card-dates,
+[data-tl-look="explorer"] .landing-period.hoverable:hover h4,
+[data-tl-look="explorer"] .landing-period.hoverable:hover .card-explore {
+  color: var(--tl-color-text-inverse, #fffcf5);
 }

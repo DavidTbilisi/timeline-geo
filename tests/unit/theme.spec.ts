@@ -40,6 +40,13 @@ describe('applyThemeVars', () => {
     expect(v('--tl-grid-lines')).toBe('')
     expect(v('--custom')).toBe('1')
   })
+  it('marks the card look on the root, classic by default', () => {
+    const el = document.createElement('div')
+    applyThemeVars(resolveConfig(minimalConfig()), el)
+    expect(el.dataset.tlLook).toBe('classic')
+    applyThemeVars(resolveConfig(minimalConfig({ theme: { look: 'explorer' } })), el)
+    expect(el.getAttribute('data-tl-look')).toBe('explorer')
+  })
   it('clears variables that a re-applied config no longer sets', () => {
     const el = document.createElement('div')
     applyThemeVars(resolveConfig(minimalConfig({ theme: { fonts: { serif: 'Georgia' } } })), el)

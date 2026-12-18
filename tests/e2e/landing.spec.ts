@@ -34,13 +34,20 @@ test.describe('Landing Page', () => {
     await expect(page).toHaveURL(/\/period\/first-generation/)
   })
 
-  test('period card expands description on hover', async ({ page }) => {
+  test('period card responds to hover', async ({ page }) => {
+    // Classic cards grow on hover; explorer cards keep their size and lift.
+    const look = await page.evaluate(() => document.documentElement.dataset.tlLook)
     const card = page.getByTestId('period-card-1')
-    const initialHeight = await card.evaluate(el => el.getBoundingClientRect().height)
+    const before = await card.evaluate(el => el.getBoundingClientRect().toJSON())
     await card.hover()
     await page.waitForTimeout(350) // transition duration
-    const hoveredHeight = await card.evaluate(el => el.getBoundingClientRect().height)
-    expect(hoveredHeight).toBeGreaterThan(initialHeight)
+    const after = await card.evaluate(el => el.getBoundingClientRect().toJSON())
+    if (look === 'explorer') {
+      expect(after.top).toBeLessThan(before.top)
+      expect(after.height).toBeCloseTo(before.height, 0)
+    } else {
+      expect(after.height).toBeGreaterThan(before.height)
+    }
   })
 
   test('language toggle switches to English', async ({ page }) => {
