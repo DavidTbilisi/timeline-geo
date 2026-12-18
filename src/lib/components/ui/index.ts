@@ -1,6 +1,8 @@
 export { default as TlButton } from './TlButton.vue'
 export { default as TlIcon } from './TlIcon.vue'
 export { default as TlIconButton } from './TlIconButton.vue'
+export { default as TlMenuItem } from './TlMenuItem.vue'
+export { default as TlMenuPanel } from './TlMenuPanel.vue'
 export { default as TlSearchField } from './TlSearchField.vue'
 export { default as TlTooltip } from './TlTooltip.vue'
 export { TL_ICONS, type TlIconName } from './icons'

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { mount } from '@vue/test-utils'
-import { TlButton, TlIcon, TlIconButton, TlSearchField, TlTooltip, TL_ICONS } from '@lib/components/ui'
+import { TlButton, TlIcon, TlIconButton, TlMenuItem, TlMenuPanel, TlSearchField, TlTooltip, TL_ICONS } from '@lib/components/ui'
 
 describe('TlButton', () => {
   it('defaults to a primary, non-submitting button', () => {
@@ -72,5 +72,36 @@ describe('TlIconButton', () => {
   it('reflects a toggle state through aria-pressed', () => {
     const w = mount(TlIconButton, { props: { icon: 'saved', label: 'Saved items', pressed: true } })
     expect(w.get('button').attributes('aria-pressed')).toBe('true')
+  })
+})
+
+describe('TlMenuPanel', () => {
+  it('renders an optional heading above the slotted items', () => {
+    const w = mount(TlMenuPanel, { props: { heading: '3 Results' }, slots: { default: '<button>Adam</button>' } })
+    expect(w.get('p').text()).toBe('3 Results')
+    expect(w.get('button').text()).toBe('Adam')
+    expect(mount(TlMenuPanel).find('p').exists()).toBe(false)
+  })
+})
+
+describe('TlMenuItem', () => {
+  it('shows title, meta and a period accent stripe', () => {
+    const w = mount(TlMenuItem, { props: { title: 'Adam', meta: '4004 BC', accent: '#bb3380' } })
+    const b = w.get('button')
+    expect(b.attributes('type')).toBe('button')
+    expect(b.text()).toContain('Adam')
+    expect(b.text()).toContain('4004 BC')
+    expect(w.get('[aria-hidden="true"]').attributes('style')).toContain('background-color')
+  })
+
+  it('marks the active row and passes listeners to the button', async () => {
+    let clicks = 0
+    const w = mount(TlMenuItem, { props: { title: 'Noah', active: true }, attrs: { onClick: () => { clicks++ } } })
+    const b = w.get('button')
+    expect(b.attributes('data-active')).toBe('true')
+    expect(b.classes().join(' ')).toContain('--tl-color-surface-selected')
+    expect(w.find('[aria-hidden="true"]').exists()).toBe(false)
+    await b.trigger('click')
+    expect(clicks).toBe(1)
   })
 })
