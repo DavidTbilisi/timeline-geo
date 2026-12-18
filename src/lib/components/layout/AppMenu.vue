@@ -200,6 +200,7 @@ const showDropdown = computed(() =>
         </button>
         <div
           v-if="showFavorites"
+          data-testid="favorites-panel"
           class="absolute top-full right-0 mt-1 w-64 bg-stone-900 border border-white/10 rounded shadow-xl z-50"
         >
           <div class="p-3 max-h-64 overflow-y-auto">

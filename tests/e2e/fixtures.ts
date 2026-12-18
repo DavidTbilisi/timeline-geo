@@ -38,6 +38,7 @@ export const test = base.extend({
         window.sessionStorage.setItem('__tl_test_init', '1')
         window.sessionStorage.setItem('tl-intro-seen', '1')
         window.localStorage.removeItem('tl-geo-favorites')
+        window.localStorage.removeItem('tl-geo-favorites:entries')
       } catch {
         /* private browsing or storage disabled — splash will show, tests may need to dismiss */
       }
