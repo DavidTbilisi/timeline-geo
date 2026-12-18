@@ -20,17 +20,6 @@
 
 /* Footer chrome art */
 .landing-footer .welcome h3 { background-image: url('/css/img/landing_footer_brown.png'); }
-.landing-footer .toggle { background-image: url('/css/img/landing_footer_black.png'); }
-.landing-footer .info .image { background-image: url('/css/img/landing_footer_ark.jpg'); }
-.landing-footer .info .af_logo {
-  width: 133px;
-  height: 59px;
-  background: url('/css/img/landing_af_banner.png') no-repeat center center;
-  background-size: cover;
-  position: absolute;
-  top: 5px;
-  left: 202px;
-}
 
 /*
   KA period card title overflow fix (issue #49).

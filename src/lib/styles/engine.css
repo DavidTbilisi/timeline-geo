@@ -514,6 +514,8 @@ body { font-weight: 300; }
   position: absolute;
   bottom: 34px;
 }
+/* With no footer panel under it (welcome is the last child), sit on the bottom edge. */
+.landing-footer .welcome:last-child { bottom: 0; }
 .landing-footer .welcome h3 {
   font-family: var(--tl-font-script, Georgia, serif);
   font-size: 16px;

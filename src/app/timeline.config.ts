@@ -1,6 +1,5 @@
 import { defineTimelineConfig, articleTab, relatedTab, imagesTab, videoTab, type Period, type Era, type DetailTabPlugin } from '@lib/index'
 import DetailScriptures from './components/DetailScriptures.vue'
-import AmazingFacts from './components/AmazingFacts.vue'
 import IntroSplash from './components/IntroSplash.vue'
 import periods from '@content/periods.json'
 import eras from '@content/eras.json'
@@ -44,7 +43,6 @@ export const bibleConfig = defineTimelineConfig({
   plugins: {
     detailTabs: [articleTab, scripturesTab, relatedTab, imagesTab, videoTab],
     landingPanels: [
-      { id: 'amazing-facts', placement: 'footer', component: AmazingFacts },
       { id: 'intro', placement: 'overlay', component: IntroSplash },
     ],
   },
