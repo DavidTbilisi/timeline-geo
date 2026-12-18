@@ -33,7 +33,7 @@ export default defineConfig({
       cssFileName: 'style',
     },
     rollupOptions: {
-      external: ['vue', 'pinia', 'vue-router', 'vue-i18n', /^@intlify\//],
+      external: ['vue', 'pinia', 'vue-router', 'vue-i18n', /^@intlify\//, 'lucide-vue-next'],
     },
   },
 })

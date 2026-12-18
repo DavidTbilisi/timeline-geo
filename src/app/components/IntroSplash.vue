@@ -41,11 +41,31 @@ function handleLaunch() {
         alt="Timeline logo"
         class="max-w-xs w-full pointer-events-none"
       />
-      <img
-        :src="introButton"
-        alt="Launch timeline"
-        class="cursor-pointer hover:opacity-80 transition-opacity"
-      />
+      <!--
+        intro_button.png is a sprite: two 98×47 frames stacked (normal on
+        top, hover below), as in the reference site's `div.launch`. Show one
+        frame and shift the background on hover/focus.
+      -->
+      <button
+        type="button"
+        data-testid="launch-btn"
+        class="launch-btn block h-[47px] w-[98px] cursor-pointer border-0 bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        :style="{ backgroundImage: `url('${introButton}')` }"
+        @click.stop="handleLaunch"
+      >
+        <span class="sr-only">Launch timeline</span>
+      </button>
     </div>
   </div>
 </template>
+
+<style scoped>
+.launch-btn {
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}
+.launch-btn:hover,
+.launch-btn:focus-visible {
+  background-position: 0 -47px;
+}
+</style>

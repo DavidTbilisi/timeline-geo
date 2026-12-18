@@ -20,17 +20,6 @@
 
 /* Footer chrome art */
 .landing-footer .welcome h3 { background-image: url('/css/img/landing_footer_brown.png'); }
-.landing-footer .toggle { background-image: url('/css/img/landing_footer_black.png'); }
-.landing-footer .info .image { background-image: url('/css/img/landing_footer_ark.jpg'); }
-.landing-footer .info .af_logo {
-  width: 133px;
-  height: 59px;
-  background: url('/css/img/landing_af_banner.png') no-repeat center center;
-  background-size: cover;
-  position: absolute;
-  top: 5px;
-  left: 202px;
-}
 
 /*
   KA period card title overflow fix (issue #49).
@@ -39,8 +28,9 @@
   width controls. Georgian translations like "გაერთიანებული სამეფო" /
   "გაყოფილი სამეფო" are longer than English and overflow into the
   neighbouring card, so shrink the font and drop uppercase for KA…
+  Classic look only: the explorer cards already use a 17px mixed-case title.
 */
-:lang(ka) .landing-stage .landing-period .info h3 {
+:root:lang(ka):not([data-tl-look="explorer"]) .landing-stage .landing-period .info h3 {
   font-size: 16px;
   text-transform: none;
 }
@@ -48,6 +38,6 @@
   …and keep the hover state from blowing up to 32px on Georgian cards,
   which overflows the hover info box for words like "გადასახლება".
 */
-:lang(ka) .landing-stage .landing-period.hoverable:hover .info h3 {
+:root:lang(ka):not([data-tl-look="explorer"]) .landing-stage .landing-period.hoverable:hover .info h3 {
   font-size: 18px;
 }

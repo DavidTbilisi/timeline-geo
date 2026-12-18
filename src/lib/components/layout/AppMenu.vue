@@ -9,6 +9,7 @@ import { useFavoritesStore } from '../../stores/favorites'
 import { useTimelineStore } from '../../stores/timeline'
 import type { LaidOutEvent } from '../../types'
 import FaqModal from './FaqModal.vue'
+import { TlButton, TlIcon, TlMenuItem, TlMenuPanel, TlSearchField } from '../ui'
 import { log } from '../../utils/log'
 
 const { t, locale } = useI18n()
@@ -122,6 +123,12 @@ function switchLocale(next: string = nextLocale.value) {
 watch(locale, (v) => { document.documentElement.lang = v })
 document.documentElement.lang = locale.value
 
+/** Period name and colour for a menu row's meta line and accent stripe. */
+function periodOf(id: number) {
+  const p = config.byId[id]
+  return p ? { name: l(p.name), color: p.color } : { name: '', color: undefined }
+}
+
 const favList = computed(() =>
   favStore.slugs.map(s => favStore.eventCache[s]).filter(Boolean)
 )
@@ -151,23 +158,22 @@ const showDropdown = computed(() =>
 
     <!-- Search (desktop only — mobile uses the drawer copy) -->
     <div class="relative flex-1 max-w-xs hidden md:block">
-      <input
-        :value="searchQuery"
+      <TlSearchField
+        :model-value="searchQuery"
         :placeholder="t('nav.searchPlaceholder')"
-        class="w-full bg-white/10 border border-white/20 rounded px-3 py-1 text-white text-sm placeholder-white/40 focus:outline-none focus:border-white/50"
-        @input="onSearch(($event.target as HTMLInputElement).value)"
+        @update:model-value="onSearch"
         @focus="onSearchFocus"
         @blur="onSearchBlur"
         @keydown="onSearchKeydown"
       />
 
       <!-- Search dropdown -->
-      <div
+      <TlMenuPanel
         v-if="showDropdown"
-        class="absolute top-full left-0 right-0 mt-1 bg-stone-900 border border-white/10 rounded shadow-xl overflow-hidden z-50 max-h-72 overflow-y-auto"
+        data-testid="search-results"
+        class="absolute top-full left-0 right-0 mt-[6px] z-50"
+        :heading="searchCountLabel"
       >
-        <!-- Results count header -->
-        <p class="text-xs text-white/40 px-3 py-1.5 border-b border-white/10">{{ searchCountLabel }}</p>
 
         <!--
           Result items. The empty/zero state is already conveyed by the
@@ -175,65 +181,68 @@ const showDropdown = computed(() =>
           we intentionally don't render a second "no results" paragraph
           here. See issue #54.
         -->
-        <button
+        <TlMenuItem
           v-for="(r, i) in searchResults"
           :key="r.slug"
-          class="w-full text-left px-3 py-2 text-sm text-white transition-colors block"
-          :class="i === highlightedIndex ? 'bg-white/20' : 'hover:bg-white/10'"
+          :title="l(r.title)"
+          :meta="l(r.dates)"
+          :accent="periodOf(r.period).color"
+          :active="i === highlightedIndex"
           @mousedown="goToEvent(r.slug)"
           @mouseover="highlightedIndex = i"
-        >
-          <span class="block font-medium leading-tight">{{ l(r.title) }}</span>
-          <span class="block text-xs text-white/50 mt-0.5">{{ l(r.dates) }}</span>
-        </button>
-      </div>
+        />
+      </TlMenuPanel>
     </div>
 
     <div class="hidden md:flex items-center gap-2 ml-auto">
       <!-- Favorites -->
       <div class="relative">
-        <button
-          class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
+        <TlButton
+          variant="secondary"
+          :aria-expanded="showFavorites ? 'true' : 'false'"
           @click="showFavorites = !showFavorites"
         >
-          ★ {{ t('nav.favorites') }}
-        </button>
-        <div
+          <TlIcon name="saved" :size="16" />
+          {{ t('nav.favorites') }}
+        </TlButton>
+        <TlMenuPanel
           v-if="showFavorites"
-          class="absolute top-full right-0 mt-1 w-64 bg-stone-900 border border-white/10 rounded shadow-xl z-50"
+          data-testid="favorites-panel"
+          class="absolute top-full right-0 mt-[6px] w-[288px] z-50"
         >
-          <div class="p-3 max-h-64 overflow-y-auto">
-            <p v-if="!favList.length" class="text-white/40 text-xs italic">{{ t('nav.noFavorites') }}</p>
-            <button
-              v-for="ev in favList"
-              :key="ev.slug"
-              class="w-full text-left px-2 py-1.5 text-sm text-white hover:bg-white/10 rounded transition-colors block"
-              @click="goToEvent(ev.slug); showFavorites = false"
-            >
-              {{ l(ev.title) }}
-            </button>
-          </div>
-        </div>
+          <p
+            v-if="!favList.length"
+            class="flex items-center gap-[8px] px-[10px] py-[10px] text-[12px] leading-[16px] text-[color:var(--tl-color-text-secondary,#6f5d50)]"
+          >
+            <TlIcon name="saved" :size="16" class="shrink-0 text-[color:var(--tl-color-text-muted,#786657)]" />
+            {{ t('nav.noFavorites') }}
+          </p>
+          <TlMenuItem
+            v-for="ev in favList"
+            :key="ev.slug"
+            :title="l(ev.title)"
+            :meta="periodOf(ev.period).name"
+            :accent="periodOf(ev.period).color"
+            @click="goToEvent(ev.slug); showFavorites = false"
+          />
+        </TlMenuPanel>
       </div>
 
       <!-- FAQ -->
-      <button
-        class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
-        @click="showFaq = true"
-      >
+      <TlButton variant="secondary" @click="showFaq = true">
         {{ t('nav.faq') }}
-      </button>
+      </TlButton>
 
       <!-- Language switcher: a toggle for two locales, a select for more -->
-      <button
+      <TlButton
         v-if="config.locales.available.length <= 2"
-        class="text-white/50 hover:text-white text-xs px-2 py-1 transition-colors border border-white/20 rounded"
+        variant="secondary"
         :title="localeName(nextLocale)"
         data-testid="locale-toggle"
         @click="switchLocale()"
       >
         {{ localeLabel(nextLocale) }}
-      </button>
+      </TlButton>
       <select
         v-else
         class="bg-transparent text-white/70 text-xs px-2 py-1 border border-white/20 rounded"
@@ -289,73 +298,82 @@ const showDropdown = computed(() =>
   >
     <!-- Mobile search -->
     <div class="relative">
-      <input
-        :value="searchQuery"
+      <TlSearchField
+        :model-value="searchQuery"
         :placeholder="t('nav.searchPlaceholder')"
-        class="w-full bg-white/10 border border-white/20 rounded px-3 py-2 text-white text-sm placeholder-white/40 focus:outline-none focus:border-white/50"
-        @input="onSearch(($event.target as HTMLInputElement).value)"
+        @update:model-value="onSearch"
         @focus="onSearchFocus"
         @blur="onSearchBlur"
         @keydown="onSearchKeydown"
       />
       <!-- Mobile search results -->
-      <div
+      <!-- Empty state is conveyed by the panel heading; see issue #54. -->
+      <TlMenuPanel
         v-if="showDropdown"
-        class="mt-2 bg-stone-900 border border-white/10 rounded shadow-xl overflow-hidden max-h-72 overflow-y-auto"
+        data-testid="search-results-mobile"
+        class="mt-[8px]"
+        :heading="searchCountLabel"
       >
-        <p class="text-xs text-white/40 px-3 py-1.5 border-b border-white/10">{{ searchCountLabel }}</p>
-        <!-- Empty state is conveyed by `searchCountLabel` above; see issue #54. -->
-        <button
+        <TlMenuItem
           v-for="(r, i) in searchResults"
           :key="r.slug"
-          class="w-full text-left px-3 py-2 text-sm text-white transition-colors block"
-          :class="i === highlightedIndex ? 'bg-white/20' : 'hover:bg-white/10'"
+          :title="l(r.title)"
+          :meta="l(r.dates)"
+          :accent="periodOf(r.period).color"
+          :active="i === highlightedIndex"
           @mousedown="goToEvent(r.slug)"
           @mouseover="highlightedIndex = i"
-        >
-          <span class="block font-medium leading-tight">{{ l(r.title) }}</span>
-          <span class="block text-xs text-white/50 mt-0.5">{{ l(r.dates) }}</span>
-        </button>
-      </div>
+        />
+      </TlMenuPanel>
     </div>
 
     <!-- Mobile favorites (inline expansion) -->
-    <button
-      class="text-left text-white/80 hover:text-white text-sm px-3 py-2 rounded bg-white/5 hover:bg-white/10 transition-colors flex items-center justify-between"
+    <TlButton
+      variant="secondary"
+      class="w-full !justify-between"
+      :aria-expanded="showFavorites ? 'true' : 'false'"
       @click="showFavorites = !showFavorites"
     >
-      <span>★ {{ t('nav.favorites') }}</span>
-      <span class="text-white/40 text-xs">{{ showFavorites ? '▲' : '▼' }}</span>
-    </button>
-    <div v-if="showFavorites" class="bg-stone-900 border border-white/10 rounded p-2 max-h-48 overflow-y-auto">
-      <p v-if="!favList.length" class="text-white/40 text-xs italic px-2 py-1">{{ t('nav.noFavorites') }}</p>
-      <button
+      <span class="inline-flex items-center gap-[8px]"><TlIcon name="saved" :size="16" />{{ t('nav.favorites') }}</span>
+      <span aria-hidden="true">{{ showFavorites ? '▲' : '▼' }}</span>
+    </TlButton>
+    <TlMenuPanel v-if="showFavorites" data-testid="favorites-panel-mobile">
+      <p
+        v-if="!favList.length"
+        class="flex items-center gap-[8px] px-[10px] py-[10px] text-[12px] leading-[16px] text-[color:var(--tl-color-text-secondary,#6f5d50)]"
+      >
+        <TlIcon name="saved" :size="16" class="shrink-0 text-[color:var(--tl-color-text-muted,#786657)]" />
+        {{ t('nav.noFavorites') }}
+      </p>
+      <TlMenuItem
         v-for="ev in favList"
         :key="ev.slug"
-        class="w-full text-left px-2 py-1.5 text-sm text-white hover:bg-white/10 rounded transition-colors block"
+        :title="l(ev.title)"
+        :meta="periodOf(ev.period).name"
+        :accent="periodOf(ev.period).color"
         @click="goToEvent(ev.slug)"
-      >
-        {{ l(ev.title) }}
-      </button>
-    </div>
+      />
+    </TlMenuPanel>
 
     <!-- Mobile FAQ -->
-    <button
-      class="text-left text-white/80 hover:text-white text-sm px-3 py-2 rounded bg-white/5 hover:bg-white/10 transition-colors"
+    <TlButton
+      variant="secondary"
+      class="w-full !justify-start"
       @click="showFaq = true; mobileMenuOpen = false"
     >
       {{ t('nav.faq') }}
-    </button>
+    </TlButton>
 
     <!-- Mobile language switcher -->
-    <button
+    <TlButton
       v-if="config.locales.available.length <= 2"
-      class="text-left text-white/60 hover:text-white text-sm px-3 py-2 rounded border border-white/20 hover:bg-white/10 transition-colors"
+      variant="secondary"
+      class="w-full !justify-start"
       :title="localeName(nextLocale)"
       @click="switchLocale()"
     >
       {{ localeName(nextLocale) }}
-    </button>
+    </TlButton>
     <select
       v-else
       class="bg-transparent text-white/70 text-sm px-3 py-2 border border-white/20 rounded"

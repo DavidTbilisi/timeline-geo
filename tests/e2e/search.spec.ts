@@ -1,8 +1,7 @@
 import { test, expect } from './fixtures'
 
-// The search results dropdown selector: absolute-positioned within the search widget
-// Using .absolute to exclude the page wrapper that also has .bg-stone-900
-const SEARCH_DROPDOWN = '.bg-stone-900.absolute'
+// The desktop search results panel (the mobile drawer copy has its own test id)
+const SEARCH_DROPDOWN = '[data-testid="search-results"]'
 
 test.describe('Search', () => {
   test.beforeEach(async ({ page }) => {

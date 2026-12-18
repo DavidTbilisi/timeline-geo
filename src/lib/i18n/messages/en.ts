@@ -40,6 +40,9 @@ export const engineMessagesEn = {
     zoomOut: 'Zoom Out',
     today: 'Today',
   },
+  landing: {
+    explorePeriod: 'Explore period',
+  },
   faq: {
     title: 'Frequently Asked Questions',
     close: 'Close',
