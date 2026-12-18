@@ -1,0 +1,101 @@
+/* Design tokens — Figma "Timeline Engine — Explorer Design",
+   page 05 · Design system (Version 04 / Parchment & Teal).
+   Variable names mirror the Figma variables 1:1 (--tl-*). */
+
+:root {
+  /* Surfaces */
+  --tl-color-surface-page:          #f3ebdd;
+  --tl-color-surface-timeline:      #eee3d2;
+  --tl-color-surface-card:          #fffcf5;
+  --tl-color-surface-chrome:        #2a211c;
+  --tl-color-surface-minor:         #46352c;
+  --tl-color-surface-accent:        #176a65;
+  --tl-color-surface-accent-hover:  #10534f;
+  --tl-color-surface-selected:      #ddeee8;
+
+  /* Text */
+  --tl-color-text-primary:   #2a211c;
+  --tl-color-text-secondary: #6f5d50;
+  --tl-color-text-accent:    #176a65;
+  --tl-color-text-inverse:   #fffcf5;
+
+  /* Borders */
+  --tl-color-border-default: #dccdb8;
+  --tl-color-border-accent:  #176a65;
+
+  /* Radius (4 · 12 · 18 · pill) */
+  --tl-radius-small:  4px;
+  --tl-radius-medium: 12px;
+  --tl-radius-large:  18px;
+  --tl-radius-pill:   999px;
+
+  /* Spacing — 4 px base */
+  --tl-space-1: 4px;
+  --tl-space-2: 8px;
+  --tl-space-3: 12px;
+  --tl-space-4: 16px;
+  --tl-space-6: 24px;
+  --tl-space-8: 32px;
+  --tl-space-12: 48px;
+
+  /* Type families. Georgian glyphs always fall through to Noto Sans Georgian. */
+  --tl-font-display: 'Playfair Display', 'Noto Serif Georgian', 'Noto Sans Georgian', Georgia, serif;
+  --tl-font-body:    'Inter', 'Noto Sans Georgian', system-ui, sans-serif;
+  --tl-font-georgian: 'Noto Sans Georgian', 'Inter', sans-serif;
+
+  /* Period accents. 1–5 come straight from Figma; 6–13 are not in the
+     file yet and are extrapolated in the same muted parchment key. */
+  --tl-color-period-first:      #a55b45;
+  --tl-color-period-flood:      #ac7656;
+  --tl-color-period-patriarchs: #9a7750;
+  --tl-color-period-egypt:      #a67c4f;
+  --tl-color-period-judges:     #66765e;
+  --tl-color-period-united:     #4f7268;
+  --tl-color-period-divided:    #4a6b7d;
+  --tl-color-period-exile:      #5e5f82;
+  --tl-color-period-christ:     #7a5a7a;
+  --tl-color-period-church:     #8f5a5e;
+  --tl-color-period-middle:     #9c6b3f;
+  --tl-color-period-reformation:#7d6a45;
+  --tl-color-period-revelation: #8a4f3f;
+
+  /* Legacy numeric aliases — existing components read --period-N. */
+  --period-1:  var(--tl-color-period-first);
+  --period-2:  var(--tl-color-period-flood);
+  --period-3:  var(--tl-color-period-patriarchs);
+  --period-4:  var(--tl-color-period-egypt);
+  --period-5:  var(--tl-color-period-judges);
+  --period-6:  var(--tl-color-period-united);
+  --period-7:  var(--tl-color-period-divided);
+  --period-8:  var(--tl-color-period-exile);
+  --period-9:  var(--tl-color-period-christ);
+  --period-10: var(--tl-color-period-church);
+  --period-11: var(--tl-color-period-middle);
+  --period-12: var(--tl-color-period-reformation);
+  --period-13: var(--tl-color-period-revelation);
+}
+
+/* Text styles from Figma (Timeline / …) */
+.tl-text-display      { font: 700 35px/44px var(--tl-font-display); }
+.tl-text-heading      { font: 700 24px/32px var(--tl-font-display); }
+.tl-text-heading-sm   { font: 700 17px/24px var(--tl-font-display); }
+.tl-text-body         { font: 400 14px/22px var(--tl-font-body); }
+.tl-text-body-sm      { font: 400 12px/18px var(--tl-font-body); }
+.tl-text-label-md     { font: 600 11px/16px var(--tl-font-body); }
+.tl-text-label-sm     { font: 700 10px/14px var(--tl-font-body); }
+.tl-text-georgian-heading { font: 700 24px/34px var(--tl-font-georgian); }
+
+/* Display & accessibility (Figma 36:695) — toggled by useDisplayPrefs */
+html.tl-high-contrast {
+  --tl-color-text-secondary: #4a3b30;
+  --tl-color-border-default: #a88d6b;
+  --tl-color-surface-accent: #0f524e;
+  --tl-color-text-accent: #0f524e;
+  --tl-color-border-accent: #0f524e;
+  --tl-color-surface-page: #f7f1e6;
+}
+html.tl-reduced-motion *, html.tl-reduced-motion *::before, html.tl-reduced-motion *::after {
+  transition-duration: 0s !important;
+  animation-duration: 0s !important;
+  scroll-behavior: auto !important;
+}

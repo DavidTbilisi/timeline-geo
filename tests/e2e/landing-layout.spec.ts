@@ -1,42 +1,34 @@
 import { test, expect } from './fixtures'
 
-/**
- * Focused layout checks for the reference-matching landing page.
- * Verifies: 13 period cards, 3 era arches, welcome panel visibility,
- * and period-card click navigation.
- */
-test.describe('Landing layout — reference match', () => {
+// Layout checks for the redesigned landing (Figma 3:14): hero + quick facts,
+// data overview metrics, period card row, era navigation.
+test.describe('Landing layout — Figma period overview', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/')
-    // Dismiss intro splash if present (it blocks interaction)
-    const launchBtn = page.locator('button:has-text("Launch"), button:has-text("Enter"), [data-testid="launch-btn"]')
-    if (await launchBtn.isVisible({ timeout: 1000 }).catch(() => false)) {
-      await launchBtn.click()
-    }
   })
 
-  test('renders exactly 13 period cards', async ({ page }) => {
-    const cards = page.locator('[data-testid^="period-card-"]')
-    await expect(cards).toHaveCount(13)
+  test('hero shows the title and quick facts', async ({ page }) => {
+    await expect(page.locator('.hero-title')).toBeVisible()
+    const facts = page.locator('[data-testid="quick-facts"]')
+    await expect(facts).toContainText('13')
+    await expect(facts).toContainText('2')
   })
 
-  test('era arches show 3 era headings', async ({ page }) => {
-    const arches = page.locator('[data-testid^="era-arch-"]')
-    await expect(arches).toHaveCount(3)
-    // The era arch h3 text is in the DOM even if visually hidden by sprite CSS
-    await expect(page.locator('[data-testid="era-arch-1"] h3')).toContainText(/Patriarchs|პატრიარქ/i)
-    await expect(page.locator('[data-testid="era-arch-2"] h3')).toContainText(/Israel|ისრაელ/i)
-    await expect(page.locator('[data-testid="era-arch-3"] h3')).toContainText(/Christ|ქრისტე/i)
+  test('data overview shows real people and event counts', async ({ page }) => {
+    await expect(page.locator('[data-testid="metric-people"] .metric-value')).toHaveText(/^\d+$/)
+    await expect(page.locator('[data-testid="metric-events"] .metric-value')).toHaveText(/^\d+$/)
+    await expect(page.locator('[data-testid="metric-places"] .metric-value')).toHaveText('—')
   })
 
-  test('welcome panel is visible', async ({ page }) => {
-    await expect(page.locator('[data-testid="welcome-panel"]')).toBeVisible()
-    await expect(page.locator('[data-testid="welcome-heading"]')).toBeVisible()
+  test('era navigation has one segment per period and navigates', async ({ page }) => {
+    await expect(page.locator('.nav-seg')).toHaveCount(13)
+    await page.locator('.nav-seg').nth(3).click()
+    await expect(page).toHaveURL(/\/period\/egypt-to-canaan/)
   })
 
-  test('period card click navigates to /period/:slug', async ({ page }) => {
-    // Click the first period card (First Generation / პირველი თაობა)
-    await page.locator('[data-testid="period-card-1"]').click()
-    await expect(page).toHaveURL(/\/period\/first-generation/)
+  test('the dark header is visible above the hero', async ({ page }) => {
+    const header = await page.locator('[data-testid="app-header"]').boundingBox()
+    const hero = await page.locator('.lp-hero').boundingBox()
+    expect(header && hero && header.y + header.height <= hero.y + 1).toBeTruthy()
   })
 })

@@ -10,7 +10,8 @@ const router = useRouter()
 const tlStore = useTimelineStore()
 
 function goTo(slug: string) {
-  tlStore.openEvent(slug)
+  tlStore.closeEvent()
+  tlStore.selectEvent(slug)
   router.replace(`/event/${slug}`)
 }
 </script>

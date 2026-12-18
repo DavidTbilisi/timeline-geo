@@ -16,7 +16,10 @@
     "datesEn": "1519 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2328
   },
   {
     "id": 1342,
@@ -35,7 +38,10 @@
     "datesEn": "1519 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2388
   },
   {
     "id": 1343,
@@ -54,7 +60,10 @@
     "datesEn": "1520 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2448
   },
   {
     "id": 1344,
@@ -73,7 +82,10 @@
     "datesEn": "1521 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2508
   },
   {
     "id": 1345,
@@ -92,7 +104,10 @@
     "datesEn": "1521 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2568
   },
   {
     "id": 1346,
@@ -111,7 +126,10 @@
     "datesEn": "1521–1522 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2628
   },
   {
     "id": 1347,
@@ -130,7 +148,10 @@
     "datesEn": "1523 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2688
   },
   {
     "id": 1348,
@@ -149,7 +170,10 @@
     "datesEn": "1523–1525 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 2748
   },
   {
     "id": 1349,
@@ -168,7 +192,10 @@
     "datesEn": "1524–1525 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2808
   },
   {
     "id": 1350,
@@ -187,7 +214,10 @@
     "datesEn": "1525 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2868
   },
   {
     "id": 1352,
@@ -206,7 +236,10 @@
     "datesEn": "1527 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2928
   },
   {
     "id": 1353,
@@ -225,7 +258,10 @@
     "datesEn": "1529 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1788
   },
   {
     "id": 1354,
@@ -244,7 +280,10 @@
     "datesEn": "1530 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2148
   },
   {
     "id": 1355,
@@ -263,7 +302,10 @@
     "datesEn": "1533 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2268
   },
   {
     "id": 1356,
@@ -282,7 +324,10 @@
     "datesEn": "1534 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2328
   },
   {
     "id": 1358,
@@ -301,7 +346,10 @@
     "datesEn": "1535 AD",
     "imagePath": "media/images/t/Tyndale_Bible_-_Gospel_of_John_2-26-2013 2-52-00 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1728
   },
   {
     "id": 1359,
@@ -320,7 +368,10 @@
     "datesEn": "1536–1540 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 2388
   },
   {
     "id": 1360,
@@ -339,7 +390,10 @@
     "datesEn": "1537 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2448
   },
   {
     "id": 1361,
@@ -358,7 +412,10 @@
     "datesEn": "1538 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2508
   },
   {
     "id": 1362,
@@ -377,7 +434,10 @@
     "datesEn": "1539 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2568
   },
   {
     "id": 1363,
@@ -396,7 +456,10 @@
     "datesEn": "1539–1540 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2628
   },
   {
     "id": 1367,
@@ -415,7 +478,10 @@
     "datesEn": "1540–Future",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 7392,
+    "laneTop": 2688
   },
   {
     "id": 1364,
@@ -434,7 +500,10 @@
     "datesEn": "1541 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2748
   },
   {
     "id": 1365,
@@ -453,7 +522,10 @@
     "datesEn": "1541 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2808
   },
   {
     "id": 1366,
@@ -472,7 +544,10 @@
     "datesEn": "1542–1908 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 6855,
+    "laneTop": 2148
   },
   {
     "id": 1368,
@@ -491,7 +566,10 @@
     "datesEn": "1545 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2268
   },
   {
     "id": 1369,
@@ -510,7 +588,10 @@
     "datesEn": "1545–1648 AD",
     "imagePath": "media/images/t/774px-Westfaelischer_Friede_in_Muenster_Gerard_Terborch_1648_8-5-2013 10-41-37 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 2266,
+    "laneTop": 1788
   },
   {
     "id": 1370,
@@ -529,7 +610,10 @@
     "datesEn": "1547–1553 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 200,
+    "laneTop": 64
   },
   {
     "id": 1372,
@@ -548,7 +632,10 @@
     "datesEn": "1555 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1728
   },
   {
     "id": 1373,
@@ -568,7 +655,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "era",
+    "laneWidth": 34298,
+    "laneTop": 2268
   },
   {
     "id": 1374,
@@ -587,7 +677,10 @@
     "datesEn": "1559–1966 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 6736,
+    "laneTop": 2328
   },
   {
     "id": 1375,
@@ -606,7 +699,10 @@
     "datesEn": "1560–1609 AD",
     "imagePath": "media/images/t/James_Arminius_2_2-26-2013 12-18-25 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1078,
+    "laneTop": 64
   },
   {
     "id": 1376,
@@ -626,7 +722,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -80
+    "topOffset": -80,
+    "kind": "era",
+    "laneWidth": 770,
+    "laneTop": 2388
   },
   {
     "id": 1377,
@@ -646,7 +745,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -60
+    "topOffset": -60,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2448
   },
   {
     "id": 1378,
@@ -665,7 +767,10 @@
     "datesEn": "1570 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1728
   },
   {
     "id": 1379,
@@ -684,7 +789,10 @@
     "datesEn": "1572 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2508
   },
   {
     "id": 1380,
@@ -703,7 +811,10 @@
     "datesEn": "1580 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2448
   },
   {
     "id": 1381,
@@ -723,7 +834,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1728
   },
   {
     "id": 1382,
@@ -742,7 +856,10 @@
     "datesEn": "1618–1648 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 660,
+    "laneTop": 2388
   },
   {
     "id": 1383,
@@ -761,7 +878,10 @@
     "datesEn": "1628–1688 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1320,
+    "laneTop": 64
   },
   {
     "id": 1384,
@@ -780,7 +900,10 @@
     "datesEn": "1642–1651 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 1385,
@@ -799,7 +922,10 @@
     "datesEn": "1648 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1728
   },
   {
     "id": 1245,
@@ -818,7 +944,10 @@
     "datesEn": "1776–1789 AD",
     "imagePath": "media/images/t/GoodSalt-beasts_8-5-2013 11-11-37 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 286,
+    "laneTop": 1728
   },
   {
     "id": 1242,
@@ -837,6 +966,9 @@
     "datesEn": "1755–1844 AD",
     "imagePath": "media/images/t/GoodSalt-prcas2121_8-13-2013 2-05-30 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 1888,
+    "laneTop": 1308
   }
 ]

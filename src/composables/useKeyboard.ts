@@ -63,14 +63,17 @@ export function useKeyboard() {
         break
 
       case 'Escape':
+        // Peel back one layer at a time: article overlay → selection → full screen.
         if (tlStore.detailOpen) {
           tlStore.closeEvent()
-          // Navigate back to the current period so the URL stays consistent
-          const periodId = tlStore.activePeriod
-          const period = PERIODS[periodId - 1]
-          if (period) {
-            router.push('/period/' + period.slug)
-          }
+        } else if (tlStore.infoPanel) {
+          tlStore.infoPanel = null
+        } else if (tlStore.selectedSlug) {
+          tlStore.clearSelection()
+          const period = PERIODS[tlStore.activePeriod - 1]
+          if (period) router.push('/period/' + period.slug)
+        } else if (tlStore.fullscreen) {
+          tlStore.fullscreen = false
         }
         break
     }

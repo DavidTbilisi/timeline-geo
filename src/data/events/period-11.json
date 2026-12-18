@@ -16,7 +16,10 @@
     "datesEn": "508–1798 AD",
     "imagePath": "media/images/t/iStock_000017993646Small_2-27-2013 1-04-14 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 10569,
+    "laneTop": 1488
   },
   {
     "id": 1288,
@@ -35,7 +38,10 @@
     "datesEn": "538–1798 AD",
     "imagePath": "media/images/t/Rev 12 Woman-Dragon_2_2-27-2013 1-25-11 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 10437,
+    "laneTop": 1608
   },
   {
     "id": 1291,
@@ -54,7 +60,10 @@
     "datesEn": "538–1798 AD",
     "imagePath": "media/images/t/GoodSalt-rev13_8-1-2013 5-34-26 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 10437,
+    "laneTop": 1668
   },
   {
     "id": 1303,
@@ -73,7 +82,10 @@
     "datesEn": "1177 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 1310,
@@ -92,7 +104,10 @@
     "datesEn": "1221–1284 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 277,
+    "laneTop": 64
   },
   {
     "id": 1305,
@@ -111,7 +126,10 @@
     "datesEn": "1328–1384 AD",
     "imagePath": "media/images/t/GoodSalt-prcas1203_8-13-2013 1-50-17 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 246,
+    "laneTop": 64
   },
   {
     "id": 1306,
@@ -130,7 +148,10 @@
     "datesEn": "1372–1415 AD",
     "imagePath": "media/images/t/GoodSalt-prcas2470_8-13-2013 1-52-01 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 200,
+    "laneTop": 124
   },
   {
     "id": 1314,
@@ -149,7 +170,10 @@
     "datesEn": "1378–1417 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 1315,
@@ -169,7 +193,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 200,
+    "laneTop": 184
   },
   {
     "id": 1312,
@@ -188,7 +215,10 @@
     "datesEn": "1381–1532 AD",
     "imagePath": "media/images/t/GoodSalt-prcas0722_8-28-2013 3-11-16 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 876,
+    "laneTop": 1728
   },
   {
     "id": 1308,
@@ -207,7 +237,10 @@
     "datesEn": "1410 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 1316,
@@ -226,7 +259,10 @@
     "datesEn": "1414–1418 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1788
   },
   {
     "id": 1317,
@@ -245,7 +281,10 @@
     "datesEn": "1431–1449 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 2088
   },
   {
     "id": 1318,
@@ -264,7 +303,10 @@
     "datesEn": "1455–1536 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 638,
+    "laneTop": 64
   },
   {
     "id": 1319,
@@ -283,7 +325,10 @@
     "datesEn": "1456 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2148
   },
   {
     "id": 1320,
@@ -302,7 +347,10 @@
     "datesEn": "1466–1536 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 590,
+    "laneTop": 124
   },
   {
     "id": 1321,
@@ -321,7 +369,10 @@
     "datesEn": "1470–1534 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 528,
+    "laneTop": 184
   },
   {
     "id": 1322,
@@ -340,7 +391,10 @@
     "datesEn": "1475–1521 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 220,
+    "laneTop": 244
   },
   {
     "id": 1357,
@@ -359,7 +413,10 @@
     "datesEn": "1478–1535 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 515,
+    "laneTop": 304
   },
   {
     "id": 1323,
@@ -378,7 +435,10 @@
     "datesEn": "1483–1546 AD (63)",
     "imagePath": "media/images/t/Martin_Luther_by_Cranach-restoration_8-5-2013 9-13-05 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 735,
+    "laneTop": 364
   },
   {
     "id": 1324,
@@ -397,7 +457,10 @@
     "datesEn": "1484–1531 AD (~47)",
     "imagePath": "media/images/t/Ulrich-Zwingli-1_8-5-2013 9-17-55 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 400,
+    "laneTop": 424
   },
   {
     "id": 1325,
@@ -416,7 +479,10 @@
     "datesEn": "1485–1555 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 924,
+    "laneTop": 484
   },
   {
     "id": 1326,
@@ -435,7 +501,10 @@
     "datesEn": "1489–1556 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 928,
+    "laneTop": 544
   },
   {
     "id": 1327,
@@ -454,7 +523,10 @@
     "datesEn": "1489–1565 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1126,
+    "laneTop": 604
   },
   {
     "id": 1331,
@@ -473,7 +545,10 @@
     "datesEn": "1492–1536 AD (44)",
     "imagePath": "media/images/t/494px-William_Tyndale_8-5-2013 9-25-02 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 475,
+    "laneTop": 664
   },
   {
     "id": 1332,
@@ -493,7 +568,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "person",
+    "laneWidth": 823,
+    "laneTop": 724
   },
   {
     "id": 1328,
@@ -512,7 +590,10 @@
     "datesEn": "1494–1561 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1016,
+    "laneTop": 784
   },
   {
     "id": 1329,
@@ -531,7 +612,10 @@
     "datesEn": "1496–1561 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1008,
+    "laneTop": 844
   },
   {
     "id": 1330,
@@ -550,7 +634,10 @@
     "datesEn": "1497–1560 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 981,
+    "laneTop": 904
   },
   {
     "id": 1333,
@@ -569,7 +656,10 @@
     "datesEn": "1499–1573 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1258,
+    "laneTop": 964
   },
   {
     "id": 1334,
@@ -588,7 +678,10 @@
     "datesEn": "1509–1564 AD (55)",
     "imagePath": "media/images/t/John Calvin small_2-26-2013 4-55-26 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1016,
+    "laneTop": 1024
   },
   {
     "id": 1335,
@@ -608,7 +701,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 80
+    "topOffset": 80,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1788
   },
   {
     "id": 1336,
@@ -627,7 +723,10 @@
     "datesEn": "1512–1564 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 6653,
+    "laneTop": 2088
   },
   {
     "id": 1337,
@@ -646,7 +745,10 @@
     "datesEn": "1513–1572 AD (59)",
     "imagePath": "media/images/t/92833011_2-26-2013 4-12-16 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1175,
+    "laneTop": 1084
   },
   {
     "id": 1338,
@@ -665,7 +767,10 @@
     "datesEn": "1516 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2148
   },
   {
     "id": 1339,
@@ -684,7 +789,10 @@
     "datesEn": "1517 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 2268
   },
   {
     "id": 1240,
@@ -703,7 +811,10 @@
     "datesEn": "538–1798 AD",
     "imagePath": "media/images/t/The_angels_standing_guard_to_the_seven_churches_of_Asia_2-27-2013 5-53-05 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 10437,
+    "laneTop": 1548
   },
   {
     "id": 1241,
@@ -722,7 +833,10 @@
     "datesEn": "1517–1755 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 5183,
+    "laneTop": 2208
   },
   {
     "id": 1400,
@@ -741,6 +855,9 @@
     "datesEn": "476–Future",
     "imagePath": "media/images/t/Statue_Feet_8-26-2013 5-37-28 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 15594,
+    "laneTop": 1428
   }
 ]

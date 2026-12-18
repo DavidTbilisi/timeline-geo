@@ -10,6 +10,10 @@ import type { TimelineEvent } from '@/types/event'
 import FaqModal from './FaqModal.vue'
 import SignInModal from './SignInModal.vue'
 import { log } from '@/utils/log'
+import searchIcon from '@/assets/icons/search-inverse.svg'
+import savedIcon from '@/assets/icons/saved-inverse.svg'
+
+withDefaults(defineProps<{ breadcrumb?: string; hideSearch?: boolean }>(), { breadcrumb: '', hideSearch: false })
 
 const { t, locale } = useI18n()
 const router = useRouter()
@@ -61,7 +65,7 @@ async function onSearch(q: string) {
 }
 
 function onSearchKeydown(e: KeyboardEvent) {
-  if (!showDropdown.value && e.key !== 'Escape') return
+  if (!showDropdown.value && e.key !== 'Escape' && e.key !== 'Enter') return
 
   if (e.key === 'ArrowDown') {
     e.preventDefault()
@@ -75,6 +79,13 @@ function onSearchKeydown(e: KeyboardEvent) {
     e.preventDefault()
     if (highlightedIndex.value >= 0 && searchResults.value[highlightedIndex.value]) {
       goToEvent(searchResults.value[highlightedIndex.value].slug)
+    } else if (searchQuery.value.trim().length >= 2) {
+      // Figma 36:507 — Enter opens the full results view.
+      const q = searchQuery.value.trim()
+      searchQuery.value = ''
+      searchResults.value = []
+      ;(e.target as HTMLInputElement).blur()
+      router.push({ path: '/search', query: { q } })
     }
   } else if (e.key === 'Escape') {
     e.preventDefault()
@@ -93,7 +104,7 @@ function goToEvent(slug: string) {
   searchFocused.value = false
   highlightedIndex.value = -1
   mobileMenuOpen.value = false
-  tlStore.openEvent(slug)
+  tlStore.selectEvent(slug)
   router.push(`/event/${slug}`)
 }
 
@@ -130,106 +141,85 @@ const showDropdown = computed(() =>
 </script>
 
 <template>
-  <header class="absolute top-0 left-0 right-0 h-[50px] z-50 flex items-center gap-3 px-4 bg-black/80 backdrop-blur-sm border-b border-white/10">
-    <!-- Logo / Home -->
-    <button
-      class="text-white font-bold text-sm whitespace-nowrap hover:opacity-80 transition-opacity mr-2"
-      @click="goHome"
-    >
-      ✦ {{ t('nav.title') }}
-    </button>
+  <header class="app-header" data-testid="app-header">
+    <!-- Brand (Figma 62:775 "Header") -->
+    <button type="button" class="hdr-brand" @click="goHome">{{ t('nav.title') }}</button>
+    <span v-if="breadcrumb" class="hdr-crumb">/&nbsp; {{ breadcrumb }}</span>
 
-    <!-- Search (desktop only — mobile uses the drawer copy) -->
-    <div class="relative flex-1 max-w-xs hidden md:block">
+    <!-- Search -->
+    <div v-if="!hideSearch" class="hdr-search hidden md:block">
+      <img :src="searchIcon" class="search-icon" width="16" height="16" alt="" />
       <input
         :value="searchQuery"
         :placeholder="t('nav.searchPlaceholder')"
-        class="w-full bg-white/10 border border-white/20 rounded px-3 py-1 text-white text-sm placeholder-white/40 focus:outline-none focus:border-white/50"
+        :aria-label="t('nav.search')"
+        class="search-input"
         @input="onSearch(($event.target as HTMLInputElement).value)"
         @focus="onSearchFocus"
         @blur="onSearchBlur"
         @keydown="onSearchKeydown"
       />
-
-      <!-- Search dropdown -->
-      <div
-        v-if="showDropdown"
-        class="absolute top-full left-0 right-0 mt-1 bg-stone-900 border border-white/10 rounded shadow-xl overflow-hidden z-50 max-h-72 overflow-y-auto"
-      >
-        <!-- Results count header -->
-        <p class="text-xs text-white/40 px-3 py-1.5 border-b border-white/10">{{ searchCountLabel }}</p>
-
-        <!--
-          Result items. The empty/zero state is already conveyed by the
-          `searchCountLabel` header above ("No Results" / "შედეგი არ არის");
-          we intentionally don't render a second "no results" paragraph
-          here. See issue #54.
-        -->
+      <div v-if="showDropdown" class="menu-pop search-pop" role="listbox">
+        <p class="pop-count">{{ searchCountLabel }}</p>
+        <!-- Empty state is conveyed by `searchCountLabel`; see issue #54. -->
         <button
           v-for="(r, i) in searchResults"
           :key="r.slug"
-          class="w-full text-left px-3 py-2 text-sm text-white transition-colors block"
-          :class="i === highlightedIndex ? 'bg-white/20' : 'hover:bg-white/10'"
+          class="pop-item"
+          :class="{ hl: i === highlightedIndex }"
+          role="option"
+          :aria-selected="i === highlightedIndex"
           @mousedown="goToEvent(r.slug)"
           @mouseover="highlightedIndex = i"
         >
-          <span class="block font-medium leading-tight">{{ locale === 'ka' && r.titleKa ? r.titleKa : r.titleEn }}</span>
-          <span class="block text-xs text-white/50 mt-0.5">{{ locale === 'ka' && r.datesKa ? r.datesKa : r.datesEn }}</span>
+          <span class="pop-title">{{ locale === 'ka' && r.titleKa ? r.titleKa : r.titleEn }}</span>
+          <span class="pop-sub" v-html="locale === 'ka' && r.datesKa ? r.datesKa : r.datesEn" />
         </button>
       </div>
     </div>
 
-    <div class="hidden md:flex items-center gap-2 ml-auto">
-      <!-- Favorites -->
-      <div class="relative">
-        <button
-          class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
-          @click="showFavorites = !showFavorites"
-        >
-          ★ {{ t('nav.favorites') }}
-        </button>
-        <div
-          v-if="showFavorites"
-          class="absolute top-full right-0 mt-1 w-64 bg-stone-900 border border-white/10 rounded shadow-xl z-50"
-        >
-          <div class="p-3 max-h-64 overflow-y-auto">
-            <p v-if="!favList.length" class="text-white/40 text-xs italic">{{ t('nav.noFavorites') }}</p>
+    <div class="hdr-right hidden md:flex">
+      <slot name="right">
+        <!-- Saved (favorites) -->
+        <div class="relative">
+          <button
+            type="button"
+            class="icon-btn"
+            :aria-label="t('nav.favorites')"
+            :title="t('nav.favorites')"
+            :aria-expanded="showFavorites"
+            @click="showFavorites = !showFavorites"
+          >
+            <img :src="savedIcon" width="18" height="18" alt="" />
+          </button>
+          <div v-if="showFavorites" class="menu-pop fav-pop">
+            <p v-if="!favList.length" class="pop-empty">{{ t('nav.noFavorites') }}</p>
             <button
               v-for="ev in favList"
               :key="ev.slug"
-              class="w-full text-left px-2 py-1.5 text-sm text-white hover:bg-white/10 rounded transition-colors block"
+              class="pop-item"
               @click="goToEvent(ev.slug); showFavorites = false"
             >
-              {{ locale === 'ka' && ev.titleKa ? ev.titleKa : ev.titleEn }}
+              <span class="pop-title">{{ locale === 'ka' && ev.titleKa ? ev.titleKa : ev.titleEn }}</span>
+            </button>
+            <button type="button" class="pop-all" data-testid="saved-all" @click="showFavorites = false; router.push('/saved')">
+              {{ t('explorer.collections.viewAll') }} &nbsp;→
             </button>
           </div>
         </div>
-      </div>
 
-      <!-- FAQ -->
-      <button
-        class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
-        @click="showFaq = true"
-      >
-        {{ t('nav.faq') }}
-      </button>
+        <button type="button" class="text-btn" @click="showFaq = true">{{ t('nav.faq') }}</button>
 
-      <!-- Sign In -->
-      <button
-        class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
-        @click="showSignIn = true"
-      >
-        {{ t('nav.signIn') }}
-      </button>
-
-      <!-- Language toggle -->
-      <button
-        class="text-white/50 hover:text-white text-xs px-2 py-1 transition-colors border border-white/20 rounded"
-        :title="locale === 'ka' ? t('nav.toggleLocale.toEn') : t('nav.toggleLocale.toKa')"
-        @click="toggleLocale"
-      >
-        {{ locale === 'ka' ? 'EN' : 'ქა' }}
-      </button>
+        <!-- Language: EN / KA with the active one emphasised -->
+        <button
+          type="button"
+          class="hdr-lang"
+          :title="locale === 'ka' ? t('nav.toggleLocale.toEn') : t('nav.toggleLocale.toKa')"
+          @click="toggleLocale"
+        >
+          <span :class="{ on: locale === 'en' }">EN</span>&nbsp; / &nbsp;<span :class="{ on: locale === 'ka' }">KA</span>
+        </button>
+      </slot>
     </div>
 
     <!-- Hamburger (mobile only) -->
@@ -269,7 +259,7 @@ const showDropdown = computed(() =>
   <div
     v-if="mobileMenuOpen"
     id="mobile-menu"
-    class="md:hidden fixed top-[50px] left-0 right-0 z-50 bg-stone-950/95 backdrop-blur-sm border-b border-white/10 p-4 flex flex-col gap-3 max-h-[calc(100vh-50px)] overflow-y-auto"
+    class="md:hidden fixed top-[72px] left-0 right-0 z-50 bg-[#2a211c] border-b border-white/10 p-4 flex flex-col gap-3 max-h-[calc(100vh-72px)] overflow-y-auto"
     data-testid="mobile-menu"
   >
     <!-- Mobile search -->
@@ -354,3 +344,53 @@ const showDropdown = computed(() =>
   <FaqModal v-if="showFaq" @close="showFaq = false" />
   <SignInModal v-if="showSignIn" @close="showSignIn = false" />
 </template>
+
+<style scoped>
+/* Figma 62:775 "Header" — dark chrome bar */
+.app-header {
+  position: relative; z-index: 50; flex: none;
+  height: 72px; padding: 0 28px;
+  display: flex; align-items: center; gap: 0;
+  background: var(--tl-color-surface-chrome);
+}
+.hdr-brand {
+  border: 0; background: none; padding: 0; cursor: pointer;
+  font: 700 16px/20px var(--tl-font-body); color: #fff; text-transform: uppercase; white-space: nowrap;
+}
+.hdr-crumb { margin-left: 18px; font: 500 10px/14px var(--tl-font-body); color: #b5a8c3; text-transform: uppercase; white-space: nowrap; }
+.hdr-search { position: relative; width: 408px; margin-left: 48px; }
+.search-icon { position: absolute; left: 16px; top: 11px; pointer-events: none; }
+.search-input {
+  width: 100%; height: 38px; padding: 0 14px 0 38px;
+  border: 1px solid #76604f; border-radius: 8px; background: #41352d;
+  font: 400 12px/16px var(--tl-font-body); color: #f2e9da;
+}
+.search-input::placeholder { color: #c5b39b; }
+.search-input:focus { outline: none; border-color: #bce1d6; }
+.hdr-right { margin-left: auto; align-items: center; gap: 22px; }
+.icon-btn { width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 8px; background: none; cursor: pointer; }
+.icon-btn:hover { background: #41352d; }
+.text-btn { border: 0; background: none; cursor: pointer; font: 600 11px/14px var(--tl-font-body); color: #e6d9c7; }
+.text-btn:hover { color: #fff; }
+.hdr-lang {
+  height: 36px; width: 104px; border: 1px solid #76604f; border-radius: 8px; background: #4b392f;
+  font: 600 11px/14px var(--tl-font-body); color: #b5a38d; cursor: pointer;
+}
+.hdr-lang .on { color: #f2e9da; }
+.app-header :focus-visible { outline: 2px solid #bce1d6; outline-offset: 2px; }
+
+.menu-pop {
+  position: absolute; top: calc(100% + 6px); z-index: 60;
+  background: var(--tl-color-surface-card); border: 1px solid var(--tl-color-border-default);
+  border-radius: 12px; box-shadow: 0 8px 24px #2a211c33; overflow: hidden;
+}
+.search-pop { left: 0; right: 0; max-height: 320px; overflow-y: auto; }
+.fav-pop { right: 0; width: 260px; max-height: 300px; overflow-y: auto; padding: 6px 0; }
+.pop-count { margin: 0; padding: 8px 14px; font: 700 10px/14px var(--tl-font-body); color: var(--tl-color-text-secondary); text-transform: uppercase; border-bottom: 1px solid var(--tl-color-border-default); }
+.pop-all { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; border: 0; border-top: 1px solid var(--tl-color-border-default); background: none; text-align: left; cursor: pointer; font: 600 11px/14px var(--tl-font-body); color: var(--tl-color-text-accent); }
+.pop-empty { margin: 0; padding: 10px 14px; font: 400 12px/16px var(--tl-font-body); color: var(--tl-color-text-secondary); }
+.pop-item { display: block; width: 100%; text-align: left; padding: 9px 14px; border: 0; background: none; cursor: pointer; }
+.pop-item:hover, .pop-item.hl { background: var(--tl-color-surface-selected); }
+.pop-title { display: block; font: 600 12px/16px var(--tl-font-body); color: var(--tl-color-text-primary); }
+.pop-sub { display: block; margin-top: 2px; font: 400 11px/14px var(--tl-font-body); color: var(--tl-color-text-secondary); }
+</style>

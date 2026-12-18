@@ -1,173 +1,108 @@
-import { test, expect } from './fixtures'
+import { test, expect, openArticle } from './fixtures'
 
-test.describe('Event Detail Panel', () => {
+// Selection → details panel (Figma 62:770) → "Explore details" → article overlay.
+test.describe('Event selection and details panel', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/period/first-generation')
     await page.waitForSelector('.tl-event', { timeout: 10000 })
   })
 
-  test('clicking an event opens the detail overlay', async ({ page }) => {
+  test('clicking an entry opens the details panel and updates the URL', async ({ page }) => {
     await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 3000 })
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible()
+    await expect(page).toHaveURL(/\/event\//)
   })
 
-  test('URL changes to /event/:slug when event is opened', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page).toHaveURL(/\/event\//, { timeout: 3000 })
+  test('selected entry is marked on the canvas', async ({ page }) => {
+    const first = page.locator('.tl-event').first()
+    await first.click()
+    await expect(first).toHaveAttribute('aria-pressed', 'true')
   })
 
-  test('detail panel shows event title', async ({ page }) => {
+  test('panel close button clears the selection and returns to /period/', async ({ page }) => {
     await page.locator('.tl-event').first().click()
-    const overlay = page.locator('.detail-overlay')
-    await expect(overlay).toBeVisible()
-    // Title is in the h1 inside the header
-    const title = overlay.locator('h1')
-    await expect(title).not.toBeEmpty()
+    await page.locator('[data-testid="details-panel"] [aria-label="დეტალების დახურვა"]').click()
+    await expect(page.locator('[data-testid="details-panel"]')).toHaveCount(0)
+    await expect(page).toHaveURL(/\/period\//)
   })
 
-  test('detail panel shows period name in header', async ({ page }) => {
+  test('Escape closes the panel', async ({ page }) => {
     await page.locator('.tl-event').first().click()
-    const overlay = page.locator('.detail-overlay')
-    // Period name appears as small uppercase label above the title
-    const periodLabel = overlay.locator('p').first()
-    await expect(periodLabel).toBeVisible()
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.locator('[data-testid="details-panel"]')).toHaveCount(0)
   })
 
-  test('detail panel has at least four tabs (article, scriptures, related, images)', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible()
+  test('save button toggles state and stores the favorite', async ({ page }) => {
+    await page.goto('/event/flood')
+    const save = page.locator('[data-testid="details-save"]')
+    await expect(save).toHaveAttribute('aria-pressed', 'false')
+    await save.click()
+    await expect(save).toHaveAttribute('aria-pressed', 'true')
+    await page.waitForFunction(() => (JSON.parse(localStorage.getItem('tl-geo-favorites') ?? '[]') as string[]).includes('flood'))
+  })
+})
 
-    await expect(page.locator('[data-testid="tab-article"]')).toBeVisible()
-    await expect(page.locator('[data-testid="tab-scriptures"]')).toBeVisible()
-    await expect(page.locator('[data-testid="tab-related"]')).toBeVisible()
-    await expect(page.locator('[data-testid="tab-images"]')).toBeVisible()
+test.describe('Event article overlay', () => {
+  test('navigating directly to /event/:slug selects the entry', async ({ page }) => {
+    await page.goto('/event/adam')
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible({ timeout: 5000 })
+    await expect(page.locator('[data-slug="adam"]')).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  test('"Explore details" opens the overlay with the title', async ({ page }) => {
+    await openArticle(page, 'adam')
+    await expect(page.locator('.detail-overlay h1')).not.toBeEmpty()
+  })
+
+  test('overlay has at least four tabs (article, scriptures, related, images)', async ({ page }) => {
+    await openArticle(page, 'adam')
+    for (const tab of ['article', 'scriptures', 'related', 'images']) {
+      await expect(page.locator(`[data-testid="tab-${tab}"]`)).toBeVisible()
+    }
   })
 
   test('switching tabs works', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible()
-
-    await page.locator('text=წმინდა წერილი').click()
-    // The tab content area remains visible
+    await openArticle(page, 'adam')
+    await page.locator('[data-testid="tab-scriptures"]').click()
     const content = page.locator('.detail-overlay .flex-1.overflow-y-auto')
     await expect(content).toBeVisible()
-
-    await page.locator('text=მსგავსი').click()
+    await page.locator('[data-testid="tab-related"]').click()
     await expect(content).toBeVisible()
   })
 
-  test('back button closes the detail panel', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible()
-
-    // Click the back arrow button (first button in the overlay header)
+  test('back button closes the overlay but keeps the selection', async ({ page }) => {
+    await openArticle(page, 'adam')
     await page.locator('.detail-overlay button').first().click()
-    await expect(page.locator('.detail-overlay')).not.toBeVisible({ timeout: 3000 })
+    await expect(page.locator('.detail-overlay')).toHaveCount(0)
+    await expect(page).toHaveURL(/\/event\/adam/)
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible()
   })
 
-  test('back button navigates to /period/ URL', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page).toHaveURL(/\/event\//)
-
-    await page.locator('.detail-overlay button').first().click()
-    await expect(page).toHaveURL(/\/period\//, { timeout: 3000 })
+  test('overlay is a fixed full-screen layer', async ({ page }) => {
+    await openArticle(page, 'adam')
+    expect(await page.locator('.detail-overlay').evaluate(el => getComputedStyle(el).position)).toBe('fixed')
   })
 
-  test('navigating directly to /event/:slug opens detail', async ({ page }) => {
-    await page.goto('/event/adam')
-    await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 5000 })
-  })
-
-  // Regression for #37 — JSON sources encode dates and descriptions as HTML
-  // (entities like &#34; / &ndash;, tags like <span>BC</span>). Ensure they
-  // are rendered as HTML, not displayed as literal text.
-  test('detail header dates and description decode HTML entities (issue #37)', async ({ page }) => {
-    await page.goto('/event/adam')
+  // Regression for #37 — HTML entities in dates/description must be decoded.
+  test('overlay dates and description decode HTML entities (issue #37)', async ({ page }) => {
+    await openArticle(page, 'adam')
     const overlay = page.locator('.detail-overlay')
-    await expect(overlay).toBeVisible({ timeout: 5000 })
-
-    // Header dates: the <p> immediately following the title <h1> in the header.
-    const dates = overlay.locator('h1 + p')
-    await expect(dates).toBeVisible()
-    const datesText = await dates.textContent()
-    expect(datesText ?? '').not.toMatch(/&#?\w+;/)
-    expect(datesText ?? '').not.toContain('<span>')
-    expect(datesText ?? '').toContain('–') // &ndash; → en-dash
-
-    // Description: the bold first paragraph inside the article tab content
-    // (scoped under the tab-content scroll area, not the header period name).
+    const dates = await overlay.locator('h1 + p').textContent()
+    expect(dates ?? '').not.toMatch(/&#?\w+;/)
+    expect(dates ?? '').not.toContain('<span>')
+    expect(dates ?? '').toContain('–')
     await page.locator('[data-testid="tab-article"]').click()
-    const description = overlay.locator('.flex-1.overflow-y-auto p.font-semibold').first()
-    await expect(description).toBeVisible()
-    const descText = await description.textContent()
-    expect(descText ?? '').not.toMatch(/&#?\w+;/)
-    // adam.json description starts with `Name means "red" or "man."` — verify
-    // the &#34; entities decoded to actual quotes.
-    expect(descText ?? '').toContain('"red"')
+    const desc = await overlay.locator('.flex-1.overflow-y-auto p.font-semibold').first().textContent()
+    expect(desc ?? '').not.toMatch(/&#?\w+;/)
+    expect(desc ?? '').toContain('"red"')
   })
 
-  test('detail slide-up animation applies on open', async ({ page }) => {
-    // The Transition name="detail" adds detail-enter-active class
-    await page.locator('.tl-event').first().click()
-    const overlay = page.locator('.detail-overlay')
-    await expect(overlay).toBeVisible()
-    // Verify it has the fixed full-screen layout
-    const style = await overlay.evaluate(el => window.getComputedStyle(el).position)
-    expect(style).toBe('fixed')
-  })
-
-  test('favorite button toggles state', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible()
-
-    const favBtn = page.locator('[data-testid="favorite-button"]')
-    const initialPressed = await favBtn.getAttribute('aria-pressed')
-
-    await favBtn.click()
-    // Wait for aria-pressed to flip rather than relying on a fixed timeout
-    const expected = initialPressed === 'true' ? 'false' : 'true'
-    await expect(favBtn).toHaveAttribute('aria-pressed', expected, { timeout: 3000 })
-  })
-
-  test('favorited event appears in favorites menu', async ({ page }) => {
-    await page.locator('.tl-event').first().click()
-    await expect(page.locator('.detail-overlay')).toBeVisible()
-
-    // Add to favorites via the data-testid button (deterministic, no .nth() fragility)
-    const favBtn = page.locator('[data-testid="favorite-button"]')
-    await favBtn.click()
-
-    // Wait for the button to reflect the favorited state before proceeding
-    await expect(favBtn).toHaveAttribute('aria-pressed', 'true', { timeout: 3000 })
-
-    // Wait for the favorites store to flush the slug into localStorage
-    await page.waitForFunction(
-      () => (JSON.parse(localStorage.getItem('tl-geo-favorites') ?? '[]') as string[]).length > 0,
-      { timeout: 3000 }
-    )
-
-    // Close detail via back button (first button in overlay header)
-    await page.locator('.detail-overlay button').first().click()
-    await expect(page.locator('.detail-overlay')).not.toBeVisible({ timeout: 3000 })
-
-    // Open favorites menu
-    await page.locator('button').filter({ hasText: 'რჩეულები' }).click()
-
-    // After favoriting one event, the favorites dropdown should contain at least
-    // one event entry. Scope by the favorites button's aria-expanded sibling /
-    // the menu container to avoid matching unrelated buttons in AppMenu.
-    const favoritesButton = page.locator('button').filter({ hasText: 'რჩეულები' })
-    // The favorites dropdown places event buttons immediately after the menu button.
-    // Wait for at least one favorited event to appear (any button after the
-    // favorites toggle that's not the search/FAQ/sign-in/locale toggle).
-    const favEventCount = await page.waitForFunction(
-      () => {
-        const slugs = JSON.parse(localStorage.getItem('tl-geo-favorites') ?? '[]') as string[]
-        return slugs.length >= 1 ? slugs.length : false
-      },
-      { timeout: 5000 }
-    )
-    expect(await favEventCount.jsonValue()).toBeGreaterThan(0)
-    await expect(favoritesButton).toBeVisible()
+  test('overlay favorite button toggles state', async ({ page }) => {
+    await openArticle(page, 'adam')
+    const fav = page.locator('[data-testid="favorite-button"]')
+    const before = await fav.getAttribute('aria-pressed')
+    await fav.click()
+    await expect(fav).toHaveAttribute('aria-pressed', before === 'true' ? 'false' : 'true')
   })
 })

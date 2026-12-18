@@ -66,20 +66,18 @@ test.describe('Keyboard navigation', () => {
     expect(after).toBeGreaterThan(mid)
   })
 
-  test('Escape closes the event detail overlay', async ({ page }) => {
-    // Open the first event via click
-    await page.locator('.tl-event').first().click()
+  test('Escape closes the article overlay first, then the selection', async ({ page }) => {
+    await page.goto('/event/adam')
+    await page.locator('[data-testid="explore-details"]').click()
     await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 3_000 })
-
-    // Press Escape — should close the overlay
     await page.keyboard.press('Escape')
-    await expect(page.locator('.detail-overlay')).not.toBeVisible({ timeout: 3_000 })
+    await expect(page.locator('.detail-overlay')).toHaveCount(0)
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible()
   })
 
-  test('Escape after closing detail navigates to /period/ URL', async ({ page }) => {
+  test('Escape on a selection navigates back to the /period/ URL', async ({ page }) => {
     await page.locator('.tl-event').first().click()
     await expect(page).toHaveURL(/\/event\//, { timeout: 3_000 })
-
     await page.keyboard.press('Escape')
     await expect(page).toHaveURL(/\/period\//, { timeout: 3_000 })
   })

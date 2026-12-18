@@ -29,7 +29,9 @@ export function useRouteSync() {
       const period = PERIOD_BY_SLUG[slug]
       if (period) tlStore.activePeriod = period.id
     } else if (route.path.startsWith('/event/')) {
-      tlStore.openEvent(slug)
+      // Redesign: an event URL selects the entry (right-hand details panel);
+      // the full article overlay opens from the panel's primary button.
+      tlStore.selectEvent(slug)
     }
   }
 

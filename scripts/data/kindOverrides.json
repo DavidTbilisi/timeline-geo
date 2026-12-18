@@ -1,0 +1,4 @@
+{
+  "_comment": "Manual corrections for scripts/classifyEvents.mjs. Map slug -> 'person' | 'event' | 'era'. Wins over the heuristic.",
+  "overrides": {}
+}

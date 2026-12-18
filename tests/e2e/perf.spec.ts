@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures'
+import { test, expect, openArticle } from './fixtures'
 
 test.describe('Performance: lazy-loading attributes', () => {
   test('event item thumbnails have loading="lazy"', async ({ page }) => {
@@ -8,7 +8,7 @@ test.describe('Performance: lazy-loading attributes', () => {
     // Read loading attrs from every <img> in one DOM query (evaluateAll does
     // not wait per-element, so it doesn't time out on lazy-loaded images
     // that haven't materialized in the viewport yet).
-    const loadings = await page.locator('.tl-event.major img').evaluateAll(
+    const loadings = await page.locator('.tl-event img:not(.person-medallion)').evaluateAll(
       els => (els as HTMLImageElement[]).map(el => el.getAttribute('loading'))
     )
 
@@ -20,12 +20,8 @@ test.describe('Performance: lazy-loading attributes', () => {
   })
 
   test('detail image gallery images have loading="lazy"', async ({ page }) => {
-    await page.goto('/period/first-generation')
-    await page.waitForSelector('.tl-event.major', { timeout: 10000 })
-    await page.locator('.tl-event.major').first().click({ timeout: 5000 })
-    await page.waitForSelector('.detail-overlay', { timeout: 10000 })
+    await openArticle(page, 'julius-caesar')
 
-    // DetailImages mounts only when the Images tab is active (v-if="activeTab === 'images'").
     await page.locator('[data-testid="tab-images"]').click()
 
     // Once mounted, DetailImages renders one hidden preload <img> per image plus

@@ -72,6 +72,16 @@ export const useEventsStore = defineStore('events', () => {
     log.data('loadAll done', { total: all.length, ms: Math.round(performance.now() - t0) })
   }
 
+  /** Look an entry up by slug, loading every period if it isn't cached yet. */
+  async function findBySlug(slug: string): Promise<TimelineEvent | null> {
+    for (const evs of Object.values(byPeriod.value)) {
+      const hit = evs.find(e => e.slug === slug)
+      if (hit) return hit
+    }
+    await loadAll()
+    return allEvents.value.find(e => e.slug === slug) ?? null
+  }
+
   /** Returns events for active period ± 1 neighbor */
   function getVisibleEvents(activePeriod: number): TimelineEvent[] {
     const result: TimelineEvent[] = []
@@ -167,6 +177,7 @@ export const useEventsStore = defineStore('events', () => {
   }
 
   return {
+    findBySlug,
     byPeriod,
     allEvents,
     details,

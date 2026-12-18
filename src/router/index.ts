@@ -34,6 +34,17 @@ export const router = createRouter({
       component: () => import('@/views/TimelinePage.vue'),
       props: true,
     },
+    // Figma 36:507 / 36:695 — search results and saved collections, same shell.
+    { path: '/search', component: () => import('@/views/TimelinePage.vue') },
+    { path: '/saved', component: () => import('@/views/TimelinePage.vue') },
+    // Figma 31:260 / 53:276 — places preview and period statistics for the active period.
+    { path: '/places', component: () => import('@/views/TimelinePage.vue') },
+    { path: '/stats', component: () => import('@/views/TimelinePage.vue') },
+    // Figma 31:433 "Compare people" — same shell, compare view in the main column.
+    {
+      path: '/compare/:a/:b?',
+      component: () => import('@/views/TimelinePage.vue'),
+    },
     // Catch-all: any other path redirects to home. `redirect` uses replace
     // navigation, so the bogus URL doesn't land in history. See issue #51.
     {

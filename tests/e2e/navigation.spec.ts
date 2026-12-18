@@ -25,14 +25,14 @@ test.describe('Navigation & Routing', () => {
     for (const [slug, georgianName] of slugs) {
       await page.goto(`/period/${slug}`)
       // Wait for the timeline and sidebar to fully load and settle
-      await page.waitForSelector('[data-testid="tl-sidebar-active"]', { timeout: 8000 })
-      await expect(page.locator('[data-testid="tl-sidebar-active"]')).toContainText(georgianName, { timeout: 8000 })
+      await page.waitForSelector('[data-testid="period-title"]', { timeout: 8000 })
+      await expect(page.locator('[data-testid="period-title"]')).toContainText(georgianName, { timeout: 8000 })
     }
   })
 
   test('app menu logo click navigates to landing', async ({ page }) => {
     await page.goto('/period/first-generation')
-    await page.locator('button:has-text("ბიბლიური ქრონოლოგია")').click()
+    await page.locator('[data-testid="app-header"] .hdr-brand').click()
     await expect(page).toHaveURL('/')
   })
 
@@ -63,7 +63,7 @@ test.describe('Navigation & Routing', () => {
 
   test('favorites panel opens and shows empty state', async ({ page }) => {
     await page.goto('/period/first-generation')
-    await page.locator('button:has-text("რჩეულები")').click()
+    await page.getByRole('button', { name: 'რჩეულები' }).click()
 
     // No favorites yet — should show empty state message
     await expect(page.locator('text=რჩეულები ცარიელია')).toBeVisible()
@@ -73,25 +73,25 @@ test.describe('Navigation & Routing', () => {
 test.describe('i18n – Language Switch', () => {
   test('switches UI to English and back', async ({ page }) => {
     await page.goto('/period/first-generation')
-    await page.waitForSelector('[data-testid="tl-sidebar-active"]', { timeout: 5000 })
+    await page.waitForSelector('[data-testid="period-title"]', { timeout: 5000 })
 
     // Switch to English
-    await page.locator('button:has-text("EN")').click()
-    await expect(page.locator('[data-testid="tl-sidebar-active"]')).toContainText('First Generation')
+    await page.locator('[data-testid="app-header"] button', { hasText: 'EN' }).click()
+    await expect(page.locator('[data-testid="period-title"]')).toContainText('First Generation')
 
     // Switch back to Georgian
-    await page.locator('button:has-text("ქა")').click()
-    await expect(page.locator('[data-testid="tl-sidebar-active"]')).toContainText('პირველი თაობა')
+    await page.locator('[data-testid="app-header"] button', { hasText: 'EN' }).click()
+    await expect(page.locator('[data-testid="period-title"]')).toContainText('პირველი თაობა')
   })
 
   test('year bubble uses Georgian BC suffix', async ({ page }) => {
     await page.goto('/period/first-generation')
-    await expect(page.locator('.year-bubble')).toContainText('ძვ.წ.')
+    await expect(page.locator('[data-testid="year-bubble"]')).toContainText('ძვ.წ.')
   })
 
   test('year bubble switches to English BC on locale change', async ({ page }) => {
     await page.goto('/period/first-generation')
-    await page.locator('button:has-text("EN")').click()
-    await expect(page.locator('.year-bubble')).toContainText('BC')
+    await page.locator('[data-testid="app-header"] button', { hasText: 'EN' }).click()
+    await expect(page.locator('[data-testid="year-bubble"]')).toContainText('BC')
   })
 })

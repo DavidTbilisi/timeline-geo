@@ -15,7 +15,17 @@ export {
   ROW_TOP,
   EVENT_DEFAULT_WIDTH,
   EVENT_HEIGHTS,
+  LANE_TOP,
+  PERSON_HEIGHT,
+  PERSON_MIN_WIDTH,
+  EVENT_CARD_WIDTH,
+  EVENT_HEIGHT,
+  LANE_ROW_GAP,
+  LANE_X_GAP,
+  LANE_DIVIDER_GAP,
+  STAGE_BOTTOM_PAD,
 } from './geometry.mjs'
+export { PEOPLE_BOTTOM } from './geometry.mjs'
 
 import {
   yearToPx as _yearToPx,

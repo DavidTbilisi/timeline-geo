@@ -1,4 +1,6 @@
 @import './assets/styles/noto-georgian.css';
+@import './assets/styles/ui-fonts.css';
+@import './assets/styles/tokens.css';
 @import './assets/styles/typography.css';
 @import './assets/styles/timeline.css';
 
@@ -15,7 +17,9 @@ html, body {
   overflow: hidden;
   width: 100%;
   height: 100%;
-  font-family: 'Noto Sans Georgian', sans-serif;
+  font-family: var(--tl-font-body);
+  color: var(--tl-color-text-primary);
+  background: var(--tl-color-surface-page);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -26,22 +30,7 @@ html, body {
   position: relative;
 }
 
-/* ── Period colors ── */
-:root {
-  --period-1:  #ad1f26;
-  --period-2:  #db2f2c;
-  --period-3:  #bb3380;
-  --period-4:  #903a95;
-  --period-5:  #63479b;
-  --period-6:  #3b6eb5;
-  --period-7:  #23a6c5;
-  --period-8:  #33bdbb;
-  --period-9:  #52b148;
-  --period-10: #b6bf34;
-  --period-11: #eec826;
-  --period-12: #e9a327;
-  --period-13: #ed7c2c;
-}
+/* Period colors now live in assets/styles/tokens.css (--tl-color-period-* / --period-N). */
 
 /* (legacy .tl-period-bg layer removed — paper-bg.jpg is now the sole
     timeline backdrop, painted by .tl-paper at full opacity, matching the
@@ -56,202 +45,7 @@ html, body {
   z-index: 6;
 }
 
-/* ── Event items ── */
-.tl-event {
-  position: absolute;
-  cursor: pointer;
-  overflow: hidden;
-}
-
-.tl-event.major {
-  height: 80px;
-  width: 260px;
-}
-
-.tl-event.minor {
-  height: 30px;
-  display: flex;
-  align-items: center;
-  padding-left: 6px;
-}
-
-.tl-event.small.major {
-  height: 50px;
-}
-
-/* Row positions: top = ROW_TOP + (row-1) * ROW_GAP (see src/utils/geometry.mjs).
-   These class rules are the fallback used when the event has no precomputed
-   `topOffset`. When `topOffset` is set, EventItem applies the full top via
-   eventTop(row, offset) inline, which overrides the class rule. If ROW_GAP
-   or ROW_TOP changes, regenerate this block (and rerun computeEventLayout.mjs). */
-.tl-event.row-1  { top: 20px; }
-.tl-event.row-2  { top: 70px; }
-.tl-event.row-3  { top: 120px; }
-.tl-event.row-4  { top: 170px; }
-.tl-event.row-5  { top: 220px; }
-.tl-event.row-6  { top: 270px; }
-.tl-event.row-7  { top: 320px; }
-.tl-event.row-8  { top: 370px; }
-.tl-event.row-9  { top: 420px; }
-.tl-event.row-10 { top: 470px; }
-.tl-event.row-11 { top: 520px; }
-.tl-event.row-12 { top: 570px; }
-.tl-event.row-13 { top: 620px; }
-.tl-event.row-14 { top: 670px; }
-.tl-event.row-15 { top: 720px; }
-.tl-event.row-16 { top: 770px; }
-.tl-event.row-17 { top: 820px; }
-.tl-event.row-18 { top: 870px; }
-.tl-event.row-19 { top: 920px; }
-.tl-event.row-20 { top: 970px; }
-.tl-event.row-21 { top: 1020px; }
-.tl-event.row-22 { top: 1070px; }
-.tl-event.row-23 { top: 1120px; }
-.tl-event.row-24 { top: 1170px; }
-
-/*
-  Major event card — cream/parchment styling matching the reference site.
-  Background is a flat #fcf9ef cream with an inset shadow that gives the
-  card a soft "worn paper" depth. Period color is shown via the left
-  border (always) and the hover-state background fill.
-*/
-.tl-event.major {
-  background: #fcf9ef;
-  color: #222;
-  box-shadow: inset 0 0 25px rgba(117, 117, 104, 0.55);
-  border-radius: 9px 9px 9px 0;
-  transition: background-color 120ms ease, color 120ms ease, box-shadow 120ms ease;
-}
-
-/* Period color hover fill (becomes the background on pointer hover) */
-.tl-event.major.period-1:hover  { background: #ad1f26; }
-.tl-event.major.period-2:hover  { background: #db2f2c; }
-.tl-event.major.period-3:hover  { background: #bb3380; }
-.tl-event.major.period-4:hover  { background: #903a95; }
-.tl-event.major.period-5:hover  { background: #63479b; }
-.tl-event.major.period-6:hover  { background: #3b6eb5; }
-.tl-event.major.period-7:hover  { background: #23a6c5; }
-.tl-event.major.period-8:hover  { background: #33bdbb; }
-.tl-event.major.period-9:hover  { background: #52b148; }
-.tl-event.major.period-10:hover { background: #b6bf34; }
-.tl-event.major.period-11:hover { background: #eec826; }
-.tl-event.major.period-12:hover { background: #e9a327; }
-.tl-event.major.period-13:hover { background: #ed7c2c; }
-
-.tl-event.major:hover {
-  color: #fff;
-  box-shadow: none;
-  cursor: pointer;
-}
-.tl-event.major:hover .info h3 { border-bottom-color: rgba(255, 255, 255, 0.7); }
-.tl-event.major:hover .info h4 { color: rgba(255, 255, 255, 0.9); }
-.tl-event.major:active { filter: brightness(0.95); }
-
-/* Event info label — left side of the card, vertically padded */
-.tl-event .info {
-  position: absolute;
-  bottom: 6px;
-  left: 0;
-  padding: 4px 10px;
-  z-index: 2;
-  will-change: transform;
-  white-space: nowrap;
-}
-
-/*
-  Default labels span the card width (minus the right thumbnail) and
-  ellipsize so short-duration events don't show mid-character clipping.
-  .info-full labels are anchored to the viewport via useFullLabel and
-  need to extend beyond the card, so the right bound + ellipsis only
-  apply to the default variant.
-  When a thumbnail is showing, leave 86px clear on the right (80px image
-  + 6px breathing room).
-*/
-.tl-event .info:not(.info-full) {
-  right: 0;
-}
-.tl-event:has(.ev-thumb) .info:not(.info-full) {
-  right: 86px;
-}
-.tl-event .info:not(.info-full) h3,
-.tl-event .info:not(.info-full) h4 {
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.tl-event .info h3 {
-  margin: 0;
-  font-size: 12px;
-  font-weight: 600;
-  color: inherit;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  line-height: 1.2;
-  border-bottom: 1px dashed #444;
-  padding-bottom: 3px;
-  margin-bottom: 4px;
-}
-
-.tl-event .info h4 {
-  margin: 0;
-  font-size: 11px;
-  font-weight: 400;
-  font-style: italic;
-  color: #555;
-}
-
-/* Minor event — keep the dark pill style but tighten contrast */
-.tl-event.minor {
-  background: #424343;
-  color: #fff;
-  border-radius: 4px;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
-}
-.tl-event.minor:hover { cursor: pointer; }
-.tl-event.minor.period-1:hover  { background: #ad1f26; }
-.tl-event.minor.period-2:hover  { background: #db2f2c; }
-.tl-event.minor.period-3:hover  { background: #bb3380; }
-.tl-event.minor.period-4:hover  { background: #903a95; }
-.tl-event.minor.period-5:hover  { background: #63479b; }
-.tl-event.minor.period-6:hover  { background: #3b6eb5; }
-.tl-event.minor.period-7:hover  { background: #23a6c5; }
-.tl-event.minor.period-8:hover  { background: #33bdbb; }
-.tl-event.minor.period-9:hover  { background: #52b148; }
-.tl-event.minor.period-10:hover { background: #b6bf34; }
-.tl-event.minor.period-11:hover { background: #eec826; }
-.tl-event.minor.period-12:hover { background: #e9a327; }
-.tl-event.minor.period-13:hover { background: #ed7c2c; }
-.tl-event.minor h3 {
-  font-size: 11px;
-  font-weight: 600;
-  color: #fff;
-  margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  text-transform: uppercase;
-  letter-spacing: 0.3px;
-}
-
-/*
-  Event thumbnail — small box anchored to the right edge of the card.
-  The reference site renders this as a tile with a soft inset shadow and
-  the right corners rounded to match the card. z-index: 1 keeps it above
-  the card body but below the .info label.
-*/
-.tl-event .ev-thumb {
-  width: 80px;
-  object-fit: cover;
-  object-position: center;
-  border-top-right-radius: 9px;
-  border-bottom-right-radius: 9px;
-  box-shadow: inset 0 0 25px rgba(117, 117, 104, 0.55);
-  z-index: 1;
-}
-/* Slim cards (small majors) get a slightly smaller thumbnail to match height */
-.tl-event.small.major .ev-thumb {
-  width: 60px;
-}
+/* Event cards are styled in components/timeline/EventItem.vue (Figma redesign). */
 
 /* ── Date bar ── */
 .tl-datebar {
@@ -288,7 +82,7 @@ html, body {
   pointer-events: none;
   background-image: url('/css/img/vert-lines.png');
   background-repeat: repeat;
-  opacity: 0.30;
+  opacity: 0.12;
   z-index: 3;
 }
 
@@ -337,7 +131,7 @@ html, body {
    styling (background, glow, border) lives in YearBubble.vue. ── */
 .year-bubble {
   position: absolute;
-  bottom: 80px;
+  bottom: 54px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 20;
@@ -346,12 +140,10 @@ html, body {
   /* Reference site uses 77×53; we go wider so Georgian era labels
      ("ძვ.წ.", "ახ.წ.") fit alongside the year with comfortable breathing
      room rather than crowding the lens edges. */
-  width: 108px;
-  height: 56px;
-  padding: 0 8px;
+  height: 26px;
+  padding: 0 14px;
   text-align: center;
-  line-height: 52px;
-  font-size: 26px;
+  line-height: 26px;
 }
 
 /* ── Period footer bar ── */

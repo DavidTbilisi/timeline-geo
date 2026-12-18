@@ -16,7 +16,10 @@
     "datesEn": "3954–3024 BC (930)",
     "imagePath": "media/images/t/GoodSalt-prcas2581_8-8-2013 9-50-05 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1023,
+    "laneTop": 64
   },
   {
     "id": 662,
@@ -35,7 +38,10 @@
     "datesEn": "3900–3200 BC (~700)",
     "imagePath": "media/images/t/GoodSalt-Cain_8-5-2013 3-56-06 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 770,
+    "laneTop": 124
   },
   {
     "id": 663,
@@ -54,7 +60,10 @@
     "datesEn": "3897–3825 BC",
     "imagePath": "media/images/t/GoodSalt-prcas4883_8-7-2013 3-59-55 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 200,
+    "laneTop": 184
   },
   {
     "id": 664,
@@ -73,7 +82,10 @@
     "datesEn": "3825 BC",
     "imagePath": "media/images/t/GoodSalt-prcas1582_8-8-2013 9-54-54 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 665,
@@ -92,7 +104,10 @@
     "datesEn": "3824–2912 BC (912)",
     "imagePath": "media/images/t/seth_8-5-2013 5-05-51 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1003,
+    "laneTop": 244
   },
   {
     "id": 666,
@@ -111,7 +126,10 @@
     "datesEn": "3719–2814 BC (905)",
     "imagePath": "media/images/t/GoodSalt- Enos_8-5-2013 5-22-39 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1279,
+    "laneTop": 304
   },
   {
     "id": 667,
@@ -130,7 +148,10 @@
     "datesEn": "3629–2719 BC (910)",
     "imagePath": "media/images/t/Goodsalt- cainan_8-5-2013 5-15-02 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1598,
+    "laneTop": 184
   },
   {
     "id": 668,
@@ -149,7 +170,10 @@
     "datesEn": "3559–2664 BC (895)",
     "imagePath": "media/images/t/GoodSalt- mahalaleel_8-5-2013 5-20-30 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1763,
+    "laneTop": 364
   },
   {
     "id": 669,
@@ -168,7 +192,10 @@
     "datesEn": "3494–2532 BC (962)",
     "imagePath": "media/images/t/GoodSalt- Jared_8-5-2013 5-24-43 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2273,
+    "laneTop": 424
   },
   {
     "id": 670,
@@ -187,7 +214,10 @@
     "datesEn": "3332–2967 BC (365)",
     "imagePath": "media/images/t/enoch_7-31-2013 12-29-36 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 402,
+    "laneTop": 484
   },
   {
     "id": 671,
@@ -206,7 +236,10 @@
     "datesEn": "3267–2298 BC (969)",
     "imagePath": "media/images/t/tissot-Building_the_Ark_7-31-2013 9-22-14 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 3053,
+    "laneTop": 544
   },
   {
     "id": 672,
@@ -225,7 +258,10 @@
     "datesEn": "3267–2967 BC",
     "imagePath": "media/images/t/Enoch_5-21-2013 9-53-09 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 330,
+    "laneTop": 1008
   },
   {
     "id": 673,
@@ -244,6 +280,9 @@
     "datesEn": "3080–2303 BC (777)",
     "imagePath": "media/images/t/Goodsalt- Lamech_8-5-2013 5-27-05 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2825,
+    "laneTop": 124
   }
 ]

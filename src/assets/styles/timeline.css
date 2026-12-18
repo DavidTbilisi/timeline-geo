@@ -84,33 +84,33 @@ input,select{vertical-align:middle}
 
 /*	Period Colors
 ---------------------------------------------------------------------- */
-	.period-1 { background-color: #ad1f26; }
-	.period-2 { background-color: #db2f2c; }
-	.period-3 { background-color: #bb3380; }
-	.period-4 { background-color: #903a95; }
-	.period-5 { background-color: #63479b; }
-	.period-6 { background-color: #3b6eb5; }
-	.period-7 { background-color: #23a6c5; }
-	.period-8 { background-color: #33bdbb; }
-	.period-9 { background-color: #52b148; }
-	.period-10 { background-color: #b6bf34; }
-	.period-11 { background-color: #eec826; }
-	.period-12 { background-color: #e9a327; }
-	.period-13 { background-color: #ed7c2c; }
+	.period-1 { background-color: var(--period-1); }
+	.period-2 { background-color: var(--period-2); }
+	.period-3 { background-color: var(--period-3); }
+	.period-4 { background-color: var(--period-4); }
+	.period-5 { background-color: var(--period-5); }
+	.period-6 { background-color: var(--period-6); }
+	.period-7 { background-color: var(--period-7); }
+	.period-8 { background-color: var(--period-8); }
+	.period-9 { background-color: var(--period-9); }
+	.period-10 { background-color: var(--period-10); }
+	.period-11 { background-color: var(--period-11); }
+	.period-12 { background-color: var(--period-12); }
+	.period-13 { background-color: var(--period-13); }
 	
-	.period-text-1 { color: #ad1f26; }
-	.period-text-2 { color: #db2f2c; }
-	.period-text-3 { color: #bb3380; }
-	.period-text-4 { color: #903a95; }
-	.period-text-5 { color: #63479b; }
-	.period-text-6 { color: #3b6eb5; }
-	.period-text-7 { color: #23a6c5; }
-	.period-text-8 { color: #33bdbb; }
-	.period-text-9 { color: #52b148; }
-	.period-text-10 { color: #b6bf34; }
-	.period-text-11 { color: #eec826; }
-	.period-text-12 { color: #e9a327; }
-	.period-text-13 { color: #ed7c2c; }
+	.period-text-1 { color: var(--period-1); }
+	.period-text-2 { color: var(--period-2); }
+	.period-text-3 { color: var(--period-3); }
+	.period-text-4 { color: var(--period-4); }
+	.period-text-5 { color: var(--period-5); }
+	.period-text-6 { color: var(--period-6); }
+	.period-text-7 { color: var(--period-7); }
+	.period-text-8 { color: var(--period-8); }
+	.period-text-9 { color: var(--period-9); }
+	.period-text-10 { color: var(--period-10); }
+	.period-text-11 { color: var(--period-11); }
+	.period-text-12 { color: var(--period-12); }
+	.period-text-13 { color: var(--period-13); }
 
 
 
@@ -908,19 +908,19 @@ input,select{vertical-align:middle}
 		background: #222; 
 		z-index: 500;
 	}
-		div.landing-period-1.hoverable:hover div.info { background-color: #ad1f26 !important; }
-		div.landing-period-2.hoverable:hover div.info { background-color: #db2f2c !important; }
-		div.landing-period-3.hoverable:hover div.info { background-color: #bb3380 !important; }
-		div.landing-period-4.hoverable:hover div.info { background-color: #903a95 !important; }
-		div.landing-period-5.hoverable:hover div.info { background-color: #63479b !important; }
-		div.landing-period-6.hoverable:hover div.info { background-color: #3b6eb5 !important; }
-		div.landing-period-7.hoverable:hover div.info { background-color: #23a6c5 !important; }
-		div.landing-period-8.hoverable:hover div.info { background-color: #33bdbb !important; }
-		div.landing-period-9.hoverable:hover div.info { background-color: #52b148 !important; }
-		div.landing-period-10.hoverable:hover div.info { background-color: #b6bf34 !important; }
-		div.landing-period-11.hoverable:hover div.info { background-color: #eec826 !important; }
-		div.landing-period-12.hoverable:hover div.info { background-color: #e9a327 !important; }
-		div.landing-period-13.hoverable:hover div.info { background-color: #ed7c2c !important; }
+		div.landing-period-1.hoverable:hover div.info { background-color: var(--period-1) !important; }
+		div.landing-period-2.hoverable:hover div.info { background-color: var(--period-2) !important; }
+		div.landing-period-3.hoverable:hover div.info { background-color: var(--period-3) !important; }
+		div.landing-period-4.hoverable:hover div.info { background-color: var(--period-4) !important; }
+		div.landing-period-5.hoverable:hover div.info { background-color: var(--period-5) !important; }
+		div.landing-period-6.hoverable:hover div.info { background-color: var(--period-6) !important; }
+		div.landing-period-7.hoverable:hover div.info { background-color: var(--period-7) !important; }
+		div.landing-period-8.hoverable:hover div.info { background-color: var(--period-8) !important; }
+		div.landing-period-9.hoverable:hover div.info { background-color: var(--period-9) !important; }
+		div.landing-period-10.hoverable:hover div.info { background-color: var(--period-10) !important; }
+		div.landing-period-11.hoverable:hover div.info { background-color: var(--period-11) !important; }
+		div.landing-period-12.hoverable:hover div.info { background-color: var(--period-12) !important; }
+		div.landing-period-13.hoverable:hover div.info { background-color: var(--period-13) !important; }
 		
 		
 	div.landing-period.hoverable:hover div.info h3 { 
@@ -1761,19 +1761,19 @@ input,select{vertical-align:middle}
 	div.stage div.event:hover h3 { border-bottom-color: #fff; }
 	
 	
-	div.stage div.event.period-1:hover { background: #ad1f26; }
-	div.stage div.event.period-2:hover { background: #db2f2c; }
-	div.stage div.event.period-3:hover { background: #bb3380; }
-	div.stage div.event.period-4:hover { background: #903a95; }
-	div.stage div.event.period-5:hover { background: #63479b; }
-	div.stage div.event.period-6:hover { background: #3b6eb5; }
-	div.stage div.event.period-7:hover { background: #23a6c5; }
-	div.stage div.event.period-8:hover { background: #33bdbb; }
-	div.stage div.event.period-9:hover { background: #52b148; }
-	div.stage div.event.period-10:hover { background: #b6bf34; }
-	div.stage div.event.period-11:hover { background: #eec826; }
-	div.stage div.event.period-12:hover { background: #e9a327; }
-	div.stage div.event.period-13:hover { background: #ed7c2c; }
+	div.stage div.event.period-1:hover { background: var(--period-1); }
+	div.stage div.event.period-2:hover { background: var(--period-2); }
+	div.stage div.event.period-3:hover { background: var(--period-3); }
+	div.stage div.event.period-4:hover { background: var(--period-4); }
+	div.stage div.event.period-5:hover { background: var(--period-5); }
+	div.stage div.event.period-6:hover { background: var(--period-6); }
+	div.stage div.event.period-7:hover { background: var(--period-7); }
+	div.stage div.event.period-8:hover { background: var(--period-8); }
+	div.stage div.event.period-9:hover { background: var(--period-9); }
+	div.stage div.event.period-10:hover { background: var(--period-10); }
+	div.stage div.event.period-11:hover { background: var(--period-11); }
+	div.stage div.event.period-12:hover { background: var(--period-12); }
+	div.stage div.event.period-13:hover { background: var(--period-13); }
 	
 	
 	

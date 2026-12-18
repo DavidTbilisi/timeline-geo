@@ -16,7 +16,10 @@
     "datesEn": "1444 BC",
     "imagePath": "media/images/t/GoodSalt-stdas0100_8-7-2013 2-09-00 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 739,
@@ -36,7 +39,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 744,
@@ -55,7 +61,10 @@
     "datesEn": "1333–1233 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 440,
+    "laneTop": 64
   },
   {
     "id": 743,
@@ -74,7 +83,10 @@
     "datesEn": "1408 BC",
     "imagePath": "media/images/t/Balaam_5-7-2013 10-03-25 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 768
   },
   {
     "id": 745,
@@ -93,7 +105,10 @@
     "datesEn": "1408 BC",
     "imagePath": "media/images/t/GoodSalt-pppas0292_8-6-2013 2-12-02 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 828
   },
   {
     "id": 747,
@@ -112,7 +127,10 @@
     "datesEn": "1406 BC",
     "imagePath": "media/images/t/GoodSalt-CrossingJordan_8-5-2013 4-04-01 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 888
   },
   {
     "id": 748,
@@ -131,7 +149,10 @@
     "datesEn": "1406–1400 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 746,
@@ -150,7 +171,10 @@
     "datesEn": "1405 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1188
   },
   {
     "id": 754,
@@ -169,7 +193,10 @@
     "datesEn": "1273–1193 BC",
     "imagePath": "media/images/t/GoodSalt-prcas0067_8-13-2013 3-13-51 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 352,
+    "laneTop": 184
   },
   {
     "id": 749,
@@ -188,7 +215,10 @@
     "datesEn": "1400 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1248
   },
   {
     "id": 751,
@@ -207,7 +237,10 @@
     "datesEn": "1399 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 764,
@@ -226,7 +259,10 @@
     "datesEn": "1230 BC",
     "imagePath": "media/images/t/GoodSalt-stdas0718_8-6-2013 3-00-22 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 755,
@@ -245,7 +281,10 @@
     "datesEn": "1318–1217 BC (~101)",
     "imagePath": "media/images/t/Ehud_5-6-2013 5-07-09 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 444,
+    "laneTop": 244
   },
   {
     "id": 765,
@@ -264,7 +303,10 @@
     "datesEn": "1203–1123 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 352,
+    "laneTop": 64
   },
   {
     "id": 756,
@@ -283,7 +325,10 @@
     "datesEn": "1297 BC",
     "imagePath": "media/images/t/Speculum_Darmstadt_2505_55r_cropped_8-6-2013 3-28-49 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 762,
@@ -302,7 +347,10 @@
     "datesEn": "1252–1152 BC (~100)",
     "imagePath": "media/images/t/507px-Gideon_Squeezed_the_Fleece_001_8-6-2013 3-34-47 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 440,
+    "laneTop": 124
   },
   {
     "id": 768,
@@ -321,7 +369,10 @@
     "datesEn": "1197–1099 BC (~98)",
     "imagePath": "media/images/t/GoodSalt-prcas5083_8-13-2013 3-28-45 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 449,
+    "laneTop": 244
   },
   {
     "id": 770,
@@ -340,7 +391,10 @@
     "datesEn": "1171 BC",
     "imagePath": "media/images/t/GoodSalt-pppas0498_8-6-2013 4-29-31 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 772,
@@ -359,7 +413,10 @@
     "datesEn": "1129–1017 BC (~112)",
     "imagePath": "media/images/t/GoodSalt-Samuel_8-5-2013 4-06-07 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1954,
+    "laneTop": 184
   },
   {
     "id": 775,
@@ -378,7 +435,10 @@
     "datesEn": "1143 BC",
     "imagePath": "media/images/t/GoodSalt-pppas0257_8-13-2013 3-55-25 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 780,
@@ -397,7 +457,10 @@
     "datesEn": "1143–1055 BC",
     "imagePath": "media/images/t/GoodSalt-prcas1474_8-6-2013 3-59-48 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 1179,
+    "laneTop": 768
   },
   {
     "id": 777,
@@ -416,7 +479,10 @@
     "datesEn": "1142 BC",
     "imagePath": "media/images/t/GoodSalt-pcmas0005_8-6-2013 4-06-34 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 828
   },
   {
     "id": 771,
@@ -435,7 +501,10 @@
     "datesEn": "1140–1020 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1936,
+    "laneTop": 124
   },
   {
     "id": 774,
@@ -454,7 +523,10 @@
     "datesEn": "1119–1079 BC (~40)",
     "imagePath": "media/images/t/Tissot_Samson_Slays_a_Thousand_Men_8-8-2013 11-59-12 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 546,
+    "laneTop": 64
   },
   {
     "id": 773,
@@ -473,6 +545,9 @@
     "datesEn": "1115–1075 BC (40)",
     "imagePath": "media/images/t/GoodSalt-prcas3460_8-6-2013 4-51-17 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 616,
+    "laneTop": 468
   }
 ]

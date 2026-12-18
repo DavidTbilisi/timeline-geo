@@ -1,6 +1,7 @@
 import { test, expect } from './fixtures'
 
-const SEARCH_DROPDOWN = '.bg-stone-900.absolute'
+const SEARCH_DROPDOWN = '.search-pop'
+const INPUT = '[data-testid="app-header"] input'
 
 /**
  * Issue #55 — Searching for Georgian text returned zero results because no
@@ -20,7 +21,7 @@ test.describe('Search — Georgian period-name matching (issue #55)', () => {
   })
 
   test('Georgian "პირველი" matches events in the First Generation period', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
+    const input = page.locator(INPUT)
     // "პირველი" is the start of "პირველი თაობა" (First Generation) in src/data/periods.ts.
     await input.fill('პირველი')
     await page.waitForTimeout(300) // debounce
@@ -28,17 +29,17 @@ test.describe('Search — Georgian period-name matching (issue #55)', () => {
     const dropdown = page.locator(SEARCH_DROPDOWN)
     await expect(dropdown).toBeVisible({ timeout: 3000 })
 
-    const resultButtons = page.locator(`${SEARCH_DROPDOWN} button`)
+    const resultButtons = page.locator(`${SEARCH_DROPDOWN} .pop-item`)
     await expect(resultButtons.first()).toBeVisible({ timeout: 3000 })
   })
 
   test('Georgian "ნოე" matches Noah-period events', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
+    const input = page.locator(INPUT)
     // "ნოე" is the start of "ნოე და წარღვნა" (Noah & the Flood) in src/data/periods.ts.
     await input.fill('ნოე')
     await page.waitForTimeout(300)
 
-    const resultButtons = page.locator(`${SEARCH_DROPDOWN} button`)
+    const resultButtons = page.locator(`${SEARCH_DROPDOWN} .pop-item`)
     await expect(resultButtons.first()).toBeVisible({ timeout: 3000 })
   })
 })

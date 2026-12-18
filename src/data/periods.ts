@@ -16,7 +16,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 1,
     slug: 'first-generation',
-    color: '#ad1f26',
+    color: '#a55b45' /* --tl-color-period */,
     era: 1,
     startPx: 0,
     startYear: -4100,
@@ -27,7 +27,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 2,
     slug: 'noah-and-the-flood',
-    color: '#db2f2c',
+    color: '#ac7656' /* --tl-color-period */,
     era: 1,
     startPx: 1320,
     startYear: -2900,
@@ -38,7 +38,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 3,
     slug: 'the-patriarchs',
-    color: '#bb3380',
+    color: '#9a7750' /* --tl-color-period */,
     era: 1,
     startPx: 5500,
     startYear: -1950,
@@ -49,7 +49,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 4,
     slug: 'egypt-to-canaan',
-    color: '#903a95',
+    color: '#a67c4f' /* --tl-color-period */,
     era: 2,
     startPx: 8800,
     startYear: -1650,
@@ -60,7 +60,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 5,
     slug: 'the-judges',
-    color: '#63479b',
+    color: '#66765e' /* --tl-color-period */,
     era: 2,
     startPx: 9680,
     startYear: -1450,
@@ -71,7 +71,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 6,
     slug: 'united-kingdom',
-    color: '#3b6eb5',
+    color: '#4f7268' /* --tl-color-period */,
     era: 2,
     startPx: 11220,
     startYear: -1100,
@@ -82,7 +82,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 7,
     slug: 'divided-kingdom',
-    color: '#23a6c5',
+    color: '#4a6b7d' /* --tl-color-period */,
     era: 2,
     startPx: 14960,
     startYear: -930,
@@ -93,7 +93,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 8,
     slug: 'the-exile',
-    color: '#33bdbb',
+    color: '#5e5f82' /* --tl-color-period */,
     era: 2,
     startPx: 21780,
     startYear: -620,
@@ -104,7 +104,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 9,
     slug: 'life-of-christ',
-    color: '#52b148',
+    color: '#7a5a7a' /* --tl-color-period */,
     era: 3,
     startPx: 27500,
     startYear: -100,
@@ -118,7 +118,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 10,
     slug: 'early-church',
-    color: '#b6bf34',
+    color: '#8f5a5e' /* --tl-color-period */,
     era: 3,
     startPx: 42240,
     startYear: 35,
@@ -129,7 +129,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 11,
     slug: 'middle-ages',
-    color: '#eec826',
+    color: '#9c6b3f' /* --tl-color-period */,
     era: 3,
     startPx: 49170,
     startYear: 350,
@@ -140,7 +140,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 12,
     slug: 'reformation',
-    color: '#e9a327',
+    color: '#7d6a45' /* --tl-color-period */,
     era: 3,
     startPx: 54340,
     startYear: 1520,
@@ -151,7 +151,7 @@ export const PERIODS: PeriodData[] = [
   {
     id: 13,
     slug: 'revelation-prophecies',
-    color: '#ed7c2c',
+    color: '#8a4f3f' /* --tl-color-period */,
     era: 3,
     startPx: 61380,
     startYear: 1840,

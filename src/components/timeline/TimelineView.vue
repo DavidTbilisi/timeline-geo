@@ -1,25 +1,30 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
+import { useI18n } from 'vue-i18n'
 import { useTimelineStore } from '@/stores/timeline'
-import { PERIODS, STAGE_WIDTH, STAGE_HEIGHT, DATEBAR_HEIGHT, FOOTER_HEIGHT, SIDEBAR_WIDTH } from '@/data/periods'
+import { useEventsStore } from '@/stores/events'
+import { PERIODS, STAGE_WIDTH, STAGE_HEIGHT, DATEBAR_HEIGHT } from '@/data/periods'
+import { PEOPLE_BOTTOM, LANE_TOP } from '@/utils/geometry'
 import { useFullLabel } from '@/composables/useFullLabel'
 import { useTimelineTransforms } from '@/composables/useTimelineTransforms'
 import { useHoverOverlay } from '@/composables/useHoverOverlay'
-import { usePeriodCopy } from '@/composables/usePeriodCopy'
-import { withBase } from '@/utils/assetUrl'
 import type { TimelineEvent } from '@/types/event'
 import TimelineStage from './TimelineStage.vue'
 import TimelineDateBar from './TimelineDateBar.vue'
 import YearBubble from './YearBubble.vue'
-import TimelineFooter from './TimelineFooter.vue'
-import ArrowNav from './ArrowNav.vue'
-import SidebarPanel from './SidebarPanel.vue'
 import CanvasPointer from './CanvasPointer.vue'
-import ZoomControls from './ZoomControls.vue'
 
+/**
+ * The parchment canvas (Figma 1:34 "Timeline / parchment canvas"). Hosts the
+ * 68 000 px stage and its momentum scroller; sized by its parent instead of
+ * the viewport, so the same component serves the Explorer layout and full
+ * screen mode.
+ */
 const tlStore = useTimelineStore()
+const eventsStore = useEventsStore()
 const router = useRouter()
+const { t } = useI18n()
 
 const containerRef = ref<HTMLElement | null>(null)
 const stageRef = ref<InstanceType<typeof TimelineStage> | null>(null)
@@ -27,27 +32,16 @@ const paperRef = ref<HTMLElement | null>(null)
 const gridRef = ref<HTMLElement | null>(null)
 const bottomDatebarRef = ref<HTMLElement | null>(null)
 const bottomDatebarColorRef = ref<HTMLElement | null>(null)
+const laneLabelsRef = ref<HTMLElement | null>(null)
 
-// ── Zoom state ──────────────────────────────────────────────────────────────
-const ZOOM_MIN  = 0.25
-const ZOOM_MAX  = 4.0
-const ZOOM_STEP = 0.25
-const zoomLevel = ref(1.0)
+const zoomLevel = computed(() => tlStore.zoom)
 
 const { update: updateLabels } = useFullLabel(() => stageRef.value?.stageEl ?? null)
 
-// ── Active period derived values ────────────────────────────────────────────
-const activePeriodData = computed(() => PERIODS[tlStore.activePeriod - 1])
-const activePeriodColor = computed(() => activePeriodData.value.color)
-const { name: periodName } = usePeriodCopy()
-const activePeriodName = computed(() => periodName(activePeriodData.value?.slug))
+// Lane-label positions follow the active period's People skyline.
+const peopleLabelTop = LANE_TOP - 26
+const eventsLabelTop = computed(() => PEOPLE_BOTTOM[tlStore.activePeriod - 1] + 34)
 
-// Sidebar strip: all 13 sidebar images side by side; translateX shows active.
-const sidebarStripTranslate = computed(() =>
-  `translate3d(${-(tlStore.activePeriod - 1) * SIDEBAR_WIDTH}px, 0, 0)`,
-)
-
-// ── Scroll / transform pipeline ─────────────────────────────────────────────
 const { setDimensions, scrollTo, scrollBy } = useTimelineTransforms(
   {
     containerRef,
@@ -55,6 +49,7 @@ const { setDimensions, scrollTo, scrollBy } = useTimelineTransforms(
     paperRef,
     gridRef,
     bottomDatebarRef,
+    laneLabelsRef,
   },
   zoomLevel,
   (canonicalLeft) => {
@@ -63,247 +58,187 @@ const { setDimensions, scrollTo, scrollBy } = useTimelineTransforms(
   },
 )
 
-// ── Date-bar color overlay on event hover ───────────────────────────────────
 useHoverOverlay(
   () => stageRef.value?.stageEl ?? null,
   () => bottomDatebarColorRef.value,
 )
 
-function init() {
+function measure() {
   const el = containerRef.value
-  if (!el) return
-  // Ensure transform-origin is at the left edge so scaleX expands rightward.
+  if (!el) return null
+  tlStore.setViewportWidth(el.clientWidth)
+  setDimensions(el.clientWidth, el.clientHeight, STAGE_WIDTH * zoomLevel.value, STAGE_HEIGHT)
+  return el
+}
+
+function init() {
   const setOrigin = (e: HTMLElement | null) => { if (e) e.style.transformOrigin = '0 0' }
   setOrigin(stageRef.value?.stageEl ?? null)
   setOrigin(paperRef.value)
   setOrigin(gridRef.value)
   setOrigin(bottomDatebarRef.value)
-
-  const w = el.clientWidth
-  const h = el.clientHeight
-  tlStore.setViewportWidth(w)
-  setDimensions(w, h, STAGE_WIDTH * zoomLevel.value, STAGE_HEIGHT)
-  const startPx = tlStore.scrollToPeriod(tlStore.activePeriod) * zoomLevel.value
-  scrollTo(startPx, false)
+  if (!measure()) return
+  scrollTo(tlStore.scrollToPeriod(tlStore.activePeriod) * zoomLevel.value, false)
 }
 
+// The canvas is sized by layout (sidebar, details panel, full screen), not
+// by the window — observe the element itself.
+let ro: ResizeObserver | null = null
 onMounted(() => {
   init()
-  window.addEventListener('resize', init)
+  if (containerRef.value) {
+    // ResizeObserver always fires once on observe(); init() already measured.
+    let first = true
+    ro = new ResizeObserver(() => {
+      if (first) { first = false; return }
+      const left = tlStore.scrollLeft
+      if (measure()) scrollTo(left * zoomLevel.value, false)
+    })
+    ro.observe(containerRef.value)
+  }
   window.addEventListener('keydown', onKey)
+  if (tlStore.selectedSlug) revealSelected(tlStore.selectedSlug, false)
 })
 onUnmounted(() => {
-  window.removeEventListener('resize', init)
+  ro?.disconnect()
   window.removeEventListener('keydown', onKey)
 })
 
 function onKey(e: KeyboardEvent) {
-  // Skip shortcuts when typing in an input.
   if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
   if (e.key === 'ArrowLeft')          scrollBy(-300)
   if (e.key === 'ArrowRight')         scrollBy(300)
-  if (e.key === '+' || e.key === '=') changeZoom(ZOOM_STEP)
-  if (e.key === '-' || e.key === '_') changeZoom(-ZOOM_STEP)
+  if (e.key === '+' || e.key === '=') tlStore.stepZoom(1)
+  if (e.key === '-' || e.key === '_') tlStore.stepZoom(-1)
 }
 
-// ── Zoom math (drives the scroller's dimensions + canonical scroll) ─────────
-function changeZoom(delta: number) {
-  const el = containerRef.value
-  if (!el) return
-  const oldZoom = zoomLevel.value
-  const newZoom = Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, Math.round((oldZoom + delta) * 100) / 100))
-  if (newZoom === oldZoom) return
+// Zoom is owned by the store (toolbar control + keyboard). Keep the
+// canonical scroll position stable across the change.
+watch(() => tlStore.zoom, (z) => {
+  const left = tlStore.scrollLeft
+  if (measure()) scrollTo(left * z, false)
+})
 
-  // Preserve the canonical scroll center (already in zoom=1 space).
-  const canonicalLeft = tlStore.scrollLeft
-  zoomLevel.value = newZoom
-
-  const w = el.clientWidth
-  const h = el.clientHeight
-  setDimensions(w, h, STAGE_WIDTH * newZoom, STAGE_HEIGHT)
-  scrollTo(canonicalLeft * newZoom, false)
-}
-
-// ── Period navigation ───────────────────────────────────────────────────────
-// Guard so setScroll's period-detection doesn't re-trigger programmatic scroll.
+// ── Period navigation ───────────────────────────────────────────────────
 let scrollingToPeriod = false
-
 watch(() => tlStore.activePeriod, (p) => {
   if (scrollingToPeriod) return
   const startPx = tlStore.scrollToPeriod(p) * zoomLevel.value
-  const diff = Math.abs(tlStore.scrollLeft * zoomLevel.value - startPx)
-  if (diff > 500) {
+  if (Math.abs(tlStore.scrollLeft * zoomLevel.value - startPx) > 500) {
     scrollingToPeriod = true
     scrollTo(startPx, true)
-    // Zynga Scroller animation ~250 ms; 800 ms buffer before re-enabling.
     setTimeout(() => { scrollingToPeriod = false }, 800)
   }
 })
 
+// ── Selection → bring the entry into view (search, deep links, related) ─
+async function revealSelected(slug: string, animate = true) {
+  const ev = await eventsStore.findBySlug(slug)
+  const el = containerRef.value
+  if (!ev || !el) return
+  const z = zoomLevel.value
+  const visibleLeft = tlStore.scrollLeft
+  const visibleRight = visibleLeft + el.clientWidth / z
+  if (ev.left >= visibleLeft + 40 && ev.left + Math.min(ev.laneWidth, 300) <= visibleRight - 40) return
+  scrollingToPeriod = true
+  tlStore.activePeriod = ev.period
+  // Center the entry so the active-period probe (viewport center) lands in its period.
+  const targetLeft = Math.max(0, ev.left + Math.min(ev.laneWidth, 240) / 2 - el.clientWidth / z / 2)
+  const targetTop = Math.max(0, ev.laneTop - 80)
+  scrollTo(targetLeft * z, animate, targetTop)
+  setTimeout(() => { scrollingToPeriod = false }, 800)
+}
+watch(() => tlStore.selectedSlug, (slug) => { if (slug) revealSelected(slug) })
+
 function onEventClick(event: TimelineEvent) {
-  tlStore.openEvent(event.slug)
+  tlStore.selectEvent(event.slug)
   router.push(`/event/${event.slug}`)
 }
+
+defineExpose({ scrollBy })
 </script>
 
 <template>
   <div
     ref="containerRef"
-    class="absolute overflow-hidden cursor-grab active:cursor-grabbing select-none bg-stone-950"
-    :style="{
-      top: '50px',
-      left: '0', right: '0',
-      bottom: FOOTER_HEIGHT + 'px',
-    }"
+    class="tl-canvas relative h-full w-full overflow-hidden cursor-grab active:cursor-grabbing select-none"
+    data-testid="tl-canvas"
   >
-    <!-- z=2: Paper texture. Height must equal STAGE_HEIGHT (not 100%) so the
-         paper covers the full vertical extent as the stage drag-scrolls. -->
-    <div
-      ref="paperRef"
-      class="tl-paper"
-      :style="{
-        width: STAGE_WIDTH + 'px',
-        height: STAGE_HEIGHT + 'px',
-        backgroundImage: `url('${withBase('css/img/paper-bg.jpg')}')`,
-      }"
-    />
+    <!-- z=2: paper layer (kept for the transform pipeline; parchment comes
+         from .tl-canvas's own background so it doesn't scroll). -->
+    <div ref="paperRef" class="tl-paper" :style="{ width: STAGE_WIDTH + 'px', height: STAGE_HEIGHT + 'px' }" />
 
-    <!-- z=3: Grid overlay (parallax 1/3 speed) -->
-    <div
-      ref="gridRef"
-      class="tl-grid"
-      :style="{ width: STAGE_WIDTH + 'px', height: STAGE_HEIGHT + 'px' }"
-    />
+    <!-- z=3: year grid (parallax) -->
+    <div ref="gridRef" class="tl-grid" :style="{ width: STAGE_WIDTH + 'px', height: STAGE_HEIGHT + 'px' }" />
 
-    <!-- Year bubble (fixed above the bottom date bar at viewport center) -->
+    <!-- Lane labels — pinned left, scroll vertically with the stage -->
+    <div ref="laneLabelsRef" class="lane-labels" aria-hidden="true">
+      <span class="lane-label" :style="{ top: peopleLabelTop + 'px' }">{{ t('explorer.people') }}</span>
+      <span
+        v-show="tlStore.laneFilter === 'all'"
+        class="lane-label lane-label-events"
+        :style="{ top: eventsLabelTop + 'px' }"
+      >{{ t('explorer.events') }}</span>
+    </div>
+
     <YearBubble />
+    <div class="tl-center-line absolute top-0 pointer-events-none z-[5]" :style="{ left: '50%', bottom: DATEBAR_HEIGHT + 'px' }" />
 
-    <!-- Center line indicator — dashed, marks the year the bubble reports -->
-    <div
-      class="tl-center-line absolute top-0 bottom-0 pointer-events-none z-[5]"
-      style="left: 50%;"
-    />
+    <TimelineStage ref="stageRef" @event-click="onEventClick" />
 
-    <!-- Events stage (z=6 via tl-stage) -->
-    <TimelineStage
-      ref="stageRef"
-      @event-click="onEventClick"
-    />
-
-    <!-- Canvas hover pointer overlay -->
     <CanvasPointer />
 
-    <!-- z=10: Bottom date bar — cream background + per-event color overlay on hover -->
+    <!-- z=10: bottom date bar -->
     <div
       ref="bottomDatebarRef"
       class="tl-datebar tl-datebar-bottom absolute left-0 z-10 pointer-events-none will-change-transform"
-      :style="{
-        bottom: '0',
-        width: STAGE_WIDTH + 'px',
-        height: DATEBAR_HEIGHT + 'px',
-      }"
+      :style="{ bottom: '0', width: STAGE_WIDTH + 'px', height: DATEBAR_HEIGHT + 'px' }"
     >
       <div ref="bottomDatebarColorRef" class="tl-datebar-color" />
       <TimelineDateBar :flip="true" />
     </div>
-
-    <!-- z=20: Sidebar strip. Hidden on mobile (< md) so the canvas fills the viewport. -->
-    <div class="tl-sidebar-viewport">
-      <div
-        class="tl-sidebar-strip"
-        :style="{ transform: sidebarStripTranslate, transition: 'transform 0.2s ease-in-out' }"
-      >
-        <SidebarPanel
-          v-for="p in PERIODS"
-          :key="p.id"
-          :period-id="p.id"
-          :active="p.id === tlStore.activePeriod"
-        />
-      </div>
-    </div>
-
-    <!-- Mobile period name chip (< md): replaces the hidden sidebar so the
-         user always knows which period they're viewing. -->
-    <div
-      v-if="activePeriodData"
-      class="tl-mobile-period-chip md:hidden"
-      :style="{ background: activePeriodColor }"
-      data-testid="tl-mobile-period-chip"
-    >
-      {{ activePeriodName }}
-    </div>
-
-    <!-- Scroll arrows -->
-    <ArrowNav
-      @left="scrollBy(-400)"
-      @right="scrollBy(400)"
-    />
-
-    <ZoomControls
-      :current="zoomLevel"
-      :min="ZOOM_MIN"
-      :max="ZOOM_MAX"
-      :step="ZOOM_STEP"
-      @step="changeZoom"
-    />
   </div>
-
-  <!-- Period footer bar -->
-  <TimelineFooter
-    class="absolute bottom-0 left-0 right-0"
-    :style="{ height: FOOTER_HEIGHT + 'px' }"
-  />
 </template>
 
 <style scoped>
-/* Dashed vertical guide at viewport center — visually links the year bubble
-   below to the event row above so the reader can read off "what year am I at." */
+.tl-canvas {
+  background: linear-gradient(to top, #fbf5e9, #f3e8d4);
+}
+.tl-canvas :deep(.tl-paper) { background: none; }
+
+.lane-labels {
+  position: absolute; left: 0; top: 0; width: 0; height: 0;
+  z-index: 7; pointer-events: none; will-change: transform;
+}
+.lane-label {
+  position: absolute; left: 20px;
+  font: 700 10px/14px var(--tl-font-body);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #755235;
+  white-space: nowrap;
+  padding: 2px 6px;
+  margin-left: -6px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--tl-color-surface-timeline) 85%, transparent);
+}
+.lane-label-events { color: var(--tl-color-period-judges); }
+
+/* Solid teal "now" line (Figma 5:34 immersive view) */
 .tl-center-line {
   width: 1px;
-  background-image: repeating-linear-gradient(
-    to bottom,
-    rgba(20, 16, 10, 0.45) 0 5px,
-    transparent 5px 10px
-  );
+  background: var(--tl-color-surface-accent);
+  opacity: 0.7;
 }
 
-/* Date bar: flat cream background with a single neutral border line per bar.
-   The active period color is shown only as an overlay on event hover. */
 .tl-datebar {
-  background: #eef0e7;
+  background: var(--tl-color-surface-card);
+  border-top: 1px solid var(--tl-color-border-default);
 }
-.tl-datebar-top    { border-bottom: 1px solid #828076; }
-.tl-datebar-bottom { border-top:    1px solid #828076; }
 .tl-datebar-color {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 0;
-  opacity: 0;
-  pointer-events: none;
-  z-index: 1;
+  position: absolute; top: 0; left: 0; height: 100%; width: 0;
+  opacity: 0; pointer-events: none; z-index: 1;
   transition: opacity 200ms ease, background-color 200ms ease;
 }
-.tl-datebar-color.active { opacity: 0.85; }
-
-/* Mobile period chip: small floating pill with the active period name */
-.tl-mobile-period-chip {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  z-index: 25;
-  padding: 4px 10px;
-  border-radius: 999px;
-  color: #fff;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.3px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
-  pointer-events: none;
-  max-width: 70vw;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
+.tl-datebar-color.active { opacity: 0.25; }
 </style>

@@ -36,13 +36,13 @@ function formatYear(year: number): string {
 // positioning; only one datebar (the bottom one) is rendered.
 void props
 function minorTickStyle(x: number) {
-  return { left: x + 'px', top: '22px' }
+  return { left: x + 'px', top: '0px' }
 }
 function majorTickStyle(x: number) {
-  return { left: x + 'px', top: '22px' }
+  return { left: x + 'px', top: '0px' }
 }
 function labelStyle(x: number) {
-  return { left: x + 'px', top: '4px', transform: 'translateX(-50%)' }
+  return { left: x + 'px', top: '24px', transform: 'translateX(-50%)' }
 }
 </script>
 
@@ -74,7 +74,6 @@ function labelStyle(x: number) {
       :key="'L' + tick.x"
       class="absolute whitespace-nowrap pointer-events-none select-none tl-label"
       :class="{ 'in-hover': inHoverRange(tick.x) }"
-      style="font-size: 10px; font-family: 'Noto Sans Georgian', sans-serif;"
       :style="labelStyle(tick.x)"
     >
       {{ formatYear(tick.year) }}
@@ -87,12 +86,12 @@ function labelStyle(x: number) {
    the year labels stay readable when the hover tint is painted behind them. */
 .tl-tick-minor, .tl-tick-major, .tl-label { z-index: 2; }
 
-.tl-tick-minor          { background: rgba(130, 128, 118, 0.45); }
-.tl-tick-minor.in-hover { background: rgba(0, 0, 0, 0.55); }
+.tl-tick-minor          { background: #dccdb8; }
+.tl-tick-minor.in-hover { background: var(--tl-color-text-secondary); }
 
-.tl-tick-major          { background: rgba(130, 128, 118, 0.85); }
-.tl-tick-major.in-hover { background: rgba(0, 0, 0, 0.85); }
+.tl-tick-major          { background: #bfa17a; }
+.tl-tick-major.in-hover { background: var(--tl-color-text-primary); }
 
-.tl-label          { color: #828076; }
-.tl-label.in-hover { color: #1f1b16; font-weight: 600; }
+.tl-label          { font: 500 10px/14px var(--tl-font-body); color: var(--tl-color-text-secondary); }
+.tl-label.in-hover { color: var(--tl-color-text-primary); font-weight: 700; }
 </style>

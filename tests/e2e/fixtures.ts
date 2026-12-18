@@ -56,3 +56,14 @@ export const test = base.extend({
 })
 
 export { expect }
+
+/**
+ * Redesign: selecting an entry fills the right-hand details panel; the full
+ * article overlay (`.detail-overlay`) opens from its "Explore details" button.
+ */
+export async function openArticle(page: import('@playwright/test').Page, slug: string) {
+  await page.goto(`/event/${slug}`)
+  await page.locator('[data-testid="explore-details"]').click()
+  await page.locator('.detail-overlay').waitFor({ state: 'visible', timeout: 5000 })
+}
+

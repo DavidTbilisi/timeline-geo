@@ -16,7 +16,10 @@
     "datesEn": "2898–1948 BC (950)",
     "imagePath": "media/images/t/GoodSalt-pppas0233_8-7-2013 3-06-32 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 4193,
+    "laneTop": 64
   },
   {
     "id": 675,
@@ -35,7 +38,10 @@
     "datesEn": "2418–2298 BC (120)",
     "imagePath": "media/images/t/GoodSalt-pppas0232_8-7-2013 12-53-32 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 528,
+    "laneTop": 1008
   },
   {
     "id": 676,
@@ -54,7 +60,10 @@
     "datesEn": "2398–1798 BC (~600)",
     "imagePath": "media/images/t/noah_and_helpers_build_ark_3_7-22-2013 2-36-48 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 3643,
+    "laneTop": 184
   },
   {
     "id": 677,
@@ -73,7 +82,10 @@
     "datesEn": "2343–1743 BC (~600)",
     "imagePath": "media/images/t/Noah Sacrifice_5-20-2013 5-44-48 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 4006,
+    "laneTop": 304
   },
   {
     "id": 678,
@@ -92,7 +104,10 @@
     "datesEn": "2396–1796 BC (600)",
     "imagePath": "media/images/t/Noah Sacrifice_5-20-2013 5-43-25 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 3656,
+    "laneTop": 244
   },
   {
     "id": 613,
@@ -111,7 +126,10 @@
     "datesEn": "2298–2297 BC",
     "imagePath": "media/images/t/GoodSalt-flood_8-5-2013 3-57-56 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 614,
@@ -130,7 +148,10 @@
     "datesEn": "2297 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 615,
@@ -149,7 +170,10 @@
     "datesEn": "2296–1858 BC (438)",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2534,
+    "laneTop": 124
   },
   {
     "id": 616,
@@ -168,7 +192,10 @@
     "datesEn": "2295–1898 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2090,
+    "laneTop": 364
   },
   {
     "id": 617,
@@ -187,7 +214,10 @@
     "datesEn": "2280 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1008
   },
   {
     "id": 619,
@@ -206,7 +236,10 @@
     "datesEn": "2268–1868 BC (~400)",
     "imagePath": "media/images/t/iStock_000015554530Small-nimrod_7-31-2013 11-47-16 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2301,
+    "laneTop": 424
   },
   {
     "id": 618,
@@ -225,7 +258,10 @@
     "datesEn": "2261–1828 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 2710,
+    "laneTop": 484
   },
   {
     "id": 620,
@@ -245,7 +281,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 3249,
+    "laneTop": 544
   },
   {
     "id": 624,
@@ -264,7 +303,10 @@
     "datesEn": "2200 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 621,
@@ -283,7 +325,10 @@
     "datesEn": "2197–1958 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1052,
+    "laneTop": 604
   },
   {
     "id": 622,
@@ -302,7 +347,10 @@
     "datesEn": "2197 BC",
     "imagePath": "media/images/t/Cleve-van_construction-tower-babel_8-7-2013 10-25-44 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1008
   },
   {
     "id": 625,
@@ -321,7 +369,10 @@
     "datesEn": "2195 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 623,
@@ -340,7 +391,10 @@
     "datesEn": "2185–1945 BC (~240)",
     "imagePath": "media/images/t/Job1_8-7-2013 10-50-16 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1089,
+    "laneTop": 664
   },
   {
     "id": 626,
@@ -359,7 +413,10 @@
     "datesEn": "2167–1928 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1197,
+    "laneTop": 724
   },
   {
     "id": 627,
@@ -379,7 +436,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "person",
+    "laneWidth": 1309,
+    "laneTop": 784
   },
   {
     "id": 628,
@@ -398,7 +458,10 @@
     "datesEn": "2105–1957 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 651,
+    "laneTop": 844
   },
   {
     "id": 629,
@@ -417,7 +480,10 @@
     "datesEn": "2076–1871 BC (205)",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1423,
+    "laneTop": 904
   },
   {
     "id": 635,
@@ -436,6 +502,9 @@
     "datesEn": "1949–1879 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 763,
+    "laneTop": 844
   }
 ]

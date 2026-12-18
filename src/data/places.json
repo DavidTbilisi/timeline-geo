@@ -1,0 +1,20 @@
+{
+  "_comment": "Places for the redesign's Places & map view (Figma 31:260), keyed by period id. Positions are schematic (0–1 within the preview box), not coordinates. Seeded only with the Figma example; Figma marks it illustrative — verify and extend before launch.",
+  "periods": {
+    "4": {
+      "titleEn": "the Exodus",
+      "titleKa": "გამოსვლის",
+      "places": [
+        { "id": "egypt", "nameEn": "Egypt", "nameKa": "ეგვიპტე", "role": "start", "x": 0.05, "y": 0.18,
+          "aboutEn": "Where the Israelites lived and were enslaved before the Exodus.", "aboutKa": "სადაც ისრაელიანები ცხოვრობდნენ და მონობაში იყვნენ გამოსვლამდე.",
+          "scripture": "Exodus 1:8–14", "event": "exodus-and-the-red-sea-crossing" },
+        { "id": "red-sea", "nameEn": "Red Sea", "nameKa": "წითელი ზღვა", "role": "debated", "x": 0.37, "y": 0.5,
+          "aboutEn": "The crossing site is debated. Compare interpretations and their supporting sources.", "aboutKa": "გადასვლის ადგილი სადავოა. შეადარეთ ინტერპრეტაციები და მათი წყაროები.",
+          "scripture": "Exodus 14:21–31", "event": "exodus-and-the-red-sea-crossing" },
+        { "id": "canaan", "nameEn": "Canaan", "nameKa": "ქანაანი", "role": "end", "x": 0.69, "y": 0.18,
+          "aboutEn": "The land promised to Abraham's descendants and the destination of the journey.", "aboutKa": "აბრაამის შთამომავლებისთვის აღთქმული მიწა და მოგზაურობის დანიშნულება.",
+          "scripture": "Numbers 13:17–27", "event": "12-spies-enter-canaan" }
+      ]
+    }
+  }
+}

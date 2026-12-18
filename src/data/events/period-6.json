@@ -16,7 +16,10 @@
     "datesEn": "1082–1010 BC (~72)",
     "imagePath": "media/images/t/james-tissot-saul-meets-with-samuel-1900_7-30-2013 3-57-41 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1584,
+    "laneTop": 244
   },
   {
     "id": 783,
@@ -35,7 +38,10 @@
     "datesEn": "1062–1010 BC (~52)",
     "imagePath": "media/images/t/GoodSalt-prcas0406_8-6-2013 4-56-49 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1144,
+    "laneTop": 64
   },
   {
     "id": 784,
@@ -54,7 +60,10 @@
     "datesEn": "1050–1010 BC",
     "imagePath": "media/images/t/ishbosheth_8-6-2013 5-16-18 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 304
   },
   {
     "id": 787,
@@ -73,7 +82,10 @@
     "datesEn": "1042 BC",
     "imagePath": "media/images/t/429px-Jonathan-defying-the-outposts-of-the-Philistines-001_8-6-2013 5-28-28 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 788,
@@ -92,7 +104,10 @@
     "datesEn": "1040–970 BC (70)",
     "imagePath": "media/images/t/DavidStones 1141-10_7-24-2013 12-08-23 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1540,
+    "laneTop": 364
   },
   {
     "id": 789,
@@ -111,7 +126,10 @@
     "datesEn": "1029 BC",
     "imagePath": "media/images/t/GoodSalt-stdas0448_8-6-2013 5-24-40 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 790,
@@ -130,7 +148,10 @@
     "datesEn": "1029 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 588
   },
   {
     "id": 791,
@@ -149,7 +170,10 @@
     "datesEn": "1029 BC",
     "imagePath": "media/images/t/GoodSalt-prcas0756_8-13-2013 4-08-56 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 792,
@@ -168,7 +192,10 @@
     "datesEn": "1027 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 793,
@@ -187,7 +214,10 @@
     "datesEn": "1026 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 795,
@@ -206,7 +236,10 @@
     "datesEn": "1025 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 768
   },
   {
     "id": 797,
@@ -225,7 +258,10 @@
     "datesEn": "1024 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 828
   },
   {
     "id": 800,
@@ -244,7 +280,10 @@
     "datesEn": "1021 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 888
   },
   {
     "id": 804,
@@ -263,7 +302,10 @@
     "datesEn": "1020 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 948
   },
   {
     "id": 805,
@@ -282,7 +324,10 @@
     "datesEn": "1019 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1008
   },
   {
     "id": 806,
@@ -301,7 +346,10 @@
     "datesEn": "1018 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1068
   },
   {
     "id": 808,
@@ -321,7 +369,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 130
+    "topOffset": 130,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 812,
@@ -340,7 +391,10 @@
     "datesEn": "1017 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 588
   },
   {
     "id": 811,
@@ -359,7 +413,10 @@
     "datesEn": "1016 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 813,
@@ -378,7 +435,10 @@
     "datesEn": "1015–969 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1012,
+    "laneTop": 124
   },
   {
     "id": 814,
@@ -397,7 +457,10 @@
     "datesEn": "1015 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 815,
@@ -416,7 +479,10 @@
     "datesEn": "1015 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1188
   },
   {
     "id": 816,
@@ -435,7 +501,10 @@
     "datesEn": "1014 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 817,
@@ -454,7 +523,10 @@
     "datesEn": "1014 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1248
   },
   {
     "id": 786,
@@ -473,7 +545,10 @@
     "datesEn": "1010 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 768
   },
   {
     "id": 818,
@@ -492,7 +567,10 @@
     "datesEn": "1010 BC",
     "imagePath": "media/images/t/saul-and-the-witch-of-endor-1777_7-30-2013 3-19-19 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 820,
@@ -512,7 +590,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 506,
+    "laneTop": 184
   },
   {
     "id": 802,
@@ -531,7 +612,10 @@
     "datesEn": "1009–937 BC",
     "imagePath": "media/images/t/bathsheba-receiving-david-s-letter_8-5-2013 3-48-46 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1584,
+    "laneTop": 64
   },
   {
     "id": 821,
@@ -550,7 +634,10 @@
     "datesEn": "1009–978 BC (~31)",
     "imagePath": "media/images/t/GoodSalt-Absalom_8-5-2013 4-42-42 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 682,
+    "laneTop": 244
   },
   {
     "id": 822,
@@ -569,7 +656,10 @@
     "datesEn": "1003–970 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 726,
+    "laneTop": 828
   },
   {
     "id": 823,
@@ -588,7 +678,10 @@
     "datesEn": "1003 BC",
     "imagePath": "media/images/t/GoodSalt-prcas2122_8-5-2013 4-49-03 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 824,
@@ -607,7 +700,10 @@
     "datesEn": "1003–997 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 888
   },
   {
     "id": 827,
@@ -626,7 +722,10 @@
     "datesEn": "997 BC",
     "imagePath": "media/images/t/David and Ark of the Covenant_5-1-2013 12-17-06 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 828,
@@ -645,7 +744,10 @@
     "datesEn": "997 BC",
     "imagePath": "media/images/t/GoodSalt-DavidMephibosheth_8-5-2013 5-34-41 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 588
   },
   {
     "id": 833,
@@ -664,7 +766,10 @@
     "datesEn": "992 BC",
     "imagePath": "media/images/t/GoodSalt-jcgas0037_8-5-2013 5-49-36 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 835,
@@ -683,7 +788,10 @@
     "datesEn": "991 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 836,
@@ -702,7 +810,10 @@
     "datesEn": "991 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 839,
@@ -721,7 +832,10 @@
     "datesEn": "991 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 768
   },
   {
     "id": 838,
@@ -740,7 +854,10 @@
     "datesEn": "989–931 BC (~58)",
     "imagePath": "media/images/t/GoodSalt-lwjas0181_8-8-2013 12-16-00 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1276,
+    "laneTop": 304
   },
   {
     "id": 840,
@@ -759,7 +876,10 @@
     "datesEn": "989 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 888
   },
   {
     "id": 842,
@@ -778,7 +898,10 @@
     "datesEn": "987 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 948
   },
   {
     "id": 843,
@@ -797,7 +920,10 @@
     "datesEn": "984 BC",
     "imagePath": "media/images/t/GoodSalt-prcas0690_8-22-2013 2-40-45 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 844,
@@ -817,7 +943,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 588
   },
   {
     "id": 846,
@@ -837,7 +966,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 50
+    "topOffset": 50,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 848,
@@ -856,7 +988,10 @@
     "datesEn": "974 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 850,
@@ -875,7 +1010,10 @@
     "datesEn": "972–913 BC (~59)",
     "imagePath": "media/images/t/GoodSalt-stdas0014_8-22-2013 2-52-06 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1298,
+    "laneTop": 184
   },
   {
     "id": 851,
@@ -894,7 +1032,10 @@
     "datesEn": "971 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 708
   },
   {
     "id": 852,
@@ -913,7 +1054,10 @@
     "datesEn": "969 BC",
     "imagePath": "media/images/t/GoodSalt-prcas1633_8-6-2013 9-15-29 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 855,
@@ -932,7 +1076,10 @@
     "datesEn": "967 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 588
   },
   {
     "id": 856,
@@ -951,7 +1098,10 @@
     "datesEn": "967 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 768
   },
   {
     "id": 857,
@@ -970,7 +1120,10 @@
     "datesEn": "967 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 828
   },
   {
     "id": 862,
@@ -989,7 +1142,10 @@
     "datesEn": "959 BC",
     "imagePath": "media/images/t/GoodSalt-lwjas0332_8-6-2013 9-42-23 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 861,
@@ -1008,7 +1164,10 @@
     "datesEn": "946 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 468
   },
   {
     "id": 863,
@@ -1027,7 +1186,10 @@
     "datesEn": "946 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 528
   },
   {
     "id": 865,
@@ -1046,7 +1208,10 @@
     "datesEn": "945–931 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 308,
+    "laneTop": 948
   },
   {
     "id": 866,
@@ -1065,7 +1230,10 @@
     "datesEn": "945 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1008
   },
   {
     "id": 860,
@@ -1084,7 +1252,10 @@
     "datesEn": "937–857 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1760,
+    "laneTop": 124
   },
   {
     "id": 869,
@@ -1103,7 +1274,10 @@
     "datesEn": "936–870 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1452,
+    "laneTop": 64
   },
   {
     "id": 872,
@@ -1122,7 +1296,10 @@
     "datesEn": "933–909 BC (~24)",
     "imagePath": "media/images/t/Nadab_of_Israel.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 528,
+    "laneTop": 244
   },
   {
     "id": 873,
@@ -1141,6 +1318,9 @@
     "datesEn": "933–886 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1034,
+    "laneTop": 364
   }
 ]

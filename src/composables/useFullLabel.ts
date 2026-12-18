@@ -8,7 +8,8 @@ import { SIDEBAR_WIDTH } from '@/utils/geometry'
 // Minimum right-side margin to preserve inside the event card before the
 // floating label stops sliding. Once shift exceeds (eventWidth - this), the
 // label would overflow the card's right edge, so we snap it back.
-const MIN_RIGHT_MARGIN_PX = 263
+// Keep this much of the card visible to the right of a shifted label.
+const MIN_RIGHT_MARGIN_PX = 220
 
 /**
  * Returns the visual offset where labels should start sliding.
@@ -17,8 +18,10 @@ const MIN_RIGHT_MARGIN_PX = 263
  * so labels can slide all the way to the viewport edge — offset becomes 0.
  */
 function menuOffset(): number {
-  if (typeof window === 'undefined') return SIDEBAR_WIDTH
-  return window.matchMedia('(max-width: 767px)').matches ? 0 : SIDEBAR_WIDTH
+  // Redesign: the canvas is its own framed box (the sidebar sits outside
+  // it), so labels pin to a small inset from the canvas edge.
+  void SIDEBAR_WIDTH
+  return 16
 }
 
 /**

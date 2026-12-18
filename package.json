@@ -18,7 +18,9 @@
     "test": "playwright test",
     "test:ui": "playwright test --ui",
     "test:headed": "playwright test --headed",
-    "test:unit": "vitest run"
+    "test:unit": "vitest run",
+    "classify": "node scripts/classifyEvents.mjs",
+    "lanes": "node scripts/computeLaneLayout.mjs"
   },
   "dependencies": {
     "pinia": "^2.2.0",

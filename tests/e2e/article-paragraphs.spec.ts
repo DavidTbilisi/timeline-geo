@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures'
+import { test, expect, openArticle } from './fixtures'
 
 /**
  * Specs for DetailArticle paragraph splitting.
@@ -10,8 +10,7 @@ import { test, expect } from './fixtures'
 test.describe('DetailArticle paragraph splitting', () => {
   test.beforeEach(async ({ page }) => {
     // Navigate directly to the adam event detail
-    await page.goto('/event/adam')
-    await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 10000 })
+    await openArticle(page, 'adam')
     // Wait for the loading spinner to disappear (detail JSON fetched)
     await expect(page.locator('.detail-overlay .animate-spin')).not.toBeAttached({ timeout: 10000 })
     // Make sure the article tab is active (it is the default)

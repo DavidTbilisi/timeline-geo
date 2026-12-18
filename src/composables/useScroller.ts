@@ -76,23 +76,25 @@ export function useScroller(
     onRender(left, top)
   }
 
-  function scrollTo(x: number, animate = true) {
+  /** Scroll to x (and optionally y). Animates both axes when `animate`. */
+  function scrollTo(x: number, animate = true, y?: number) {
     cancelMomentum()
     const target = clamp(x, 0, maxLeft)
-    const currentTop = scrollTop.value
-    if (!animate || Math.abs(target - scrollLeft.value) < 1) {
-      render(target, currentTop)
+    const startTop = scrollTop.value
+    const targetTop = y === undefined || !scrollingY ? startTop : clamp(y, 0, maxTop)
+    if (!animate || (Math.abs(target - scrollLeft.value) < 1 && Math.abs(targetTop - startTop) < 1)) {
+      render(target, targetTop)
       return
     }
-    // Ease to target — only animates the X axis; Y is preserved.
-    let start = scrollLeft.value
+    const start = scrollLeft.value
     const dist = target - start
+    const distTop = targetTop - startTop
     const dur = 350
     const startTime = performance.now()
     function step(now: number) {
       const t = Math.min((now - startTime) / dur, 1)
       const ease = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
-      render(start + dist * ease, currentTop)
+      render(start + dist * ease, startTop + distTop * ease)
       if (t < 1) {
         rafId = requestAnimationFrame(step)
       } else {

@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures'
+import { test, expect, openArticle } from './fixtures'
 
 /**
  * Tests for the Images and Video tabs introduced in the detail panel redesign.
@@ -8,8 +8,7 @@ import { test, expect } from './fixtures'
 test.describe('Detail Panel – Media tabs', () => {
   test.describe('Images tab', () => {
     test.beforeEach(async ({ page }) => {
-      await page.goto('/event/julius-caesar')
-      await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 8000 })
+      await openArticle(page, 'julius-caesar')
       // Wait for detail to load (loading spinner gone)
       await expect(page.locator('[data-testid="tab-images"]')).toBeVisible({ timeout: 8000 })
     })
@@ -36,8 +35,7 @@ test.describe('Detail Panel – Media tabs', () => {
 
   test.describe('Video tab – single video (julius-caesar)', () => {
     test.beforeEach(async ({ page }) => {
-      await page.goto('/event/julius-caesar')
-      await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 8000 })
+      await openArticle(page, 'julius-caesar')
       await expect(page.locator('[data-testid="tab-video"]')).toBeVisible({ timeout: 8000 })
     })
 
@@ -58,8 +56,7 @@ test.describe('Detail Panel – Media tabs', () => {
 
   test.describe('Video tab – multiple videos (abraham)', () => {
     test.beforeEach(async ({ page }) => {
-      await page.goto('/event/abraham')
-      await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 8000 })
+      await openArticle(page, 'abraham')
       await expect(page.locator('[data-testid="tab-video"]')).toBeVisible({ timeout: 8000 })
     })
 
@@ -91,8 +88,7 @@ test.describe('Detail Panel – Media tabs', () => {
 
   test('Video tab is absent for an event without videos', async ({ page }) => {
     // 1-corinthians-written has 0 videos — confirmed by inspecting public/data/details
-    await page.goto('/event/1-corinthians-written')
-    await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 8000 })
+    await openArticle(page, '1-corinthians-written')
     await expect(page.locator('[data-testid="tab-article"]')).toBeVisible({ timeout: 8000 })
     await expect(page.locator('[data-testid="tab-video"]')).toHaveCount(0)
   })

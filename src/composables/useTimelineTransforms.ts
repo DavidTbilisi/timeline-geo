@@ -24,6 +24,8 @@ export interface TimelineLayerRefs {
   paperRef: Ref<HTMLElement | null>
   gridRef: Ref<HTMLElement | null>
   bottomDatebarRef: Ref<HTMLElement | null>
+  /** Lane labels: Y-only so they stay pinned to the canvas's left edge. */
+  laneLabelsRef?: Ref<HTMLElement | null>
 }
 
 export function useTimelineTransforms(
@@ -49,6 +51,7 @@ export function useTimelineTransforms(
       if (refs.gridRef.value) refs.gridRef.value.style.transform = txParallax
       // Bottom date bar: X-only — must remain pinned at the viewport bottom.
       if (refs.bottomDatebarRef.value) refs.bottomDatebarRef.value.style.transform = txX
+      if (refs.laneLabelsRef?.value) refs.laneLabelsRef.value.style.transform = `translate3d(0,${-top}px,0)`
 
       onCanonicalScroll(left / z)
     },

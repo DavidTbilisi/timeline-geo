@@ -67,10 +67,10 @@ onMounted(async () => {
 })
 
 function close() {
+  // The article overlay sits on top of the details panel; closing it
+  // keeps the selection (and its /event/:slug URL).
   log.ui('EventDetail close', { slug: slug.value })
   tlStore.closeEvent()
-  const period = PERIODS[(tlStore.activePeriod ?? 1) - 1] ?? PERIODS[0]
-  router.replace(`/period/${period.slug}`)
 }
 
 function toggleFav() {

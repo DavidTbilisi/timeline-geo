@@ -1,71 +1,62 @@
 import { test, expect } from './fixtures'
 
-// The search results dropdown selector: absolute-positioned within the search widget
-// Using .absolute to exclude the page wrapper that also has .bg-stone-900
-const SEARCH_DROPDOWN = '.bg-stone-900.absolute'
+const INPUT = '[data-testid="app-header"] input'
+const DROPDOWN = '.search-pop'
 
-test.describe('Search', () => {
+test.describe('Search — header dropdown', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/period/first-generation')
-    // Wait for events to render
     await page.waitForSelector('.tl-event', { timeout: 10000 })
   })
 
-  test('search input is visible in the nav bar', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await expect(input).toBeVisible()
+  test('search input is visible in the header', async ({ page }) => {
+    await expect(page.locator(INPUT)).toBeVisible()
+    await expect(page.locator(INPUT)).toHaveAttribute('placeholder', /მოძებნეთ/)
   })
 
-  test('typing in search shows results dropdown', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await input.fill('adam')
-    await page.waitForTimeout(300) // debounce
-
-    // The results dropdown is absolutely positioned within the search widget
-    const results = page.locator(SEARCH_DROPDOWN)
-    await expect(results).toBeVisible({ timeout: 3000 })
+  test('typing shows matching results', async ({ page }) => {
+    await page.locator(INPUT).fill('noah')
+    await expect(page.locator(`${DROPDOWN} .pop-item`).first()).toBeVisible({ timeout: 3000 })
   })
 
-  test('search results contain matching events', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await input.fill('noah')
-    await page.waitForTimeout(300)
-
-    const resultButtons = page.locator(`${SEARCH_DROPDOWN} button`)
-    await expect(resultButtons.first()).toBeVisible({ timeout: 3000 })
+  test('clicking a result selects the entry and opens the details panel', async ({ page }) => {
+    await page.locator(INPUT).fill('adam')
+    await page.locator(`${DROPDOWN} .pop-item`).first().click({ force: true })
+    await expect(page).toHaveURL(/\/event\//)
+    await expect(page.locator('[data-testid="details-panel"]')).toBeVisible({ timeout: 3000 })
   })
 
-  test('clicking a search result opens event detail', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await input.fill('adam')
-    await page.waitForTimeout(300)
-
-    const resultButtons = page.locator(`${SEARCH_DROPDOWN} button`)
-    await resultButtons.first().click({ force: true }) // mousedown triggers before blur
-
-    await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 3000 })
-  })
-
-  test('clearing search hides the results dropdown', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await input.fill('adam')
-    await page.waitForTimeout(300)
-    // Verify dropdown appeared first
-    await expect(page.locator(SEARCH_DROPDOWN)).toBeVisible({ timeout: 3000 })
-
-    // Clear the search
-    await input.fill('')
-    // Dropdown should disappear (v-if="searchResults.length" becomes false)
-    await expect(page.locator(SEARCH_DROPDOWN)).not.toBeVisible({ timeout: 3000 })
+  test('clearing search hides the dropdown', async ({ page }) => {
+    await page.locator(INPUT).fill('adam')
+    await expect(page.locator(DROPDOWN)).toBeVisible({ timeout: 3000 })
+    await page.locator(INPUT).fill('')
+    await expect(page.locator(DROPDOWN)).toHaveCount(0)
   })
 
   test('shows no-results message for unknown query', async ({ page }) => {
-    const input = page.getByPlaceholder('ძებნა...')
-    await input.fill('xyzxyzxyz_nonexistent')
-    await page.waitForTimeout(300) // debounce
+    await page.locator(INPUT).fill('xyzxyzxyz_nonexistent')
+    await expect(page.locator(`${DROPDOWN} .pop-count`)).toHaveText('შედეგი არ არის', { timeout: 3000 })
+  })
+})
 
-    // Issue #54: only the count header should convey the empty state.
-    // The previously-stacked second "no results" paragraph was removed.
-    await expect(page.locator('text=შედეგი არ არის')).toBeVisible({ timeout: 3000 })
+// Figma 36:507 "Search and source details"
+test.describe('Search — results view', () => {
+  test('Enter opens the full results view with a source panel', async ({ page }) => {
+    await page.goto('/period/egypt-to-canaan')
+    await page.locator(INPUT).fill('moses')
+    await page.locator(INPUT).press('Enter')
+    await expect(page).toHaveURL(/\/search\?q=moses/)
+    await expect(page.locator('[data-testid="search-view"] .sv-card').first()).toBeVisible()
+    await expect(page.locator('[data-testid="source-panel"]')).toBeVisible()
+  })
+
+  test('type chips filter results and View opens the entry', async ({ page }) => {
+    await page.goto('/search?q=moses')
+    const cards = page.locator('[data-testid="search-view"] .sv-card')
+    await expect(cards.first()).toBeVisible()
+    await page.locator('.sv-types button', { hasText: 'პირები' }).click()
+    await expect(cards).toHaveCount(1)
+    await cards.first().locator('.sv-view').click()
+    await expect(page).toHaveURL(/\/event\/moses/)
   })
 })

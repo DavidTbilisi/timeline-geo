@@ -1,3 +1,5 @@
+export type EventKind = 'person' | 'event' | 'era'
+
 export interface TimelineEvent {
   id: number
   slug: string
@@ -9,6 +11,8 @@ export interface TimelineEvent {
   hoverWidth: number   // data-hover value
   row: number          // 1–24
   type: 'major' | 'minor'
+  /** Lane in the redesigned canvas — derived by scripts/classifyEvents.mjs. */
+  kind: EventKind
   size: 'normal' | 'small'
   labelStyle: 'full' | 'default'
   titleEn: string
@@ -23,6 +27,10 @@ export interface TimelineEvent {
    * = up. Omitted when the event sits cleanly at its row.
    */
   topOffset?: number
+  /** Stage y (px) of the card in its lane — scripts/computeLaneLayout.mjs. */
+  laneTop: number
+  /** Stage width (px) of the card — lifespan for people, card width otherwise. */
+  laneWidth: number
 }
 
 export interface PeriodData {

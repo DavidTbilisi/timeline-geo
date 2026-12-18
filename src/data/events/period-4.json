@@ -16,7 +16,10 @@
     "datesEn": "1651 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 722,
@@ -35,7 +38,10 @@
     "datesEn": "1588–1498 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 396,
+    "laneTop": 64
   },
   {
     "id": 723,
@@ -55,7 +61,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 352,
+    "laneTop": 364
   },
   {
     "id": 724,
@@ -74,7 +83,10 @@
     "datesEn": "1448–1358 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 396,
+    "laneTop": 544
   },
   {
     "id": 737,
@@ -93,7 +105,10 @@
     "datesEn": "1582–1445 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 603,
+    "laneTop": 184
   },
   {
     "id": 725,
@@ -112,7 +127,10 @@
     "datesEn": "1561 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 740,
@@ -131,7 +149,10 @@
     "datesEn": "1531–1405 BC (~126)",
     "imagePath": "media/images/t/Miriam_5-7-2013 10-25-30 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 554,
+    "laneTop": 124
   },
   {
     "id": 1018,
@@ -150,7 +171,10 @@
     "datesEn": "1529–1406 BC (123)",
     "imagePath": "media/images/t/Aaron w golden calf 19-144_7-22-2013 2-57-17 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 541,
+    "laneTop": 244
   },
   {
     "id": 1014,
@@ -169,7 +193,10 @@
     "datesEn": "1526–1406 BC (120)",
     "imagePath": "media/images/t/GoodSalt-pppas0220_8-7-2013 1-52-29 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 528,
+    "laneTop": 304
   },
   {
     "id": 728,
@@ -188,7 +215,10 @@
     "datesEn": "1383–1273 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 484,
+    "laneTop": 124
   },
   {
     "id": 727,
@@ -207,7 +237,10 @@
     "datesEn": "1513 BC",
     "imagePath": "media/images/t/GoodSalt-prcas5055_8-6-2013 12-58-58 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1248
   },
   {
     "id": 731,
@@ -227,7 +260,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -180
+    "topOffset": -180,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 730,
@@ -246,7 +282,10 @@
     "datesEn": "1484–1384 BC (~100)",
     "imagePath": "media/images/t/432px-The-report-of-the-spies-and-remonstrance-of-Caleb-001_8-6-2013 1-27-38 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 440,
+    "laneTop": 64
   },
   {
     "id": 732,
@@ -265,7 +304,10 @@
     "datesEn": "1468–1358 BC (110)",
     "imagePath": "media/images/t/GoodSalt-Joshua_8-5-2013 4-00-11 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 484,
+    "laneTop": 424
   },
   {
     "id": 742,
@@ -284,7 +326,10 @@
     "datesEn": "1425–1316 BC (~109)",
     "imagePath": "media/images/t/Othoniel_Ben_Kenaz_8-6-2013 1-20-17 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 480,
+    "laneTop": 184
   },
   {
     "id": 733,
@@ -304,7 +349,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 50
+    "topOffset": 50,
+    "kind": "person",
+    "laneWidth": 484,
+    "laneTop": 484
   },
   {
     "id": 734,
@@ -323,7 +371,10 @@
     "datesEn": "1446 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 948
   },
   {
     "id": 735,
@@ -342,7 +393,10 @@
     "datesEn": "1446 BC",
     "imagePath": "media/images/t/GoodSalt-RedSea_8-5-2013 4-01-53 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 648
   },
   {
     "id": 736,
@@ -361,6 +415,9 @@
     "datesEn": "1446 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1008
   }
 ]

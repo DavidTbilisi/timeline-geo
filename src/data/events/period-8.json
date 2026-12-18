@@ -17,7 +17,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 180
+    "topOffset": 180,
+    "kind": "person",
+    "laneWidth": 352,
+    "laneTop": 904
   },
   {
     "id": 502,
@@ -37,7 +40,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 990,
+    "laneTop": 964
   },
   {
     "id": 458,
@@ -56,7 +62,10 @@
     "datesEn": "616–597 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 209,
+    "laneTop": 1024
   },
   {
     "id": 1262,
@@ -75,7 +84,10 @@
     "datesEn": "606 BC–Future",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 238766,
+    "laneTop": 1848
   },
   {
     "id": 1269,
@@ -94,7 +106,10 @@
     "datesEn": "606 BC–476 AD",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 68926,
+    "laneTop": 1908
   },
   {
     "id": 466,
@@ -113,7 +128,10 @@
     "datesEn": "605 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 477,
@@ -133,7 +151,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 130
+    "topOffset": 130,
+    "kind": "person",
+    "laneWidth": 440,
+    "laneTop": 64
   },
   {
     "id": 517,
@@ -152,7 +173,10 @@
     "datesEn": "600–519 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 891,
+    "laneTop": 184
   },
   {
     "id": 471,
@@ -171,7 +195,10 @@
     "datesEn": "597 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1188
   },
   {
     "id": 472,
@@ -190,7 +217,10 @@
     "datesEn": "597 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 473,
@@ -209,7 +239,10 @@
     "datesEn": "594 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1428
   },
   {
     "id": 476,
@@ -228,7 +261,10 @@
     "datesEn": "588 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1488
   },
   {
     "id": 465,
@@ -247,7 +283,10 @@
     "datesEn": "586 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1548
   },
   {
     "id": 480,
@@ -266,7 +305,10 @@
     "datesEn": "586 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1608
   },
   {
     "id": 487,
@@ -285,7 +327,10 @@
     "datesEn": "580–539 BC (~41)",
     "imagePath": "media/images/t/GoodSalt-belshazzar_8-6-2013 2-18-47 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 451,
+    "laneTop": 304
   },
   {
     "id": 469,
@@ -304,7 +349,10 @@
     "datesEn": "570–522 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 528,
+    "laneTop": 364
   },
   {
     "id": 485,
@@ -323,7 +371,10 @@
     "datesEn": "570 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1188
   },
   {
     "id": 490,
@@ -342,7 +393,10 @@
     "datesEn": "563 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 492,
@@ -361,7 +415,10 @@
     "datesEn": "560 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 494,
@@ -381,7 +438,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 80
+    "topOffset": 80,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1428
   },
   {
     "id": 495,
@@ -400,7 +460,10 @@
     "datesEn": "553–522 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 341,
+    "laneTop": 64
   },
   {
     "id": 497,
@@ -419,7 +482,10 @@
     "datesEn": "553–539 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1488
   },
   {
     "id": 506,
@@ -438,7 +504,10 @@
     "datesEn": "539 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1308
   },
   {
     "id": 1277,
@@ -457,7 +526,10 @@
     "datesEn": "539 BC–Future",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 238029,
+    "laneTop": 1968
   },
   {
     "id": 1290,
@@ -476,7 +548,10 @@
     "datesEn": "539 BC–Future",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 238029,
+    "laneTop": 2028
   },
   {
     "id": 507,
@@ -495,7 +570,10 @@
     "datesEn": "538 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1548
   },
   {
     "id": 509,
@@ -514,7 +592,10 @@
     "datesEn": "537 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1248
   },
   {
     "id": 608,
@@ -533,7 +614,10 @@
     "datesEn": "536–444 BC (~92)",
     "imagePath": "media/images/t/Zerubabbel_3-21-2013 10-15-56 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 1012,
+    "laneTop": 1128
   },
   {
     "id": 516,
@@ -552,7 +636,10 @@
     "datesEn": "520 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 518,
@@ -571,7 +658,10 @@
     "datesEn": "519–465 BC (~54)",
     "imagePath": "media/images/t/GoodSalt-stdas0429_8-28-2013 12-02-30 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 594,
+    "laneTop": 64
   },
   {
     "id": 523,
@@ -590,7 +680,10 @@
     "datesEn": "491–401 BC (~90)",
     "imagePath": "media/images/t/GoodSalt-prcas1525_8-28-2013 12-42-28 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 990,
+    "laneTop": 124
   },
   {
     "id": 530,
@@ -609,7 +702,10 @@
     "datesEn": "490–423 BC (~67)",
     "imagePath": "media/images/t/GoodSalt-prcas0699_8-28-2013 12-48-10 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 737,
+    "laneTop": 184
   },
   {
     "id": 531,
@@ -628,7 +724,10 @@
     "datesEn": "483 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1248
   },
   {
     "id": 544,
@@ -647,7 +746,10 @@
     "datesEn": "475–400 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 825,
+    "laneTop": 244
   },
   {
     "id": 533,
@@ -666,7 +768,10 @@
     "datesEn": "474 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 534,
@@ -685,7 +790,10 @@
     "datesEn": "474 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1428
   },
   {
     "id": 535,
@@ -704,7 +812,10 @@
     "datesEn": "473–403 BC (~70)",
     "imagePath": "media/images/t/GoodSalt-Nehemiah_8-1-2013 5-36-17 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 770,
+    "laneTop": 304
   },
   {
     "id": 536,
@@ -723,7 +834,10 @@
     "datesEn": "470–390 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 364
   },
   {
     "id": 537,
@@ -743,7 +857,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -130
+    "topOffset": -130,
+    "kind": "person",
+    "laneWidth": 572,
+    "laneTop": 64
   },
   {
     "id": 538,
@@ -762,7 +879,10 @@
     "datesEn": "457 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1488
   },
   {
     "id": 1283,
@@ -781,7 +901,10 @@
     "datesEn": "457 BC–1844 AD",
     "imagePath": "media/images/t/Ark_Commandments_2-27-2013-2-58-25-PM_7-18-2013 11-01-41 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 217767,
+    "laneTop": 1248
   },
   {
     "id": 1386,
@@ -800,7 +923,10 @@
     "datesEn": "457 BC–34 AD (490)",
     "imagePath": "media/images/t/70_weeks_Prophecy_sm_2-26-2013 11-30-56 AM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 18667,
+    "laneTop": 1308
   },
   {
     "id": 610,
@@ -819,7 +945,10 @@
     "datesEn": "455–392 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 693,
+    "laneTop": 424
   },
   {
     "id": 542,
@@ -838,7 +967,10 @@
     "datesEn": "450–370 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 484
   },
   {
     "id": 543,
@@ -857,7 +989,10 @@
     "datesEn": "445–359 BC (~86)",
     "imagePath": "media/images/t/800px-Persepolis_Artaxerxes_II_tomb_8-28-2013 1-31-08 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 946,
+    "laneTop": 544
   },
   {
     "id": 540,
@@ -876,7 +1011,10 @@
     "datesEn": "444 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 541,
@@ -895,7 +1033,10 @@
     "datesEn": "444–432 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 232,
+    "laneTop": 1428
   },
   {
     "id": 545,
@@ -914,7 +1055,10 @@
     "datesEn": "444 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1548
   },
   {
     "id": 546,
@@ -933,7 +1077,10 @@
     "datesEn": "444 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1608
   },
   {
     "id": 556,
@@ -952,7 +1099,10 @@
     "datesEn": "435–341 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1034,
+    "laneTop": 604
   },
   {
     "id": 549,
@@ -971,7 +1121,10 @@
     "datesEn": "432 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 551,
@@ -990,7 +1143,10 @@
     "datesEn": "430–380 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 550,
+    "laneTop": 664
   },
   {
     "id": 550,
@@ -1009,7 +1165,10 @@
     "datesEn": "400–338 BC (~62)",
     "imagePath": "media/images/t/Persepolis_Artaxerxes_III_tomb.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 682,
+    "laneTop": 64
   },
   {
     "id": 609,
@@ -1028,7 +1187,10 @@
     "datesEn": "400–312 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 968,
+    "laneTop": 184
   },
   {
     "id": 552,
@@ -1048,7 +1210,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 124
   },
   {
     "id": 555,
@@ -1068,7 +1233,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": -30
+    "topOffset": -30,
+    "kind": "person",
+    "laneWidth": 660,
+    "laneTop": 244
   },
   {
     "id": 553,
@@ -1087,7 +1255,10 @@
     "datesEn": "356–323 BC (~33)",
     "imagePath": "media/images/t/Aleksander-d-store_8-8-2013 1-08-59 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 363,
+    "laneTop": 304
   },
   {
     "id": 560,
@@ -1107,7 +1278,10 @@
     "imagePath": null,
     "titleKa": null,
     "datesKa": null,
-    "topOffset": 30
+    "topOffset": 30,
+    "kind": "person",
+    "laneWidth": 660,
+    "laneTop": 364
   },
   {
     "id": 558,
@@ -1126,7 +1300,10 @@
     "datesEn": "331 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 562,
@@ -1145,7 +1322,10 @@
     "datesEn": "320–270 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 550,
+    "laneTop": 64
   },
   {
     "id": 564,
@@ -1164,7 +1344,10 @@
     "datesEn": "295–215 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 124
   },
   {
     "id": 565,
@@ -1183,7 +1366,10 @@
     "datesEn": "260–180 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 64
   },
   {
     "id": 567,
@@ -1202,7 +1388,10 @@
     "datesEn": "230–170 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 660,
+    "laneTop": 184
   },
   {
     "id": 568,
@@ -1221,7 +1410,10 @@
     "datesEn": "205–125 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 880,
+    "laneTop": 124
   },
   {
     "id": 569,
@@ -1240,7 +1432,10 @@
     "datesEn": "180–120 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 660,
+    "laneTop": 244
   },
   {
     "id": 572,
@@ -1259,7 +1454,10 @@
     "datesEn": "168 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1368
   },
   {
     "id": 574,
@@ -1278,7 +1476,10 @@
     "datesEn": "165 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "event",
+    "laneWidth": 232,
+    "laneTop": 1128
   },
   {
     "id": 577,
@@ -1297,7 +1498,10 @@
     "datesEn": "164–63 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 4774,
+    "laneTop": 1428
   },
   {
     "id": 575,
@@ -1316,7 +1520,10 @@
     "datesEn": "155–96 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 1045,
+    "laneTop": 64
   },
   {
     "id": 578,
@@ -1335,7 +1542,10 @@
     "datesEn": "132–70 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 3652,
+    "laneTop": 184
   },
   {
     "id": 579,
@@ -1354,7 +1564,10 @@
     "datesEn": "105–50 BC",
     "imagePath": null,
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "person",
+    "laneWidth": 5555,
+    "laneTop": 124
   },
   {
     "id": 1394,
@@ -1373,7 +1586,10 @@
     "datesEn": "605–539 BC (~66)",
     "imagePath": "media/images/t/Statue_Babylon_8-22-2013 12-11-00 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 726,
+    "laneTop": 1128
   },
   {
     "id": 1397,
@@ -1392,7 +1608,10 @@
     "datesEn": "539–331 BC (~208)",
     "imagePath": "media/images/t/Statue_Persia_8-22-2013 12-26-38 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 2288,
+    "laneTop": 1188
   },
   {
     "id": 1398,
@@ -1411,7 +1630,10 @@
     "datesEn": "323–168 BC (~155)",
     "imagePath": "media/images/t/Statue_Greece_8-22-2013 2-30-21 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 1705,
+    "laneTop": 1128
   },
   {
     "id": 1399,
@@ -1430,6 +1652,9 @@
     "datesEn": "168 BC–476 AD",
     "imagePath": "media/images/t/Statue_Rome_8-22-2013 3-26-36 PM.jpg",
     "titleKa": null,
-    "datesKa": null
+    "datesKa": null,
+    "kind": "era",
+    "laneWidth": 64108,
+    "laneTop": 1188
   }
 ]
