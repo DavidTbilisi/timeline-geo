@@ -61,6 +61,8 @@ export const bibleConfig = defineTimelineConfig({
       script: "'hoeflernew_-swashitalic', 'Noto Serif Georgian', serif",
       serif: 'Georgia, serif',
     },
+    // Cards from the Explorer design file; 'classic' restores the parchment look.
+    look: 'explorer',
   },
   i18n: { messages: bibleMessages },
   content: { welcome: site.welcome, faq },

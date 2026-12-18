@@ -22,6 +22,7 @@ const bibleKa = {
     noScriptures: 'სასულიერო მინიშნებები ჯერ დამატებული არ არის.',
   },
   landing: {
+    ...ka.landing,
     amazingFactLabel: 'საინტერესო ფაქტი',
   },
 }

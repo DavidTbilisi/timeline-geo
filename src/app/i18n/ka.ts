@@ -37,6 +37,9 @@ export default {
     zoomOut: 'დაპატარავება',
     today: 'დღეს',
   },
+  landing: {
+    explorePeriod: 'პერიოდის დათვალიერება',
+  },
   faq: {
     title: 'ხშირად დასმული კითხვები',
     close: 'დახურვა',
