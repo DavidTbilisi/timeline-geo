@@ -9,6 +9,7 @@ import { useFavoritesStore } from '../../stores/favorites'
 import { useTimelineStore } from '../../stores/timeline'
 import type { LaidOutEvent } from '../../types'
 import FaqModal from './FaqModal.vue'
+import { TlButton, TlIcon, TlSearchField } from '../ui'
 import { log } from '../../utils/log'
 
 const { t, locale } = useI18n()
@@ -151,11 +152,10 @@ const showDropdown = computed(() =>
 
     <!-- Search (desktop only — mobile uses the drawer copy) -->
     <div class="relative flex-1 max-w-xs hidden md:block">
-      <input
-        :value="searchQuery"
+      <TlSearchField
+        :model-value="searchQuery"
         :placeholder="t('nav.searchPlaceholder')"
-        class="w-full bg-white/10 border border-white/20 rounded px-3 py-1 text-white text-sm placeholder-white/40 focus:outline-none focus:border-white/50"
-        @input="onSearch(($event.target as HTMLInputElement).value)"
+        @update:model-value="onSearch"
         @focus="onSearchFocus"
         @blur="onSearchBlur"
         @keydown="onSearchKeydown"
@@ -192,12 +192,14 @@ const showDropdown = computed(() =>
     <div class="hidden md:flex items-center gap-2 ml-auto">
       <!-- Favorites -->
       <div class="relative">
-        <button
-          class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
+        <TlButton
+          variant="secondary"
+          :aria-expanded="showFavorites ? 'true' : 'false'"
           @click="showFavorites = !showFavorites"
         >
-          ★ {{ t('nav.favorites') }}
-        </button>
+          <TlIcon name="saved" :size="16" />
+          {{ t('nav.favorites') }}
+        </TlButton>
         <div
           v-if="showFavorites"
           class="absolute top-full right-0 mt-1 w-64 bg-stone-900 border border-white/10 rounded shadow-xl z-50"
@@ -217,23 +219,20 @@ const showDropdown = computed(() =>
       </div>
 
       <!-- FAQ -->
-      <button
-        class="text-white/70 hover:text-white text-xs px-2 py-1 transition-colors"
-        @click="showFaq = true"
-      >
+      <TlButton variant="secondary" @click="showFaq = true">
         {{ t('nav.faq') }}
-      </button>
+      </TlButton>
 
       <!-- Language switcher: a toggle for two locales, a select for more -->
-      <button
+      <TlButton
         v-if="config.locales.available.length <= 2"
-        class="text-white/50 hover:text-white text-xs px-2 py-1 transition-colors border border-white/20 rounded"
+        variant="secondary"
         :title="localeName(nextLocale)"
         data-testid="locale-toggle"
         @click="switchLocale()"
       >
         {{ localeLabel(nextLocale) }}
-      </button>
+      </TlButton>
       <select
         v-else
         class="bg-transparent text-white/70 text-xs px-2 py-1 border border-white/20 rounded"
@@ -289,11 +288,10 @@ const showDropdown = computed(() =>
   >
     <!-- Mobile search -->
     <div class="relative">
-      <input
-        :value="searchQuery"
+      <TlSearchField
+        :model-value="searchQuery"
         :placeholder="t('nav.searchPlaceholder')"
-        class="w-full bg-white/10 border border-white/20 rounded px-3 py-2 text-white text-sm placeholder-white/40 focus:outline-none focus:border-white/50"
-        @input="onSearch(($event.target as HTMLInputElement).value)"
+        @update:model-value="onSearch"
         @focus="onSearchFocus"
         @blur="onSearchBlur"
         @keydown="onSearchKeydown"
@@ -320,13 +318,15 @@ const showDropdown = computed(() =>
     </div>
 
     <!-- Mobile favorites (inline expansion) -->
-    <button
-      class="text-left text-white/80 hover:text-white text-sm px-3 py-2 rounded bg-white/5 hover:bg-white/10 transition-colors flex items-center justify-between"
+    <TlButton
+      variant="secondary"
+      class="w-full !justify-between"
+      :aria-expanded="showFavorites ? 'true' : 'false'"
       @click="showFavorites = !showFavorites"
     >
-      <span>★ {{ t('nav.favorites') }}</span>
-      <span class="text-white/40 text-xs">{{ showFavorites ? '▲' : '▼' }}</span>
-    </button>
+      <span class="inline-flex items-center gap-[8px]"><TlIcon name="saved" :size="16" />{{ t('nav.favorites') }}</span>
+      <span aria-hidden="true">{{ showFavorites ? '▲' : '▼' }}</span>
+    </TlButton>
     <div v-if="showFavorites" class="bg-stone-900 border border-white/10 rounded p-2 max-h-48 overflow-y-auto">
       <p v-if="!favList.length" class="text-white/40 text-xs italic px-2 py-1">{{ t('nav.noFavorites') }}</p>
       <button
@@ -340,22 +340,24 @@ const showDropdown = computed(() =>
     </div>
 
     <!-- Mobile FAQ -->
-    <button
-      class="text-left text-white/80 hover:text-white text-sm px-3 py-2 rounded bg-white/5 hover:bg-white/10 transition-colors"
+    <TlButton
+      variant="secondary"
+      class="w-full !justify-start"
       @click="showFaq = true; mobileMenuOpen = false"
     >
       {{ t('nav.faq') }}
-    </button>
+    </TlButton>
 
     <!-- Mobile language switcher -->
-    <button
+    <TlButton
       v-if="config.locales.available.length <= 2"
-      class="text-left text-white/60 hover:text-white text-sm px-3 py-2 rounded border border-white/20 hover:bg-white/10 transition-colors"
+      variant="secondary"
+      class="w-full !justify-start"
       :title="localeName(nextLocale)"
       @click="switchLocale()"
     >
       {{ localeName(nextLocale) }}
-    </button>
+    </TlButton>
     <select
       v-else
       class="bg-transparent text-white/70 text-sm px-3 py-2 border border-white/20 rounded"
