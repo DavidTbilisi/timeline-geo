@@ -5,18 +5,32 @@ import { log } from '@/utils/log'
 
 const STORAGE_KEY = 'tl-geo-favorites'
 
+function loadFavorites(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY)
+    if (!raw) return []
+    const parsed: unknown = JSON.parse(raw)
+    if (Array.isArray(parsed)) return parsed.filter((s): s is string => typeof s === 'string')
+  } catch (e) {
+    log.warn('favorites load failed', e)
+  }
+  return []
+}
+
 export const useFavoritesStore = defineStore('favorites', () => {
-  const slugs = ref<string[]>(
-    JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '[]')
-  )
+  const slugs = ref<string[]>(loadFavorites())
   log.store('favorites init', { count: slugs.value.length })
 
   // Cache of event data for display in the favorites list
   const eventCache = ref<Record<string, Pick<TimelineEvent, 'slug' | 'titleEn' | 'titleKa' | 'period'>>>({})
 
   watch(slugs, (val) => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(val))
-    log.store('favorites persisted', { count: val.length })
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(val))
+      log.store('favorites persisted', { count: val.length })
+    } catch (e) {
+      log.warn('favorites persist failed', e)
+    }
   }, { deep: true })
 
   function isFavorite(slug: string) {

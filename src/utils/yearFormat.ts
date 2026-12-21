@@ -1,3 +1,5 @@
+import { htmlToPlainText } from './htmlText'
+
 /** "1446 BC" / "31 AD" with locale-aware era suffixes (pass i18n `t`). */
 export function formatYear(year: number, t: (k: string) => string): string {
   const y = Math.round(year)
@@ -13,4 +15,22 @@ export function formatYearRange(a: number, b: number, t: (k: string) => string):
     return `${Math.abs(ra)}–${Math.abs(rb)} ${suffix}`
   }
   return `${formatYear(ra, t)}–${formatYear(rb, t)}`
+}
+
+/**
+ * Plain-text event date string: picks KA when available, strips HTML and
+ * trailing age parentheticals like "(930)", and localizes BC/AD suffixes.
+ */
+export function formatEventDates(
+  en: string | null | undefined,
+  ka: string | null | undefined,
+  locale: string,
+  t: (k: string) => string,
+): string {
+  const raw = locale === 'ka' && ka ? ka : en ?? ''
+  let text = htmlToPlainText(raw).replace(/\s*\([^)]*\)\s*$/, '')
+  if (locale === 'ka' && !ka) {
+    text = text.replace(/\bBC\b/g, t('timeline.bc')).replace(/\bAD\b/g, t('timeline.ad'))
+  }
+  return text
 }

@@ -11,7 +11,7 @@ import fullscreenIcon from '@/assets/icons/fullscreen.svg'
 
 /** Figma 62:773 / 62:769 / 62:768 — view chips, filters, full screen, zoom. */
 defineProps<{ compact?: boolean }>()
-const emit = defineEmits<{ places: [] }>()
+const emit = defineEmits<{ places: []; timeline: [] }>()
 const showFilters = ref(false)
 const { t } = useI18n()
 const tl = useTimelineStore()
@@ -20,7 +20,7 @@ const tl = useTimelineStore()
 <template>
   <div class="tb-root" role="toolbar" :aria-label="t('explorer.view')" data-testid="timeline-toolbar">
     <span v-if="compact" class="view-label">{{ t('explorer.view') }}</span>
-    <button v-else type="button" class="btn-primary">{{ t('explorer.viewTimeline') }}</button>
+    <button v-else type="button" class="btn-primary" @click="emit('timeline')">{{ t('explorer.viewTimeline') }}</button>
 
     <button type="button" class="tb-chip" :class="{ on: tl.laneFilter === 'all' }" :aria-pressed="tl.laneFilter === 'all'" @click="tl.laneFilter = 'all'">
       {{ t('explorer.all') }}
@@ -77,7 +77,7 @@ const tl = useTimelineStore()
 .btn-primary {
   height: 32px; padding: 0 18px; border: 0; border-radius: 8px;
   background: var(--tl-color-surface-accent); color: #fff;
-  font: 600 12px/16px var(--tl-font-body); cursor: default;
+  font: 600 12px/16px var(--tl-font-body); cursor: pointer;
 }
 .tb-chip {
   height: 32px; min-width: 78px; padding: 0 14px;

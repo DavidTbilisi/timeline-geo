@@ -2,6 +2,7 @@ export default {
   nav: {
     title: 'ბიბლიური ქრონოლოგია',
     home: 'მთავარი',
+    menu: 'მენიუ',
     favorites: 'რჩეულები',
     search: 'ძებნა',
     faq: 'კითხვა-პასუხი',

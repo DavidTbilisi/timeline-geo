@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { ref, onUnmounted, watch } from 'vue'
 import type { Video } from '@/types/detail'
+import { withBase } from '@/utils/assetUrl'
+import { htmlToPlainText } from '@/utils/htmlText'
 
 const props = defineProps<{
   videos: Video[]
@@ -27,17 +29,16 @@ onUnmounted(() => {
   }
 })
 
-// When active video changes, reset the new player
-watch(activeIndex, () => {
-  // The DOM has updated but videoEl ref might still point to the old element;
-  // a nextTick isn't needed because the watcher fires after the reactive change —
-  // the template re-renders and videoEl gets the new <video>.  We just load it.
-  if (videoEl.value) {
-    videoEl.value.load()
-  }
+// Reset selection if a different event's videos are passed in.
+watch(() => props.videos, () => {
+  activeIndex.value = 0
 })
 
 const currentVideo = () => props.videos[activeIndex.value] ?? props.videos[0]
+
+function videoSrc(filename: string): string {
+  return /^https?:\/\//i.test(filename) ? filename : withBase(filename)
+}
 </script>
 
 <template>
@@ -71,7 +72,7 @@ const currentVideo = () => props.videos[activeIndex.value] ?? props.videos[0]
           :key="activeIndex"
           data-testid="video-player"
         >
-          <source :src="currentVideo().filename" type="video/mp4" />
+          <source :src="videoSrc(currentVideo().filename)" type="video/mp4" />
           Your browser does not support HTML5 video.
         </video>
       </div>
@@ -88,8 +89,7 @@ const currentVideo = () => props.videos[activeIndex.value] ?? props.videos[0]
       <p
         v-if="currentVideo().caption"
         class="text-white/50 text-xs flex-shrink-0"
-        v-html="currentVideo().caption"
-      />
+      >{{ htmlToPlainText(currentVideo().caption) }}</p>
     </div>
   </div>
 </template>

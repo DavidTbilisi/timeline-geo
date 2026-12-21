@@ -4,11 +4,12 @@ import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useTimelineStore } from '@/stores/timeline'
 import { useEventsStore } from '@/stores/events'
-import { PERIODS, STAGE_WIDTH, STAGE_HEIGHT, DATEBAR_HEIGHT } from '@/data/periods'
+import { STAGE_WIDTH, STAGE_HEIGHT, DATEBAR_HEIGHT } from '@/data/periods'
 import { PEOPLE_BOTTOM, LANE_TOP } from '@/utils/geometry'
 import { useFullLabel } from '@/composables/useFullLabel'
 import { useTimelineTransforms } from '@/composables/useTimelineTransforms'
 import { useHoverOverlay } from '@/composables/useHoverOverlay'
+import { isTextTarget } from '@/composables/useKeyboard'
 import type { TimelineEvent } from '@/types/event'
 import TimelineStage from './TimelineStage.vue'
 import TimelineDateBar from './TimelineDateBar.vue'
@@ -102,32 +103,40 @@ onMounted(() => {
 onUnmounted(() => {
   ro?.disconnect()
   window.removeEventListener('keydown', onKey)
+  if (scrollTimer) { clearTimeout(scrollTimer); scrollTimer = 0 }
 })
 
 function onKey(e: KeyboardEvent) {
-  if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
-  if (e.key === 'ArrowLeft')          scrollBy(-300)
-  if (e.key === 'ArrowRight')         scrollBy(300)
+  if (isTextTarget(e)) return
+  if (e.key === 'ArrowLeft')          { e.preventDefault(); scrollBy(-300) }
+  if (e.key === 'ArrowRight')         { e.preventDefault(); scrollBy(300) }
   if (e.key === '+' || e.key === '=') tlStore.stepZoom(1)
   if (e.key === '-' || e.key === '_') tlStore.stepZoom(-1)
 }
 
-// Zoom is owned by the store (toolbar control + keyboard). Keep the
-// canonical scroll position stable across the change.
-watch(() => tlStore.zoom, (z) => {
-  const left = tlStore.scrollLeft
-  if (measure()) scrollTo(left * z, false)
+// Zoom is owned by the store (toolbar control + keyboard). Anchor on the
+// viewport center so the year under the center line stays fixed.
+watch(() => tlStore.zoom, (z, oldZ) => {
+  const w = containerRef.value?.clientWidth ?? 0
+  const centerCanonical = tlStore.scrollLeft + (w / 2) / (oldZ || z)
+  const targetLeft = Math.max(0, centerCanonical - (w / 2) / z)
+  if (measure()) scrollTo(targetLeft * z, false)
 })
 
 // ── Period navigation ───────────────────────────────────────────────────
 let scrollingToPeriod = false
+let scrollTimer = 0
+function suppressPeriodWatcher() {
+  scrollingToPeriod = true
+  if (scrollTimer) clearTimeout(scrollTimer)
+  scrollTimer = window.setTimeout(() => { scrollingToPeriod = false; scrollTimer = 0 }, 800)
+}
 watch(() => tlStore.activePeriod, (p) => {
   if (scrollingToPeriod) return
   const startPx = tlStore.scrollToPeriod(p) * zoomLevel.value
   if (Math.abs(tlStore.scrollLeft * zoomLevel.value - startPx) > 500) {
-    scrollingToPeriod = true
+    suppressPeriodWatcher()
     scrollTo(startPx, true)
-    setTimeout(() => { scrollingToPeriod = false }, 800)
   }
 })
 
@@ -140,13 +149,12 @@ async function revealSelected(slug: string, animate = true) {
   const visibleLeft = tlStore.scrollLeft
   const visibleRight = visibleLeft + el.clientWidth / z
   if (ev.left >= visibleLeft + 40 && ev.left + Math.min(ev.laneWidth, 300) <= visibleRight - 40) return
-  scrollingToPeriod = true
+  suppressPeriodWatcher()
   tlStore.activePeriod = ev.period
   // Center the entry so the active-period probe (viewport center) lands in its period.
   const targetLeft = Math.max(0, ev.left + Math.min(ev.laneWidth, 240) / 2 - el.clientWidth / z / 2)
   const targetTop = Math.max(0, ev.laneTop - 80)
   scrollTo(targetLeft * z, animate, targetTop)
-  setTimeout(() => { scrollingToPeriod = false }, 800)
 }
 watch(() => tlStore.selectedSlug, (slug) => { if (slug) revealSelected(slug) })
 

@@ -51,7 +51,7 @@ export const useEventsStore = defineStore('events', () => {
       return events
     } catch (e) {
       log.error('loadPeriod failed', { period }, e)
-      byPeriod.value[period] = []
+      // Don't permanently cache an empty array so a later retry can succeed.
       return []
     }
   }
@@ -133,8 +133,11 @@ export const useEventsStore = defineStore('events', () => {
     if (!q) return []
     const t0 = performance.now()
 
+    // Unicode-aware word-start boundary so non-ASCII scripts (e.g. Georgian)
+    // match word boundaries accurately instead of failing ASCII-only \b.
     const wordBoundary = new RegExp(
-      '\\b' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+      '(^|[^\\p{L}\\p{N}_])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+      'u',
     )
 
     function tier(field: string): number {
@@ -148,6 +151,22 @@ export const useEventsStore = defineStore('events', () => {
     // Direct title matches always rank above any period-name match.
     const PERIOD_TIER_OFFSET = 10
 
+    // Cache period-name lookup once per search instead of inside the event loop.
+    const periodScoreCache = new Map<number, number>()
+    function getPeriodScore(periodId: number): number {
+      const cached = periodScoreCache.get(periodId)
+      if (cached !== undefined) return cached
+      const period = PERIOD_BY_ID[periodId]
+      let periodScore = Infinity
+      if (period) {
+        for (const candidate of getPeriodSearchNames(period.slug)) {
+          periodScore = Math.min(periodScore, tier(candidate))
+        }
+      }
+      periodScoreCache.set(periodId, periodScore)
+      return periodScore
+    }
+
     type Scored = { event: TimelineEvent; score: number }
     const scored: Scored[] = []
     for (const e of allEvents.value) {
@@ -155,14 +174,8 @@ export const useEventsStore = defineStore('events', () => {
       const ka = e.titleKa?.toLowerCase() ?? ''
       let score = Math.min(tier(en), ka ? tier(ka) : Infinity)
       if (score === Infinity) {
-        const period = PERIOD_BY_ID[e.period]
-        if (period) {
-          let periodScore = Infinity
-          for (const candidate of getPeriodSearchNames(period.slug)) {
-            periodScore = Math.min(periodScore, tier(candidate))
-          }
-          if (periodScore < Infinity) score = periodScore + PERIOD_TIER_OFFSET
-        }
+        const periodScore = getPeriodScore(e.period)
+        if (periodScore < Infinity) score = periodScore + PERIOD_TIER_OFFSET
       }
       if (score < Infinity) scored.push({ event: e, score })
     }

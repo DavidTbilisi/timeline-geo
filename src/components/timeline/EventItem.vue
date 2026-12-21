@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n'
 import type { TimelineEvent } from '@/types/event'
 import { PERIOD_BY_ID } from '@/data/periods'
 import { PERSON_HEIGHT, EVENT_HEIGHT } from '@/utils/geometry'
-import { htmlToPlainText } from '@/utils/htmlText'
+import { formatEventDates } from '@/utils/yearFormat'
 import { useTimelineStore } from '@/stores/timeline'
 import { log } from '@/utils/log'
 import medallion from '@/assets/icons/person-medallion.svg'
@@ -29,14 +29,9 @@ const title = computed(() =>
 )
 
 /** Plain-text dates with BC/AD localized and the source's "(930)" age suffix removed. */
-const dates = computed(() => {
-  const raw = locale.value === 'ka' && props.event.datesKa ? props.event.datesKa : props.event.datesEn ?? ''
-  let text = htmlToPlainText(raw).replace(/\s*\([^)]*\)\s*$/, '')
-  if (locale.value === 'ka' && !props.event.datesKa) {
-    text = text.replace(/\bBC\b/g, t('timeline.bc')).replace(/\bAD\b/g, t('timeline.ad'))
-  }
-  return text
-})
+const dates = computed(() =>
+  formatEventDates(props.event.datesEn, props.event.datesKa, locale.value, t),
+)
 
 const lifespanYears = computed(() => {
   const n = Math.round(Math.abs(props.event.end - props.event.start))

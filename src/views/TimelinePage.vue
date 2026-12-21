@@ -124,10 +124,10 @@ const visibleRange = computed(() => {
           <form class="m-search md:hidden" role="search" @submit.prevent="mobileSearch">
             <input v-model="mobileQuery" :placeholder="t('nav.searchPlaceholder')" :aria-label="t('nav.search')" />
           </form>
-          <TimelineToolbar class="mt-6" @places="router.push('/places')" />
+          <TimelineToolbar class="mt-6" @places="router.push('/places')" @timeline="router.push('/period/' + period.slug)" />
         </header>
         <div v-else class="fs-toolbar">
-          <TimelineToolbar compact @places="router.push('/places')" />
+          <TimelineToolbar compact @places="router.push('/places')" @timeline="router.push('/period/' + period.slug)" />
         </div>
 
         <CompareView v-if="compare" :a="compare.a" :b="compare.b" />

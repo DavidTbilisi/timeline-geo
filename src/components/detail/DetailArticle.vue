@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { EventDetail } from '@/types/detail'
+import { htmlToPlainText, sanitizeHtml } from '@/utils/htmlText'
 
 const props = defineProps<{ detail: EventDetail | null }>()
 const { locale, t } = useI18n()
@@ -9,7 +10,8 @@ const { locale, t } = useI18n()
 const description = computed(() => {
   const d = props.detail
   if (!d) return null
-  return locale.value === 'ka' && d.descriptionKa ? d.descriptionKa : d.descriptionEn
+  const raw = locale.value === 'ka' && d.descriptionKa ? d.descriptionKa : d.descriptionEn
+  return raw ? htmlToPlainText(raw) : null
 })
 const article = computed(() => {
   const d = props.detail
@@ -21,17 +23,15 @@ const paragraphs = computed<string[]>(() => {
   if (!a) return []
   return a
     .split(/(?:<br\s*\/?>\s*){2,}/i)
-    .map(p => p.trim())
+    .map(p => sanitizeHtml(p.trim()))
     .filter(Boolean)
 })
 </script>
 
 <template>
   <div v-if="description || article" class="text-white/90 leading-relaxed space-y-4">
-    <!-- Source JSON contains HTML entities (e.g. &#34; for "); render as HTML to decode them. -->
-    <!-- eslint-disable-next-line vue/no-v-html -->
-    <p v-if="description" class="font-semibold text-base text-white leading-snug" v-html="description" />
-    <!-- eslint-disable-next-line vue/no-v-html -->
+    <p v-if="description" class="font-semibold text-base text-white leading-snug">{{ description }}</p>
+    <!-- eslint-disable-next-line vue/no-v-html -- sanitized via allowlist sanitizeHtml() -->
     <p
       v-for="(para, i) in paragraphs"
       :key="i"

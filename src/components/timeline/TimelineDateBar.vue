@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { getDateTicks } from '@/composables/useDateTicks'
+import { getDateTicks, type DateTick } from '@/composables/useDateTicks'
 import { STAGE_WIDTH } from '@/data/periods'
 import { useTimelineStore } from '@/stores/timeline'
 
@@ -13,8 +13,37 @@ const { t } = useI18n()
 const tlStore = useTimelineStore()
 const allTicks = getDateTicks()
 
-const minorTicks = computed(() => allTicks.filter(t => !t.major))
-const majorTicks = computed(() => allTicks.filter(t => t.major))
+// Quantize the visible window in canonical px so smooth frame-by-frame drags
+// don't re-filter the tick list on every single pixel.
+const BUCKET_PX = 400
+const OVERSCAN_PX = 800
+
+function lowerBound(ticks: DateTick[], x: number): number {
+  let lo = 0, hi = ticks.length
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1
+    if (ticks[mid].x < x) lo = mid + 1
+    else hi = mid
+  }
+  return lo
+}
+
+const windowBounds = computed(() => {
+  const viewW = (tlStore.viewportWidth || 1440) / (tlStore.zoom || 1)
+  const start = Math.floor((tlStore.scrollLeft - OVERSCAN_PX) / BUCKET_PX) * BUCKET_PX
+  const end = Math.ceil((tlStore.scrollLeft + viewW + OVERSCAN_PX) / BUCKET_PX) * BUCKET_PX
+  return { start: Math.max(0, start), end: Math.min(STAGE_WIDTH, end) }
+})
+
+const visibleTicks = computed(() => {
+  const { start, end } = windowBounds.value
+  const first = lowerBound(allTicks, start)
+  const last = lowerBound(allTicks, end + 1)
+  return allTicks.slice(first, last)
+})
+
+const minorTicks = computed(() => visibleTicks.value.filter(t => !t.major))
+const majorTicks = computed(() => visibleTicks.value.filter(t => t.major))
 
 // Hovered event range (px on the stage). When set, labels/ticks inside this
 // slice render darker so the event's date span pops against the period

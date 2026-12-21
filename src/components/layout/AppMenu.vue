@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { ref, computed, watch } from 'vue'
+import { ref, computed, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { persistLocale } from '@/i18n'
 import { useEventsStore } from '@/stores/events'
 import { useFavoritesStore } from '@/stores/favorites'
 import { useTimelineStore } from '@/stores/timeline'
+import { htmlToPlainText } from '@/utils/htmlText'
 import type { TimelineEvent } from '@/types/event'
 import FaqModal from './FaqModal.vue'
 import SignInModal from './SignInModal.vue'
@@ -33,33 +34,39 @@ const mobileMenuOpen = ref(false)
 
 let searchTimer = 0
 let blurTimer = 0
+let searchSeq = 0
+
+onUnmounted(() => {
+  clearTimeout(searchTimer)
+  clearTimeout(blurTimer)
+})
 
 function onSearchFocus() {
   searchFocused.value = true
 }
 
 function onSearchBlur() {
+  clearTimeout(blurTimer)
   blurTimer = window.setTimeout(() => {
     searchFocused.value = false
     highlightedIndex.value = -1
   }, 200)
 }
 
-async function onSearch(q: string) {
+function onSearch(q: string) {
   searchQuery.value = q
   highlightedIndex.value = -1
   clearTimeout(searchTimer)
-  if (!q.trim() || q.trim().length < 2) { searchResults.value = []; return }
+  const seq = ++searchSeq
+  const trimmed = q.trim()
+  if (trimmed.length < 2) { searchResults.value = []; return }
   log.search('input', { q })
-  if (!allLoadedOnce.value) {
-    allLoadedOnce.value = true
-    await eventsStore.loadAll()
-  }
   searchTimer = window.setTimeout(async () => {
     if (!allLoadedOnce.value) {
-      allLoadedOnce.value = true
       await eventsStore.loadAll()
+      allLoadedOnce.value = true
     }
+    if (seq !== searchSeq) return
     searchResults.value = eventsStore.search(q)
   }, 200)
 }
@@ -120,8 +127,9 @@ function toggleLocale() {
   persistLocale(next)
 }
 
-watch(locale, (v) => { document.documentElement.lang = v })
-document.documentElement.lang = locale.value
+function plainResultDates(r: TimelineEvent): string {
+  return htmlToPlainText(locale.value === 'ka' && r.datesKa ? r.datesKa : r.datesEn)
+}
 
 const favList = computed(() =>
   favStore.slugs.map(s => favStore.eventCache[s]).filter(Boolean)
@@ -173,7 +181,7 @@ const showDropdown = computed(() =>
           @mouseover="highlightedIndex = i"
         >
           <span class="pop-title">{{ locale === 'ka' && r.titleKa ? r.titleKa : r.titleEn }}</span>
-          <span class="pop-sub" v-html="locale === 'ka' && r.datesKa ? r.datesKa : r.datesEn" />
+          <span class="pop-sub">{{ plainResultDates(r) }}</span>
         </button>
       </div>
     </div>
@@ -227,7 +235,7 @@ const showDropdown = computed(() =>
       class="md:hidden ml-auto flex items-center justify-center w-10 h-10 rounded text-white/80 hover:text-white hover:bg-white/10 transition-colors"
       :aria-expanded="mobileMenuOpen ? 'true' : 'false'"
       aria-controls="mobile-menu"
-      aria-label="Menu"
+      :aria-label="t('nav.menu')"
       data-testid="mobile-menu-toggle"
       @click="mobileMenuOpen = !mobileMenuOpen"
     >
@@ -289,7 +297,7 @@ const showDropdown = computed(() =>
           @mouseover="highlightedIndex = i"
         >
           <span class="block font-medium leading-tight">{{ locale === 'ka' && r.titleKa ? r.titleKa : r.titleEn }}</span>
-          <span class="block text-xs text-white/50 mt-0.5">{{ locale === 'ka' && r.datesKa ? r.datesKa : r.datesEn }}</span>
+          <span class="block text-xs text-white/50 mt-0.5">{{ plainResultDates(r) }}</span>
         </button>
       </div>
     </div>

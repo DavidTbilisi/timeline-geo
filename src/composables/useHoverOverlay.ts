@@ -19,6 +19,7 @@ export function useHoverOverlay(
   getOverlayEl: () => HTMLElement | null,
 ) {
   const tlStore = useTimelineStore()
+  let lastCard: HTMLElement | null = null
 
   function applyOverlay(left: number, width: number, color: string) {
     const el = getOverlayEl()
@@ -31,6 +32,8 @@ export function useHoverOverlay(
   }
 
   function clearOverlay() {
+    if (!lastCard && !tlStore.hoverRange) return
+    lastCard = null
     getOverlayEl()?.classList.remove('active')
     tlStore.clearHoverRange()
   }
@@ -39,11 +42,13 @@ export function useHoverOverlay(
     const target = e.target as HTMLElement | null
     const card = target?.closest('.tl-event') as HTMLElement | null
     if (!card) { clearOverlay(); return }
+    if (card === lastCard) return
     const left = parseFloat(card.style.left) || 0
     const hoverWidth = parseFloat(card.dataset.hoverWidth || '0')
     const periodId = parseInt(card.dataset.period || '0', 10)
     const period = PERIOD_BY_ID[periodId]
     if (!period || hoverWidth <= 0) { clearOverlay(); return }
+    lastCard = card
     applyOverlay(left, hoverWidth, period.color)
   }
 

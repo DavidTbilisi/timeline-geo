@@ -2,6 +2,7 @@ export default {
   nav: {
     title: 'Bible Timeline',
     home: 'Home',
+    menu: 'Menu',
     favorites: 'Favorites',
     search: 'Search',
     faq: 'FAQ',

@@ -21,10 +21,6 @@ export function useScroller(
   const scrollLeft = shallowRef(0)
   const scrollTop = shallowRef(0)
 
-  let contentWidth = 0
-  let contentHeight = 0
-  let clientWidth = 0
-  let clientHeight = 0
   let maxLeft = 0
   let maxTop = 0
 
@@ -42,7 +38,6 @@ export function useScroller(
 
   // Momentum animation
   let rafId = 0
-  let isAnimating = false
   const FRICTION = 0.94
   const BOUNCE_FRICTION = 0.85
   const MIN_VELOCITY = 0.5
@@ -52,10 +47,6 @@ export function useScroller(
   }
 
   function setDimensions(cw: number, ch: number, sw: number, sh: number) {
-    clientWidth = cw
-    clientHeight = ch
-    contentWidth = sw
-    contentHeight = sh
     maxLeft = Math.max(0, sw - cw)
     maxTop = Math.max(0, sh - ch)
     // Only re-render if the scroll position actually needs clamping into
@@ -97,11 +88,8 @@ export function useScroller(
       render(start + dist * ease, startTop + distTop * ease)
       if (t < 1) {
         rafId = requestAnimationFrame(step)
-      } else {
-        isAnimating = false
       }
     }
-    isAnimating = true
     rafId = requestAnimationFrame(step)
   }
 
@@ -114,7 +102,6 @@ export function useScroller(
       cancelAnimationFrame(rafId)
       rafId = 0
     }
-    isAnimating = false
   }
 
   function startMomentum() {
@@ -145,11 +132,8 @@ export function useScroller(
         (scrollingY && Math.abs(velocityY) > MIN_VELOCITY)
       ) {
         rafId = requestAnimationFrame(step)
-      } else {
-        isAnimating = false
       }
     }
-    isAnimating = true
     rafId = requestAnimationFrame(step)
   }
 

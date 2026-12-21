@@ -8,6 +8,7 @@ import { useFavoritesStore } from '@/stores/favorites'
 import { PERIODS } from '@/data/periods'
 import { usePeriodCopy } from '@/composables/usePeriodCopy'
 import { htmlToPlainText } from '@/utils/htmlText'
+import { formatEventDates } from '@/utils/yearFormat'
 import type { TimelineEvent } from '@/types/event'
 import type { EventDetail } from '@/types/detail'
 import PersonPanel from './PersonPanel.vue'
@@ -42,11 +43,8 @@ async function load(slug: string | null) {
 watch(() => tl.selectedSlug, load, { immediate: true })
 
 const pick = <T,>(en: T, ka: T | null | undefined) => (locale.value === 'ka' && ka ? ka : en)
-const plainDates = (en: string, ka: string | null) => {
-  let s = htmlToPlainText(pick(en, ka) ?? '').replace(/\s*\([^)]*\)\s*$/, '')
-  if (locale.value === 'ka' && !ka) s = s.replace(/\bBC\b/g, t('timeline.bc')).replace(/\bAD\b/g, t('timeline.ad'))
-  return s
-}
+const plainDates = (en: string, ka: string | null) =>
+  formatEventDates(en, ka, locale.value, t)
 
 const title = computed(() => entry.value ? pick(entry.value.titleEn, entry.value.titleKa) : '')
 const dates = computed(() => entry.value ? plainDates(entry.value.datesEn, entry.value.datesKa) : '')
