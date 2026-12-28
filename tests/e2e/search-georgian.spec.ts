@@ -1,6 +1,6 @@
 import { test, expect } from './fixtures'
 
-const SEARCH_DROPDOWN = '.bg-stone-900.absolute'
+const SEARCH_DROPDOWN = '[data-testid="search-results"]'
 
 /**
  * Issue #55 — Searching for Georgian text returned zero results because no

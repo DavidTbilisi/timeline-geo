@@ -99,7 +99,7 @@ onMounted(() => {
     </div>
 
     <!-- Footer pinned to bottom of viewport -->
-    <div :class="['landing-footer', 'lv-footer', footerExpanded ? 'active' : '']" data-testid="landing-footer">
+    <div :class="['landing-footer', 'lv-footer', footerExpanded ? 'active' : '', footerPanels.length ? '' : 'lv-footer--welcome-only']" data-testid="landing-footer">
       <WelcomePanel />
       <component :is="p.component" v-for="p in footerPanels" :key="p.id" v-bind="p.props" @expand="onExpand" />
     </div>
@@ -146,15 +146,20 @@ onMounted(() => {
 /*
   Footer: override the reference `position: absolute; bottom: 0` with a
   flex-shrink:0 relative element so the footer doesn't overlap the stage.
-  We keep enough height for the welcome panel + bar + color bar.
+  We keep enough height for the welcome panel + a footer panel's bar.
 */
 .lv-footer {
   position: relative !important;
   flex-shrink: 0;
-  /* Height accounts for: welcome (84px) + its -13px overhang = ~118px,
-     plus bar (41px) stacked = all handled by ref CSS absolute children.
-     We give an explicit min-height so the container doesn't collapse. */
+  /* Height accounts for: welcome (84px) + its h3's -13px overhang, plus a
+     footer panel's 34px bar under it (welcome sits at bottom: 34px). The
+     children are absolutely positioned, so the box needs an explicit height. */
   min-height: 132px;
+}
+/* No footer panel: welcome sits on the bottom edge (engine.css), so drop the
+   bar's 34px or the transparent box shows the backdrop above the welcome. */
+.lv-footer--welcome-only {
+  min-height: 98px;
 }
 
 /* Color bar removed from landing — bar / info / welcome use the reference

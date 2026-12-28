@@ -170,4 +170,28 @@ test.describe('Event Detail Panel', () => {
     expect(await favEventCount.jsonValue()).toBeGreaterThan(0)
     await expect(favoritesButton).toBeVisible()
   })
+
+  test('favorited event is still listed in the favorites panel after a reload', async ({ page }) => {
+    await page.locator('.tl-event').first().click()
+    const overlay = page.locator('.detail-overlay')
+    await expect(overlay).toBeVisible()
+    const title = (await overlay.locator('h1').innerText()).trim()
+    expect(title).not.toBe('')
+
+    const favBtn = page.locator('[data-testid="favorite-button"]')
+    await favBtn.click()
+    await expect(favBtn).toHaveAttribute('aria-pressed', 'true', { timeout: 3000 })
+    await page.waitForFunction(
+      () => Object.keys(JSON.parse(localStorage.getItem('tl-geo-favorites:entries') ?? '{}')).length > 0,
+      { timeout: 3000 }
+    )
+
+    await page.goto('/period/first-generation')
+    await page.waitForSelector('.tl-event', { timeout: 10000 })
+
+    await page.locator('button').filter({ hasText: 'რჩეულები' }).first().click()
+    const panel = page.locator('[data-testid="favorites-panel"]')
+    await expect(panel).toBeVisible()
+    await expect(panel.getByRole('button', { name: title })).toBeVisible()
+  })
 })

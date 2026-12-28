@@ -1,8 +1,10 @@
 import { defineConfig } from 'vitest/config'
 import { resolve } from 'path'
+import vue from '@vitejs/plugin-vue'
 
 // Unit tests only. E2E specs live in tests/e2e and run under Playwright.
 export default defineConfig({
+  plugins: [vue()],
   resolve: {
     alias: {
       '@lib': resolve(__dirname, 'src/lib'),

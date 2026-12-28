@@ -105,7 +105,16 @@ export interface ThemeOptions {
   pageBackground?: string
   /** Extra custom properties set on the root element. */
   cssVars?: Record<string, string>
+  /**
+   * Visual style of event cards and landing period cards, emitted as
+   * `data-tl-look` on the root element. `'classic'` (default) keeps the
+   * parchment look; `'explorer'` uses the Explorer design file's cards.
+   * Geometry (sizes, rows, spacing) comes from `layout` either way.
+   */
+  look?: TimelineLook
 }
+
+export type TimelineLook = 'classic' | 'explorer'
 
 export interface TimelineConfig {
   /** Stable identifier; namespaces browser storage keys. */
@@ -168,7 +177,7 @@ export interface ResolvedTimelineConfig {
     landingPanels: LandingPanelPlugin[]
   }
   assets: { baseUrl: string; paperBg?: string; gridLines?: string; detailImageBase: string }
-  theme: { fonts: NonNullable<ThemeOptions['fonts']>; pageBackground?: string; cssVars: Record<string, string> }
+  theme: { fonts: NonNullable<ThemeOptions['fonts']>; pageBackground?: string; cssVars: Record<string, string>; look: TimelineLook }
   i18n: { messages: Record<LocaleCode, MessageTree> }
   content: { welcome?: ContentOptions['welcome']; faq: FaqEntry[] }
   storage: { favorites: string; locale: string }
