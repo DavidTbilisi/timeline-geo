@@ -5,7 +5,6 @@ import type { LaidOutEvent } from '../../types'
 import { useTimelineConfig } from '../../config'
 import { useLocalized } from '../../i18n'
 import { useEventsStore } from '../../stores/events'
-import { useFavoritesStore } from '../../stores/favorites'
 import { useTimelineNav } from '../../router/useTimelineNav'
 import { useEventDates } from '../../composables/useEventDates'
 import { htmlToPlainText } from '../../utils/htmlText'
@@ -13,26 +12,25 @@ import FaqModal from '../layout/FaqModal.vue'
 import iconSearch from '../../assets/explorer/icon-search-inverse.svg'
 import iconSaved from '../../assets/explorer/icon-saved-inverse.svg'
 
-const emit = defineEmits<{ select: [slug: string, periodId: number]; locale: [code: string] }>()
+const emit = defineEmits<{ select: [slug: string, periodId: number]; locale: [code: string]; search: [query: string]; saved: [] }>()
 
 const { t, locale } = useI18n()
 const { l } = useLocalized()
 const config = useTimelineConfig()
 const nav = useTimelineNav()
 const eventsStore = useEventsStore()
-const favStore = useFavoritesStore()
 const dateLabel = useEventDates()
 
 const query = ref('')
 const results = ref<LaidOutEvent[]>([])
-const open = ref<'search' | 'saved' | null>(null)
+const open = ref(false)
 const showFaq = ref(false)
 let timer = 0
 
 // Same debounce and two-character minimum as AppMenu.
 function onInput(e: Event) {
   query.value = (e.target as HTMLInputElement).value
-  open.value = 'search'
+  open.value = true
   clearTimeout(timer)
   timer = window.setTimeout(async () => {
     const q = query.value.trim()
@@ -41,26 +39,28 @@ function onInput(e: Event) {
     if (q === query.value.trim()) results.value = eventsStore.search(q)
   }, 200)
 }
-const showResults = computed(() => open.value === 'search' && query.value.trim().length >= 2)
+const showResults = computed(() => open.value && query.value.trim().length >= 2)
 const resultCount = computed(() => {
   const n = results.value.length
   return n === 0 ? t('nav.searchResults.zero') : n === 1 ? t('nav.searchResults.one') : t('nav.searchResults.many', { count: n })
 })
 
-// Saved slugs survive reloads but their titles do not, so resolve them from the loaded events.
-const saved = computed(() =>
-  favStore.slugs.map((slug) => eventsStore.allEvents.find((e) => e.slug === slug)).filter((e): e is LaidOutEvent => !!e),
-)
-function toggleSaved() {
-  open.value = open.value === 'saved' ? null : 'saved'
-  if (open.value) void eventsStore.loadAll()
-}
-
-function pick(event: LaidOutEvent) {
+function reset() {
+  clearTimeout(timer)
   query.value = ''
   results.value = []
-  open.value = null
+  open.value = false
+}
+function pick(event: LaidOutEvent) {
+  reset()
   emit('select', event.slug, event.period)
+}
+// Enter opens the results as a page.
+function submit() {
+  const q = query.value.trim()
+  if (q.length < 2) return
+  reset()
+  emit('search', q)
 }
 </script>
 
@@ -80,8 +80,9 @@ function pick(event: LaidOutEvent) {
         :aria-label="t('explorer.searchPlaceholder')"
         data-testid="explorer-search"
         @input="onInput"
-        @focus="open = 'search'"
-        @keydown.esc="open = null"
+        @focus="open = true"
+        @keydown.esc="open = false"
+        @keydown.enter="submit"
       />
       <div v-if="showResults" class="tlx-menu">
         <p>{{ resultCount }}</p>
@@ -94,13 +95,9 @@ function pick(event: LaidOutEvent) {
 
     <div class="tlx-header-actions">
       <div class="tlx-saved">
-        <button type="button" :aria-label="t('nav.favorites')" :aria-expanded="open === 'saved'" @click="toggleSaved">
+        <button type="button" :aria-label="t('nav.favorites')" :title="t('nav.favorites')" data-testid="explorer-saved-open" @click="emit('saved')">
           <img :src="iconSaved" width="18" height="18" alt="" />
         </button>
-        <div v-if="open === 'saved'" class="tlx-menu">
-          <p v-if="!saved.length">{{ favStore.slugs.length ? t('detail.loading') : t('nav.noFavorites') }}</p>
-          <button v-for="e in saved" :key="e.slug" type="button" @click="pick(e)">{{ l(e.title) }}</button>
-        </div>
       </div>
       <button type="button" class="tlx-faq" @click="showFaq = true">{{ t('nav.faq') }}</button>
       <div class="tlx-locales">
@@ -119,7 +116,7 @@ function pick(event: LaidOutEvent) {
       </div>
     </div>
 
-    <div v-if="showResults || open === 'saved'" class="tlx-backdrop" @click="open = null" />
+    <div v-if="showResults" class="tlx-backdrop" @click="open = false" />
     <FaqModal v-if="showFaq" @close="showFaq = false" />
   </header>
 </template>

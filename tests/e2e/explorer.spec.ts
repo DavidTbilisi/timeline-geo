@@ -203,11 +203,59 @@ test.describe('Explorer view', () => {
     await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
   })
 
-  test('saving an entry lists it under the saved menu', async ({ page }) => {
+  test('saving an entry lists it in the saved view, under its period', async ({ page }) => {
     const save = page.locator('.tlx-details-top button')
     await save.click()
     await expect(save).toHaveAttribute('aria-pressed', 'true')
-    await page.click('.tlx-saved > button')
-    await expect(page.locator('.tlx-saved .tlx-menu button')).toHaveCount(1)
+    await page.click('[data-testid="explorer-saved-open"]')
+    await expect(page).toHaveURL(/view=saved/)
+    await expect(page.locator('.tlx-collection')).toHaveCount(1)
+    await page.click('.tlx-collection .tlx-pill')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+  })
+
+  test('Enter in the search box opens the results as a page', async ({ page }) => {
+    await page.fill('[data-testid="explorer-search"]', 'Moses')
+    await page.press('[data-testid="explorer-search"]', 'Enter')
+    await expect(page).toHaveURL(/view=search&q=Moses/)
+    await expect(page.locator('.tlx-results li')).toHaveCount(4)
+    // The first result fills the details panel.
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Moses')
+    await page.click('[data-testid="explorer-search-people"]')
+    await expect(page.locator('.tlx-results li')).toHaveCount(1)
+    await page.click('[data-testid="explorer-search-events"]')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).not.toHaveText('Moses')
+    await page.click('.tlx-result-view >> nth=0')
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+    await expect(page.locator('.tlx-point.is-selected')).toHaveCount(1)
+  })
+
+  test('the share link reopens the period with the same selection, zoom and filter', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await page.click('[data-testid="explorer-zoom-in"]')
+    await page.click('[data-testid="explorer-filter-people"]')
+    await page.click('[data-testid="explorer-saved-open"]')
+    const link = await page.inputValue('[data-testid="explorer-share-link"]')
+    expect(link).toContain('sel=moses')
+
+    await page.goto(link)
+    await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-zoom"]')).toHaveText('125%')
+    await expect(page.locator('[data-testid="explorer-filter-people"]')).toHaveAttribute('aria-pressed', 'true')
+    // Applied once: the address is clean again.
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+  })
+
+  test('display settings apply at once and survive a reload', async ({ page }) => {
+    await page.click('[data-testid="explorer-saved-open"]')
+    await page.click('[data-testid="explorer-text-larger"]')
+    await page.click('[data-testid="explorer-contrast"]')
+    await page.click('[data-testid="explorer-calm"]')
+    await page.reload()
+    await expect(page.locator('.tlx.is-contrast.is-calm')).toHaveCount(1)
+    await expect(page.locator('.tlx-frame')).toHaveCSS('zoom', '1.15')
+    await expect(page.locator('[data-testid="explorer-text-larger"]')).toHaveAttribute('aria-pressed', 'true')
   })
 })

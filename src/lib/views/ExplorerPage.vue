@@ -10,6 +10,8 @@ import ExplorerStats from '../components/explorer/ExplorerStats.vue'
 import ExplorerNotes from '../components/explorer/ExplorerNotes.vue'
 import ExplorerCompare from '../components/explorer/ExplorerCompare.vue'
 import ExplorerPeriods from '../components/explorer/ExplorerPeriods.vue'
+import ExplorerSearch from '../components/explorer/ExplorerSearch.vue'
+import ExplorerSaved from '../components/explorer/ExplorerSaved.vue'
 import ExplorerFilters, { type ExplorerFilterState } from '../components/explorer/ExplorerFilters.vue'
 import EventDetail from '../components/detail/EventDetail.vue'
 import type { LaidOutEvent, ResolvedPeriod } from '../types'
@@ -39,25 +41,39 @@ const config = useTimelineConfig()
 const eventsStore = useEventsStore()
 const tlStore = useTimelineStore()
 
-// Either side panel can be folded away to give the canvas its width; the choice survives a reload.
-const FOLD_KEY = `${config.id}:explorer-folded`
-const folded = reactive({ sidebar: false, details: false })
-try {
-  const stored = JSON.parse(localStorage.getItem(FOLD_KEY) ?? '{}')
-  folded.sidebar = stored.sidebar === true
-  folded.details = stored.details === true
-} catch { /* unreadable or blocked storage: start with both panels open */ }
-watch(folded, (state) => {
+/** Reactive choices kept in localStorage under `key`; a stored value of the wrong type is ignored. */
+function persisted<T extends Record<string, boolean | number>>(key: string, defaults: T): T {
+  const state = reactive({ ...defaults }) as T
   try {
-    localStorage.setItem(FOLD_KEY, JSON.stringify(state))
-  } catch { /* storage blocked: folding still works for this visit */ }
+    const stored = JSON.parse(localStorage.getItem(key) ?? '{}')
+    for (const k of Object.keys(defaults) as (keyof T)[]) if (typeof stored?.[k] === typeof defaults[k]) state[k] = stored[k]
+  } catch { /* unreadable or blocked storage: start from the defaults */ }
+  watch(state, (now) => {
+    try {
+      localStorage.setItem(key, JSON.stringify(now))
+    } catch { /* storage blocked: the choice still holds for this visit */ }
+  })
+  return state
+}
+// Either side panel can be folded away to give the canvas its width.
+const folded = persisted<{ sidebar: boolean; details: boolean }>(`${config.id}:explorer-folded`, { sidebar: false, details: false })
+// Display & accessibility: text size (an index into TEXT_SIZES), stronger contrast, no motion.
+// shortcut: text size is CSS zoom on the frame, so the layout grows with the text; switch to rem-based sizes if only text should scale.
+const TEXT_SIZES = [0.9, 1, 1.15]
+const display = persisted<{ size: number; contrast: boolean; calm: boolean }>(`${config.id}:explorer-display`, {
+  size: 1,
+  contrast: false,
+  calm: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
 })
 
 const period = computed(() => config.bySlug[String(route.params.slug)] ?? config.periods[0])
 const events = computed(() => eventsStore.byPeriod[period.value.id] ?? [])
 
 // What the canvas shows: one band or both, within a year range. The range belongs to its period.
-const filter = ref<'all' | 'people' | 'events'>('all')
+// A shared link carries the selection, zoom and filters (?sel, ?zoom, ?show, ?from, ?to): they apply once, then leave the URL.
+const shared = route.query
+const sharedNumber = (v: unknown) => (typeof v === 'string' && v !== '' && Number.isFinite(Number(v)) ? Number(v) : null)
+const filter = ref<'all' | 'people' | 'events'>((['people', 'events'] as const).find((f) => f === shared.show) ?? 'all')
 const range = reactive<{ from: number | null; to: number | null }>({ from: null, to: null })
 const filtersOpen = ref(false)
 const shown = computed(() =>
@@ -74,9 +90,11 @@ watch(period, (p) => {
   range.from = range.to = null
   void eventsStore.loadPeriod(p.id)
 }, { immediate: true })
+range.from = sharedNumber(shared.from)
+range.to = sharedNumber(shared.to)
 
 // The panel always shows something: the picked entry, else the period's first major event.
-const pickedSlug = ref<string | null>(null)
+const pickedSlug = ref(typeof shared.sel === 'string' ? shared.sel : null)
 const selected = computed(() =>
   events.value.find((e) => e.slug === pickedSlug.value)
   ?? events.value.find((e) => e.type === 'major' && e.kind !== 'person')
@@ -84,10 +102,14 @@ const selected = computed(() =>
   ?? null,
 )
 // The main area shows the timeline canvas or another view of the period; the URL carries which (?view=…).
-const VIEWS = ['statistics', 'compare', 'periods'] as const
+const VIEWS = ['statistics', 'compare', 'periods', 'search', 'saved'] as const
 type View = 'timeline' | (typeof VIEWS)[number]
 const view = computed<View>(() => VIEWS.find((v) => v === route.query.view) ?? 'timeline')
-const show = (next: View) => router.replace({ query: { ...route.query, view: next === 'timeline' ? undefined : next } })
+/** `q` is the search view's query; every other view drops it. */
+const show = (next: View, q?: string) => router.replace({ query: { ...route.query, view: next === 'timeline' ? undefined : next, q } })
+// Search: the query lives in the URL (?q=…), the highlighted result fills the details panel.
+const searchQuery = computed(() => (typeof route.query.q === 'string' ? route.query.q : ''))
+const found = ref<LaidOutEvent | null>(null)
 // Beside the canvas: the selected entry's details, or notes on how dates are shown.
 const panel = ref<'details' | 'dating'>('details')
 
@@ -96,7 +118,7 @@ function select(slug: string, periodId: number = period.value.id) {
   pickedSlug.value = slug
   panel.value = 'details'
   const target = config.byId[periodId] ?? period.value
-  if (target.id !== period.value.id) void router.push({ params: { slug: target.slug }, query: { ...route.query, view: undefined } })
+  if (target.id !== period.value.id) void router.push({ params: { slug: target.slug }, query: { ...route.query, view: undefined, q: undefined } })
   else if (view.value !== 'timeline') void show('timeline')
 }
 
@@ -120,6 +142,15 @@ function openCompare() {
   compareSlug.value = partner?.slug ?? null
   void show('compare')
 }
+/** Compare from a search result: the person may belong to another period, whose people load after the move. */
+function compareFound() {
+  const e = found.value
+  if (!e) return
+  pickedSlug.value = e.slug
+  if (e.period === period.value.id) return openCompare()
+  compareSlug.value = null
+  void router.push({ params: { slug: config.byId[e.period].slug }, query: { view: 'compare' } })
+}
 function removeCompared(which: 'a' | 'b') {
   // Dropping the selected person leaves the other one selected.
   if (which === 'a' && compareB.value) pickedSlug.value = compareB.value.slug
@@ -129,11 +160,26 @@ function removeCompared(which: 'a' | 'b') {
 // Zooming out past the smallest canvas scale shows every period instead (labelled 25%).
 const ZOOM_MIN = 0.5
 const ZOOM_MAX = 2
-const zoom = ref(1)
+const zoom = ref(Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, (sharedNumber(shared.zoom) ?? 100) / 100)))
 function zoomBy(delta: number) {
   if (view.value === 'periods') void show('timeline')
   else if (delta < 0 && zoom.value <= ZOOM_MIN) void show('periods')
   else zoom.value = Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, zoom.value + delta))
+}
+
+// The link the saved view offers: this period with the current selection, zoom and filters.
+const shareLink = computed(() => new URL(router.resolve({
+  params: { slug: period.value.slug },
+  query: {
+    sel: selected.value?.slug,
+    zoom: zoom.value === 1 ? undefined : zoom.value * 100,
+    show: filter.value === 'all' ? undefined : filter.value,
+    from: range.from ?? undefined,
+    to: range.to ?? undefined,
+  },
+}).href, window.location.href).href)
+if (['sel', 'zoom', 'show', 'from', 'to'].some((k) => k in shared)) {
+  void router.replace({ query: { ...shared, sel: undefined, zoom: undefined, show: undefined, from: undefined, to: undefined } })
 }
 
 // Full screen takes the whole view (the detail overlay included) and strips it down to the canvas.
@@ -160,8 +206,12 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
 </script>
 
 <template>
-  <div ref="root" class="tlx">
-    <div class="tlx-frame" :class="{ 'is-sidebar-folded': folded.sidebar, 'is-details-folded': folded.details, 'is-fullscreen': fullscreen }">
+  <div ref="root" class="tlx" :class="{ 'is-contrast': display.contrast, 'is-calm': display.calm }">
+    <div
+      class="tlx-frame"
+      :class="{ 'is-sidebar-folded': folded.sidebar, 'is-details-folded': folded.details, 'is-fullscreen': fullscreen }"
+      :style="{ zoom: TEXT_SIZES[display.size] ?? 1 }"
+    >
       <header v-if="fullscreen" class="tlx-fs-head">
         <strong>{{ l(config.title) }}</strong>
         <span>/&nbsp;&nbsp;{{ l(period.name) }}</span>
@@ -170,7 +220,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           {{ t('explorer.exitFullscreen') }}
         </button>
       </header>
-      <ExplorerHeader v-else @select="select" @locale="setLocale" />
+      <ExplorerHeader v-else @select="select" @locale="setLocale" @search="show('search', $event)" @saved="show('saved')" />
       <ExplorerSidebar v-show="!folded.sidebar" id="tlx-sidebar" @locale="setLocale" />
       <button
         type="button"
@@ -293,7 +343,16 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           @pick="compareSlug = $event"
           @remove="removeCompared"
         />
-        <ExplorerPeriods v-else :period="period" @zoom-in="show('timeline')" />
+        <ExplorerPeriods v-else-if="view === 'periods'" :period="period" @zoom-in="show('timeline')" />
+        <ExplorerSearch
+          v-else-if="view === 'search'"
+          :query="searchQuery"
+          :picked="found"
+          @search="show('search', $event)"
+          @pick="found = $event"
+          @view="select"
+        />
+        <ExplorerSaved v-else :link="shareLink" :selected-slug="selected?.slug ?? null" @select="select" />
       </main>
 
       <button
@@ -314,6 +373,46 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         </section>
       </ExplorerNotes>
       <ExplorerNotes v-else-if="view === 'periods'" v-show="!folded.details" id="tlx-details" name="scale" @action="show('timeline')" />
+      <ExplorerDetails
+        v-else-if="view === 'search'"
+        v-show="!folded.details"
+        id="tlx-details"
+        :event="found"
+        :period="config.byId[found?.period ?? period.id] ?? period"
+        @select="select"
+        @open="tlStore.openEvent"
+        @compare="compareFound"
+      />
+      <ExplorerNotes v-else-if="view === 'saved'" v-show="!folded.details" id="tlx-details" name="display" @action="show('timeline')">
+        <section>
+          <p class="tlx-label">{{ t('explorer.settings.textSize') }}</p>
+          <div class="tlx-pills">
+            <button
+              v-for="(name, i) in (['smaller', 'default', 'larger'] as const)"
+              :key="name"
+              type="button"
+              class="tlx-pill"
+              :aria-pressed="display.size === i"
+              :aria-label="t(`explorer.settings.${name}`)"
+              :data-testid="`explorer-text-${name}`"
+              @click="display.size = i"
+            >
+              {{ ['A−', t('explorer.settings.default'), 'A+'][i] }}
+            </button>
+          </div>
+        </section>
+        <section>
+          <p class="tlx-label">{{ t('explorer.display') }}</p>
+          <div class="tlx-pills">
+            <button type="button" class="tlx-pill" :aria-pressed="display.contrast" data-testid="explorer-contrast" @click="display.contrast = !display.contrast">
+              {{ t('explorer.settings.contrast') }}
+            </button>
+            <button type="button" class="tlx-pill" :aria-pressed="display.calm" data-testid="explorer-calm" @click="display.calm = !display.calm">
+              {{ t('explorer.settings.calm') }}
+            </button>
+          </div>
+        </section>
+      </ExplorerNotes>
       <ExplorerNotes v-else-if="panel === 'dating'" v-show="!folded.details" id="tlx-details" name="dating" @action="panel = 'details'" />
       <ExplorerDetails
         v-else

@@ -120,6 +120,9 @@ const nudgeY = (view: DOMRect, box: DOMRect) =>
  * the view shows its start), and vertically moved only as far as needed, so
  * as much of the other band as possible stays visible.
  */
+// The page's reduced-motion setting (a class on the Explorer root) also covers scripted scrolling.
+const glide = (): ScrollBehavior => (scroller.value?.closest('.is-calm') ? 'auto' : 'smooth')
+
 function reveal(behavior: ScrollBehavior) {
   const el = scroller.value
   const target = el?.querySelector<HTMLElement>('.is-selected')
@@ -140,7 +143,7 @@ function jumpTo(slug: string) {
   el.scrollBy({
     left: box.left >= view.right - EDGE ? box.left - view.left - EDGE : box.right <= view.left + EDGE ? box.right - view.right + EDGE : 0,
     top: nudgeY(view, box),
-    behavior: 'smooth',
+    behavior: glide(),
   })
   ;(item.querySelector<HTMLElement>('button') ?? item).focus({ preventScroll: true })
 }
@@ -153,7 +156,7 @@ function pick(slug: string) {
 }
 watch(() => props.selectedSlug, () => {
   if (pickedHere) pickedHere = false
-  else void nextTick(() => reveal('smooth'))
+  else void nextTick(() => reveal(glide()))
 })
 watch(() => [props.period.id, props.events], () => nextTick(() => { reveal('auto'); measure() }))
 watch(() => props.filter, () => nextTick(measure))
@@ -184,7 +187,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
       <p data-testid="explorer-range">{{ visibleLabel }}</p>
     </header>
 
-    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" @scroll.passive="measure">
+    <!-- focusable so the arrow keys scroll it -->
+    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" tabindex="0" @scroll.passive="measure">
       <div class="tlx-track" :style="{ width: trackWidth + 'px' }">
         <div class="tlx-years" aria-hidden="true">
           <span v-for="tick in ticks" :key="tick.year" :style="{ left: tick.x + 'px' }">{{ tick.label }}</span>

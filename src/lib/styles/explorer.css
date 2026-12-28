@@ -80,7 +80,7 @@
   text-decoration: none;
 }
 .tlx :where(button, a) { cursor: pointer; }
-.tlx :where(p, h1, h2, ul) { margin: 0; padding: 0; }
+.tlx :where(p, h1, h2, h3, ul) { margin: 0; padding: 0; }
 .tlx :where(ul) { list-style: none; }
 .tlx :where(img) { display: block; flex: none; }
 .tlx :where([aria-disabled='true']) { cursor: default; }
@@ -151,7 +151,6 @@
 
 .tlx-header-actions { display: flex; align-items: center; margin-left: auto; }
 .tlx-saved { position: relative; z-index: 2; margin-right: 62px; }
-.tlx-saved .tlx-menu { right: -12px; width: 260px; }
 .tlx-faq { margin-right: 32px; color: var(--tlx-dark-text); font-size: 11px; font-weight: 600; text-transform: uppercase; }
 .tlx-locales {
   display: flex;
@@ -611,6 +610,44 @@
 .tlx-scale > .tlx-hint { margin-top: 28px; font-size: 10px; }
 .tlx-card.tlx-scale-guide { width: 100%; margin-top: 27px; padding: 25px 20px 34px; box-shadow: none; font-size: 12px; font-weight: 500; }
 
+/* ── Search results and saved entries (Figma "Search and source details", "Saved collections and share") ── */
+.tlx-field { display: flex; gap: 12px; margin-top: 19px; }
+.tlx-field input { flex: 1 1 0; min-width: 0; max-width: 570px; height: 38px; padding: 0 12px; border: 1px solid var(--tlx-border); border-radius: 6px; background: var(--tlx-surface); font-size: 11px; font-weight: 500; }
+.tlx-field .tlx-button { width: 145px; height: 38px; border-radius: 6px; font-weight: 700; }
+.tlx-found .tlx-pills { margin-top: 18px; }
+.tlx-found > .tlx-hint { margin-top: 18px; font-size: 11px; }
+.tlx-results li { position: relative; margin-top: 14px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); box-shadow: var(--tlx-shadow); }
+.tlx-results li.is-picked { border-color: var(--tlx-accent); }
+.tlx-result { display: block; width: 100%; padding: 12px 110px 14px 16px; border-radius: 8px; color: var(--tlx-muted); font-size: 10px; line-height: 12px; }
+.tlx-result .tlx-label { display: block; color: var(--tlx-accent); font-size: 9px; line-height: 11px; }
+.tlx-result strong { display: block; margin: 7px 0 6px; color: var(--tlx-ink); font-size: 14px; line-height: 17px; }
+.tlx-result-view { position: absolute; top: 50%; right: 21px; padding: 8px 16px; transform: translateY(-50%); color: var(--tlx-accent); font-size: 11px; font-weight: 700; }
+
+.tlx-collections .tlx-card { margin-top: 22px; padding: 21px 21px 31px; }
+.tlx-collections > .tlx-hint + .tlx-card { margin-top: 36px; }
+.tlx-collection h3 { margin-top: 13px; font-size: 21px; line-height: 28px; }
+.tlx-collection .tlx-pills { margin-top: 20px; }
+.tlx-share strong { display: block; margin-top: 15px; font-size: 16px; line-height: 19px; }
+.tlx-share .tlx-field { margin-top: 25px; }
+.tlx-share .tlx-field input { max-width: 498px; }
+.tlx-share .tlx-field .tlx-button { width: 137px; }
+.tlx-share .tlx-field + .tlx-hint { margin-top: 20px; font-size: 10px; }
+
+/* ── Display settings: stronger text and borders, no motion ── */
+.tlx.is-contrast {
+  --tlx-muted: #45362c;
+  --tlx-border: #8f775e;
+  --tlx-accent: #0c4f4b;
+  --tlx-tan: #7a5632;
+  --tlx-grid: #c9b79c;
+  --tlx-person-border: #8f6f45;
+  --tlx-canvas-border: #9a7d55;
+  --tlx-dark-border: #a58d78;
+  --tlx-dark-label: #e6d9c7;
+  --tlx-dark-muted: #f0e6d8;
+}
+.tlx.is-calm, .tlx.is-calm *, .tlx.is-calm *::before, .tlx.is-calm *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+
 /* ── Notes: explanatory text in the details panel's place ── */
 .tlx-notes { padding-top: 33px; font-size: 11px; line-height: 13px; }
 .tlx-notes > .tlx-label { color: var(--tlx-accent); }
@@ -622,6 +659,8 @@
 .tlx-notes section > * + * { margin-top: 13px; }
 .tlx-notes section > strong { display: block; font-size: 13px; line-height: 16px; }
 .tlx-notes section > strong + p { margin-top: 8px; color: var(--tlx-muted); }
+.tlx-notes section > p:not(.tlx-label) { white-space: pre-line; }
+.tlx-notes section > .tlx-label + p { font-weight: 500; line-height: 27px; }
 .tlx-notes-a .tlx-label { color: var(--tlx-accent); }
 .tlx-notes-b .tlx-label { color: var(--tlx-tan); }
 .tlx-notice { min-height: 102px; margin-top: 24px; padding: 15px 14px 22px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-notice); }
@@ -640,6 +679,7 @@
   font-size: 11px;
   font-weight: 600;
   line-height: 16px;
+  text-align: center;
   white-space: nowrap;
 }
 .tlx-button:disabled { opacity: 0.45; cursor: default; }

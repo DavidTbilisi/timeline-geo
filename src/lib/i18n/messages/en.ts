@@ -121,7 +121,45 @@ export const engineMessagesEn = {
       note: 'Periods are grouped by era; widths are not to scale.',
       guidance: 'Zoom in for people, lifespans and events.',
     },
+    search: {
+      label: 'Search',
+      title: 'Results for “{query}”',
+      submit: 'Search',
+      view: 'View',
+      capped: 'Showing the first {count} matches',
+    },
+    collection: {
+      label: 'Saved',
+      byPeriod: 'By period',
+      title: 'Saved for later',
+      subtitle: 'Keep people and events together for study.',
+      count: 'No saved items | 1 saved item | {n} saved items',
+    },
+    share: {
+      label: 'Share this view',
+      title: 'Keep the current context',
+      hint: 'The link reopens this period with the same selection, zoom and filters.',
+      copy: 'Copy link',
+      copied: 'Copied',
+      note: 'Saved entries stay in this browser; the link does not include them.',
+    },
+    settings: {
+      textSize: 'Text size',
+      smaller: 'Smaller text',
+      default: 'Default',
+      larger: 'Larger text',
+      contrast: 'High contrast',
+      calm: 'Reduced motion',
+    },
     notes: {
+      display: {
+        label: 'Display & accessibility',
+        title: 'Make it yours',
+        sections: {
+          keyboard: { label: 'Keyboard', text: 'Tab · Move between controls\nArrow keys · Scroll the timeline\nEnter · Select the focused entry' },
+        },
+        action: 'Back to timeline',
+      },
       compare: {
         label: 'Compare people',
         title: 'At a glance',
