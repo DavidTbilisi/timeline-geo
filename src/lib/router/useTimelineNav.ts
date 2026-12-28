@@ -14,6 +14,9 @@ export function useTimelineNav() {
     toHome: (opts?: NavOptions) => go({ name: ROUTE_NAMES.home }, opts),
     toPeriod: (slug: string, opts?: NavOptions) => go({ name: ROUTE_NAMES.period, params: { slug } }, opts),
     toEvent: (slug: string, opts?: NavOptions) => go({ name: ROUTE_NAMES.event, params: { slug } }, opts),
+    /** Whether the app mounted the Explorer view under `ROUTE_NAMES.explorer`. */
+    hasExplorer: router.hasRoute(ROUTE_NAMES.explorer),
+    toExplorer: (slug: string, opts?: NavOptions) => go({ name: ROUTE_NAMES.explorer, params: { slug } }, opts),
     isPeriodRoute: (route: RouteLocationNormalizedLoaded) => route.name === ROUTE_NAMES.period,
     isEventRoute: (route: RouteLocationNormalizedLoaded) => route.name === ROUTE_NAMES.event,
   }

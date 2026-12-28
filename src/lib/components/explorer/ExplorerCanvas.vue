@@ -19,7 +19,7 @@ const props = defineProps<{
   selectedSlug: string | null
   zoom: number
 }>()
-const emit = defineEmits<{ select: [slug: string] }>()
+const emit = defineEmits<{ select: [slug: string]; dating: [] }>()
 
 const { t } = useI18n()
 const { l } = useLocalized()
@@ -69,9 +69,14 @@ const people = computed(() => {
 })
 const points = computed(() => {
   const list = props.filter === 'people' ? [] : props.events.filter((e) => e.kind !== 'person')
-  const boxes = list.map((e) => ({ left: x(e.start) - MARKER_RADIUS, right: x(e.start) - MARKER_RADIUS + POINT_WIDTH }))
+  // An event that lasts draws a line to its end year (cut off at the track's end) and keeps its row clear that far.
+  const spans = list.map((e) => (e.end > e.start ? Math.min(x(e.end), trackWidth.value) - x(e.start) : 0))
+  const boxes = list.map((e, i) => {
+    const left = x(e.start) - MARKER_RADIUS
+    return { left, right: left + Math.max(POINT_WIDTH, MARKER_RADIUS + spans[i]) }
+  })
   const rows = packRows(boxes, 12)
-  return list.map((event, i) => ({ event, left: boxes[i].left, row: rows[i] }))
+  return list.map((event, i) => ({ event, left: boxes[i].left, row: rows[i], span: spans[i] }))
 })
 const rowCount = (items: { row: number }[]) => Math.max(0, ...items.map((i) => i.row + 1))
 const selectedPoint = computed(() => points.value.find((p) => p.event.slug === props.selectedSlug))
@@ -233,12 +238,15 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
                   <small>{{ dates(it.event) }}<template v-if="it.event.slug === selectedSlug">&nbsp;&nbsp;·&nbsp;&nbsp;{{ t('explorer.selected') }}</template></small>
                   <strong>{{ l(it.event.title) }}</strong>
                 </span>
+                <i v-if="it.span" class="tlx-point-span" :style="{ width: it.span + 'px' }" />
               </button>
             </div>
           </div>
         </div>
       </div>
     </div>
+
+    <p v-if="!people.length && !points.length" class="tlx-empty">{{ t('explorer.noMatches') }}</p>
 
     <!-- Only while the view is empty: one arrow per direction that has entries. -->
     <button
@@ -254,7 +262,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
     <footer class="tlx-canvas-foot">
       <p>{{ t('explorer.dragHint') }}</p>
-      <p>{{ t('explorer.chronologyHint') }}</p>
+      <button type="button" data-testid="explorer-dating-open" @click="emit('dating')">{{ t('explorer.chronologyHint') }}</button>
     </footer>
   </section>
 </template>

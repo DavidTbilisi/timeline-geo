@@ -1,5 +1,5 @@
 export { periodForYear, periodForPx, projectYear, yearAtPx } from './projection'
-export { formatYear, formatDateRange, type EraLabels, type DateRangeOptions } from './dates'
+export { formatYear, formatDateRange, parseYear, type EraLabels, type DateRangeOptions } from './dates'
 export { layoutEvents, rowTop, footprint, eventHeight, type LayoutDiagnostics } from './layoutEvents'
 export { computeBandOffsets } from './banding'
-export { packRows, tickStep, nearestOffscreen } from './explorer'
+export { packRows, tickStep, nearestOffscreen, median } from './explorer'

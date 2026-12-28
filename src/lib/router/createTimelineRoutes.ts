@@ -7,6 +7,8 @@ export const ROUTE_NAMES = {
   home: 'timeline-home',
   period: 'timeline-period',
   event: 'timeline-event',
+  /** Not created by `createTimelineRoutes`: give this name to the route that mounts `ExplorerPage` and the menu links to it. */
+  explorer: 'timeline-explorer',
 } as const
 
 export interface TimelineViews {

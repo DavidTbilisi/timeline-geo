@@ -71,6 +71,74 @@ test.describe('Explorer view', () => {
     expect((await canvas.boundingBox())!.width).toBeCloseTo(before, 0)
   })
 
+  test('the statistics view counts the period and returns to the timeline', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(0)
+    // Egypt to Canaan holds 12 people and 7 events.
+    await expect(page.locator('[data-testid="explorer-stats-people"]')).toHaveText('12')
+    await expect(page.locator('[data-testid="explorer-stats-events"]')).toHaveText('7')
+    await expect(page.locator('.tlx-bars li:not(.tlx-bars-axis)')).toHaveCount(12)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-stats"]')).toHaveCount(0)
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+  })
+
+  test('the statistics view is in the URL, so a reload keeps it', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page).toHaveURL(/view=statistics/)
+    await page.reload()
+    await expect(page.locator('[data-testid="explorer-stats"]')).toHaveCount(1)
+  })
+
+  test('the filters popover narrows the canvas to a year range', async ({ page }) => {
+    await page.click('[data-testid="explorer-filters-open"]')
+    // A bare number takes the period's era (BC here); a suffix is read as written.
+    await page.fill('[data-testid="explorer-filter-from"]', '1500')
+    await page.fill('[data-testid="explorer-filter-to"]', '1480 BC')
+    await page.click('[data-testid="explorer-filter-apply"]')
+    await expect(page.locator('[data-testid="explorer-filters"]')).toHaveCount(0)
+    await expect(page.locator('.tlx-point')).toHaveCount(1)
+    await expect(page.locator('.tlx-point[data-slug="moses-flees"]')).toHaveCount(1)
+    // Moses was alive in those years; Joshua was not born yet.
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-person[data-slug="joshua"]')).toHaveCount(0)
+  })
+
+  test('the filters popover refuses text that is not a year', async ({ page }) => {
+    await page.click('[data-testid="explorer-filters-open"]')
+    await page.fill('[data-testid="explorer-filter-from"]', 'soon')
+    await expect(page.locator('[data-testid="explorer-filter-apply"]')).toBeDisabled()
+  })
+
+  test('full screen strips the page down to the canvas and its filters', async ({ page }) => {
+    await page.click('[data-testid="explorer-fullscreen"]')
+    await expect(page.locator('.tlx-frame.is-fullscreen')).toHaveCount(1)
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('.tlx-canvas')).toBeVisible()
+    await page.click('[data-testid="explorer-fullscreen-exit"]')
+    await expect(page.locator('.tlx-frame.is-fullscreen')).toHaveCount(0)
+    await expect(page.locator('.tlx-sidebar')).toBeVisible()
+  })
+
+  test('the chronology hint opens notes on how dates are shown', async ({ page }) => {
+    await page.click('[data-testid="explorer-dating-open"]')
+    await expect(page.locator('[data-testid="explorer-notes-dating"]')).toHaveCount(1)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-details"]')).toHaveCount(1)
+  })
+
+  test('an event that lasts draws a line to its end year', async ({ page }) => {
+    await page.goto('/explore/revelation-prophecies')
+    await page.waitForSelector('.tlx-point')
+    await expect(page.locator('.tlx-point-span').first()).toBeVisible()
+  })
+
+  test('the classic menu links to the Explorer view of the period on screen', async ({ page }) => {
+    await page.goto('/period/the-judges')
+    await page.click('[data-testid="explorer-link"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+  })
+
   test('the filter chips hide one band at a time', async ({ page }) => {
     await page.click('[data-testid="explorer-filter-people"]')
     await expect(page.locator('.tlx-point')).toHaveCount(0)

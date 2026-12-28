@@ -3,8 +3,6 @@ import { RouterLink } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useTimelineConfig } from '../../config'
 import { useLocalized } from '../../i18n'
-import iconJourney from '../../assets/explorer/icon-journey-inverse.svg'
-import iconTeaching from '../../assets/explorer/icon-teaching-inverse.svg'
 
 const emit = defineEmits<{ locale: [code: string] }>()
 
@@ -27,15 +25,6 @@ const config = useTimelineConfig()
     </nav>
 
     <div class="tlx-sidebar-foot">
-      <!-- Shown in the design; these features do not exist yet. -->
-      <ul class="tlx-study">
-        <li aria-disabled="true" :title="t('explorer.unavailable')">
-          <img :src="iconJourney" width="15" height="15" alt="" />{{ t('explorer.guidedJourneys') }}
-        </li>
-        <li aria-disabled="true" :title="t('explorer.unavailable')">
-          <img :src="iconTeaching" width="15" height="15" alt="" />{{ t('explorer.teachingTools') }}
-        </li>
-      </ul>
       <hr />
       <p class="tlx-label">{{ t('explorer.display') }}</p>
       <p class="tlx-display">

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { nearestOffscreen, packRows, tickStep } from '@lib/layout'
+import { median, nearestOffscreen, packRows, parseYear, tickStep } from '@lib/layout'
 
 describe('explorer layout helpers', () => {
   it('packs overlapping boxes into separate rows and reuses a row once it is free', () => {
@@ -32,5 +32,23 @@ describe('explorer layout helpers', () => {
     expect(nearestOffscreen(view, [box(0, 120), box(60, 120), box(300, 0), box(150, 400)])).toEqual({ left: 1, right: 2, down: 3 })
     expect(nearestOffscreen(view, [box(0, 120), box(150, 150)])).toEqual({})
     expect(nearestOffscreen(view, [])).toEqual({})
+  })
+
+  it('takes the middle value, or the mean of the two middle values', () => {
+    expect(median([120, 126, 123])).toBe(123)
+    expect(median([110, 120, 80, 100])).toBe(105)
+    expect(median([])).toBeNaN()
+  })
+
+  it('reads a typed year, taking the period’s era for a bare number', () => {
+    const labels = { bc: 'ძვ.წ.', ad: 'ახ.წ.' }
+    expect(parseYear('1500', labels, true)).toBe(-1500)
+    expect(parseYear('1500', labels, false)).toBe(1500)
+    expect(parseYear(' 30 AD ', labels, true)).toBe(30)
+    expect(parseYear('1446 bc', labels, false)).toBe(-1446)
+    expect(parseYear('1446 ძვ.წ.', labels, false)).toBe(-1446)
+    expect(parseYear('-4', labels, false)).toBe(-4)
+    expect(parseYear('soon', labels, true)).toBeNull()
+    expect(parseYear('12 apples', labels, true)).toBeNull()
   })
 })

@@ -45,3 +45,10 @@ export function nearestOffscreen(view: Box, boxes: readonly Box[]): Partial<Reco
   }
   return nearest
 }
+
+/** Middle value of a list: the mean of the two middle values when the count is even, NaN when empty. */
+export function median(values: readonly number[]): number {
+  const sorted = [...values].sort((a, b) => a - b)
+  const mid = sorted.length >> 1
+  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2
+}

@@ -228,6 +228,11 @@ const showDropdown = computed(() =>
         </TlMenuPanel>
       </div>
 
+      <!-- The Explorer view of the period on screen, when the app mounts one -->
+      <TlButton v-if="nav.hasExplorer" variant="secondary" data-testid="explorer-link" @click="nav.toExplorer(tlStore.activePeriodData.slug)">
+        {{ t('nav.explorer') }}
+      </TlButton>
+
       <!-- FAQ -->
       <TlButton variant="secondary" @click="showFaq = true">
         {{ t('nav.faq') }}
@@ -354,6 +359,10 @@ const showDropdown = computed(() =>
         @click="goToEvent(ev.slug)"
       />
     </TlMenuPanel>
+
+    <TlButton v-if="nav.hasExplorer" variant="secondary" class="w-full !justify-start" @click="nav.toExplorer(tlStore.activePeriodData.slug)">
+      {{ t('nav.explorer') }}
+    </TlButton>
 
     <!-- Mobile FAQ -->
     <TlButton

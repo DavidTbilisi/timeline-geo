@@ -32,3 +32,19 @@ export function formatDateRange(start: number, end: number, labels: EraLabels, o
     : `${formatYear(start, labels)}${sep}${formatYear(end, labels)}`
   return opts.showDuration ? `${range} (${end - start})` : range
 }
+
+/**
+ * Reads a typed year: `'1500 BC'`, `'30 AD'` or `'-1500'`. A bare number is
+ * BC when `bcByDefault` is set. Returns null when the text is not a year.
+ */
+export function parseYear(input: string, labels: EraLabels, bcByDefault: boolean): number | null {
+  const m = /^(-)?\s*(\d{1,5})\s*(.*)$/.exec(input.trim().toLowerCase())
+  if (!m) return null
+  const [, minus, digits, era] = m
+  const year = Number(digits)
+  if (minus) return era ? null : -year
+  if (!era) return bcByDefault ? -year : year
+  if ([labels.bc.toLowerCase(), 'bc', 'bce'].includes(era)) return -year
+  if ([labels.ad.toLowerCase(), 'ad', 'ce'].includes(era)) return year
+  return null
+}
