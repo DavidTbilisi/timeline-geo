@@ -18,6 +18,18 @@ const router = createRouter({ history: createWebHistory(), routes: timeline.rout
 
 Pass `views: { landing, timeline }` to swap the page components; the defaults are the engine's `LandingPage` and `TimelinePage`.
 
+## Explorer view
+
+`ExplorerPage` is a second period view: period navigation on the left, a canvas of people (events marked `"kind": "person"`, drawn as lifespan bars) and events (everything else, drawn at their start year) in the middle, and a details panel for the selected entry. It is not part of `timeline.routes`; mount it on a route of your own whose `:slug` param is a period slug:
+
+```ts
+import { ExplorerPage } from '@davidtbilisi/timeline-engine'
+
+routes: [{ path: '/explore/:slug', component: ExplorerPage }, ...timeline.routes]
+```
+
+Its labels live under the `explorer.*` messages and its colours and fonts under the `--tlx-*` custom properties (override them with `theme.cssVars`). It is laid out for desktop widths.
+
 `installRouterLogging(router)` logs navigations through the engine logger (on when `config.debug`).
 
 ## Navigating from your own components

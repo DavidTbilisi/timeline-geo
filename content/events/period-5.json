@@ -50,6 +50,7 @@
     "start": -1333,
     "end": -1233,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Salmon"
     },
@@ -182,6 +183,7 @@
     "start": -1273,
     "end": -1193,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Boaz"
     },
@@ -269,6 +271,7 @@
     "start": -1318,
     "end": -1217,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ehud"
     },
@@ -291,6 +294,7 @@
     "start": -1203,
     "end": -1123,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Obed"
     },
@@ -335,6 +339,7 @@
     "start": -1252,
     "end": -1152,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Gideon"
     },
@@ -357,6 +362,7 @@
     "start": -1197,
     "end": -1099,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Eli"
     },
@@ -401,6 +407,7 @@
     "start": -1129,
     "end": -1017,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Samuel"
     },
@@ -492,6 +499,7 @@
     "start": -1140,
     "end": -1020,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Jesse"
     },
@@ -513,6 +521,7 @@
     "start": -1119,
     "end": -1079,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Samson"
     },

@@ -6,6 +6,7 @@
     "start": -1950,
     "end": -1771,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Abraham"
     },
@@ -28,6 +29,7 @@
     "start": -1936,
     "end": -1809,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Sarah"
     },
@@ -50,6 +52,7 @@
     "start": -1925,
     "end": -1825,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Lot"
     },
@@ -282,6 +285,7 @@
     "start": -1860,
     "end": -1760,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Laban"
     },
@@ -303,6 +307,7 @@
     "start": -1860,
     "end": -1723,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ishmael"
     },
@@ -346,6 +351,7 @@
     "start": -1846,
     "end": -1666,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Isaac"
     },
@@ -452,6 +458,7 @@
     "start": -1825,
     "end": -1825,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Rebekah"
     },
@@ -494,6 +501,7 @@
     "start": -1786,
     "end": -1639,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jacob"
     },
@@ -516,6 +524,7 @@
     "start": -1786,
     "end": -1650,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Esau"
     },
@@ -604,6 +613,7 @@
     "start": -1726,
     "end": -1660,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Leah"
     },
@@ -625,6 +635,7 @@
     "start": -1724,
     "end": -1680,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Rachel"
     },
@@ -646,6 +657,7 @@
     "start": -1722,
     "end": -1665,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Zilpah"
     },
@@ -667,6 +679,7 @@
     "start": -1719,
     "end": -1659,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Bilhah"
     },
@@ -772,6 +785,7 @@
     "start": -1701,
     "end": -1611,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Reuben"
     },
@@ -793,6 +807,7 @@
     "start": -1700,
     "end": -1610,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Simeon"
     },
@@ -814,6 +829,7 @@
     "start": -1699,
     "end": -1562,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Levi"
     },
@@ -835,6 +851,7 @@
     "start": -1699,
     "end": -1599,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Dan"
     },
@@ -856,6 +873,7 @@
     "start": -1699,
     "end": -1595,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Gad"
     },
@@ -877,6 +895,7 @@
     "start": -1698,
     "end": -1598,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Judah"
     },
@@ -898,6 +917,7 @@
     "start": -1698,
     "end": -1600,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Naphtali"
     },
@@ -919,6 +939,7 @@
     "start": -1698,
     "end": -1596,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Asher"
     },
@@ -940,6 +961,7 @@
     "start": -1697,
     "end": -1594,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Issachar"
     },
@@ -961,6 +983,7 @@
     "start": -1696,
     "end": -1597,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Zebulun"
     },
@@ -1003,6 +1026,7 @@
     "start": -1695,
     "end": -1585,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Dinah"
     },
@@ -1024,6 +1048,7 @@
     "start": -1695,
     "end": -1585,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Joseph"
     },
@@ -1109,6 +1134,7 @@
     "start": -1680,
     "end": -1680,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Benjamin"
     },
@@ -1321,6 +1347,7 @@
     "start": -1663,
     "end": -1573,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Manasseh"
     },
@@ -1342,6 +1369,7 @@
     "start": -1660,
     "end": -1570,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Ephraim"
     },
@@ -1384,6 +1412,7 @@
     "start": -1658,
     "end": -1568,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Pharez (or Perez)"
     },

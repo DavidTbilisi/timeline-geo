@@ -11,7 +11,11 @@ const timeline = createTimeline(bibleConfig)
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: timeline.routes,
+  routes: [
+    // The Explorer view, beside the classic timeline: /explore/<period slug>.
+    { path: '/explore/:slug', name: 'explore', component: () => import('@lib/views/ExplorerPage.vue') },
+    ...timeline.routes,
+  ],
 })
 installRouterLogging(router)
 

@@ -9,6 +9,7 @@ import { useTimelineNav } from '../../router/useTimelineNav'
 import { builtinDetailTabs } from '../../plugins/builtinTabs'
 import type { DetailTabPlugin } from '../../plugins/types'
 import { useI18n } from 'vue-i18n'
+import { useRoute } from 'vue-router'
 import type { EventDetail as DetailType } from '../../types/detail'
 import { log } from '../../utils/log'
 
@@ -16,6 +17,7 @@ const tlStore = useTimelineStore()
 const eventsStore = useEventsStore()
 const favStore = useFavoritesStore()
 const nav = useTimelineNav()
+const route = useRoute()
 const { t } = useI18n()
 const { l } = useLocalized()
 const config = useTimelineConfig()
@@ -68,6 +70,8 @@ onMounted(async () => {
 function close() {
   log.ui('EventDetail close', { slug: slug.value })
   tlStore.closeEvent()
+  // Opened in place (e.g. from the Explorer), not through the event route: no URL to restore.
+  if (!nav.isEventRoute(route)) return
   const period = config.byId[tlStore.activePeriod] ?? config.periods[0]
   nav.toPeriod(period.slug, { replace: true })
 }

@@ -6,6 +6,7 @@
     "start": -2898,
     "end": -1948,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Noah"
     },
@@ -50,6 +51,7 @@
     "start": -2398,
     "end": -1798,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Japheth"
     },
@@ -72,6 +74,7 @@
     "start": -2343,
     "end": -1743,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ham"
     },
@@ -94,6 +97,7 @@
     "start": -2396,
     "end": -1796,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Shem"
     },
@@ -159,6 +163,7 @@
     "start": -2296,
     "end": -1858,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Arphaxad"
     },
@@ -180,6 +185,7 @@
     "start": -2295,
     "end": -1898,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Cush"
     },
@@ -222,6 +228,7 @@
     "start": -2268,
     "end": -1868,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Nimrod"
     },
@@ -244,6 +251,7 @@
     "start": -2261,
     "end": -1828,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Salah"
     },
@@ -265,6 +273,7 @@
     "start": -2231,
     "end": -1767,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Eber"
     },
@@ -307,6 +316,7 @@
     "start": -2197,
     "end": -1958,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Peleg"
     },
@@ -372,6 +382,7 @@
     "start": -2185,
     "end": -1945,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Job"
     },
@@ -394,6 +405,7 @@
     "start": -2167,
     "end": -1928,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Reu"
     },
@@ -415,6 +427,7 @@
     "start": -2135,
     "end": -1905,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Serug"
     },
@@ -436,6 +449,7 @@
     "start": -2105,
     "end": -1957,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Nahor"
     },
@@ -457,6 +471,7 @@
     "start": -2076,
     "end": -1871,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Terah"
     },
@@ -478,6 +493,7 @@
     "start": -1949,
     "end": -1879,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Haran"
     },

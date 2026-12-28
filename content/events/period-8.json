@@ -6,6 +6,7 @@
     "start": -620,
     "end": -588,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Ezekiel's Wife"
     },
@@ -27,6 +28,7 @@
     "start": -620,
     "end": -530,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Neri"
     },
@@ -48,6 +50,7 @@
     "start": -616,
     "end": -597,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Jehoiachin"
     },
@@ -132,6 +135,7 @@
     "start": -600,
     "end": -560,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Evil-Merodach"
     },
@@ -153,6 +157,7 @@
     "start": -600,
     "end": -519,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Salathiel (or Shealtiel)"
     },
@@ -300,6 +305,7 @@
     "start": -580,
     "end": -539,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Belshazzar"
     },
@@ -322,6 +328,7 @@
     "start": -570,
     "end": -522,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Cambyses"
     },
@@ -427,6 +434,7 @@
     "start": -553,
     "end": -522,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Cambyses II"
     },
@@ -617,6 +625,7 @@
     "start": -519,
     "end": -465,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Xerxes I"
     },
@@ -639,6 +648,7 @@
     "start": -491,
     "end": -401,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Esther"
     },
@@ -661,6 +671,7 @@
     "start": -490,
     "end": -423,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Artaxerxes I"
     },
@@ -704,6 +715,7 @@
     "start": -475,
     "end": -400,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Abiud"
     },
@@ -767,6 +779,7 @@
     "start": -473,
     "end": -403,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Nehemiah"
     },
@@ -789,6 +802,7 @@
     "start": -470,
     "end": -390,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Rhesa"
     },
@@ -810,6 +824,7 @@
     "start": -457,
     "end": -405,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Darius II"
     },
@@ -897,6 +912,7 @@
     "start": -455,
     "end": -392,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Eliakim"
     },
@@ -918,6 +934,7 @@
     "start": -450,
     "end": -370,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Joanna (or Joanan)"
     },
@@ -939,6 +956,7 @@
     "start": -445,
     "end": -359,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Artaxerxes II"
     },
@@ -1045,6 +1063,7 @@
     "start": -435,
     "end": -341,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Azor"
     },
@@ -1087,6 +1106,7 @@
     "start": -430,
     "end": -380,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Juda (or Joda)"
     },
@@ -1108,6 +1128,7 @@
     "start": -400,
     "end": -338,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Artaxerxes III"
     },
@@ -1130,6 +1151,7 @@
     "start": -400,
     "end": -312,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Joseph (or Josech)"
     },
@@ -1151,6 +1173,7 @@
     "start": -380,
     "end": -300,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Semei"
     },
@@ -1172,6 +1195,7 @@
     "start": -360,
     "end": -300,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Mattathias"
     },
@@ -1193,6 +1217,7 @@
     "start": -356,
     "end": -323,
     "type": "major",
+    "kind": "person",
     "size": "small",
     "title": {
       "en": "Alexander the Great"
@@ -1216,6 +1241,7 @@
     "start": -340,
     "end": -280,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Maath"
     },
@@ -1258,6 +1284,7 @@
     "start": -320,
     "end": -270,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Nagge (or Naggai)"
     },
@@ -1279,6 +1306,7 @@
     "start": -295,
     "end": -215,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Esli"
     },
@@ -1300,6 +1328,7 @@
     "start": -260,
     "end": -180,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Naum (or Nahum)"
     },
@@ -1321,6 +1350,7 @@
     "start": -230,
     "end": -170,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Amos"
     },
@@ -1342,6 +1372,7 @@
     "start": -205,
     "end": -125,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Mattathias"
     },
@@ -1363,6 +1394,7 @@
     "start": -180,
     "end": -120,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Joseph"
     },
@@ -1447,6 +1479,7 @@
     "start": -155,
     "end": -96,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Janna (or Jannai)"
     },
@@ -1468,6 +1501,7 @@
     "start": -132,
     "end": -70,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Melchi (or Melki)"
     },
@@ -1489,6 +1523,7 @@
     "start": -105,
     "end": -50,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Levi"
     },

@@ -29,6 +29,8 @@ export interface TimelineEventInput {
   /** End year; equal to `start` for point events. */
   end: number
   type: 'major' | 'minor'
+  /** `'person'` marks a lifespan, which the Explorer view draws as a bar. Omit for events. */
+  kind?: 'person'
   /** `'small'` renders a compact major card. Defaults to `'normal'`. */
   size?: 'normal' | 'small'
   title: LocalizedString

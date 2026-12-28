@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
 import type { LaidOutEvent } from '../../types'
-import { useI18n } from 'vue-i18n'
 import { useTimelineConfig } from '../../config'
-import { useLocalized, localizeEraTokens } from '../../i18n'
-import { formatDateRange } from '../../layout'
+import { useLocalized } from '../../i18n'
+import { useEventDates } from '../../composables/useEventDates'
 import { htmlToPlainText } from '../../utils/htmlText'
 import { resolveAsset } from '../../theme'
 import { log } from '../../utils/log'
@@ -24,25 +23,14 @@ function onClick() {
   log.ui('EventItem click', { slug: props.event.slug, type: props.event.type, period: props.event.period })
   emit('click', props.event)
 }
-const { locale, t } = useI18n()
-const { l, pick } = useLocalized()
+const { l } = useLocalized()
+const dateLabel = useEventDates()
 const config = useTimelineConfig()
 
 const imageError = ref(false)
 
 const title = computed(() => l(props.event.title))
-// Localize the BC/AD suffix in the date subtitle. A label authored in the
-// active locale is used as-is; one borrowed from a fallback locale gets its
-// era tokens substituted with the localized abbreviations. See issue #47.
-const dates = computed(() => {
-  const entry = pick(props.event.dates)
-  if (!entry) {
-    return formatDateRange(props.event.start, props.event.end,
-      { bc: t('timeline.bc'), ad: t('timeline.ad') }, { showDuration: props.event.type === 'major' })
-  }
-  if (entry.locale === locale.value) return entry.text
-  return localizeEraTokens(entry.text, { bc: t('timeline.bc'), ad: t('timeline.ad') })
-})
+const dates = computed(() => dateLabel(props.event))
 // Plain-text version for use inside title/alt attributes (browsers don't
 // decode HTML inside attributes; raw <span> and entities would be visible).
 const datesPlain = computed(() => htmlToPlainText(dates.value))

@@ -61,6 +61,8 @@ export const bibleConfig = defineTimelineConfig({
       script: "'hoeflernew_-swashitalic', 'Noto Serif Georgian', serif",
       serif: 'Georgia, serif',
     },
+    // Explorer headings: Playfair Display has no Georgian glyphs, so KA text falls through to Noto Serif Georgian.
+    cssVars: { '--tlx-font-title': "'Playfair Display', 'Noto Serif Georgian', Georgia, serif" },
   },
   i18n: { messages: bibleMessages },
   content: { welcome: site.welcome, faq },

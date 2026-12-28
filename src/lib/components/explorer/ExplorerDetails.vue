@@ -1,0 +1,96 @@
+<script setup lang="ts">
+import { computed, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
+import type { EventDetail, LaidOutEvent, ResolvedPeriod } from '../../types'
+import { useLocalized } from '../../i18n'
+import { useEventsStore } from '../../stores/events'
+import { useFavoritesStore } from '../../stores/favorites'
+import { useEventDates } from '../../composables/useEventDates'
+import { htmlToPlainText } from '../../utils/htmlText'
+
+const props = defineProps<{ event: LaidOutEvent | null; period: ResolvedPeriod }>()
+const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug: string] }>()
+
+const { t } = useI18n()
+const { l } = useLocalized()
+const eventsStore = useEventsStore()
+const favStore = useFavoritesStore()
+const dateLabel = useEventDates()
+
+const detail = ref<EventDetail | null>(null)
+watch(() => props.event?.slug, async (slug) => {
+  detail.value = null
+  if (!slug) return
+  const loaded = await eventsStore.loadDetail(slug)
+  if (slug === props.event?.slug) detail.value = loaded
+}, { immediate: true })
+
+const person = computed(() => props.event?.kind === 'person')
+const periodName = computed(() => l(props.period.name))
+const overview = computed(() =>
+  htmlToPlainText(l(detail.value?.description))
+  || t(person.value ? 'explorer.overviewPerson' : 'explorer.overviewEvent', { period: periodName.value }),
+)
+const saved = computed(() => !!props.event && favStore.isFavorite(props.event.slug))
+function toggleSaved() {
+  const e = props.event
+  if (e) favStore.toggle(e.slug, { slug: e.slug, title: e.title, period: e.period })
+}
+
+// Related entries carry no dates; take them from whichever periods are loaded.
+const loadedEvents = computed(() => new Map(Object.values(eventsStore.byPeriod).flat().map((e) => [e.slug, e])))
+// The first four; the full list is in the detail overlay's Related tab.
+const related = computed(() =>
+  (detail.value?.related ?? []).slice(0, 4).map((r) => ({ ...r, event: loadedEvents.value.get(r.slug) })),
+)
+async function pickRelated(slug: string) {
+  const periodId = loadedEvents.value.get(slug)?.period ?? (await eventsStore.loadDetail(slug))?.period
+  if (periodId != null) emit('select', slug, periodId)
+}
+</script>
+
+<template>
+  <aside class="tlx-details" data-testid="explorer-details">
+    <template v-if="event">
+      <div class="tlx-details-top">
+        <p class="tlx-label">{{ t(person ? 'explorer.selectedPerson' : 'explorer.selectedEvent') }}</p>
+        <button type="button" :aria-pressed="saved" @click="toggleSaved">{{ t(saved ? 'explorer.saved' : 'explorer.save') }}</button>
+      </div>
+      <h2 class="tlx-serif">{{ l(event.title) }}</h2>
+      <p class="tlx-details-date">{{ htmlToPlainText(dateLabel(event)) }}</p>
+      <p class="tlx-label tlx-kind">{{ t(person ? 'explorer.person' : 'explorer.event') }}</p>
+
+      <p class="tlx-label">{{ t('explorer.overview') }}</p>
+      <p class="tlx-details-body">{{ overview }}</p>
+      <hr />
+      <dl class="tlx-facts">
+        <div>
+          <dt class="tlx-label">{{ t('explorer.period') }}</dt>
+          <dd>{{ periodName }}</dd>
+        </div>
+        <div>
+          <dt class="tlx-label">{{ t('explorer.dateInTimeline') }}</dt>
+          <dd>{{ htmlToPlainText(dateLabel(event)) }}</dd>
+        </div>
+      </dl>
+      <button type="button" class="tlx-details-open" @click="emit('open', event.slug)">
+        {{ t(person ? 'explorer.explorePerson' : 'explorer.exploreEvent') }}
+      </button>
+
+      <div v-if="related.length" class="tlx-related">
+        <p class="tlx-label">{{ t('explorer.related') }}</p>
+        <ul>
+          <li v-for="r in related" :key="r.slug">
+            <button type="button" @click="pickRelated(r.slug)">
+              {{ l(r.title) }}
+              <span v-if="r.event">{{ htmlToPlainText(dateLabel(r.event)) }}</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </template>
+    <p v-else class="tlx-details-body">{{ t('explorer.nothingSelected') }}</p>
+
+    <p class="tlx-details-note">{{ t('explorer.datesNote') }}</p>
+  </aside>
+</template>

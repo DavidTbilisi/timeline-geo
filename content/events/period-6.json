@@ -6,6 +6,7 @@
     "start": -1082,
     "end": -1010,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Saul"
     },
@@ -28,6 +29,7 @@
     "start": -1062,
     "end": -1010,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jonathan"
     },
@@ -50,6 +52,7 @@
     "start": -1050,
     "end": -1010,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ishbosheth"
     },
@@ -95,6 +98,7 @@
     "start": -1040,
     "end": -970,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "David"
     },
@@ -415,6 +419,7 @@
     "start": -1015,
     "end": -969,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Mephibosheth"
     },
@@ -564,6 +569,7 @@
     "start": -1010,
     "end": -987,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Amnon"
     },
@@ -585,6 +591,7 @@
     "start": -1009,
     "end": -937,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Bathsheba"
     },
@@ -607,6 +614,7 @@
     "start": -1009,
     "end": -978,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Absalom"
     },
@@ -826,6 +834,7 @@
     "start": -989,
     "end": -931,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Solomon"
     },
@@ -976,6 +985,7 @@
     "start": -972,
     "end": -913,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Rehoboam"
     },
@@ -1212,6 +1222,7 @@
     "start": -937,
     "end": -857,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Menan"
     },
@@ -1233,6 +1244,7 @@
     "start": -936,
     "end": -870,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Asa"
     },
@@ -1254,6 +1266,7 @@
     "start": -933,
     "end": -909,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Nadab"
     },
@@ -1276,6 +1289,7 @@
     "start": -933,
     "end": -886,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Baasha"
     },

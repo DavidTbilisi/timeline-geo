@@ -1,0 +1,260 @@
+<script setup lang="ts">
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
+import type { LaidOutEvent, ResolvedPeriod } from '../../types'
+import { useTimelineConfig } from '../../config'
+import { useLocalized } from '../../i18n'
+import { formatDateRange, formatYear, nearestOffscreen, packRows, tickStep } from '../../layout'
+import { useDragScroll } from '../../composables/useDragScroll'
+import { useEventDates } from '../../composables/useEventDates'
+import { htmlToPlainText } from '../../utils/htmlText'
+import medallionTint from '../../assets/explorer/medallion-tint.svg'
+import anonymousBust from '../../assets/explorer/anonymous-bust.svg'
+
+const props = defineProps<{
+  period: ResolvedPeriod
+  /** Every event of the period; `filter` only hides a band, so the year range stays put. */
+  events: LaidOutEvent[]
+  filter: 'all' | 'people' | 'events'
+  selectedSlug: string | null
+  zoom: number
+}>()
+const emit = defineEmits<{ select: [slug: string] }>()
+
+const { t } = useI18n()
+const { l } = useLocalized()
+const config = useTimelineConfig()
+const dateLabel = useEventDates()
+const dates = (e: LaidOutEvent) => htmlToPlainText(dateLabel(e))
+
+// Geometry of the Figma frame (px).
+const PAD = 13 // track edge to the first year line
+const PERSON_PITCH = 64 // 48 bar + 16 gap
+const PERSON_MIN = 56 // keeps the medallion visible on a very short span
+const POINT_PITCH = 68 // 48 card + 20 gap
+const POINT_WIDTH = 257 // marker + card
+const MARKER_RADIUS = 5.5
+const TOP = 48 // sticky year row + margin
+const EDGE = 24 // an entry this close to the view's edge does not count as on screen
+
+const eraLabels = computed(() => ({ bc: t('timeline.bc'), ad: t('timeline.ad') }))
+const scale = computed(() => props.period.pxPerYear * props.zoom)
+const step = computed(() => tickStep(scale.value))
+
+/** Years covered: the period plus anything drawn past it, rounded out to whole ticks. An event is drawn at its start year only. */
+const range = computed(() => {
+  const next = config.periods[props.period.index + 1]?.startYear ?? config.layout.endYear
+  const lo = Math.min(props.period.startYear, ...props.events.map((e) => e.start))
+  const hi = Math.max(next, ...props.events.map((e) => (e.kind === 'person' ? e.end : e.start)))
+  return { start: Math.floor(lo / step.value) * step.value, end: Math.ceil(hi / step.value) * step.value }
+})
+const x = (year: number) => PAD + (year - range.value.start) * scale.value
+const trackWidth = computed(() => x(range.value.end) + POINT_WIDTH)
+
+const ticks = computed(() => {
+  const { start, end } = range.value
+  const mixedEras = start < 0 && end > 0
+  const out: { year: number; x: number; label: string }[] = []
+  for (let year = start; year <= end; year += step.value) {
+    out.push({ year, x: x(year), label: mixedEras ? formatYear(year, eraLabels.value) : String(Math.abs(year)) })
+  }
+  return out
+})
+
+const people = computed(() => {
+  const list = props.filter === 'events' ? [] : props.events.filter((e) => e.kind === 'person')
+  const boxes = list.map((e) => ({ left: x(e.start), right: x(e.start) + Math.max((e.end - e.start) * scale.value, PERSON_MIN) }))
+  const rows = packRows(boxes, 12)
+  return list.map((event, i) => ({ event, left: boxes[i].left, width: boxes[i].right - boxes[i].left, row: rows[i] }))
+})
+const points = computed(() => {
+  const list = props.filter === 'people' ? [] : props.events.filter((e) => e.kind !== 'person')
+  const boxes = list.map((e) => ({ left: x(e.start) - MARKER_RADIUS, right: x(e.start) - MARKER_RADIUS + POINT_WIDTH }))
+  const rows = packRows(boxes, 12)
+  return list.map((event, i) => ({ event, left: boxes[i].left, row: rows[i] }))
+})
+const rowCount = (items: { row: number }[]) => Math.max(0, ...items.map((i) => i.row + 1))
+const selectedPoint = computed(() => points.value.find((p) => p.event.slug === props.selectedSlug))
+
+// ── Scrolling ──
+const scroller = ref<HTMLElement | null>(null)
+const { isDragging, mount } = useDragScroll(
+  scroller,
+  () => scroller.value?.scrollLeft ?? 0,
+  (left) => { if (scroller.value) scroller.value.scrollLeft = left },
+)
+
+const visible = ref({ from: 0, to: 0 })
+/** While the view shows no entry: the slug of the nearest one, by direction. */
+const jumps = ref<Record<string, string>>({})
+let centerYear = 0
+function measure() {
+  const el = scroller.value
+  if (!el) return
+  const { start, end } = range.value
+  const yearAt = (px: number) => Math.min(end, Math.max(start, start + (px - PAD) / scale.value))
+  visible.value = { from: Math.round(yearAt(el.scrollLeft)), to: Math.round(yearAt(el.scrollLeft + el.clientWidth)) }
+  centerYear = yearAt(el.scrollLeft + el.clientWidth / 2)
+
+  const items = [...el.querySelectorAll<HTMLElement>('[data-slug]')]
+  const view = el.getBoundingClientRect()
+  const found = nearestOffscreen(
+    { left: view.left + EDGE, right: view.right - EDGE, top: view.top + TOP, bottom: view.bottom - EDGE },
+    items.map((item) => item.getBoundingClientRect()),
+  )
+  jumps.value = Object.fromEntries(Object.entries(found).map(([dir, i]) => [dir, items[i].dataset.slug ?? '']))
+}
+const visibleLabel = computed(() => formatDateRange(visible.value.from, visible.value.to, eraLabels.value))
+
+/** Vertical scroll that brings `box` into view, moving no further than needed. */
+const nudgeY = (view: DOMRect, box: DOMRect) =>
+  box.top < view.top + TOP ? box.top - view.top - TOP : box.bottom > view.bottom - EDGE ? box.bottom - view.bottom + EDGE : 0
+
+/**
+ * Bring the selected item into view: centred horizontally (a bar wider than
+ * the view shows its start), and vertically moved only as far as needed, so
+ * as much of the other band as possible stays visible.
+ */
+function reveal(behavior: ScrollBehavior) {
+  const el = scroller.value
+  const target = el?.querySelector<HTMLElement>('.is-selected')
+  if (!el || !target) return
+  const view = el.getBoundingClientRect()
+  const box = target.getBoundingClientRect()
+  const centerX = box.width > view.width ? box.left + view.width / 2 - 48 : box.left + box.width / 2
+  el.scrollBy({ left: centerX - (view.left + view.width / 2), top: nudgeY(view, box), behavior })
+}
+
+/** Jump to an off-screen entry: it lands at the edge it came in from, and takes the focus the arrow is about to lose. */
+function jumpTo(slug: string) {
+  const el = scroller.value
+  const item = el?.querySelector<HTMLElement>(`[data-slug="${slug}"]`)
+  if (!el || !item) return
+  const view = el.getBoundingClientRect()
+  const box = item.getBoundingClientRect()
+  el.scrollBy({
+    left: box.left >= view.right - EDGE ? box.left - view.left - EDGE : box.right <= view.left + EDGE ? box.right - view.right + EDGE : 0,
+    top: nudgeY(view, box),
+    behavior: 'smooth',
+  })
+  ;(item.querySelector<HTMLElement>('button') ?? item).focus({ preventScroll: true })
+}
+
+// A click inside the canvas selects without moving it; a selection from outside scrolls to it.
+let pickedHere = false
+function pick(slug: string) {
+  pickedHere = slug !== props.selectedSlug
+  emit('select', slug)
+}
+watch(() => props.selectedSlug, () => {
+  if (pickedHere) pickedHere = false
+  else void nextTick(() => reveal('smooth'))
+})
+watch(() => [props.period.id, props.events], () => nextTick(() => { reveal('auto'); measure() }))
+watch(() => props.filter, () => nextTick(measure))
+// Zooming keeps the year at the centre of the view in place.
+watch(() => props.zoom, async () => {
+  const year = centerYear
+  await nextTick()
+  const el = scroller.value
+  if (el) el.scrollLeft = x(year) - el.clientWidth / 2
+  measure()
+})
+
+let resizeObserver: ResizeObserver | undefined
+onMounted(() => {
+  mount()
+  resizeObserver = new ResizeObserver(measure)
+  if (scroller.value) resizeObserver.observe(scroller.value)
+  reveal('auto')
+  measure()
+})
+onBeforeUnmount(() => resizeObserver?.disconnect())
+</script>
+
+<template>
+  <section class="tlx-canvas" :aria-label="`${t('explorer.people')} & ${t('explorer.events')}`">
+    <header class="tlx-canvas-head">
+      <p class="tlx-label">{{ t('explorer.brand') }}&nbsp;&nbsp;/&nbsp;&nbsp;{{ t('explorer.people') }} &amp; {{ t('explorer.events') }}</p>
+      <p data-testid="explorer-range">{{ visibleLabel }}</p>
+    </header>
+
+    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" @scroll.passive="measure">
+      <div class="tlx-track" :style="{ width: trackWidth + 'px' }">
+        <div class="tlx-years" aria-hidden="true">
+          <span v-for="tick in ticks" :key="tick.year" :style="{ left: tick.x + 'px' }">{{ tick.label }}</span>
+        </div>
+
+        <div class="tlx-bands" :style="{ backgroundSize: `${step * scale}px 100%`, backgroundPositionX: PAD + 'px' }">
+          <div v-if="people.length" class="tlx-band">
+            <p class="tlx-label">{{ t('explorer.people') }}</p>
+            <div class="tlx-band-rows" :style="{ height: rowCount(people) * PERSON_PITCH - 16 + 'px' }">
+              <!-- The whole bar is clickable; the button inside is its label, which sticks to the
+                   view's left edge so a bar that starts off-screen still shows whose it is. -->
+              <div
+                v-for="it in people"
+                :key="it.event.slug"
+                class="tlx-person"
+                :class="{ 'is-selected': it.event.slug === selectedSlug }"
+                :style="{ left: it.left + 'px', top: it.row * PERSON_PITCH + 'px', width: it.width + 'px' }"
+                :data-slug="it.event.slug"
+                :title="`${l(it.event.title)} · ${dates(it.event)}`"
+                @click="pick(it.event.slug)"
+              >
+                <button type="button" :aria-pressed="it.event.slug === selectedSlug">
+                  <span class="tlx-medallion" aria-hidden="true">
+                    <img :src="medallionTint" alt="" />
+                    <img :src="anonymousBust" alt="" />
+                  </span>
+                  <span class="tlx-person-name tlx-serif">{{ l(it.event.title) }}</span>
+                  <span class="tlx-person-dates">{{ dates(it.event) }}</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div v-if="points.length" class="tlx-band tlx-band--events">
+            <p class="tlx-label">{{ t('explorer.events') }}</p>
+            <div class="tlx-band-rows" :style="{ height: rowCount(points) * POINT_PITCH - 20 + 'px' }">
+              <div v-if="selectedPoint" class="tlx-guide" :style="{ left: selectedPoint.left + MARKER_RADIUS - 0.5 + 'px' }" />
+              <button
+                v-for="it in points"
+                :key="it.event.slug"
+                type="button"
+                class="tlx-point"
+                :class="{ 'is-selected': it.event.slug === selectedSlug }"
+                :style="{ left: it.left + 'px', top: it.row * POINT_PITCH + 'px' }"
+                :data-slug="it.event.slug"
+                :aria-pressed="it.event.slug === selectedSlug"
+                :title="l(it.event.title)"
+                @click="pick(it.event.slug)"
+              >
+                <span>
+                  <small>{{ dates(it.event) }}<template v-if="it.event.slug === selectedSlug">&nbsp;&nbsp;·&nbsp;&nbsp;{{ t('explorer.selected') }}</template></small>
+                  <strong>{{ l(it.event.title) }}</strong>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Only while the view is empty: one arrow per direction that has entries. -->
+    <button
+      v-for="(slug, dir) in jumps"
+      :key="dir"
+      type="button"
+      class="tlx-jump"
+      :class="`tlx-jump--${dir}`"
+      :title="t(`explorer.jump.${dir}`)"
+      :aria-label="t(`explorer.jump.${dir}`)"
+      @click="jumpTo(slug)"
+    />
+
+    <footer class="tlx-canvas-foot">
+      <p>{{ t('explorer.dragHint') }}</p>
+      <p>{{ t('explorer.chronologyHint') }}</p>
+    </footer>
+  </section>
+</template>
