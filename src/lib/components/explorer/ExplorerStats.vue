@@ -41,15 +41,15 @@ const span = computed(() => {
 </script>
 
 <template>
-  <section class="tlx-insights" data-testid="explorer-stats" :aria-label="t('explorer.stats.title')">
+  <section class="tlx-workspace" data-testid="explorer-stats" :aria-label="t('explorer.stats.title')">
     <p class="tlx-label">{{ t('explorer.stats.insights') }}&nbsp;&nbsp;/&nbsp;&nbsp;{{ l(period.name) }}</p>
     <h2 class="tlx-serif">{{ t('explorer.stats.title') }}</h2>
-    <p class="tlx-insights-hint">{{ t('explorer.stats.subtitle') }}</p>
-    <p class="tlx-insights-scope">
+    <p class="tlx-hint">{{ t('explorer.stats.subtitle') }}</p>
+    <p class="tlx-scope">
       <template v-if="span">{{ span.label }}&nbsp;&nbsp;·&nbsp;&nbsp;</template>{{ t('explorer.stats.chronology') }}&nbsp;&nbsp;·&nbsp;&nbsp;{{ t('explorer.stats.wholePeriod') }}
     </p>
 
-    <div class="tlx-insights-tiles">
+    <div class="tlx-tiles">
       <div class="tlx-tile">
         <p class="tlx-label">{{ t('explorer.people') }}</p>
         <p class="tlx-tile-value" data-testid="explorer-stats-people">{{ people.length }}</p>
@@ -70,9 +70,9 @@ const span = computed(() => {
       </div>
     </div>
 
-    <div class="tlx-insights-card">
+    <div class="tlx-card">
       <p class="tlx-label">{{ t('explorer.stats.comparison') }}</p>
-      <p class="tlx-insights-hint">{{ t(years.length ? 'explorer.stats.comparisonHint' : 'explorer.stats.noLifespans') }}</p>
+      <p class="tlx-hint">{{ t(years.length ? 'explorer.stats.comparisonHint' : 'explorer.stats.noLifespans') }}</p>
       <ul v-if="years.length" class="tlx-bars">
         <li v-for="p in lifespans" :key="p.slug" :class="{ 'is-selected': p.slug === selectedSlug }">
           <strong :title="p.name">{{ p.name }}</strong>
@@ -87,7 +87,7 @@ const span = computed(() => {
       </ul>
     </div>
 
-    <div class="tlx-insights-card">
+    <div class="tlx-card">
       <p class="tlx-label">{{ t('explorer.stats.more') }}</p>
       <div class="tlx-aggregates">
         <div>

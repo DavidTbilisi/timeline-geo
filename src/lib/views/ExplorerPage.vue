@@ -8,11 +8,15 @@ import ExplorerCanvas from '../components/explorer/ExplorerCanvas.vue'
 import ExplorerDetails from '../components/explorer/ExplorerDetails.vue'
 import ExplorerStats from '../components/explorer/ExplorerStats.vue'
 import ExplorerNotes from '../components/explorer/ExplorerNotes.vue'
+import ExplorerCompare from '../components/explorer/ExplorerCompare.vue'
+import ExplorerPeriods from '../components/explorer/ExplorerPeriods.vue'
 import ExplorerFilters, { type ExplorerFilterState } from '../components/explorer/ExplorerFilters.vue'
 import EventDetail from '../components/detail/EventDetail.vue'
-import type { ResolvedPeriod } from '../types'
+import type { LaidOutEvent, ResolvedPeriod } from '../types'
 import { useTimelineConfig } from '../config'
 import { persistLocale, useLocalized } from '../i18n'
+import { useEventDates } from '../composables/useEventDates'
+import { htmlToPlainText } from '../utils/htmlText'
 import { useEventsStore } from '../stores/events'
 import { useTimelineStore } from '../stores/timeline'
 import iconStatistics from '../assets/explorer/icon-statistics.svg'
@@ -80,7 +84,7 @@ const selected = computed(() =>
   ?? null,
 )
 // The main area shows the timeline canvas or another view of the period; the URL carries which (?view=…).
-const VIEWS = ['statistics'] as const
+const VIEWS = ['statistics', 'compare', 'periods'] as const
 type View = 'timeline' | (typeof VIEWS)[number]
 const view = computed<View>(() => VIEWS.find((v) => v === route.query.view) ?? 'timeline')
 const show = (next: View) => router.replace({ query: { ...route.query, view: next === 'timeline' ? undefined : next } })
@@ -102,10 +106,35 @@ const filters = [
   { id: 'events', label: 'explorer.events', icon: iconEvents },
 ] as const
 
+// Compare: the selected person against one other of the period, both with a recorded lifespan.
+const dateLabel = useEventDates()
+const lives = computed(() => events.value.filter((e) => e.kind === 'person' && e.end > e.start))
+const compareSlug = ref<string | null>(null)
+const compareA = computed(() => lives.value.find((e) => e === selected.value) ?? null)
+const compareB = computed(() => lives.value.find((e) => e.slug === compareSlug.value && e !== compareA.value) ?? null)
+const overlap = (a: LaidOutEvent, b: LaidOutEvent) => Math.min(a.end, b.end) - Math.max(a.start, b.start)
+function openCompare() {
+  const a = compareA.value
+  // Start with whoever shared the most years with the selected person.
+  const partner = a && lives.value.filter((e) => e !== a).sort((x, y) => overlap(a, y) - overlap(a, x))[0]
+  compareSlug.value = partner?.slug ?? null
+  void show('compare')
+}
+function removeCompared(which: 'a' | 'b') {
+  // Dropping the selected person leaves the other one selected.
+  if (which === 'a' && compareB.value) pickedSlug.value = compareB.value.slug
+  compareSlug.value = null
+}
+
+// Zooming out past the smallest canvas scale shows every period instead (labelled 25%).
 const ZOOM_MIN = 0.5
 const ZOOM_MAX = 2
 const zoom = ref(1)
-const zoomBy = (delta: number) => { zoom.value = Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, zoom.value + delta)) }
+function zoomBy(delta: number) {
+  if (view.value === 'periods') void show('timeline')
+  else if (delta < 0 && zoom.value <= ZOOM_MIN) void show('periods')
+  else zoom.value = Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, zoom.value + delta))
+}
 
 // Full screen takes the whole view (the detail overlay included) and strips it down to the canvas.
 const root = ref<HTMLElement | null>(null)
@@ -218,9 +247,17 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             <img :src="iconFullscreen" width="18" height="18" alt="" />
           </button>
           <div class="tlx-chip tlx-zoom">
-            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view !== 'timeline' || zoom <= ZOOM_MIN" @click="zoomBy(-0.25)">−</button>
-            <span data-testid="explorer-zoom">{{ Math.round(zoom * 100) }}%</span>
-            <button type="button" :aria-label="t('timeline.zoomIn')" :disabled="view !== 'timeline' || zoom >= ZOOM_MAX" @click="zoomBy(0.25)">+</button>
+            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view !== 'timeline'" data-testid="explorer-zoom-out" @click="zoomBy(-0.25)">−</button>
+            <span data-testid="explorer-zoom">{{ view === 'periods' ? 25 : Math.round(zoom * 100) }}%</span>
+            <button
+              type="button"
+              :aria-label="t('timeline.zoomIn')"
+              :disabled="view === 'periods' ? false : view !== 'timeline' || zoom >= ZOOM_MAX"
+              data-testid="explorer-zoom-in"
+              @click="zoomBy(0.25)"
+            >
+              +
+            </button>
           </div>
         </div>
 
@@ -247,7 +284,16 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             </div>
           </nav>
         </template>
-        <ExplorerStats v-else :period="period" :events="events" :selected-slug="selected?.slug ?? null" />
+        <ExplorerStats v-else-if="view === 'statistics'" :period="period" :events="events" :selected-slug="selected?.slug ?? null" />
+        <ExplorerCompare
+          v-else-if="view === 'compare'"
+          :people="lives"
+          :a="compareA"
+          :b="compareB"
+          @pick="compareSlug = $event"
+          @remove="removeCompared"
+        />
+        <ExplorerPeriods v-else :period="period" @zoom-in="show('timeline')" />
       </main>
 
       <button
@@ -261,6 +307,13 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         @click="folded.details = !folded.details"
       />
       <ExplorerNotes v-if="view === 'statistics'" v-show="!folded.details" id="tlx-details" name="stats" @action="show('timeline')" />
+      <ExplorerNotes v-else-if="view === 'compare'" v-show="!folded.details" id="tlx-details" name="compare" @action="show('timeline')">
+        <section v-for="p in [compareA, compareB].filter((x) => !!x)" :key="p.slug" :class="p === compareA ? 'tlx-notes-a' : 'tlx-notes-b'">
+          <p class="tlx-label">{{ l(p.title) }}</p>
+          <strong>{{ htmlToPlainText(dateLabel(p)) }}</strong>
+        </section>
+      </ExplorerNotes>
+      <ExplorerNotes v-else-if="view === 'periods'" v-show="!folded.details" id="tlx-details" name="scale" @action="show('timeline')" />
       <ExplorerNotes v-else-if="panel === 'dating'" v-show="!folded.details" id="tlx-details" name="dating" @action="panel = 'details'" />
       <ExplorerDetails
         v-else
@@ -270,6 +323,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         :period="period"
         @select="select"
         @open="tlStore.openEvent"
+        @compare="openCompare"
       />
     </div>
 

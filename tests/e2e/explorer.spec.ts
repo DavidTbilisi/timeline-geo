@@ -139,6 +139,29 @@ test.describe('Explorer view', () => {
     await expect(page).toHaveURL(/\/explore\/the-judges$/)
   })
 
+  test('comparing two people charts both lives and counts the years they shared', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await page.click('[data-testid="explorer-compare-open"]')
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
+    await page.selectOption('[data-testid="explorer-compare-pick"]', 'joshua')
+    // Moses 1526–1406 BC and Joshua 1468–1358 BC were both alive for 62 years.
+    await expect(page.locator('[data-testid="explorer-compare-overlap"]')).toContainText('62')
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
+  })
+
+  test('zooming out past the canvas shows every period, and a period block opens it', async ({ page }) => {
+    for (let i = 0; i < 3; i++) await page.click('[data-testid="explorer-zoom-out"]')
+    await expect(page.locator('[data-testid="explorer-periods"]')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-zoom"]')).toHaveText('25%')
+    await expect(page.locator('.tlx-scale-row a')).toHaveCount(13)
+    await page.click('.tlx-scale-row a >> nth=0')
+    await expect(page).toHaveURL(/\/explore\/first-generation$/)
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+  })
+
   test('the filter chips hide one band at a time', async ({ page }) => {
     await page.click('[data-testid="explorer-filter-people"]')
     await expect(page.locator('.tlx-point')).toHaveCount(0)

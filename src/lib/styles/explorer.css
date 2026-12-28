@@ -501,7 +501,10 @@
 .tlx-details h2 { margin-top: 24px; font-size: 25px; line-height: 33px; overflow-wrap: break-word; }
 .tlx-details-date { margin-top: 10px; color: var(--tlx-brown); font-size: 14px; font-weight: 600; line-height: 17px; }
 .tlx-kind { align-self: flex-start; min-width: 95px; margin-top: 17px; padding: 8px 16px 7px; border-radius: 7px; background: var(--tlx-chip); color: var(--tlx-brown); }
-.tlx-kind + .tlx-label { margin-top: 40px; }
+.tlx-kinds { display: flex; gap: 10px; align-items: flex-end; margin-top: 17px; }
+.tlx-kinds .tlx-kind { margin-top: 0; }
+.tlx-kinds button { height: 27px; padding: 0 14px; border: 1px solid var(--tlx-border); border-radius: 7px; font-size: 10px; font-weight: 500; }
+.tlx-kinds + .tlx-label { margin-top: 40px; }
 .tlx-details-body { margin-top: 14px; font-size: 14px; line-height: 22px; user-select: text; }
 .tlx-details hr { flex: none; height: 1px; margin: 35px 0 26px; border: 0; background: var(--tlx-border); }
 .tlx-facts { display: grid; gap: 31px; }
@@ -524,12 +527,21 @@
 .tlx-related button span { display: block; margin-top: 4px; color: var(--tlx-muted); font-size: 11px; font-weight: 400; line-height: 13px; }
 .tlx-details-note { margin-top: auto; padding: 24px 0 55px; color: var(--tlx-muted); font-size: 11px; line-height: 13px; }
 
-/* ── Period statistics: takes the place of the canvas and the period overview ── */
-.tlx-insights { flex: none; margin-top: 24px; padding: 20px 19px 27px; border: 1px solid var(--tlx-border); border-radius: 10px; }
-.tlx-insights > .tlx-label, .tlx-insights-card > .tlx-label { color: var(--tlx-accent); }
-.tlx-insights h2 { margin-top: 15px; font-size: 24px; line-height: 32px; }
-.tlx-insights-hint { margin-top: 4px; color: var(--tlx-muted); font-size: 11px; line-height: 13px; }
-.tlx-insights-scope {
+/* ── Workspace: a view that takes the place of the canvas and the period overview ── */
+.tlx-workspace { flex: none; margin-top: 24px; padding: 20px 19px 27px; border: 1px solid var(--tlx-border); border-radius: 10px; box-shadow: var(--tlx-shadow); }
+.tlx-workspace > .tlx-label { color: var(--tlx-accent); }
+.tlx-workspace h2 { margin-top: 15px; font-size: 25px; line-height: 33px; overflow-wrap: break-word; }
+.tlx-hint { margin-top: 4px; color: var(--tlx-muted); font-size: 12px; line-height: 15px; }
+.tlx-card { display: block; margin-top: 19px; padding: 17px 20px 10px; border: 1px solid var(--tlx-border); border-radius: 9px; background: var(--tlx-surface); box-shadow: var(--tlx-shadow); }
+.tlx-card .tlx-hint { margin-top: 8px; font-size: 11px; line-height: 13px; }
+/* small choices inside a workspace: pressed is the active or chosen one */
+.tlx-pills { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
+.tlx-pill { height: 30px; padding: 0 12px; border: 1px solid var(--tlx-border); border-radius: 6px; background: var(--tlx-surface); font-size: 11px; font-weight: 500; }
+.tlx-pill[aria-pressed='true'] { border-color: var(--tlx-accent); background: var(--tlx-accent-soft); color: var(--tlx-accent); }
+.tlx .tlx-pill:where(select) { width: 136px; color: inherit; font-family: inherit; cursor: pointer; }
+
+/* ── Period statistics ── */
+.tlx-scope {
   margin-top: 13px;
   padding: 9px 13px;
   border: 1px solid var(--tlx-border);
@@ -539,14 +551,12 @@
   font-weight: 500;
   line-height: 12px;
 }
-.tlx-insights-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-.tlx-tile, .tlx-insights-card { border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); box-shadow: var(--tlx-shadow); }
-.tlx-tile { position: relative; min-height: 100px; padding: 14px 17px 15px; color: var(--tlx-muted); font-size: 10px; line-height: 12px; }
+.tlx-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.tlx-tile { position: relative; min-height: 100px; padding: 14px 17px 15px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); box-shadow: var(--tlx-shadow); color: var(--tlx-muted); font-size: 10px; line-height: 12px; }
 .tlx-tile .tlx-label { padding-right: 28px; font-size: 9px; }
 .tlx-tile-value { margin: 7px 0 10px; color: var(--tlx-ink); font-size: 22px; font-weight: 700; line-height: 27px; }
 .tlx-tile img { position: absolute; top: 13px; right: 18px; }
-.tlx-insights-card { margin-top: 19px; padding: 17px 20px 10px; border-radius: 9px; }
-.tlx-insights-card .tlx-insights-hint { margin-top: 8px; }
+.tlx-card > .tlx-label { color: var(--tlx-accent); }
 
 /* one grid for every row, so the bars line up whatever the longest name is */
 .tlx-bars { display: grid; grid-template-columns: fit-content(220px) minmax(0, 1fr) auto; gap: 23px 13px; align-items: center; margin-top: 23px; }
@@ -564,6 +574,43 @@
 .tlx-aggregates strong { display: block; margin-bottom: 8px; color: var(--tlx-ink); font-size: 18px; line-height: 22px; }
 .tlx-aggregates small { display: block; margin-top: 8px; font-size: 10px; line-height: 12px; }
 
+/* ── Compare people (Figma "Timeline / Compare people") ── */
+.tlx-compare > .tlx-label, .tlx-compare .tlx-card > .tlx-label { color: var(--tlx-muted); }
+.tlx-compare-chart { padding: 20px 22px 24px; }
+.tlx-compare-axis { position: relative; height: 12px; margin: 24px 68px 23px 99px; color: var(--tlx-muted); font-size: 10px; line-height: 12px; }
+.tlx-compare-axis span { position: absolute; white-space: nowrap; }
+.tlx-compare-row { display: grid; grid-template-columns: 99px minmax(0, 1fr); align-items: center; margin-bottom: 29px; padding-right: 68px; }
+.tlx-compare-row strong { overflow: hidden; padding-right: 8px; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.tlx-compare-row div { position: relative; height: 24px; }
+.tlx-compare-row span {
+  position: absolute;
+  inset-block: 0;
+  overflow: hidden;
+  min-width: 2px;
+  border: 1px dashed var(--tlx-accent);
+  border-radius: 5px;
+  background: var(--tlx-accent-soft);
+  color: var(--tlx-accent);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+  white-space: nowrap;
+}
+.tlx-compare-row.is-second span { border-color: var(--tlx-tan); background: var(--tlx-chip); color: var(--tlx-ink); }
+.tlx-compare .tlx-aggregates > div:first-child strong { color: var(--tlx-accent); }
+
+/* ── Zoomed out: every period, by era (Figma "Timeline / Zoomed-out history and context") ── */
+.tlx-scale { padding: 22px 22px 24px; box-shadow: none; }
+.tlx-scale > .tlx-label { color: var(--tlx-muted); }
+.tlx-scale > .tlx-label:not(:first-child) { margin-top: 28px; }
+.tlx-scale-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tlx-scale-row a { flex: 1 0 auto; padding: 20px 11px; border: 1px solid var(--tlx-border); border-radius: 6px; background: #efe3d2; font-size: 11px; font-weight: 700; line-height: 13px; white-space: nowrap; }
+.tlx-scale-row a:hover { border-color: var(--tlx-canvas-border); }
+.tlx-scale-row a[aria-current] { border-color: var(--tlx-accent); background: var(--tlx-accent-soft); color: var(--tlx-accent); }
+.tlx-scale > .tlx-hint { margin-top: 28px; font-size: 10px; }
+.tlx-card.tlx-scale-guide { width: 100%; margin-top: 27px; padding: 25px 20px 34px; box-shadow: none; font-size: 12px; font-weight: 500; }
+
 /* ── Notes: explanatory text in the details panel's place ── */
 .tlx-notes { padding-top: 33px; font-size: 11px; line-height: 13px; }
 .tlx-notes > .tlx-label { color: var(--tlx-accent); }
@@ -575,6 +622,8 @@
 .tlx-notes section > * + * { margin-top: 13px; }
 .tlx-notes section > strong { display: block; font-size: 13px; line-height: 16px; }
 .tlx-notes section > strong + p { margin-top: 8px; color: var(--tlx-muted); }
+.tlx-notes-a .tlx-label { color: var(--tlx-accent); }
+.tlx-notes-b .tlx-label { color: var(--tlx-tan); }
 .tlx-notice { min-height: 102px; margin-top: 24px; padding: 15px 14px 22px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-notice); }
 .tlx-notice strong { color: var(--tlx-tan); }
 .tlx-notice p { margin-top: 10px; }

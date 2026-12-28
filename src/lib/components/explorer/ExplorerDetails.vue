@@ -9,7 +9,7 @@ import { useEventDates } from '../../composables/useEventDates'
 import { htmlToPlainText } from '../../utils/htmlText'
 
 const props = defineProps<{ event: LaidOutEvent | null; period: ResolvedPeriod }>()
-const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug: string] }>()
+const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug: string]; compare: [] }>()
 
 const { t } = useI18n()
 const { l } = useLocalized()
@@ -58,7 +58,12 @@ async function pickRelated(slug: string) {
       </div>
       <h2 class="tlx-serif">{{ l(event.title) }}</h2>
       <p class="tlx-details-date">{{ htmlToPlainText(dateLabel(event)) }}</p>
-      <p class="tlx-label tlx-kind">{{ t(person ? 'explorer.person' : 'explorer.event') }}</p>
+      <div class="tlx-kinds">
+        <p class="tlx-label tlx-kind">{{ t(person ? 'explorer.person' : 'explorer.event') }}</p>
+        <button v-if="person && event.end > event.start" type="button" data-testid="explorer-compare-open" @click="emit('compare')">
+          {{ t('explorer.compare.label') }}
+        </button>
+      </div>
 
       <p class="tlx-label">{{ t('explorer.overview') }}</p>
       <p class="tlx-details-body">{{ overview }}</p>
