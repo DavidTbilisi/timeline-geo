@@ -12,7 +12,8 @@ import FaqModal from '../layout/FaqModal.vue'
 import iconSearch from '../../assets/explorer/icon-search-inverse.svg'
 import iconSaved from '../../assets/explorer/icon-saved-inverse.svg'
 
-const emit = defineEmits<{ select: [slug: string, periodId: number]; locale: [code: string]; search: [query: string]; saved: [] }>()
+defineProps<{ menuOpen: boolean }>()
+const emit = defineEmits<{ select: [slug: string, periodId: number]; locale: [code: string]; search: [query: string]; saved: []; menu: [] }>()
 
 const { t, locale } = useI18n()
 const { l } = useLocalized()
@@ -114,6 +115,10 @@ function submit() {
           </button>
         </template>
       </div>
+      <!-- phones only: the period navigation is a drawer there -->
+      <button type="button" class="tlx-menu-open" aria-controls="tlx-sidebar" :aria-expanded="menuOpen" data-testid="explorer-menu" @click="emit('menu')">
+        {{ t('explorer.menu') }}
+      </button>
     </div>
 
     <div v-if="showResults" class="tlx-backdrop" @click="open = false" />

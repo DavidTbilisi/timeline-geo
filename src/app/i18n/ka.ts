@@ -5,6 +5,7 @@ export default {
     faq: 'კითხვა-პასუხი',
     explorer: 'მკვლევარი',
     searchPlaceholder: 'ძებნა...',
+    menu: 'მენიუ',
     noFavorites: 'რჩეულები ცარიელია',
     searchResults: {
       zero: 'შედეგი არ არის',

@@ -157,6 +157,20 @@ test.describe('Explorer view', () => {
     await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Aaron')
   })
 
+  test('on a phone the navigation is a drawer and the details follow the canvas', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('[data-testid="explorer-details"]')).toBeVisible()
+    // Nothing is wider than the screen.
+    expect(await page.locator('.tlx').evaluate((el) => el.scrollWidth - el.clientWidth)).toBe(0)
+
+    await page.click('[data-testid="explorer-menu"]')
+    await expect(page.locator('.tlx-sidebar')).toBeVisible()
+    await page.click('.tlx-nav-item[href$="/explore/the-judges"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+  })
+
   test('comparing two people charts both lives and counts the years they shared', async ({ page }) => {
     const moses = page.locator('.tlx-person[data-slug="moses"]')
     await moses.scrollIntoViewIfNeeded()

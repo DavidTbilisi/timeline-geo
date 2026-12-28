@@ -88,7 +88,10 @@ function applyFilters(state: ExplorerFilterState) {
   filtersOpen.value = false
 }
 
+// On a phone the period navigation is a drawer, opened from the header.
+const menuOpen = ref(false)
 watch(period, (p) => {
+  menuOpen.value = false
   range.from = range.to = null
   void eventsStore.loadPeriod(p.id)
 }, { immediate: true })
@@ -245,8 +248,17 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           {{ t('explorer.exitFullscreen') }}
         </button>
       </header>
-      <ExplorerHeader v-else @select="select" @locale="setLocale" @search="show('search', $event)" @saved="show('saved')" />
-      <ExplorerSidebar v-show="!folded.sidebar" id="tlx-sidebar" @locale="setLocale" />
+      <ExplorerHeader
+        v-else
+        :menu-open="menuOpen"
+        @select="select"
+        @locale="setLocale"
+        @search="show('search', $event)"
+        @saved="show('saved')"
+        @menu="menuOpen = !menuOpen"
+      />
+      <div v-if="menuOpen" class="tlx-drawer-backdrop" @click="menuOpen = false" />
+      <ExplorerSidebar v-show="!folded.sidebar || menuOpen" id="tlx-sidebar" :class="{ 'is-open': menuOpen }" @locale="setLocale" />
       <button
         type="button"
         class="tlx-fold tlx-fold--sidebar"

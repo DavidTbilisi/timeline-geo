@@ -51,6 +51,7 @@ export const engineMessagesEn = {
   explorer: {
     brand: 'Chronicle',
     searchPlaceholder: 'Search people and events…',
+    menu: 'Menu',
     explore: 'Explore',
     navigateByPeriod: 'Navigate by period',
     display: 'Display',

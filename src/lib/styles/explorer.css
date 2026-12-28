@@ -150,6 +150,7 @@
 .tlx-backdrop { position: fixed; inset: 0; z-index: 1; }
 
 .tlx-header-actions { display: flex; align-items: center; margin-left: auto; }
+.tlx-menu-open, .tlx-drawer-backdrop { display: none; }
 .tlx-saved { position: relative; z-index: 2; margin-right: 62px; }
 .tlx-faq { margin-right: 32px; color: var(--tlx-dark-text); font-size: 11px; font-weight: 600; text-transform: uppercase; }
 .tlx-locales {
@@ -767,3 +768,51 @@
 .is-fullscreen .tlx-overview-periods { margin-top: 0; }
 .is-fullscreen .tlx-overview-periods a { padding: 18px 8px 0; border-top: 5px solid var(--tlx-olive); border-bottom: 0; border-radius: 0; color: var(--tlx-olive-text); font-size: 10px; font-weight: 700; line-height: 12px; text-transform: uppercase; }
 .is-fullscreen .tlx-overview-periods a.router-link-exact-active { border-color: var(--tlx-tan); color: var(--tlx-brown); }
+
+/* ── Phones and narrow tablets (Figma "Timeline / Mobile detail") ──
+   One column and the page scrolls: the search drops under the brand, the period
+   navigation becomes a drawer and the details follow the canvas as a sheet. */
+@media (max-width: 860px) {
+  .tlx-frame { display: block; height: auto; min-width: 0; min-height: 100%; }
+  .tlx-header { flex-wrap: wrap; gap: 12px 14px; padding: 14px 18px; }
+  .tlx-brand { flex: 1 1 auto; }
+  .tlx-brand span { display: none; }
+  .tlx-search { order: 1; flex: 1 0 100%; }
+  .tlx-header-actions { gap: 16px; margin-left: 0; }
+  .tlx-saved, .tlx-faq { margin-right: 0; }
+  .tlx-locales { min-width: 0; padding: 0 12px; }
+  .tlx-menu-open { display: block; color: #fff; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+
+  .tlx-fold { display: none; }
+  .tlx-sidebar:not(.is-open) { display: none; }
+  .tlx-sidebar.is-open { position: fixed; inset: 0 auto 0 0; z-index: 41; width: min(300px, 86vw); box-shadow: 8px 0 24px #2a211c59; }
+  .tlx-drawer-backdrop { display: block; position: fixed; inset: 0; z-index: 40; background: #2a211c80; }
+
+  .tlx-main { overflow: visible; padding: 24px 18px 28px; }
+  .tlx-heading { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .tlx-heading h1 { font-size: 28px; line-height: 36px; }
+  .tlx-controls { display: flex; flex-wrap: wrap; }
+  .tlx-controls > * { flex: 1 0 auto; min-width: 58px; }
+  .tlx-chip { padding: 0 12px; }
+  .tlx-filters-anchor { display: flex; }
+  .tlx-filters-anchor > .tlx-chip { flex: 1; }
+  /* element full screen is not available on phones */
+  .tlx-chip--fullscreen { display: none; }
+  .tlx-filters { position: fixed; top: 96px; right: 16px; left: 16px; width: auto; max-height: calc(100% - 112px); overflow-y: auto; }
+  /* the page scrolls here, not the main column, so the canvas needs a height of its own */
+  .tlx-stage { flex: none; height: min(520px, 72vh); }
+
+  /* folding is a desktop affordance: here the details always follow the canvas */
+  .tlx-details { display: flex !important; overflow: visible; padding-bottom: 28px; border-top: 1px solid var(--tlx-border); border-left: 0; border-radius: 20px 20px 0 0; box-shadow: 0 -4px 16px #45301f17; }
+
+  .tlx-tiles, .tlx-aggregates { grid-template-columns: minmax(0, 1fr); }
+  .tlx-aggregates > div + div { padding-left: 0; border-top: 1px solid var(--tlx-border); border-left: 0; }
+  .tlx-bars { grid-template-columns: fit-content(96px) minmax(0, 1fr) auto; gap: 18px 8px; }
+  .tlx-bars strong, .tlx-bars em { min-width: 0; }
+  .tlx-compare-axis { margin: 24px 8px 23px 76px; }
+  .tlx-compare-row { grid-template-columns: 76px minmax(0, 1fr); padding-right: 8px; }
+  .tlx-field { flex-wrap: wrap; }
+  .tlx-field input { flex-basis: 100%; max-width: none; }
+  .tlx-result { padding-right: 16px; padding-bottom: 8px; }
+  .tlx-result-view { position: static; padding: 0 16px 14px; transform: none; }
+}
