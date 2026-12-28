@@ -28,9 +28,22 @@ import { ExplorerPage, ROUTE_NAMES } from '@davidtbilisi/timeline-engine'
 routes: [{ path: '/explore/:slug', name: ROUTE_NAMES.explorer, component: ExplorerPage }, ...timeline.routes]
 ```
 
-Its labels live under the `explorer.*` messages and its colours and fonts under the `--tlx-*` custom properties (override them with `theme.cssVars`). It is laid out for desktop widths.
+Its labels live under the `explorer.*` messages and its colours and fonts under the `--tlx-*` custom properties (override them with `theme.cssVars`). Below 860px it becomes one scrolling column with the period navigation in a drawer.
 
-Naming the route `ROUTE_NAMES.explorer` is optional: with it, the classic menu shows an **Explorer** button that opens the period on screen. The page keeps its view in the query string (`?view=statistics`), so a view can be linked and survives a reload.
+Naming the route `ROUTE_NAMES.explorer` is optional: with it, the classic menu shows an **Explorer** button that opens the period on screen.
+
+The page keeps its view in the query string, so a view can be linked and survives a reload:
+
+| Query | Shows |
+|---|---|
+| `?view=statistics` | the period's figures |
+| `?view=compare` | two lifespans of the period side by side |
+| `?view=periods` | every period, grouped by era (also reached by zooming out past 50%) |
+| `?view=search&q=…` | search results as a page |
+| `?view=saved` | saved entries by period, a link to share, and display settings |
+| `?sel=<slug>&zoom=125&show=people&from=-1500&to=-1400` | a shared link: applied once on load, then removed from the address |
+
+People who list `parents` (see [content-schema.md](content-schema.md)) get a family list in the details panel and a family tree.
 
 `installRouterLogging(router)` logs navigations through the engine logger (on when `config.debug`).
 
