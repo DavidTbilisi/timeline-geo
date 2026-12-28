@@ -51,6 +51,9 @@
     "end": -1233,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "naasson-or-nahshon"
+    ],
     "title": {
       "en": "Salmon"
     },
@@ -184,6 +187,9 @@
     "end": -1193,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "salmon"
+    ],
     "title": {
       "en": "Boaz"
     },
@@ -295,6 +301,9 @@
     "end": -1123,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "boaz"
+    ],
     "title": {
       "en": "Obed"
     },
@@ -500,6 +509,9 @@
     "end": -1020,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "obed"
+    ],
     "title": {
       "en": "Jesse"
     },

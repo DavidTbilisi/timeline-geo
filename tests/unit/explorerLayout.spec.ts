@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { median, nearestOffscreen, packRows, parseYear, tickStep } from '@lib/layout'
+import { familyOf, median, nearestOffscreen, packRows, parseYear, tickStep } from '@lib/layout'
 
 describe('explorer layout helpers', () => {
   it('packs overlapping boxes into separate rows and reuses a row once it is free', () => {
@@ -50,5 +50,29 @@ describe('explorer layout helpers', () => {
     expect(parseYear('-4', labels, false)).toBe(-4)
     expect(parseYear('soon', labels, true)).toBeNull()
     expect(parseYear('12 apples', labels, true)).toBeNull()
+  })
+})
+
+describe('familyOf', () => {
+  const all = [
+    { slug: 'amram', start: -1582 },
+    { slug: 'miriam', start: -1531, parents: ['amram'] },
+    { slug: 'aaron', start: -1529, parents: ['amram', 'jochebed'] },
+    { slug: 'moses', start: -1526, parents: ['amram', 'jochebed'] },
+    { slug: 'eleazar', start: -1463, parents: ['aaron'] },
+    { slug: 'joshua', start: -1468 },
+  ]
+  const slugs = (list: { slug: string }[]) => list.map((e) => e.slug)
+
+  it('finds parents with an entry, siblings by a shared parent, and children', () => {
+    const moses = familyOf(all[3], all)
+    expect(slugs(moses.parents)).toEqual(['amram'])
+    expect(slugs(moses.siblings)).toEqual(['miriam', 'aaron'])
+    expect(moses.children).toEqual([])
+    expect(slugs(familyOf(all[2], all).children)).toEqual(['eleazar'])
+  })
+
+  it('finds nobody for a person without links', () => {
+    expect(familyOf(all[5], all)).toEqual({ parents: [], siblings: [], children: [] })
   })
 })

@@ -31,6 +31,8 @@ export interface TimelineEventInput {
   type: 'major' | 'minor'
   /** `'person'` marks a lifespan, which the Explorer view draws as a bar. Omit for events. */
   kind?: 'person'
+  /** Slugs of this person's parents, for those with an entry of their own. The Explorer view derives siblings and children from them. */
+  parents?: string[]
   /** `'small'` renders a compact major card. Defaults to `'normal'`. */
   size?: 'normal' | 'small'
   title: LocalizedString

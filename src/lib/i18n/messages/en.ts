@@ -151,7 +151,31 @@ export const engineMessagesEn = {
       contrast: 'High contrast',
       calm: 'Reduced motion',
     },
+    family: {
+      title: 'Family connections',
+      view: 'View genealogy',
+      parent: 'Parent',
+      sibling: 'Sibling',
+      child: 'Child',
+      selected: 'Selected',
+      parents: 'Parents',
+      siblings: 'Siblings',
+      children: 'Children',
+      connection: 'Connection',
+      parentChild: 'Parent and child',
+    },
     notes: {
+      family: {
+        label: 'Genealogy',
+        title: 'Family tree',
+        intro: 'Parents, siblings and children of the selected person. Select a relative to explore their family.',
+        sections: {},
+        notice: {
+          title: 'About these links',
+          text: 'Family links follow the entries’ own descriptions. Only relatives with an entry of their own appear.',
+        },
+        action: 'Back to details',
+      },
       display: {
         label: 'Display & accessibility',
         title: 'Make it yours',

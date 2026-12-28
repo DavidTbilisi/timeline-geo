@@ -7,6 +7,9 @@
     "end": -1771,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "terah"
+    ],
     "title": {
       "en": "Abraham"
     },
@@ -30,6 +33,9 @@
     "end": -1809,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "terah"
+    ],
     "title": {
       "en": "Sarah"
     },
@@ -53,6 +59,9 @@
     "end": -1825,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "haran"
+    ],
     "title": {
       "en": "Lot"
     },
@@ -308,6 +317,9 @@
     "end": -1723,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "abraham"
+    ],
     "title": {
       "en": "Ishmael"
     },
@@ -352,6 +364,10 @@
     "end": -1666,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "abraham",
+      "sarah"
+    ],
     "title": {
       "en": "Isaac"
     },
@@ -502,6 +518,10 @@
     "end": -1639,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "isaac",
+      "rebekah"
+    ],
     "title": {
       "en": "Jacob"
     },
@@ -525,6 +545,10 @@
     "end": -1650,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "rebekah",
+      "isaac"
+    ],
     "title": {
       "en": "Esau"
     },
@@ -614,6 +638,9 @@
     "end": -1660,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "laban"
+    ],
     "title": {
       "en": "Leah"
     },
@@ -636,6 +663,9 @@
     "end": -1680,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "laban"
+    ],
     "title": {
       "en": "Rachel"
     },
@@ -786,6 +816,10 @@
     "end": -1611,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Reuben"
     },
@@ -808,6 +842,10 @@
     "end": -1610,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Simeon"
     },
@@ -830,6 +868,10 @@
     "end": -1562,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Levi"
     },
@@ -852,6 +894,10 @@
     "end": -1599,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "bilhah"
+    ],
     "title": {
       "en": "Dan"
     },
@@ -874,6 +920,10 @@
     "end": -1595,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "zilpah"
+    ],
     "title": {
       "en": "Gad"
     },
@@ -896,6 +946,10 @@
     "end": -1598,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Judah"
     },
@@ -918,6 +972,10 @@
     "end": -1600,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "bilhah"
+    ],
     "title": {
       "en": "Naphtali"
     },
@@ -940,6 +998,10 @@
     "end": -1596,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "zilpah"
+    ],
     "title": {
       "en": "Asher"
     },
@@ -962,6 +1024,10 @@
     "end": -1594,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Issachar"
     },
@@ -984,6 +1050,10 @@
     "end": -1597,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Zebulun"
     },
@@ -1027,6 +1097,10 @@
     "end": -1585,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "leah"
+    ],
     "title": {
       "en": "Dinah"
     },
@@ -1049,6 +1123,10 @@
     "end": -1585,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "rachel"
+    ],
     "title": {
       "en": "Joseph"
     },
@@ -1135,6 +1213,10 @@
     "end": -1680,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jacob",
+      "rachel"
+    ],
     "title": {
       "en": "Benjamin"
     },
@@ -1348,6 +1430,9 @@
     "end": -1573,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "joseph"
+    ],
     "title": {
       "en": "Manasseh"
     },
@@ -1370,6 +1455,9 @@
     "end": -1570,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "joseph"
+    ],
     "title": {
       "en": "Ephraim"
     },
@@ -1413,6 +1501,9 @@
     "end": -1568,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "judah"
+    ],
     "title": {
       "en": "Pharez (or Perez)"
     },

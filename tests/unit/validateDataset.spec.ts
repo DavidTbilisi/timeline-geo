@@ -84,6 +84,12 @@ describe('validateDataset', () => {
     expect(r.stats.details).toBe(591)
   })
 
+  it('warns about a parent that is not an event and rejects a self-parent', () => {
+    const r = validateDataset({ ...good, events: { ...good.events, 1: [{ ...good.events[1][0], parents: ['b', 'ghost', 'a'] }] } })
+    expect(r.warnings.map(w => w.message)).toContain('parent slug "ghost" is not an event')
+    expect(r.errors.map(e => e.message)).toEqual(['lists itself as a parent'])
+  })
+
   it('passes the example content', () => {
     const r = validateDataset({
       periods: read('examples/minimal/content/periods.json'),

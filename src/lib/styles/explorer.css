@@ -378,7 +378,7 @@
 .tlx-person-name { padding-top: 8px; font-size: 14px; line-height: 19px; }
 .tlx-person-dates { color: var(--tlx-muted); font-size: 10px; line-height: 12px; }
 .tlx-person.is-selected { border-color: var(--tlx-accent); background: var(--tlx-accent-soft); }
-.tlx-person.is-selected::before { background: var(--tlx-accent); }
+.tlx-person.is-selected::before, .tlx-person.is-family::before { background: var(--tlx-accent); }
 .tlx-person button > .tlx-medallion { position: absolute; top: 7px; left: 13px; width: 32px; height: 32px; overflow: visible; }
 .tlx-medallion img { position: absolute; top: 0; left: 0; max-width: none; }
 .tlx-medallion img + img { top: 6.75px; left: 9.375px; }
@@ -519,6 +519,12 @@
   font-weight: 600;
   text-align: center;
 }
+/* family connections: name on the left, relation on the right */
+.tlx-family { margin-top: 34px; }
+.tlx-family li + li { border-top: 1px solid var(--tlx-border); }
+.tlx-family li button { display: flex; gap: 12px; align-items: baseline; justify-content: space-between; width: 100%; padding: 15px 0 14px; font-size: 13px; font-weight: 600; line-height: 16px; }
+.tlx-family li span { flex: none; color: var(--tlx-accent); font-size: 11px; font-weight: 500; }
+.tlx-family-open { margin-top: 12px; color: var(--tlx-accent); font-size: 12px; font-weight: 700; line-height: 15px; }
 .tlx-related { margin-top: 43px; }
 .tlx-related li { padding: 19px 0 20px; }
 .tlx-related li + li { border-top: 1px solid var(--tlx-border); }
@@ -667,6 +673,15 @@
 .tlx-notice strong { color: var(--tlx-tan); }
 .tlx-notice p { margin-top: 10px; }
 .tlx-notes .tlx-details-open { margin: 45px 0 28px; }
+/* family tree in the notes panel: one row of cards per generation, joined by a stem */
+.tlx-notes .tlx-tree { position: relative; padding: 22px 0 24px; border-bottom: 0; }
+.tlx-notes .tlx-tree + .tlx-tree::before { content: ''; position: absolute; top: -12px; left: 50%; width: 1px; height: 24px; background: var(--tlx-tan); }
+.tlx-tree-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tlx-tree-row button { min-height: 62px; padding: 11px 10px 10px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); font-size: 11px; font-weight: 600; line-height: 14px; overflow-wrap: anywhere; }
+.tlx-tree-row button:hover { border-color: var(--tlx-accent-border); }
+.tlx-tree-row button[aria-current] { border: 2px solid var(--tlx-accent); background: var(--tlx-accent-soft); color: var(--tlx-accent); cursor: default; }
+.tlx-tree-row .tlx-label { display: block; margin-bottom: 8px; color: var(--tlx-muted); font-size: 9px; }
+.tlx-tree-row [aria-current] .tlx-label { color: var(--tlx-accent); }
 
 /* ── Button from the design's component library: 42px, primary unless --secondary ── */
 .tlx-button {

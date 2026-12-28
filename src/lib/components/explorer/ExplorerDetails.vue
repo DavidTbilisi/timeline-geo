@@ -3,13 +3,14 @@ import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { EventDetail, LaidOutEvent, ResolvedPeriod } from '../../types'
 import { useLocalized } from '../../i18n'
+import type { Family } from '../../layout'
 import { useEventsStore } from '../../stores/events'
 import { useFavoritesStore } from '../../stores/favorites'
 import { useEventDates } from '../../composables/useEventDates'
 import { htmlToPlainText } from '../../utils/htmlText'
 
-const props = defineProps<{ event: LaidOutEvent | null; period: ResolvedPeriod }>()
-const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug: string]; compare: [] }>()
+const props = defineProps<{ event: LaidOutEvent | null; period: ResolvedPeriod; family?: Family<LaidOutEvent> | null }>()
+const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug: string]; compare: []; family: [] }>()
 
 const { t } = useI18n()
 const { l } = useLocalized()
@@ -36,6 +37,17 @@ function toggleSaved() {
   const e = props.event
   if (e) favStore.toggle(e.slug, { slug: e.slug, title: e.title, period: e.period })
 }
+
+// Parents first, then siblings, then children; the first four, the rest are in the family tree.
+const relatives = computed(() => {
+  const f = props.family
+  if (!f) return []
+  return [
+    ...f.parents.map((event) => ({ event, role: 'parent' })),
+    ...f.siblings.map((event) => ({ event, role: 'sibling' })),
+    ...f.children.map((event) => ({ event, role: 'child' })),
+  ]
+})
 
 // Related entries carry no dates; take them from whichever periods are loaded.
 const loadedEvents = computed(() => new Map(Object.values(eventsStore.byPeriod).flat().map((e) => [e.slug, e])))
@@ -67,6 +79,19 @@ async function pickRelated(slug: string) {
 
       <p class="tlx-label">{{ t('explorer.overview') }}</p>
       <p class="tlx-details-body">{{ overview }}</p>
+      <div v-if="relatives.length" class="tlx-family" data-testid="explorer-family-list">
+        <p class="tlx-label">{{ t('explorer.family.title') }}</p>
+        <ul>
+          <li v-for="r in relatives.slice(0, 4)" :key="r.event.slug">
+            <button type="button" @click="emit('select', r.event.slug, r.event.period)">
+              {{ l(r.event.title) }}<span>{{ t(`explorer.family.${r.role}`) }}</span>
+            </button>
+          </li>
+        </ul>
+        <button type="button" class="tlx-family-open" data-testid="explorer-family-open" @click="emit('family')">
+          {{ t('explorer.family.view') }}&nbsp;&nbsp;→
+        </button>
+      </div>
       <hr />
       <dl class="tlx-facts">
         <div>

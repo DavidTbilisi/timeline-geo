@@ -76,6 +76,9 @@
     "end": -10,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "levi-son-of-melchi"
+    ],
     "title": {
       "en": "Matthat"
     },
@@ -186,6 +189,9 @@
     "end": 10,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "matthat-father-of-heli"
+    ],
     "title": {
       "en": "Heli"
     },
@@ -208,6 +214,9 @@
     "end": 20,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "heli"
+    ],
     "title": {
       "en": "Joseph"
     },
@@ -252,6 +261,9 @@
     "end": 50,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "herod-the-great"
+    ],
     "title": {
       "en": "Herod Antipas"
     },

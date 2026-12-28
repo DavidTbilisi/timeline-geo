@@ -12,12 +12,14 @@ import ExplorerCompare from '../components/explorer/ExplorerCompare.vue'
 import ExplorerPeriods from '../components/explorer/ExplorerPeriods.vue'
 import ExplorerSearch from '../components/explorer/ExplorerSearch.vue'
 import ExplorerSaved from '../components/explorer/ExplorerSaved.vue'
+import ExplorerFamily from '../components/explorer/ExplorerFamily.vue'
 import ExplorerFilters, { type ExplorerFilterState } from '../components/explorer/ExplorerFilters.vue'
 import EventDetail from '../components/detail/EventDetail.vue'
 import type { LaidOutEvent, ResolvedPeriod } from '../types'
 import { useTimelineConfig } from '../config'
 import { persistLocale, useLocalized } from '../i18n'
 import { useEventDates } from '../composables/useEventDates'
+import { familyOf } from '../layout'
 import { htmlToPlainText } from '../utils/htmlText'
 import { useEventsStore } from '../stores/events'
 import { useTimelineStore } from '../stores/timeline'
@@ -110,8 +112,18 @@ const show = (next: View, q?: string) => router.replace({ query: { ...route.quer
 // Search: the query lives in the URL (?q=…), the highlighted result fills the details panel.
 const searchQuery = computed(() => (typeof route.query.q === 'string' ? route.query.q : ''))
 const found = ref<LaidOutEvent | null>(null)
-// Beside the canvas: the selected entry's details, or notes on how dates are shown.
-const panel = ref<'details' | 'dating'>('details')
+// Beside the canvas: the selected entry's details, its family tree, or notes on how dates are shown.
+const panel = ref<'details' | 'dating' | 'family'>('details')
+
+// A person's relatives can sit in other periods, so every period is loaded once a person is selected.
+watch(() => selected.value?.kind, (kind) => { if (kind === 'person') void eventsStore.loadAll() }, { immediate: true })
+const family = computed(() => {
+  const person = selected.value
+  if (person?.kind !== 'person') return null
+  const found = familyOf(person, eventsStore.allEvents.length ? eventsStore.allEvents : events.value)
+  return found.parents.length + found.siblings.length + found.children.length ? found : null
+})
+const familySlugs = computed(() => Object.values(family.value ?? {}).flat().map((e) => e.slug))
 
 /** Selecting an entry always lands on the timeline, in the entry's own period. */
 function select(slug: string, periodId: number = period.value.id) {
@@ -120,6 +132,12 @@ function select(slug: string, periodId: number = period.value.id) {
   const target = config.byId[periodId] ?? period.value
   if (target.id !== period.value.id) void router.push({ params: { slug: target.slug }, query: { ...route.query, view: undefined, q: undefined } })
   else if (view.value !== 'timeline') void show('timeline')
+}
+
+/** A relative picked in the family tree: the tree follows them. */
+function pickRelative(slug: string, periodId: number) {
+  select(slug, periodId)
+  panel.value = 'family'
 }
 
 const filters = [
@@ -135,6 +153,13 @@ const compareSlug = ref<string | null>(null)
 const compareA = computed(() => lives.value.find((e) => e === selected.value) ?? null)
 const compareB = computed(() => lives.value.find((e) => e.slug === compareSlug.value && e !== compareA.value) ?? null)
 const overlap = (a: LaidOutEvent, b: LaidOutEvent) => Math.min(a.end, b.end) - Math.max(a.start, b.start)
+const connection = computed(() => {
+  const a = compareA.value
+  const b = compareB.value
+  if (!a || !b) return null
+  if (a.parents?.includes(b.slug) || b.parents?.includes(a.slug)) return 'parentChild'
+  return a.parents?.some((p) => b.parents?.includes(p)) ? 'siblings' : null
+})
 function openCompare() {
   const a = compareA.value
   // Start with whoever shared the most years with the selected person.
@@ -318,6 +343,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
               :events="shown"
               :filter="filter"
               :selected-slug="selected?.slug ?? null"
+              :family-slugs="familySlugs"
               :zoom="zoom"
               @select="select"
               @dating="panel = 'dating'"
@@ -371,6 +397,10 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           <p class="tlx-label">{{ l(p.title) }}</p>
           <strong>{{ htmlToPlainText(dateLabel(p)) }}</strong>
         </section>
+        <section v-if="connection">
+          <p class="tlx-label">{{ t('explorer.family.connection') }}</p>
+          <strong data-testid="explorer-compare-connection">{{ t(`explorer.family.${connection}`) }}</strong>
+        </section>
       </ExplorerNotes>
       <ExplorerNotes v-else-if="view === 'periods'" v-show="!folded.details" id="tlx-details" name="scale" @action="show('timeline')" />
       <ExplorerDetails
@@ -414,15 +444,20 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         </section>
       </ExplorerNotes>
       <ExplorerNotes v-else-if="panel === 'dating'" v-show="!folded.details" id="tlx-details" name="dating" @action="panel = 'details'" />
+      <ExplorerNotes v-else-if="panel === 'family' && selected && family" v-show="!folded.details" id="tlx-details" name="family" @action="panel = 'details'">
+        <ExplorerFamily :person="selected" :family="family" @select="pickRelative" />
+      </ExplorerNotes>
       <ExplorerDetails
         v-else
         v-show="!folded.details"
         id="tlx-details"
         :event="selected"
         :period="period"
+        :family="family"
         @select="select"
         @open="tlStore.openEvent"
         @compare="openCompare"
+        @family="panel = 'family'"
       />
     </div>
 

@@ -28,6 +28,9 @@
     "end": -1498,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "pharez-or-perez"
+    ],
     "title": {
       "en": "Esrom (or Hezron)"
     },
@@ -50,6 +53,9 @@
     "end": -1438,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "esrom-or-hezron"
+    ],
     "title": {
       "en": "Aram (or Ram)"
     },
@@ -72,6 +78,9 @@
     "end": -1358,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "aram-or-ram"
+    ],
     "title": {
       "en": "Aminadab (or Amminidab)"
     },
@@ -137,6 +146,9 @@
     "end": -1405,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "amram"
+    ],
     "title": {
       "en": "Miriam"
     },
@@ -160,6 +172,9 @@
     "end": -1406,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "amram"
+    ],
     "title": {
       "en": "Aaron"
     },
@@ -183,6 +198,9 @@
     "end": -1406,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "amram"
+    ],
     "title": {
       "en": "Moses"
     },
@@ -206,6 +224,9 @@
     "end": -1273,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "aminadab-or-amminidab"
+    ],
     "title": {
       "en": "Naasson (or Nahshon)"
     },
@@ -341,6 +362,9 @@
     "end": -1353,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "aaron"
+    ],
     "title": {
       "en": "Eleazar"
     },

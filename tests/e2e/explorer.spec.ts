@@ -139,12 +139,32 @@ test.describe('Explorer view', () => {
     await expect(page).toHaveURL(/\/explore\/the-judges$/)
   })
 
+  test('a person shows their family, and the tree follows the relative picked in it', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    // Amram is the parent with an entry; Miriam and Aaron share him.
+    await expect(page.locator('[data-testid="explorer-family-list"] li')).toHaveText([/Amram/, /Miriam/, /Aaron/])
+    await expect(page.locator('.tlx-person.is-family')).toHaveCount(3)
+
+    await page.click('[data-testid="explorer-family-open"]')
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Moses/)
+    await page.click('.tlx-tree-row [data-slug="aaron"]')
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Aaron/)
+    // Aaron's son is in the row after his own.
+    await expect(page.locator('.tlx-tree').last().locator('[data-slug="eleazar"]')).toHaveCount(1)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Aaron')
+  })
+
   test('comparing two people charts both lives and counts the years they shared', async ({ page }) => {
     const moses = page.locator('.tlx-person[data-slug="moses"]')
     await moses.scrollIntoViewIfNeeded()
     await moses.click()
     await page.click('[data-testid="explorer-compare-open"]')
     await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
+    // The first partner is whoever shared the most years: Miriam, Moses' sister.
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
     await page.selectOption('[data-testid="explorer-compare-pick"]', 'joshua')
     // Moses 1526–1406 BC and Joshua 1468–1358 BC were both alive for 62 years.
     await expect(page.locator('[data-testid="explorer-compare-overlap"]')).toContainText('62')

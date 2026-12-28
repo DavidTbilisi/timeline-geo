@@ -30,6 +30,9 @@
     "end": -1010,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "saul"
+    ],
     "title": {
       "en": "Jonathan"
     },
@@ -53,6 +56,9 @@
     "end": -1010,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "saul"
+    ],
     "title": {
       "en": "Ishbosheth"
     },
@@ -99,6 +105,9 @@
     "end": -970,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "jesse"
+    ],
     "title": {
       "en": "David"
     },
@@ -420,6 +429,9 @@
     "end": -969,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jonathan"
+    ],
     "title": {
       "en": "Mephibosheth"
     },
@@ -570,6 +582,9 @@
     "end": -987,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "david"
+    ],
     "title": {
       "en": "Amnon"
     },
@@ -615,6 +630,9 @@
     "end": -978,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "david"
+    ],
     "title": {
       "en": "Absalom"
     },
@@ -835,6 +853,10 @@
     "end": -931,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "david",
+      "bathsheba"
+    ],
     "title": {
       "en": "Solomon"
     },
@@ -986,6 +1008,9 @@
     "end": -913,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "solomon"
+    ],
     "title": {
       "en": "Rehoboam"
     },
@@ -1245,6 +1270,9 @@
     "end": -870,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "abijah"
+    ],
     "title": {
       "en": "Asa"
     },

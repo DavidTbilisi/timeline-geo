@@ -48,6 +48,7 @@ export const eventSchema = z.object({
   end: z.number(),
   type: z.enum(['major', 'minor']),
   kind: z.literal('person').optional(),
+  parents: z.array(z.string().min(1)).optional(),
   size: z.enum(['normal', 'small']).optional(),
   title: localizedStringSchema,
   dates: localizedStringSchema.optional(),

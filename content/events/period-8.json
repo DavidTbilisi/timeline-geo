@@ -29,6 +29,9 @@
     "end": -530,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "melchi"
+    ],
     "title": {
       "en": "Neri"
     },
@@ -51,6 +54,9 @@
     "end": -597,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "jehoiakim"
+    ],
     "title": {
       "en": "Jehoiachin"
     },
@@ -136,6 +142,9 @@
     "end": -560,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "nebuchadnezzar-ii"
+    ],
     "title": {
       "en": "Evil-Merodach"
     },
@@ -825,6 +834,9 @@
     "end": -405,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "artaxerxes-i"
+    ],
     "title": {
       "en": "Darius II"
     },
@@ -913,6 +925,9 @@
     "end": -392,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "abiud"
+    ],
     "title": {
       "en": "Eliakim"
     },
@@ -935,6 +950,9 @@
     "end": -370,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "rhesa"
+    ],
     "title": {
       "en": "Joanna (or Joanan)"
     },
@@ -957,6 +975,9 @@
     "end": -359,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "darius-ii"
+    ],
     "title": {
       "en": "Artaxerxes II"
     },
@@ -1064,6 +1085,9 @@
     "end": -341,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "eliakim"
+    ],
     "title": {
       "en": "Azor"
     },
@@ -1129,6 +1153,9 @@
     "end": -338,
     "type": "major",
     "kind": "person",
+    "parents": [
+      "artaxerxes-ii"
+    ],
     "title": {
       "en": "Artaxerxes III"
     },
@@ -1152,6 +1179,9 @@
     "end": -312,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "juda-or-joda"
+    ],
     "title": {
       "en": "Joseph (or Josech)"
     },
@@ -1196,6 +1226,9 @@
     "end": -300,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "semei"
+    ],
     "title": {
       "en": "Mattathias"
     },
@@ -1242,6 +1275,9 @@
     "end": -280,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "mattathias-son-of-semei"
+    ],
     "title": {
       "en": "Maath"
     },
@@ -1285,6 +1321,9 @@
     "end": -270,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "maath"
+    ],
     "title": {
       "en": "Nagge (or Naggai)"
     },
@@ -1307,6 +1346,9 @@
     "end": -215,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "nagge-or-naggai"
+    ],
     "title": {
       "en": "Esli"
     },
@@ -1329,6 +1371,9 @@
     "end": -180,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "esli"
+    ],
     "title": {
       "en": "Naum (or Nahum)"
     },
@@ -1351,6 +1396,9 @@
     "end": -170,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "naum-or-nahum"
+    ],
     "title": {
       "en": "Amos"
     },
@@ -1373,6 +1421,9 @@
     "end": -125,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "amos"
+    ],
     "title": {
       "en": "Mattathias"
     },
@@ -1395,6 +1446,9 @@
     "end": -120,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "mattathias-son-of-amos"
+    ],
     "title": {
       "en": "Joseph"
     },
@@ -1480,6 +1534,9 @@
     "end": -96,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "joseph-son-of-mattathias"
+    ],
     "title": {
       "en": "Janna (or Jannai)"
     },
@@ -1502,6 +1559,9 @@
     "end": -70,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "janna-or-jannai"
+    ],
     "title": {
       "en": "Melchi (or Melki)"
     },
@@ -1524,6 +1584,9 @@
     "end": -50,
     "type": "minor",
     "kind": "person",
+    "parents": [
+      "melchi-or-melki"
+    ],
     "title": {
       "en": "Levi"
     },

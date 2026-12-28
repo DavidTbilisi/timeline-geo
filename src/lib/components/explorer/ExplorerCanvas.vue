@@ -17,6 +17,8 @@ const props = defineProps<{
   events: LaidOutEvent[]
   filter: 'all' | 'people' | 'events'
   selectedSlug: string | null
+  /** Slugs of the selected person's relatives; their bars get the accent edge. */
+  familySlugs?: readonly string[]
   zoom: number
 }>()
 const emit = defineEmits<{ select: [slug: string]; dating: [] }>()
@@ -204,7 +206,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
                 v-for="it in people"
                 :key="it.event.slug"
                 class="tlx-person"
-                :class="{ 'is-selected': it.event.slug === selectedSlug }"
+                :class="{ 'is-selected': it.event.slug === selectedSlug, 'is-family': familySlugs?.includes(it.event.slug) }"
                 :style="{ left: it.left + 'px', top: it.row * PERSON_PITCH + 'px', width: it.width + 'px' }"
                 :data-slug="it.event.slug"
                 :title="`${l(it.event.title)} · ${dates(it.event)}`"

@@ -15,6 +15,23 @@ export function packRows(boxes: readonly { left: number; right: number }[], gap 
   return rows
 }
 
+export interface Family<T> { parents: T[]; siblings: T[]; children: T[] }
+
+/**
+ * A person's relatives among `all`, read from the `parents` links: the parents
+ * that have an entry, everyone who shares one of them, and everyone who lists
+ * the person as a parent. Each group is in order of start year.
+ */
+export function familyOf<T extends { slug: string; start: number; parents?: string[] }>(person: T, all: readonly T[]): Family<T> {
+  const mine = person.parents ?? []
+  const pick = (test: (e: T) => boolean | undefined) => all.filter((e) => e.slug !== person.slug && test(e)).sort((a, b) => a.start - b.start)
+  return {
+    parents: pick((e) => mine.includes(e.slug)),
+    siblings: pick((e) => e.parents?.some((p) => mine.includes(p))),
+    children: pick((e) => e.parents?.includes(person.slug)),
+  }
+}
+
 /** Smallest round year step whose ticks sit at least `minPx` apart at `pxPerYear`. */
 export function tickStep(pxPerYear: number, minPx = 80): number {
   return [1, 5, 10, 25, 50, 100, 250, 500].find((step) => step * pxPerYear >= minPx) ?? 1000
