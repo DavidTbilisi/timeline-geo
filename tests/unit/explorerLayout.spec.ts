@@ -1,7 +1,13 @@
 import { describe, it, expect } from 'vitest'
-import { familyOf, median, nearestOffscreen, packRows, parseYear, tickStep } from '@lib/layout'
+import { ageAt, familyOf, lineageOf, median, nearestOffscreen, packRows, parseYear, tickStep } from '@lib/layout'
 
 describe('explorer layout helpers', () => {
+  it('reads an age off a bar in whole years, from birth to the end of the life', () => {
+    expect(ageAt(91, 2, 120)).toBe(45)
+    expect(ageAt(-3, 2, 120)).toBe(0)
+    expect(ageAt(500, 2, 120)).toBe(120) // a short life is drawn wider than its years
+  })
+
   it('packs overlapping boxes into separate rows and reuses a row once it is free', () => {
     const boxes = [
       { left: 0, right: 100 },
@@ -74,5 +80,24 @@ describe('familyOf', () => {
 
   it('finds nobody for a person without links', () => {
     expect(familyOf(all[5], all)).toEqual({ parents: [], siblings: [], children: [] })
+  })
+
+  it('walks every generation up and down, nearest first', () => {
+    const rows = (generations: { slug: string }[][]) => generations.map(slugs)
+    const eleazar = lineageOf(all[4], all)
+    expect(rows(eleazar.ancestors)).toEqual([['aaron'], ['amram']])
+    expect(eleazar.descendants).toEqual([])
+    expect(rows(lineageOf(all[0], all).descendants)).toEqual([['miriam', 'aaron', 'moses'], ['eleazar']])
+  })
+
+  it('lists a relative once and stops on a loop', () => {
+    // b is both a's child and a's grandchild (through c); a also lists b as a parent.
+    const loop = [
+      { slug: 'a', start: 1, parents: ['b'] },
+      { slug: 'b', start: 3, parents: ['a', 'c'] },
+      { slug: 'c', start: 2, parents: ['a'] },
+    ]
+    expect(lineageOf(loop[0], loop).descendants.map(slugs)).toEqual([['c', 'b']])
+    expect(lineageOf(loop[0], loop).ancestors.map(slugs)).toEqual([['b'], ['c']])
   })
 })

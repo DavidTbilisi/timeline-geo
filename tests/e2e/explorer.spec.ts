@@ -24,6 +24,21 @@ test.describe('Explorer view', () => {
     await expect(page.locator('[data-testid="explorer-range"]')).not.toBeEmpty()
   })
 
+  test('hovering a person shows their age at the year under the mouse', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    const age = page.locator('[data-testid="explorer-age"]')
+    // Scrolling hides the label, so the bar is brought into view before the mouse moves.
+    await moses.scrollIntoViewIfNeeded()
+    // Moses 1526–1406 BC: the bar's width is his 120 years.
+    const perYear = (await moses.boundingBox())!.width / 120
+    await moses.hover({ position: { x: 1, y: 24 } })
+    await expect(age).toHaveText(/Moses.*\b0\b.*1526/)
+    await moses.hover({ position: { x: 45.5 * perYear, y: 24 } })
+    await expect(age).toHaveText(/Moses.*\b45\b.*1481/)
+    await page.mouse.move(0, 0)
+    await expect(age).toHaveCount(0)
+  })
+
   test('clicking a person selects it and fills the details panel', async ({ page }) => {
     const moses = page.locator('.tlx-person[data-slug="moses"]')
     await moses.scrollIntoViewIfNeeded()
@@ -155,6 +170,35 @@ test.describe('Explorer view', () => {
     await expect(page.locator('.tlx-tree').last().locator('[data-slug="eleazar"]')).toHaveCount(1)
     await page.click('[data-testid="explorer-notes-action"]')
     await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Aaron')
+  })
+
+  test('the full genealogy lists every recorded generation and follows the person picked in it', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await page.click('[data-testid="explorer-family-open"]')
+    await page.click('[data-testid="explorer-genealogy-open"]')
+    await expect(page).toHaveURL(/view=genealogy&q=moses$/)
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')).toHaveText(['Amram'])
+    // The tree stays beside the page; a sibling picked in it becomes the page's person.
+    await page.click('.tlx-tree-row [data-slug="aaron"]')
+    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('Aaron')
+    await expect(page.locator('[data-testid="explorer-genealogy-descendants"] [data-slug="eleazar"]')).toHaveCount(1)
+
+    // A long line in another period, opened from its link alone.
+    await page.goto('/explore/united-kingdom?view=genealogy&q=david')
+    const ancestors = page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')
+    await expect(ancestors.first()).toHaveAttribute('data-slug', 'jesse')
+    await expect(ancestors.last()).toHaveAttribute('data-slug', 'adam')
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/David/)
+    // Jesse belongs to the period before: the page moves there with him.
+    await ancestors.first().click()
+    await expect(page).toHaveURL(/\/explore\/the-judges\?view=genealogy&q=jesse$/)
+    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('Jesse')
+    // Back to details returns to the timeline with him selected.
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Jesse')
   })
 
   test('on a phone the navigation is a drawer and the details follow the canvas', async ({ page }) => {

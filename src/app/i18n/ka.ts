@@ -5,7 +5,6 @@ export default {
     faq: 'კითხვა-პასუხი',
     explorer: 'მკვლევარი',
     searchPlaceholder: 'ძებნა...',
-    menu: 'მენიუ',
     noFavorites: 'რჩეულები ცარიელია',
     searchResults: {
       zero: 'შედეგი არ არის',
@@ -49,6 +48,7 @@ export default {
   explorer: {
     brand: 'ქრონიკა',
     searchPlaceholder: 'მოძებნეთ ადამიანები და მოვლენები…',
+    menu: 'მენიუ',
     explore: 'დათვალიერება',
     navigateByPeriod: 'ნავიგაცია პერიოდების მიხედვით',
     display: 'ენა',
@@ -76,6 +76,7 @@ export default {
     },
     fold: { hideNav: 'ნავიგაციის დამალვა', showNav: 'ნავიგაციის ჩვენება', hideDetails: 'დეტალების დამალვა', showDetails: 'დეტალების ჩვენება' },
     dragHint: 'გადაათრიეთ ჰორიზონტალურად დასათვალიერებლად',
+    ageAt: '{n} წლის · {year}',
     jump: { left: 'უფრო ადრეულ ჩანაწერებზე გადასვლა', right: 'უფრო გვიანდელ ჩანაწერებზე გადასვლა', up: 'ზემოთ მდებარე ჩანაწერებზე გადასვლა', down: 'ქვემოთ მდებარე ჩანაწერებზე გადასვლა' },
     chronologyHint: 'თარიღები შერჩეულ ქრონოლოგიას მიჰყვება',
     periodOverview: 'პერიოდის მიმოხილვა',
@@ -157,10 +158,19 @@ export default {
       child: 'შვილი',
       selected: 'არჩეული',
       parents: 'მშობლები',
-      siblings: 'და-ძმები',
-      children: 'შვილები',
       connection: 'კავშირი',
       parentChild: 'მშობელი და შვილი',
+    },
+    genealogy: {
+      open: 'სრული გენეალოგიის გახსნა',
+      hint: 'ყველა ჩაწერილი თაობა, უახლოესიდან დაწყებული. აირჩიეთ სახელი ამ პიროვნების გენეალოგიის სანახავად.',
+      empty: 'ამ ჩანაწერისთვის ოჯახური კავშირები არ არის ჩაწერილი.',
+      ancestors: 'წინაპრები',
+      descendants: 'შთამომავლები',
+      generation: 'თაობა',
+      name: 'სახელი',
+      dates: 'თარიღები',
+      lived: 'იცოცხლა',
     },
     notes: {
       family: {

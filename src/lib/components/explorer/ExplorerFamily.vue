@@ -7,7 +7,8 @@ import type { Family } from '../../layout'
 
 /**
  * A person's family as three generations (Figma "Timeline / Person selected + genealogy"):
- * parents, the person among any siblings, children. A relative is a button that selects them.
+ * parents, the person among any siblings, children. Each card names its role, so the rows need
+ * no heading. A relative is a button that selects them.
  */
 const props = defineProps<{ person: LaidOutEvent; family: Family<LaidOutEvent> }>()
 const emit = defineEmits<{ select: [slug: string, periodId: number] }>()
@@ -18,16 +19,15 @@ const { l } = useLocalized()
 const rows = computed(() => {
   const { parents, siblings, children } = props.family
   return [
-    { role: 'parent', title: 'parents', people: parents },
-    { role: 'sibling', title: siblings.length ? 'siblings' : 'selected', people: [...siblings, props.person].sort((a, b) => a.start - b.start) },
-    { role: 'child', title: 'children', people: children },
+    { role: 'parent', people: parents },
+    { role: 'sibling', people: [...siblings, props.person].sort((a, b) => a.start - b.start) },
+    { role: 'child', people: children },
   ].filter((row) => row.people.length)
 })
 </script>
 
 <template>
   <section v-for="row in rows" :key="row.role" class="tlx-tree" data-testid="explorer-family">
-    <p class="tlx-label">{{ t(`explorer.family.${row.title}`) }}</p>
     <div class="tlx-tree-row">
       <button
         v-for="e in row.people"
