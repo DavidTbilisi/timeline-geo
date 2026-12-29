@@ -75,7 +75,7 @@
     "end": 1177,
     "type": "minor",
     "title": {
-      "en": "Peter Waldo Establishes â€œWaldensesâ€ Church"
+      "en": "Peter Waldo Establishes “Waldenses” Church"
     },
     "dates": {
       "en": "1177 AD"
@@ -95,6 +95,7 @@
     "start": 1221,
     "end": 1284,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "King Alfonso the Wise"
     },
@@ -116,6 +117,7 @@
     "start": 1328,
     "end": 1384,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "John Wycliffe"
     },
@@ -138,6 +140,7 @@
     "start": 1372,
     "end": 1415,
     "type": "major",
+    "kind": "person",
     "size": "small",
     "title": {
       "en": "Jan Hus (John Huss)"
@@ -182,6 +185,7 @@
     "start": 1379,
     "end": 1416,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Jerome of Prague"
     },
@@ -288,8 +292,9 @@
     "start": 1455,
     "end": 1536,
     "type": "minor",
+    "kind": "person",
     "title": {
-      "en": "Jacques LefÃ¨vre"
+      "en": "Jacques Lefèvre"
     },
     "dates": {
       "en": "1455–1536 AD"
@@ -330,6 +335,7 @@
     "start": 1466,
     "end": 1536,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Desiderius Erasmus"
     },
@@ -351,6 +357,7 @@
     "start": 1470,
     "end": 1534,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Guillaume Briconnet"
     },
@@ -372,6 +379,7 @@
     "start": 1475,
     "end": 1521,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Pope Leo X"
     },
@@ -393,6 +401,7 @@
     "start": 1478,
     "end": 1535,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Thomas More"
     },
@@ -414,6 +423,7 @@
     "start": 1483,
     "end": 1546,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Martin Luther"
     },
@@ -436,6 +446,7 @@
     "start": 1484,
     "end": 1531,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ulrich Zwingli"
     },
@@ -458,6 +469,7 @@
     "start": 1485,
     "end": 1555,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Hugh Latimer"
     },
@@ -479,6 +491,7 @@
     "start": 1489,
     "end": 1556,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Thomas Cranmer"
     },
@@ -500,6 +513,7 @@
     "start": 1489,
     "end": 1565,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "William Farel"
     },
@@ -521,6 +535,7 @@
     "start": 1492,
     "end": 1536,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "William Tyndale"
     },
@@ -543,6 +558,7 @@
     "start": 1493,
     "end": 1552,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Olaf Petri"
     },
@@ -564,6 +580,7 @@
     "start": 1494,
     "end": 1561,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Hans Tausen"
     },
@@ -585,6 +602,7 @@
     "start": 1496,
     "end": 1561,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Menno Simons"
     },
@@ -606,6 +624,7 @@
     "start": 1497,
     "end": 1560,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Philipp Melanchthon"
     },
@@ -627,6 +646,7 @@
     "start": 1499,
     "end": 1573,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Laurentius Petri"
     },
@@ -648,6 +668,7 @@
     "start": 1509,
     "end": 1564,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "John Calvin"
     },
@@ -712,6 +733,7 @@
     "start": 1513,
     "end": 1572,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "John Knox"
     },

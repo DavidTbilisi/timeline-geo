@@ -90,6 +90,7 @@
     "start": -918,
     "end": -853,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ahab"
     },
@@ -133,6 +134,10 @@
     "start": -913,
     "end": -911,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "rehoboam"
+    ],
     "title": {
       "en": "Abijah"
     },
@@ -154,6 +159,10 @@
     "start": -912,
     "end": -885,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "baasha"
+    ],
     "title": {
       "en": "Elah"
     },
@@ -175,6 +184,10 @@
     "start": -907,
     "end": -827,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "menan"
+    ],
     "title": {
       "en": "Melea"
     },
@@ -196,6 +209,10 @@
     "start": -907,
     "end": -848,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "asa"
+    ],
     "title": {
       "en": "Jehoshaphat"
     },
@@ -217,6 +234,7 @@
     "start": -904,
     "end": -850,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Elijah"
     },
@@ -260,6 +278,7 @@
     "start": -900,
     "end": -841,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Benhadad II"
     },
@@ -281,6 +300,10 @@
     "start": -898,
     "end": -835,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "ahab"
+    ],
     "title": {
       "en": "Athaliah"
     },
@@ -302,6 +325,7 @@
     "start": -894,
     "end": -824,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Shalmaneser III"
     },
@@ -323,6 +347,10 @@
     "start": -887,
     "end": -807,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "melea"
+    ],
     "title": {
       "en": "Eliakim"
     },
@@ -344,6 +372,7 @@
     "start": -885,
     "end": -798,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Elisha"
     },
@@ -387,6 +416,10 @@
     "start": -878,
     "end": -852,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "ahab"
+    ],
     "title": {
       "en": "Ahaziah"
     },
@@ -429,6 +462,10 @@
     "start": -877,
     "end": -840,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "ahab"
+    ],
     "title": {
       "en": "Joram"
     },
@@ -536,6 +573,10 @@
     "start": -878,
     "end": -876,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "eliakim-son-of-melea"
+    ],
     "title": {
       "en": "Jonan (or Jonam)"
     },
@@ -580,6 +621,7 @@
     "start": -864,
     "end": -800,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Gehazi"
     },
@@ -601,6 +643,10 @@
     "start": -863,
     "end": -841,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "athaliah"
+    ],
     "title": {
       "en": "Ahaziah"
     },
@@ -792,6 +838,7 @@
     "start": -850,
     "end": -798,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Jehoahaz"
     },
@@ -857,6 +904,10 @@
     "start": -847,
     "end": -767,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "jonan-or-jonam"
+    ],
     "title": {
       "en": "Joseph"
     },
@@ -1008,6 +1059,10 @@
     "start": -842,
     "end": -796,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "ahaziah-6th-king"
+    ],
     "title": {
       "en": "Joash (or Jehoash)"
     },
@@ -1118,6 +1173,10 @@
     "start": -827,
     "end": -747,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "joseph-son-of-jonan"
+    ],
     "title": {
       "en": "Juda"
     },
@@ -1139,6 +1198,10 @@
     "start": -825,
     "end": -782,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "jehoahaz"
+    ],
     "title": {
       "en": "Jehoash"
     },
@@ -1161,6 +1224,7 @@
     "start": -823,
     "end": -720,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jonah"
     },
@@ -1183,6 +1247,10 @@
     "start": -821,
     "end": -767,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "joash-or-jehoash"
+    ],
     "title": {
       "en": "Amaziah"
     },
@@ -1204,6 +1272,10 @@
     "start": -820,
     "end": -753,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "jehoash"
+    ],
     "title": {
       "en": "Jeroboam II"
     },
@@ -1226,6 +1298,10 @@
     "start": -808,
     "end": -739,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "amaziah"
+    ],
     "title": {
       "en": "Uzziah"
     },
@@ -1248,6 +1324,10 @@
     "start": -807,
     "end": -807,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "juda"
+    ],
     "title": {
       "en": "Simeon"
     },
@@ -1314,6 +1394,10 @@
     "start": -787,
     "end": -707,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "simeon-son-of-juda"
+    ],
     "title": {
       "en": "Levi"
     },
@@ -1335,6 +1419,10 @@
     "start": -776,
     "end": -752,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "jeroboam-ii"
+    ],
     "title": {
       "en": "Zechariah"
     },
@@ -1357,6 +1445,10 @@
     "start": -773,
     "end": -732,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "uzziah"
+    ],
     "title": {
       "en": "Jotham"
     },
@@ -1378,6 +1470,7 @@
     "start": -772,
     "end": -722,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Shalmaneser V"
     },
@@ -1399,6 +1492,7 @@
     "start": -767,
     "end": -740,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Pekahiah"
     },
@@ -1420,6 +1514,10 @@
     "start": -767,
     "end": -687,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "levi-son-of-simeon"
+    ],
     "title": {
       "en": "Matthat"
     },
@@ -1441,6 +1539,7 @@
     "start": -766,
     "end": -686,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Isaiah"
     },
@@ -1463,6 +1562,7 @@
     "start": -758,
     "end": -705,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Sargon II"
     },
@@ -1506,6 +1606,10 @@
     "start": -755,
     "end": -715,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "jotham"
+    ],
     "title": {
       "en": "Ahaz"
     },
@@ -1527,6 +1631,10 @@
     "start": -747,
     "end": -667,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "matthat-father-of-jorum"
+    ],
     "title": {
       "en": "Jorim"
     },
@@ -1548,6 +1656,10 @@
     "start": -741,
     "end": -686,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "ahaz"
+    ],
     "title": {
       "en": "Hezekiah"
     },
@@ -1570,6 +1682,10 @@
     "start": -735,
     "end": -681,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "sargon-ii"
+    ],
     "title": {
       "en": "Sennacherib"
     },
@@ -1634,6 +1750,10 @@
     "start": -729,
     "end": -647,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "jorim"
+    ],
     "title": {
       "en": "Eliezer"
     },
@@ -1739,6 +1859,7 @@
     "start": -720,
     "end": -610,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Hilkiah"
     },
@@ -1761,6 +1882,10 @@
     "start": -712,
     "end": -627,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "eliezer"
+    ],
     "title": {
       "en": "Jose"
     },
@@ -1782,6 +1907,10 @@
     "start": -711,
     "end": -669,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "sennacherib"
+    ],
     "title": {
       "en": "Esarhaddon"
     },
@@ -1826,6 +1955,10 @@
     "start": -709,
     "end": -642,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "hezekiah"
+    ],
     "title": {
       "en": "Manasseh"
     },
@@ -1911,6 +2044,10 @@
     "start": -695,
     "end": -607,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "jose"
+    ],
     "title": {
       "en": "Er"
     },
@@ -1932,6 +2069,10 @@
     "start": -690,
     "end": -633,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "esarhaddon"
+    ],
     "title": {
       "en": "Ashurbanipal"
     },
@@ -2018,6 +2159,7 @@
     "start": -683,
     "end": -610,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Nahum"
     },
@@ -2062,6 +2204,10 @@
     "start": -679,
     "end": -587,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "er"
+    ],
     "title": {
       "en": "Elmodam (or Elmadam)"
     },
@@ -2104,6 +2250,10 @@
     "start": -665,
     "end": -641,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "manasseh-king-of-judah"
+    ],
     "title": {
       "en": "Amon"
     },
@@ -2146,6 +2296,10 @@
     "start": -663,
     "end": -567,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "elmodam-or-elmadam"
+    ],
     "title": {
       "en": "Cosam"
     },
@@ -2188,6 +2342,10 @@
     "start": -649,
     "end": -609,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "amon"
+    ],
     "title": {
       "en": "Josiah"
     },
@@ -2210,6 +2368,10 @@
     "start": -647,
     "end": -547,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "cosam"
+    ],
     "title": {
       "en": "Addi"
     },
@@ -2252,6 +2414,7 @@
     "start": -643,
     "end": -570,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jeremiah"
     },
@@ -2274,6 +2437,10 @@
     "start": -635,
     "end": -537,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "addi"
+    ],
     "title": {
       "en": "Melchi"
     },
@@ -2295,6 +2462,10 @@
     "start": -634,
     "end": -598,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "josiah"
+    ],
     "title": {
       "en": "Jehoiakim"
     },
@@ -2339,6 +2510,7 @@
     "start": -632,
     "end": -562,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Nebuchadnezzar II"
     },
@@ -2361,6 +2533,10 @@
     "start": -632,
     "end": -609,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "josiah"
+    ],
     "title": {
       "en": "Jehoahaz"
     },
@@ -2383,6 +2559,7 @@
     "start": -622,
     "end": -571,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Ezekiel"
     },
@@ -2428,6 +2605,7 @@
     "start": -622,
     "end": -530,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Daniel"
     },

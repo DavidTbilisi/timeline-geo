@@ -97,7 +97,7 @@ export const useEventsStore = defineStore('events', () => {
    * Until events ship with translated titles, period-name matching is the
    * main way non-English queries return results at all.
    */
-  function search(query: string): LaidOutEvent[] {
+  function search(query: string, limit = 20): LaidOutEvent[] {
     const q = query.trim().toLowerCase()
     if (!q) return []
     const t0 = performance.now()
@@ -146,7 +146,7 @@ export const useEventsStore = defineStore('events', () => {
       a.score - b.score ||
       pickLocalized(a.event.title, sortChain).localeCompare(pickLocalized(b.event.title, sortChain)),
     )
-    const top = scored.slice(0, 20).map((s) => s.event)
+    const top = scored.slice(0, limit).map((s) => s.event)
     log.search('search', { query: q, matched: scored.length, returned: top.length, ms: Math.round(performance.now() - t0) })
     return top
   }

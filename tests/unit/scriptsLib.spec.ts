@@ -10,6 +10,8 @@ import { mergeLocalized, mergeDetail } from '../../scripts/lib/merge.mjs'
 import { runPool } from '../../scripts/lib/pool.mjs'
 // @ts-expect-error untyped .mjs
 import { fetchWithRetry } from '../../scripts/lib/http.mjs'
+// @ts-expect-error untyped .mjs
+import { fixMojibake } from '../../scripts/lib/text.mjs'
 
 describe('parseArgs', () => {
   it('separates flags, values, repeated values and positionals', () => {
@@ -88,5 +90,18 @@ describe('fetchWithRetry', () => {
   it('rejects empty buffers', async () => {
     const fetchImpl = vi.fn().mockResolvedValue(new Response(new Uint8Array(0), { status: 200 }))
     await expect(fetchWithRetry('http://x', { as: 'buffer', tries: 1, fetchImpl })).rejects.toThrow('empty body')
+  })
+})
+
+describe('fixMojibake', () => {
+  it('restores UTF-8 that was read as Windows-1252', () => {
+    expect(fixMojibake('Jacques Lef\u00c3\u00a8vre')).toBe('Jacques Lefèvre')
+    // the closing quote's last byte (0x9d) has no Windows-1252 character and arrives as a control
+    expect(fixMojibake('\u00e2\u20ac\u0153Waldenses\u00e2\u20ac\u009d')).toBe('“Waldenses”')
+    expect(fixMojibake('8,336 km\u00c2\u00b2')).toBe('8,336 km²')
+  })
+
+  it('leaves correct text alone', () => {
+    for (const text of ['Lefèvre d’Étaples', 'Zürich — 1523', 'ქართული', 'À la carte']) expect(fixMojibake(text)).toBe(text)
   })
 })

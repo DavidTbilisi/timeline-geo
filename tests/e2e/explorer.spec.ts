@@ -1,0 +1,295 @@
+import { test, expect } from './fixtures'
+
+/**
+ * The Explorer view (Figma "Timeline Explorer / Desktop"), mounted by the
+ * app at /explore/:slug. Assertions use slugs and test ids, not copy, so
+ * they hold in either locale.
+ */
+test.describe('Explorer view', () => {
+  test.use({ viewport: { width: 1440, height: 1024 } })
+
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/explore/egypt-to-canaan')
+    await page.waitForSelector('.tlx-person')
+  })
+
+  test('shows the period with its people, events and a selected entry', async ({ page }) => {
+    await expect(page.locator('.tlx-nav-item.router-link-exact-active')).toHaveCount(1)
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-point[data-slug="exodus-and-the-red-sea-crossing"]')).toHaveCount(1)
+    // Something is always selected, and the details panel shows it.
+    const selected = page.locator('.tlx-point.is-selected, .tlx-person.is-selected')
+    await expect(selected).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-details"] h2')).not.toBeEmpty()
+    await expect(page.locator('[data-testid="explorer-range"]')).not.toBeEmpty()
+  })
+
+  test('clicking a person selects it and fills the details panel', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await expect(moses).toHaveClass(/is-selected/)
+    await expect(page.locator('.tlx-point.is-selected')).toHaveCount(0)
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText(/Moses|მოსე/)
+  })
+
+  test('an event that lasts for years is an event, not a person', async ({ page }) => {
+    await page.goto('/explore/life-of-christ')
+    await expect(page.locator('.tlx-point[data-slug="prophecies-of-the-end-of-time"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-person[data-slug="prophecies-of-the-end-of-time"]')).toHaveCount(0)
+    await expect(page.locator('.tlx-person[data-slug="jesus"]')).toHaveCount(1)
+  })
+
+  test('an empty stretch offers an arrow that jumps to the nearest entry', async ({ page }) => {
+    // With people hidden, the end of this period has no events: they all sit before 35 AD.
+    await page.goto('/explore/life-of-christ')
+    await page.click('[data-testid="explorer-filter-events"]')
+    await page.locator('.tlx-scroll').evaluate((el) => el.scrollTo({ left: el.scrollWidth }))
+    const arrows = page.locator('.tlx-jump')
+    await expect(arrows).toHaveCount(1)
+    await expect(arrows).toHaveClass(/tlx-jump--left/)
+    await arrows.click()
+    await expect(arrows).toHaveCount(0)
+    await expect(page.locator('.tlx-point[data-slug="stoning-of-stephen"]')).toBeInViewport()
+  })
+
+  test('both side panels fold away, stay folded after a reload, and give the canvas their width', async ({ page }) => {
+    const canvas = page.locator('.tlx-canvas')
+    const before = (await canvas.boundingBox())!.width
+    await page.click('[data-testid="explorer-fold-sidebar"]')
+    await page.click('[data-testid="explorer-fold-details"]')
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('[data-testid="explorer-details"]')).toBeHidden()
+    expect((await canvas.boundingBox())!.width).toBeCloseTo(before + 252 + 342, 0)
+    await page.reload()
+    await expect(page.locator('.tlx-point').first()).toBeVisible()
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('[data-testid="explorer-details"]')).toBeHidden()
+    await page.click('[data-testid="explorer-fold-sidebar"]')
+    await page.click('[data-testid="explorer-fold-details"]')
+    await expect(page.locator('.tlx-sidebar')).toBeVisible()
+    expect((await canvas.boundingBox())!.width).toBeCloseTo(before, 0)
+  })
+
+  test('the statistics view counts the period and returns to the timeline', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(0)
+    // Egypt to Canaan holds 12 people and 7 events.
+    await expect(page.locator('[data-testid="explorer-stats-people"]')).toHaveText('12')
+    await expect(page.locator('[data-testid="explorer-stats-events"]')).toHaveText('7')
+    await expect(page.locator('.tlx-bars li:not(.tlx-bars-axis)')).toHaveCount(12)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-stats"]')).toHaveCount(0)
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+  })
+
+  test('the statistics view is in the URL, so a reload keeps it', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page).toHaveURL(/view=statistics/)
+    await page.reload()
+    await expect(page.locator('[data-testid="explorer-stats"]')).toHaveCount(1)
+  })
+
+  test('the filters popover narrows the canvas to a year range', async ({ page }) => {
+    await page.click('[data-testid="explorer-filters-open"]')
+    // A bare number takes the period's era (BC here); a suffix is read as written.
+    await page.fill('[data-testid="explorer-filter-from"]', '1500')
+    await page.fill('[data-testid="explorer-filter-to"]', '1480 BC')
+    await page.click('[data-testid="explorer-filter-apply"]')
+    await expect(page.locator('[data-testid="explorer-filters"]')).toHaveCount(0)
+    await expect(page.locator('.tlx-point')).toHaveCount(1)
+    await expect(page.locator('.tlx-point[data-slug="moses-flees"]')).toHaveCount(1)
+    // Moses was alive in those years; Joshua was not born yet.
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-person[data-slug="joshua"]')).toHaveCount(0)
+  })
+
+  test('the filters popover refuses text that is not a year', async ({ page }) => {
+    await page.click('[data-testid="explorer-filters-open"]')
+    await page.fill('[data-testid="explorer-filter-from"]', 'soon')
+    await expect(page.locator('[data-testid="explorer-filter-apply"]')).toBeDisabled()
+  })
+
+  test('full screen strips the page down to the canvas and its filters', async ({ page }) => {
+    await page.click('[data-testid="explorer-fullscreen"]')
+    await expect(page.locator('.tlx-frame.is-fullscreen')).toHaveCount(1)
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('.tlx-canvas')).toBeVisible()
+    await page.click('[data-testid="explorer-fullscreen-exit"]')
+    await expect(page.locator('.tlx-frame.is-fullscreen')).toHaveCount(0)
+    await expect(page.locator('.tlx-sidebar')).toBeVisible()
+  })
+
+  test('the chronology hint opens notes on how dates are shown', async ({ page }) => {
+    await page.click('[data-testid="explorer-dating-open"]')
+    await expect(page.locator('[data-testid="explorer-notes-dating"]')).toHaveCount(1)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-details"]')).toHaveCount(1)
+  })
+
+  test('an event that lasts draws a line to its end year', async ({ page }) => {
+    await page.goto('/explore/revelation-prophecies')
+    await page.waitForSelector('.tlx-point')
+    await expect(page.locator('.tlx-point-span').first()).toBeVisible()
+  })
+
+  test('the classic menu links to the Explorer view of the period on screen', async ({ page }) => {
+    await page.goto('/period/the-judges')
+    await page.click('[data-testid="explorer-link"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+  })
+
+  test('a person shows their family, and the tree follows the relative picked in it', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    // Amram is the parent with an entry; Miriam and Aaron share him.
+    await expect(page.locator('[data-testid="explorer-family-list"] li')).toHaveText([/Amram/, /Miriam/, /Aaron/])
+    await expect(page.locator('.tlx-person.is-family')).toHaveCount(3)
+
+    await page.click('[data-testid="explorer-family-open"]')
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Moses/)
+    await page.click('.tlx-tree-row [data-slug="aaron"]')
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Aaron/)
+    // Aaron's son is in the row after his own.
+    await expect(page.locator('.tlx-tree').last().locator('[data-slug="eleazar"]')).toHaveCount(1)
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Aaron')
+  })
+
+  test('on a phone the navigation is a drawer and the details follow the canvas', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+    await expect(page.locator('[data-testid="explorer-details"]')).toBeVisible()
+    // Nothing is wider than the screen.
+    expect(await page.locator('.tlx').evaluate((el) => el.scrollWidth - el.clientWidth)).toBe(0)
+
+    await page.click('[data-testid="explorer-menu"]')
+    await expect(page.locator('.tlx-sidebar')).toBeVisible()
+    await page.click('.tlx-nav-item[href$="/explore/the-judges"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+    await expect(page.locator('.tlx-sidebar')).toBeHidden()
+  })
+
+  test('comparing two people charts both lives and counts the years they shared', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await page.click('[data-testid="explorer-compare-open"]')
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
+    // The first partner is whoever shared the most years: Miriam, Moses' sister.
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
+    await page.selectOption('[data-testid="explorer-compare-pick"]', 'joshua')
+    // Moses 1526–1406 BC and Joshua 1468–1358 BC were both alive for 62 years.
+    await expect(page.locator('[data-testid="explorer-compare-overlap"]')).toContainText('62')
+    await page.click('[data-testid="explorer-notes-action"]')
+    await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
+  })
+
+  test('zooming out past the canvas shows every period, and a period block opens it', async ({ page }) => {
+    for (let i = 0; i < 3; i++) await page.click('[data-testid="explorer-zoom-out"]')
+    await expect(page.locator('[data-testid="explorer-periods"]')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-zoom"]')).toHaveText('25%')
+    await expect(page.locator('.tlx-scale-row a')).toHaveCount(13)
+    await page.click('.tlx-scale-row a >> nth=0')
+    await expect(page).toHaveURL(/\/explore\/first-generation$/)
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+  })
+
+  test('the filter chips hide one band at a time', async ({ page }) => {
+    await page.click('[data-testid="explorer-filter-people"]')
+    await expect(page.locator('.tlx-point')).toHaveCount(0)
+    await expect(page.locator('.tlx-person').first()).toBeVisible()
+    await page.click('[data-testid="explorer-filter-events"]')
+    await expect(page.locator('.tlx-person')).toHaveCount(0)
+    await page.click('[data-testid="explorer-filter-all"]')
+    await expect(page.locator('.tlx-person').first()).toBeVisible()
+    await expect(page.locator('.tlx-point').first()).toBeVisible()
+  })
+
+  test('zooming rescales the canvas', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    const before = (await moses.boundingBox())!.width
+    await page.locator('.tlx-zoom button').last().click()
+    await expect(page.locator('[data-testid="explorer-zoom"]')).toHaveText('125%')
+    expect((await moses.boundingBox())!.width).toBeCloseTo(before * 1.25, 0)
+  })
+
+  test('the sidebar navigates between periods and stays in the Explorer', async ({ page }) => {
+    await page.click('.tlx-nav-item[href$="/explore/the-judges"]')
+    await expect(page).toHaveURL(/\/explore\/the-judges$/)
+    await expect(page.locator('.tlx-nav-item.router-link-exact-active')).toHaveAttribute('href', /the-judges$/)
+    await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(0)
+  })
+
+  test('search selects an entry from another period', async ({ page }) => {
+    await page.fill('[data-testid="explorer-search"]', 'Noah')
+    await page.locator('.tlx-search .tlx-menu button').first().click()
+    await expect(page).not.toHaveURL(/egypt-to-canaan/)
+    await expect(page.locator('.tlx-point.is-selected, .tlx-person.is-selected')).toHaveCount(1)
+  })
+
+  test('the detail overlay opens and closes without leaving the Explorer', async ({ page }) => {
+    await page.click('.tlx-details-open')
+    await expect(page.locator('.detail-overlay')).toBeVisible()
+    await page.locator('.detail-overlay button').first().click()
+    await expect(page.locator('.detail-overlay')).toHaveCount(0)
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+  })
+
+  test('saving an entry lists it in the saved view, under its period', async ({ page }) => {
+    const save = page.locator('.tlx-details-top button')
+    await save.click()
+    await expect(save).toHaveAttribute('aria-pressed', 'true')
+    await page.click('[data-testid="explorer-saved-open"]')
+    await expect(page).toHaveURL(/view=saved/)
+    await expect(page.locator('.tlx-collection')).toHaveCount(1)
+    await page.click('.tlx-collection .tlx-pill')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+  })
+
+  test('Enter in the search box opens the results as a page', async ({ page }) => {
+    await page.fill('[data-testid="explorer-search"]', 'Moses')
+    await page.press('[data-testid="explorer-search"]', 'Enter')
+    await expect(page).toHaveURL(/view=search&q=Moses/)
+    await expect(page.locator('.tlx-results li')).toHaveCount(4)
+    // The first result fills the details panel.
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Moses')
+    await page.click('[data-testid="explorer-search-people"]')
+    await expect(page.locator('.tlx-results li')).toHaveCount(1)
+    await page.click('[data-testid="explorer-search-events"]')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).not.toHaveText('Moses')
+    await page.click('.tlx-result-view >> nth=0')
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+    await expect(page.locator('.tlx-point.is-selected')).toHaveCount(1)
+  })
+
+  test('the share link reopens the period with the same selection, zoom and filter', async ({ page }) => {
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    await moses.scrollIntoViewIfNeeded()
+    await moses.click()
+    await page.click('[data-testid="explorer-zoom-in"]')
+    await page.click('[data-testid="explorer-filter-people"]')
+    await page.click('[data-testid="explorer-saved-open"]')
+    const link = await page.inputValue('[data-testid="explorer-share-link"]')
+    expect(link).toContain('sel=moses')
+
+    await page.goto(link)
+    await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-zoom"]')).toHaveText('125%')
+    await expect(page.locator('[data-testid="explorer-filter-people"]')).toHaveAttribute('aria-pressed', 'true')
+    // Applied once: the address is clean again.
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+  })
+
+  test('display settings apply at once and survive a reload', async ({ page }) => {
+    await page.click('[data-testid="explorer-saved-open"]')
+    await page.click('[data-testid="explorer-text-larger"]')
+    await page.click('[data-testid="explorer-contrast"]')
+    await page.click('[data-testid="explorer-calm"]')
+    await page.reload()
+    await expect(page.locator('.tlx.is-contrast.is-calm')).toHaveCount(1)
+    await expect(page.locator('.tlx-frame')).toHaveCSS('zoom', '1.15')
+    await expect(page.locator('[data-testid="explorer-text-larger"]')).toHaveAttribute('aria-pressed', 'true')
+  })
+})

@@ -6,6 +6,7 @@
     "start": -100,
     "end": -44,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Julius Caesar"
     },
@@ -28,6 +29,7 @@
     "start": -90,
     "end": 3,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Simeon"
     },
@@ -50,6 +52,7 @@
     "start": -89,
     "end": 7,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Anna"
     },
@@ -72,6 +75,10 @@
     "start": -83,
     "end": -10,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "levi-son-of-melchi"
+    ],
     "title": {
       "en": "Matthat"
     },
@@ -93,6 +100,7 @@
     "start": -73,
     "end": -4,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Herod the Great"
     },
@@ -157,6 +165,7 @@
     "start": -63,
     "end": 14,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Augustus Caesar"
     },
@@ -179,6 +188,10 @@
     "start": -55,
     "end": 10,
     "type": "minor",
+    "kind": "person",
+    "parents": [
+      "matthat-father-of-heli"
+    ],
     "title": {
       "en": "Heli"
     },
@@ -200,6 +213,10 @@
     "start": -30,
     "end": 20,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "heli"
+    ],
     "title": {
       "en": "Joseph"
     },
@@ -243,6 +260,10 @@
     "start": -20,
     "end": 50,
     "type": "major",
+    "kind": "person",
+    "parents": [
+      "herod-the-great"
+    ],
     "title": {
       "en": "Herod Antipas"
     },
@@ -265,6 +286,7 @@
     "start": -4,
     "end": 31,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jesus"
     },
@@ -287,6 +309,7 @@
     "start": -1,
     "end": 65,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Peter"
     },
@@ -308,6 +331,7 @@
     "start": 11,
     "end": 99,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "John"
     },
@@ -329,6 +353,7 @@
     "start": 14,
     "end": 67,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "Paul"
     },

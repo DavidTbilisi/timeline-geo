@@ -577,6 +577,7 @@
     "start": 1547,
     "end": 1553,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "King Edward VI"
     },
@@ -661,6 +662,7 @@
     "start": 1560,
     "end": 1609,
     "type": "major",
+    "kind": "person",
     "title": {
       "en": "Jacobus Arminius"
     },
@@ -830,6 +832,7 @@
     "start": 1628,
     "end": 1688,
     "type": "minor",
+    "kind": "person",
     "title": {
       "en": "John Bunyan"
     },

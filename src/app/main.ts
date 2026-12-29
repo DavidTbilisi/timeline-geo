@@ -2,7 +2,7 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import { createRouter, createWebHistory } from 'vue-router'
 import { createI18n } from 'vue-i18n'
-import { createTimeline, installRouterLogging, log } from '@lib/index'
+import { createTimeline, installRouterLogging, log, ROUTE_NAMES } from '@lib/index'
 import { bibleConfig } from './timeline.config'
 import './style.css'
 import App from './App.vue'
@@ -11,7 +11,11 @@ const timeline = createTimeline(bibleConfig)
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: timeline.routes,
+  routes: [
+    // The Explorer view, beside the classic timeline: /explore/<period slug>.
+    { path: '/explore/:slug', name: ROUTE_NAMES.explorer, component: () => import('@lib/views/ExplorerPage.vue') },
+    ...timeline.routes,
+  ],
 })
 installRouterLogging(router)
 

@@ -22,6 +22,7 @@ import { parseArgs } from '../lib/cli.mjs'
 import { ROOT, readJSON, writeJSON, listJSON, readEventsByPeriod } from '../lib/fs.mjs'
 import { fetchWithRetry, sleep } from '../lib/http.mjs'
 import { mergeDetail } from '../lib/merge.mjs'
+import { fixMojibake } from '../lib/text.mjs'
 import { mkLog } from '../lib/log.mjs'
 
 const log = mkLog('fetchDetails')
@@ -121,7 +122,9 @@ function runMap(slugs) {
   for (const slug of slugs) {
     const cachePath = resolve(CACHE_DIR, `${slug}.json`)
     if (!existsSync(cachePath)) { missing++; continue }
-    const fresh = mapRawToDetail(slug, readJSON(cachePath), eventBySlug.get(slug))
+    // the source serves a few strings as UTF-8 read as Windows-1252; repair every string of the record
+    const raw = JSON.parse(fixMojibake(JSON.stringify(readJSON(cachePath))))
+    const fresh = mapRawToDetail(slug, raw, eventBySlug.get(slug))
     const outPath = resolve(DETAILS_DIR, `${slug}.json`)
     const existing = existsSync(outPath) ? readJSON(outPath) : null
     const keep = existing ? [...new Set(['title', 'dates', 'description', 'article'].flatMap((f) => Object.keys(existing[f] ?? {})))].filter((l) => l !== SOURCE_LOCALE) : []

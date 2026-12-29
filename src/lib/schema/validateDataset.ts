@@ -111,6 +111,7 @@ export function validateDataset(input: DatasetInput): DatasetReport {
   // ── events ──
   const eventSlugs = new Map<string, string>()
   const eventIds = new Map<number, string>()
+  const parentLinks: { at: string; slug: string; parent: string }[] = []
   let eventCount = 0
   for (const [key, list] of Object.entries(input.events ?? {})) {
     const where = `events/period-${key}.json`
@@ -125,12 +126,19 @@ export function validateDataset(input: DatasetInput): DatasetReport {
       if (eventIds.has(e.id)) errors.push({ level: 'error', where: at, message: `duplicate event id ${e.id} (also in ${eventIds.get(e.id)})` })
       eventIds.set(e.id, where)
       if (e.end < e.start) errors.push({ level: 'error', where: at, message: `end (${e.end}) is before start (${e.start})` })
+      for (const parent of e.parents ?? []) parentLinks.push({ at, slug: e.slug, parent })
       if (e.layout?.row != null && (e.layout.row < 0 || e.layout.row > maxRows)) errors.push({ level: 'error', where: at, message: `layout.row ${e.layout.row} is outside 0..${maxRows}` })
       if (locales) {
         checkLocales(e.title, `${at}.title`, locales, warnings)
         checkLocales(e.dates, `${at}.dates`, locales, warnings)
       }
     })
+  }
+
+  // Parents can sit in any period file, so they are checked once every event is known.
+  for (const { at, slug, parent } of parentLinks) {
+    if (parent === slug) errors.push({ level: 'error', where: `${at}.parents`, message: 'lists itself as a parent' })
+    else if (!eventSlugs.has(parent)) warnings.push({ level: 'warning', where: `${at}.parents`, message: `parent slug "${parent}" is not an event` })
   }
 
   // ── details ──
