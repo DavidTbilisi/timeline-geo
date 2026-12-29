@@ -384,6 +384,9 @@
 .tlx-medallion img { position: absolute; top: 0; left: 0; max-width: none; }
 .tlx-medallion img + img { top: 6.75px; left: 9.375px; }
 
+/* name and age under the mouse, above the hovered bar; placed inline, never takes the pointer */
+.tlx-age { position: absolute; z-index: 5; padding: 4px 9px; border-radius: 6px; background: var(--tlx-sidebar); color: var(--tlx-dark-text); font-size: 11px; font-weight: 600; line-height: 14px; white-space: nowrap; pointer-events: none; }
+
 .tlx-guide { position: absolute; top: -1px; bottom: -29px; width: 1px; background: var(--tlx-accent); }
 .tlx-point { position: absolute; display: flex; align-items: center; gap: 8px; width: 256px; height: 48px; }
 .tlx-point::before { content: ''; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tlx-olive); }
@@ -630,6 +633,15 @@
 .tlx-result strong { display: block; margin: 7px 0 6px; color: var(--tlx-ink); font-size: 14px; line-height: 17px; }
 .tlx-result-view { position: absolute; top: 50%; right: 21px; padding: 8px 16px; transform: translateY(-50%); color: var(--tlx-accent); font-size: 11px; font-weight: 700; }
 
+/* ── Genealogy page: every recorded generation above and below a person ── */
+.tlx-lineage .tlx-hint + .tlx-hint { margin-top: 14px; }
+.tlx-lineage .tlx-card { overflow-x: auto; padding-bottom: 14px; }
+.tlx-lineage table { width: 100%; margin-top: 10px; border-collapse: collapse; color: var(--tlx-muted); font-size: 12px; line-height: 15px; text-align: left; white-space: nowrap; }
+.tlx-lineage th { padding: 6px 16px 8px 0; font-size: 9px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.tlx-lineage td { padding: 8px 16px 8px 0; border-top: 1px solid var(--tlx-border); }
+.tlx-lineage td button { color: var(--tlx-ink); font-weight: 600; }
+.tlx-lineage td button:hover { color: var(--tlx-accent); }
+
 .tlx-collections .tlx-card { margin-top: 22px; padding: 21px 21px 31px; }
 .tlx-collections > .tlx-hint + .tlx-card { margin-top: 36px; }
 .tlx-collection h3 { margin-top: 13px; font-size: 21px; line-height: 28px; }
@@ -674,11 +686,11 @@
 .tlx-notice strong { color: var(--tlx-tan); }
 .tlx-notice p { margin-top: 10px; }
 .tlx-notes .tlx-details-open { margin: 45px 0 28px; }
-/* family tree in the notes panel: one row of cards per generation, joined by a stem */
-.tlx-notes .tlx-tree { position: relative; padding: 22px 0 24px; border-bottom: 0; }
-.tlx-notes .tlx-tree + .tlx-tree::before { content: ''; position: absolute; top: -12px; left: 50%; width: 1px; height: 24px; background: var(--tlx-tan); }
-.tlx-tree-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.tlx-tree-row button { min-height: 62px; padding: 11px 10px 10px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); font-size: 11px; font-weight: 600; line-height: 14px; overflow-wrap: anywhere; }
+/* family tree in the notes panel: a centred row of cards per generation, joined by a stem that runs row to row */
+.tlx-notes .tlx-tree { position: relative; padding: 28px 0 0; border-bottom: 0; }
+.tlx-notes .tlx-tree + .tlx-tree::before { content: ''; position: absolute; top: 0; left: 50%; width: 1px; height: 28px; background: var(--tlx-tan); }
+.tlx-tree-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.tlx-tree-row button { flex: 0 0 calc((100% - 16px) / 3); min-height: 62px; padding: 11px 10px 10px; border: 1px solid var(--tlx-border); border-radius: 8px; background: var(--tlx-surface); font-size: 11px; font-weight: 600; line-height: 14px; overflow-wrap: anywhere; }
 .tlx-tree-row button:hover { border-color: var(--tlx-accent-border); }
 .tlx-tree-row button[aria-current] { border: 2px solid var(--tlx-accent); background: var(--tlx-accent-soft); color: var(--tlx-accent); cursor: default; }
 .tlx-tree-row .tlx-label { display: block; margin-bottom: 8px; color: var(--tlx-muted); font-size: 9px; }

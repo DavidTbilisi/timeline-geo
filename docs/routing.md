@@ -40,6 +40,7 @@ The page keeps its view in the query string, so a view can be linked and survive
 | `?view=compare` | two lifespans of the period side by side |
 | `?view=periods` | every period, grouped by era (also reached by zooming out past 50%) |
 | `?view=search&q=…` | search results as a page |
+| `?view=genealogy&q=<slug>` | a person's recorded ancestors and descendants, generation by generation |
 | `?view=saved` | saved entries by period, a link to share, and display settings |
 | `?sel=<slug>&zoom=125&show=people&from=-1500&to=-1400` | a shared link: applied once on load, then removed from the address |
 

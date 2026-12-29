@@ -32,10 +32,36 @@ export function familyOf<T extends { slug: string; start: number; parents?: stri
   }
 }
 
+export interface Lineage<T> { ancestors: T[][]; descendants: T[][] }
+
+/**
+ * Every recorded generation above and below a person, nearest first, each in
+ * order of start year. A relative reached by two lines appears once, in the
+ * nearer generation.
+ */
+export function lineageOf<T extends { slug: string; start: number; parents?: string[] }>(person: T, all: readonly T[]): Lineage<T> {
+  const walk = (next: (of: T) => T[]) => {
+    const seen = new Set([person.slug])
+    const generations: T[][] = []
+    for (let row = [person]; ; generations.push(row)) {
+      row = [...new Set(row.flatMap(next))].filter((e) => !seen.has(e.slug)).sort((a, b) => a.start - b.start)
+      if (!row.length) return generations
+      for (const e of row) seen.add(e.slug)
+    }
+  }
+  return {
+    ancestors: walk((e) => all.filter((p) => e.parents?.includes(p.slug))),
+    descendants: walk((e) => all.filter((c) => c.parents?.includes(e.slug))),
+  }
+}
+
 /** Smallest round year step whose ticks sit at least `minPx` apart at `pxPerYear`. */
 export function tickStep(pxPerYear: number, minPx = 80): number {
   return [1, 5, 10, 25, 50, 100, 250, 500].find((step) => step * pxPerYear >= minPx) ?? 1000
 }
+
+/** Age in whole years `px` along a bar drawn at `pxPerYear`; a bar drawn wider than the life stops at `lifespan`. */
+export const ageAt = (px: number, pxPerYear: number, lifespan: number) => Math.min(Math.max(Math.floor(px / pxPerYear), 0), lifespan)
 
 export interface Box { left: number; right: number; top: number; bottom: number }
 export type Direction = 'left' | 'right' | 'up' | 'down'

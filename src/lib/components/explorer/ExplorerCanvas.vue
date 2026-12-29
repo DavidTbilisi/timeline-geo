@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n'
 import type { LaidOutEvent, ResolvedPeriod } from '../../types'
 import { useTimelineConfig } from '../../config'
 import { useLocalized } from '../../i18n'
-import { formatDateRange, formatYear, nearestOffscreen, packRows, tickStep } from '../../layout'
+import { ageAt, formatDateRange, formatYear, nearestOffscreen, packRows, tickStep } from '../../layout'
 import { useDragScroll } from '../../composables/useDragScroll'
 import { useEventDates } from '../../composables/useEventDates'
 import { htmlToPlainText } from '../../utils/htmlText'
@@ -91,11 +91,34 @@ const { isDragging, mount } = useDragScroll(
   (left) => { if (scroller.value) scroller.value.scrollLeft = left },
 )
 
+/** While the mouse is over a person's bar: their age at the year under it, shown above the bar. */
+const tip = ref<{ left: number; top: number; shift: number; text: string } | null>(null)
+function showAge(e: PointerEvent, person: LaidOutEvent) {
+  const canvas = scroller.value?.parentElement
+  if (e.pointerType !== 'mouse' || !canvas) return // a tap has no hover to end, so the label would stay
+  const view = canvas.getBoundingClientRect()
+  const bar = (e.currentTarget as HTMLElement).getBoundingClientRect()
+  const age = ageAt(e.clientX - bar.left, scale.value, person.end - person.start)
+  const left = e.clientX - view.left
+  tip.value = {
+    left,
+    top: bar.top - view.top,
+    // slides from left-aligned to right-aligned across the canvas, so it never leaves it
+    shift: left / view.width,
+    text: `${l(person.title)} · ${
+      person.end > person.start
+        ? t('explorer.ageAt', { n: age, year: formatYear(person.start + age, eraLabels.value) })
+        : dates(person)
+    }`,
+  }
+}
+
 const visible = ref({ from: 0, to: 0 })
 /** While the view shows no entry: the slug of the nearest one, by direction. */
 const jumps = ref<Record<string, string>>({})
 let centerYear = 0
 function measure() {
+  tip.value = null // the view moved under the mouse
   const el = scroller.value
   if (!el) return
   const { start, end } = range.value
@@ -209,8 +232,9 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
                 :class="{ 'is-selected': it.event.slug === selectedSlug, 'is-family': familySlugs?.includes(it.event.slug) }"
                 :style="{ left: it.left + 'px', top: it.row * PERSON_PITCH + 'px', width: it.width + 'px' }"
                 :data-slug="it.event.slug"
-                :title="`${l(it.event.title)} · ${dates(it.event)}`"
                 @click="pick(it.event.slug)"
+                @pointermove="showAge($event, it.event)"
+                @pointerleave="tip = null"
               >
                 <button type="button" :aria-pressed="it.event.slug === selectedSlug">
                   <span class="tlx-medallion" aria-hidden="true">
@@ -251,6 +275,15 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
         </div>
       </div>
     </div>
+
+    <!-- for the mouse only: a screen reader has the name and dates on the bar's button -->
+    <p
+      v-if="tip && !isDragging"
+      class="tlx-age"
+      aria-hidden="true"
+      data-testid="explorer-age"
+      :style="{ left: tip.left + 'px', top: tip.top + 'px', transform: `translate(${-100 * tip.shift}%, calc(-100% - 6px))` }"
+    >{{ tip.text }}</p>
 
     <p v-if="!people.length && !points.length" class="tlx-empty">{{ t('explorer.noMatches') }}</p>
 

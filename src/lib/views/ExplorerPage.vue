@@ -13,6 +13,7 @@ import ExplorerPeriods from '../components/explorer/ExplorerPeriods.vue'
 import ExplorerSearch from '../components/explorer/ExplorerSearch.vue'
 import ExplorerSaved from '../components/explorer/ExplorerSaved.vue'
 import ExplorerFamily from '../components/explorer/ExplorerFamily.vue'
+import ExplorerGenealogy from '../components/explorer/ExplorerGenealogy.vue'
 import ExplorerFilters, { type ExplorerFilterState } from '../components/explorer/ExplorerFilters.vue'
 import EventDetail from '../components/detail/EventDetail.vue'
 import type { LaidOutEvent, ResolvedPeriod } from '../types'
@@ -99,7 +100,8 @@ range.from = sharedNumber(shared.from)
 range.to = sharedNumber(shared.to)
 
 // The panel always shows something: the picked entry, else the period's first major event.
-const pickedSlug = ref(typeof shared.sel === 'string' ? shared.sel : null)
+// The genealogy view keeps its person in the URL (?q=<slug>), so a reload or a link picks them again.
+const pickedSlug = ref([shared.sel, shared.view === 'genealogy' && shared.q].find((v) => typeof v === 'string') ?? null)
 const selected = computed(() =>
   events.value.find((e) => e.slug === pickedSlug.value)
   ?? events.value.find((e) => e.type === 'major' && e.kind !== 'person')
@@ -107,16 +109,16 @@ const selected = computed(() =>
   ?? null,
 )
 // The main area shows the timeline canvas or another view of the period; the URL carries which (?view=…).
-const VIEWS = ['statistics', 'compare', 'periods', 'search', 'saved'] as const
+const VIEWS = ['statistics', 'compare', 'periods', 'search', 'saved', 'genealogy'] as const
 type View = 'timeline' | (typeof VIEWS)[number]
 const view = computed<View>(() => VIEWS.find((v) => v === route.query.view) ?? 'timeline')
-/** `q` is the search view's query; every other view drops it. */
+/** `q` is the search view's query (the genealogy view's person is set by `openGenealogy`); every other view drops it. */
 const show = (next: View, q?: string) => router.replace({ query: { ...route.query, view: next === 'timeline' ? undefined : next, q } })
 // Search: the query lives in the URL (?q=…), the highlighted result fills the details panel.
 const searchQuery = computed(() => (typeof route.query.q === 'string' ? route.query.q : ''))
 const found = ref<LaidOutEvent | null>(null)
 // Beside the canvas: the selected entry's details, its family tree, or notes on how dates are shown.
-const panel = ref<'details' | 'dating' | 'family'>('details')
+const panel = ref<'details' | 'dating' | 'family'>(view.value === 'genealogy' ? 'family' : 'details')
 
 // A person's relatives can sit in other periods, so every period is loaded once a person is selected.
 watch(() => selected.value?.kind, (kind) => { if (kind === 'person') void eventsStore.loadAll() }, { immediate: true })
@@ -137,8 +139,16 @@ function select(slug: string, periodId: number = period.value.id) {
   else if (view.value !== 'timeline') void show('timeline')
 }
 
-/** A relative picked in the family tree: the tree follows them. */
+/** The genealogy view of one person, in their own period, with the family tree beside it. */
+function openGenealogy(slug: string, periodId: number = period.value.id) {
+  pickedSlug.value = slug
+  panel.value = 'family'
+  void router.push({ params: { slug: (config.byId[periodId] ?? period.value).slug }, query: { view: 'genealogy', q: slug } })
+}
+
+/** A relative picked in the family tree: the tree follows them, and so does the genealogy view when it is open. */
 function pickRelative(slug: string, periodId: number) {
+  if (view.value === 'genealogy') return openGenealogy(slug, periodId)
   select(slug, periodId)
   panel.value = 'family'
 }
@@ -390,6 +400,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           @pick="found = $event"
           @view="select"
         />
+        <ExplorerGenealogy v-else-if="view === 'genealogy'" :person="selected" @pick="openGenealogy" />
         <ExplorerSaved v-else :link="shareLink" :selected-slug="selected?.slug ?? null" @select="select" />
       </main>
 
@@ -456,8 +467,11 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         </section>
       </ExplorerNotes>
       <ExplorerNotes v-else-if="panel === 'dating'" v-show="!folded.details" id="tlx-details" name="dating" @action="panel = 'details'" />
-      <ExplorerNotes v-else-if="panel === 'family' && selected && family" v-show="!folded.details" id="tlx-details" name="family" @action="panel = 'details'">
+      <ExplorerNotes v-else-if="panel === 'family' && selected && family" v-show="!folded.details" id="tlx-details" name="family" @action="select(selected.slug)">
         <ExplorerFamily :person="selected" :family="family" @select="pickRelative" />
+        <button v-if="view === 'timeline'" type="button" class="tlx-family-open" data-testid="explorer-genealogy-open" @click="openGenealogy(selected.slug)">
+          {{ t('explorer.genealogy.open') }}&nbsp;&nbsp;→
+        </button>
       </ExplorerNotes>
       <ExplorerDetails
         v-else
