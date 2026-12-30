@@ -334,6 +334,8 @@
    padding); the canvas keeps it level with the track */
 .tlx-years { position: sticky; top: -33px; z-index: 3; flex: none; overflow: hidden; height: 24px; margin: 0 14px; background: #efe2ca; }
 .tlx-years > div { position: relative; }
+/* a label crossing either edge fades out, so a cut-off "1065" does not read as "5" */
+.tlx-years { -webkit-mask-image: linear-gradient(to right, transparent, #000 12px, #000 calc(100% - 12px), transparent); mask-image: linear-gradient(to right, transparent, #000 12px, #000 calc(100% - 12px), transparent); }
 .tlx-years span {
   position: absolute;
   top: 0;
@@ -343,6 +345,8 @@
   font-weight: 500;
   white-space: nowrap;
 }
+/* the first year line is 13px from the track's edge: its label starts at the line to stay clear of the fade */
+.tlx-years span:first-child { transform: none; }
 /* vertical year lines: one gradient tile per tick, sized inline */
 .tlx-bands { flex: 1; background-image: linear-gradient(to right, var(--tlx-grid) 1px, transparent 1px); }
 .tlx-band { padding-bottom: 14px; }
