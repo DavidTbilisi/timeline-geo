@@ -294,9 +294,14 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           </button>
         </div>
 
-        <div class="tlx-controls">
+        <!-- The canvas's controls leave with it: another view keeps the way back, and the period overview its zoom. -->
+        <div class="tlx-controls" :class="{ 'is-away': view !== 'timeline' }">
           <span class="tlx-label tlx-controls-label">{{ t('explorer.view') }}</span>
-          <button type="button" class="tlx-chip tlx-chip--view" :aria-pressed="view === 'timeline'" @click="show('timeline')">{{ t('explorer.timeline') }}</button>
+          <button type="button" class="tlx-chip tlx-chip--view" :aria-pressed="view === 'timeline'" data-testid="explorer-timeline" @click="show('timeline')">
+            <template v-if="view === 'timeline'">{{ t('explorer.timeline') }}</template>
+            <template v-else>←&nbsp;&nbsp;{{ t('explorer.backToTimeline') }}</template>
+          </button>
+          <template v-if="view === 'timeline'">
           <button
             v-for="f in filters"
             :key="f.id"
@@ -306,7 +311,6 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             :aria-label="t(f.label)"
             :title="t(f.label)"
             :data-testid="`explorer-filter-${f.id}`"
-            :disabled="view !== 'timeline'"
             @click="filter = f.id"
           >
             <img v-if="f.icon" :src="f.icon" width="18" height="18" alt="" />
@@ -318,7 +322,6 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
               class="tlx-chip"
               :class="{ 'is-active': range.from != null || range.to != null }"
               :aria-expanded="filtersOpen"
-              :disabled="view !== 'timeline'"
               data-testid="explorer-filters-open"
               @click="filtersOpen = !filtersOpen"
             >
@@ -339,19 +342,19 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             class="tlx-chip tlx-chip--fullscreen"
             :aria-label="t('explorer.fullscreen')"
             :title="t('explorer.fullscreen')"
-            :disabled="view !== 'timeline'"
             data-testid="explorer-fullscreen"
             @click="toggleFullscreen"
           >
             <img :src="iconFullscreen" width="18" height="18" alt="" />
           </button>
-          <div class="tlx-chip tlx-zoom">
-            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view !== 'timeline'" data-testid="explorer-zoom-out" @click="zoomBy(-0.25)">−</button>
+          </template>
+          <div v-if="view === 'timeline' || view === 'periods'" class="tlx-chip tlx-zoom">
+            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view === 'periods'" data-testid="explorer-zoom-out" @click="zoomBy(-0.25)">−</button>
             <span data-testid="explorer-zoom">{{ view === 'periods' ? 25 : Math.round(zoom * 100) }}%</span>
             <button
               type="button"
               :aria-label="t('timeline.zoomIn')"
-              :disabled="view === 'periods' ? false : view !== 'timeline' || zoom >= ZOOM_MAX"
+              :disabled="view === 'timeline' && zoom >= ZOOM_MAX"
               data-testid="explorer-zoom-in"
               @click="zoomBy(0.25)"
             >

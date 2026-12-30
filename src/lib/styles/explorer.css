@@ -284,7 +284,12 @@
 .tlx-chip[aria-pressed='true'] { border-color: var(--tlx-accent); background: var(--tlx-accent-soft); color: var(--tlx-accent); }
 .tlx-chip.is-active { border-color: var(--tlx-accent); color: var(--tlx-accent); }
 .tlx-controls-label { display: none; }
-.tlx-chip.tlx-chip--view { border-color: var(--tlx-accent); background: var(--tlx-accent); color: #fff; font-weight: 600; }
+.tlx-chip.tlx-chip--view { border-color: var(--tlx-accent); color: var(--tlx-accent); font-weight: 600; }
+.tlx-chip.tlx-chip--view[aria-pressed='true'] { background: var(--tlx-accent); color: #fff; }
+/* another view than the canvas: the way back on the left, the period overview's zoom on the right */
+.tlx-controls.is-away { display: flex; justify-content: space-between; }
+.is-away > .tlx-chip--view { flex: none; padding: 0 16px; }
+.is-away > .tlx-zoom { flex: none; width: 160px; }
 .tlx-zoom { justify-content: space-between; padding: 0 6px; font-weight: 600; }
 .tlx-zoom button { width: 32px; height: 30px; text-align: center; }
 .tlx-zoom button:disabled { opacity: 0.35; cursor: default; }

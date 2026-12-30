@@ -58,6 +58,7 @@ export const engineMessagesEn = {
     interpretive: 'Chronology is interpretive',
     viewStatistics: 'View statistics',
     timeline: 'Timeline',
+    backToTimeline: 'Back to timeline',
     all: 'All',
     people: 'People',
     events: 'Events',

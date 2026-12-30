@@ -55,6 +55,7 @@ export default {
     interpretive: 'ქრონოლოგია ინტერპრეტაციულია',
     viewStatistics: 'სტატისტიკის ნახვა',
     timeline: 'დროის ხაზი',
+    backToTimeline: 'დროის ხაზზე დაბრუნება',
     all: 'ყველა',
     people: 'ადამიანები',
     events: 'მოვლენები',

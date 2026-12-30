@@ -111,6 +111,14 @@ test.describe('Explorer view', () => {
     await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
   })
 
+  test('another view drops the canvas controls and keeps one way back', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page.locator('.tlx-controls button')).toHaveCount(1)
+    await page.click('[data-testid="explorer-timeline"]')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-filter-all"]')).toBeVisible()
+  })
+
   test('the statistics view is in the URL, so a reload keeps it', async ({ page }) => {
     await page.click('[data-testid="explorer-stats-open"]')
     await expect(page).toHaveURL(/view=statistics/)
