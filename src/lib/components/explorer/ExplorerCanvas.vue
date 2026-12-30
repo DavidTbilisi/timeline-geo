@@ -20,6 +20,8 @@ const props = defineProps<{
   /** Slugs of the selected person's relatives; their bars get the accent edge. */
   familySlugs?: readonly string[]
   zoom: number
+  /** The reader chose the selection (it is not the period's default), so the page may scroll to show it. */
+  picked?: boolean
 }>()
 const emit = defineEmits<{ select: [slug: string]; dating: [] }>()
 
@@ -36,7 +38,7 @@ const PERSON_MIN = 56 // keeps the medallion visible on a very short span
 const POINT_PITCH = 68 // 48 card + 20 gap
 const POINT_WIDTH = 257 // marker + card
 const MARKER_RADIUS = 5.5
-const TOP = 48 // sticky year row + margin
+const TOP = 48 // pinned year row + margin
 const EDGE = 24 // an entry this close to the view's edge does not count as on screen
 
 const eraLabels = computed(() => ({ bc: t('timeline.bc'), ad: t('timeline.ad') }))
@@ -85,17 +87,21 @@ const selectedPoint = computed(() => points.value.find((p) => p.event.slug === p
 
 // ── Scrolling ──
 const scroller = ref<HTMLElement | null>(null)
+const ruler = ref<HTMLElement | null>(null)
 const { isDragging, mount } = useDragScroll(
   scroller,
   () => scroller.value?.scrollLeft ?? 0,
   (left) => { if (scroller.value) scroller.value.scrollLeft = left },
 )
 
-/** While the mouse is over a person's bar: their age at the year under it, shown above the bar. */
+/**
+ * A person's age at the year under the pointer, shown above their bar: while the mouse is over it, or
+ * after a tap, until the next press in the canvas or the next scroll.
+ */
 const tip = ref<{ left: number; top: number; shift: number; text: string } | null>(null)
-function showAge(e: PointerEvent, person: LaidOutEvent) {
+function showAge(e: MouseEvent, person: LaidOutEvent) {
   const canvas = scroller.value?.parentElement
-  if (e.pointerType !== 'mouse' || !canvas) return // a tap has no hover to end, so the label would stay
+  if (!canvas) return
   const view = canvas.getBoundingClientRect()
   const bar = (e.currentTarget as HTMLElement).getBoundingClientRect()
   const age = ageAt(e.clientX - bar.left, scale.value, person.end - person.start)
@@ -121,6 +127,8 @@ function measure() {
   tip.value = null // the view moved under the mouse
   const el = scroller.value
   if (!el) return
+  // The year row sits outside the scroller, so the page can scroll under it: keep it level with the track.
+  if (ruler.value) ruler.value.style.transform = `translateX(${-el.scrollLeft}px)`
   const { start, end } = range.value
   const yearAt = (px: number) => Math.min(end, Math.max(start, start + (px - PAD) / scale.value))
   visible.value = { from: Math.round(yearAt(el.scrollLeft)), to: Math.round(yearAt(el.scrollLeft + el.clientWidth)) }
@@ -140,14 +148,26 @@ const visibleLabel = computed(() => formatDateRange(visible.value.from, visible.
 const nudgeY = (view: DOMRect, box: DOMRect) =>
   box.top < view.top + TOP ? box.top - view.top - TOP : box.bottom > view.bottom - EDGE ? box.bottom - view.bottom + EDGE : 0
 
+// The page's reduced-motion setting (a class on the Explorer root) also covers scripted scrolling.
+const glide = (): ScrollBehavior => (scroller.value?.closest('.is-calm') ? 'auto' : 'smooth')
+
+/**
+ * Scroll sideways by `left` and bring `box` into view vertically. The canvas is as tall as its rows, so
+ * the page's main column does the vertical part; where the canvas has a height of its own (full screen,
+ * phones) it scrolls itself.
+ */
+function bring(el: HTMLElement, box: DOMRect, left: number, behavior: ScrollBehavior, page = true) {
+  if (el.scrollHeight > el.clientHeight) return el.scrollBy({ left, top: nudgeY(el.getBoundingClientRect(), box), behavior })
+  el.scrollBy({ left, behavior })
+  const main = page ? el.closest<HTMLElement>('.tlx-main') : null
+  main?.scrollBy({ top: nudgeY(main.getBoundingClientRect(), box), behavior })
+}
+
 /**
  * Bring the selected item into view: centred horizontally (a bar wider than
  * the view shows its start), and vertically moved only as far as needed, so
  * as much of the other band as possible stays visible.
  */
-// The page's reduced-motion setting (a class on the Explorer root) also covers scripted scrolling.
-const glide = (): ScrollBehavior => (scroller.value?.closest('.is-calm') ? 'auto' : 'smooth')
-
 function reveal(behavior: ScrollBehavior) {
   const el = scroller.value
   const target = el?.querySelector<HTMLElement>('.is-selected')
@@ -155,7 +175,7 @@ function reveal(behavior: ScrollBehavior) {
   const view = el.getBoundingClientRect()
   const box = target.getBoundingClientRect()
   const centerX = box.width > view.width ? box.left + view.width / 2 - 48 : box.left + box.width / 2
-  el.scrollBy({ left: centerX - (view.left + view.width / 2), top: nudgeY(view, box), behavior })
+  bring(el, box, centerX - (view.left + view.width / 2), behavior, props.picked)
 }
 
 /** Jump to an off-screen entry: it lands at the edge it came in from, and takes the focus the arrow is about to lose. */
@@ -165,11 +185,7 @@ function jumpTo(slug: string) {
   if (!el || !item) return
   const view = el.getBoundingClientRect()
   const box = item.getBoundingClientRect()
-  el.scrollBy({
-    left: box.left >= view.right - EDGE ? box.left - view.left - EDGE : box.right <= view.left + EDGE ? box.right - view.right + EDGE : 0,
-    top: nudgeY(view, box),
-    behavior: glide(),
-  })
+  bring(el, box, box.left >= view.right - EDGE ? box.left - view.left - EDGE : box.right <= view.left + EDGE ? box.right - view.right + EDGE : 0, glide())
   ;(item.querySelector<HTMLElement>('button') ?? item).focus({ preventScroll: true })
 }
 
@@ -178,6 +194,10 @@ let pickedHere = false
 function pick(slug: string) {
   pickedHere = slug !== props.selectedSlug
   emit('select', slug)
+}
+function tap(e: MouseEvent, person: LaidOutEvent) {
+  pick(person.slug)
+  if (e.detail) showAge(e, person) // a touch has no hover, so the tap shows the age; a key press has no position
 }
 watch(() => props.selectedSlug, () => {
   if (pickedHere) pickedHere = false
@@ -212,13 +232,27 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
       <p data-testid="explorer-range">{{ visibleLabel }}</p>
     </header>
 
-    <!-- focusable so the arrow keys scroll it -->
-    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" tabindex="0" @scroll.passive="measure">
-      <div class="tlx-track" :style="{ width: trackWidth + 'px' }">
-        <div class="tlx-years" aria-hidden="true">
-          <span v-for="tick in ticks" :key="tick.year" :style="{ left: tick.x + 'px' }">{{ tick.label }}</span>
-        </div>
+    <div class="tlx-years" aria-hidden="true">
+      <div ref="ruler">
+        <span v-for="tick in ticks" :key="tick.year" :style="{ left: tick.x + 'px' }">{{ tick.label }}</span>
+      </div>
+    </div>
 
+    <!-- Only while the view is empty: one arrow per direction that has entries. -->
+    <button
+      v-for="(slug, dir) in jumps"
+      :key="dir"
+      type="button"
+      class="tlx-jump"
+      :class="`tlx-jump--${dir}`"
+      :title="t(`explorer.jump.${dir}`)"
+      :aria-label="t(`explorer.jump.${dir}`)"
+      @click="jumpTo(slug)"
+    />
+
+    <!-- focusable so the arrow keys scroll it -->
+    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" tabindex="0" @scroll.passive="measure" @pointerdown="tip = null">
+      <div class="tlx-track" :style="{ width: trackWidth + 'px' }">
         <div class="tlx-bands" :style="{ backgroundSize: `${step * scale}px 100%`, backgroundPositionX: PAD + 'px' }">
           <div v-if="people.length" class="tlx-band">
             <p class="tlx-label">{{ t('explorer.people') }}</p>
@@ -232,8 +266,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
                 :class="{ 'is-selected': it.event.slug === selectedSlug, 'is-family': familySlugs?.includes(it.event.slug) }"
                 :style="{ left: it.left + 'px', top: it.row * PERSON_PITCH + 'px', width: it.width + 'px' }"
                 :data-slug="it.event.slug"
-                @click="pick(it.event.slug)"
-                @pointermove="showAge($event, it.event)"
+                @click="tap($event, it.event)"
+                @pointermove="$event.pointerType === 'mouse' && showAge($event, it.event)"
                 @pointerleave="tip = null"
               >
                 <button type="button" :aria-pressed="it.event.slug === selectedSlug">
@@ -276,7 +310,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
       </div>
     </div>
 
-    <!-- for the mouse only: a screen reader has the name and dates on the bar's button -->
+    <!-- for a pointer only: a screen reader has the name and dates on the bar's button -->
     <p
       v-if="tip && !isDragging"
       class="tlx-age"
@@ -286,18 +320,6 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
     >{{ tip.text }}</p>
 
     <p v-if="!people.length && !points.length" class="tlx-empty">{{ t('explorer.noMatches') }}</p>
-
-    <!-- Only while the view is empty: one arrow per direction that has entries. -->
-    <button
-      v-for="(slug, dir) in jumps"
-      :key="dir"
-      type="button"
-      class="tlx-jump"
-      :class="`tlx-jump--${dir}`"
-      :title="t(`explorer.jump.${dir}`)"
-      :aria-label="t(`explorer.jump.${dir}`)"
-      @click="jumpTo(slug)"
-    />
 
     <footer class="tlx-canvas-foot">
       <p>{{ t('explorer.dragHint') }}</p>

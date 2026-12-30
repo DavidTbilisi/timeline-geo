@@ -29,6 +29,8 @@ const lines = computed(() => {
     .map((id) => ({ id, rows: lineage[id].flatMap((people, i) => people.map((e) => ({ generation: i + 1, e }))) }))
     .filter((line) => line.rows.length)
 })
+/** A row's dates without the age in brackets some labels end with: the Lived column shows it. */
+const dates = (e: LaidOutEvent) => htmlToPlainText(dateLabel(e)).replace(/\s*\([^)]*\)$/, '')
 const parentNames = (e: LaidOutEvent) =>
   eventsStore.allEvents.filter((p) => e.parents?.includes(p.slug)).map((p) => l(p.title)).join(', ')
 </script>
@@ -60,7 +62,7 @@ const parentNames = (e: LaidOutEvent) =>
             <td>{{ generation }}</td>
             <td><button type="button" :data-slug="e.slug" @click="emit('pick', e.slug, e.period)">{{ l(e.title) }}</button></td>
             <td v-if="line.id === 'descendants'">{{ parentNames(e) }}</td>
-            <td>{{ htmlToPlainText(dateLabel(e)) }}</td>
+            <td>{{ dates(e) }}</td>
             <td>{{ e.end > e.start ? t('explorer.stats.approxYears', { n: e.end - e.start }) : '–' }}</td>
             <td>{{ l(config.byId[e.period]?.name) }}</td>
           </tr>

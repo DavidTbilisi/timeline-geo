@@ -12,7 +12,8 @@ import FaqModal from '../layout/FaqModal.vue'
 import iconSearch from '../../assets/explorer/icon-search-inverse.svg'
 import iconSaved from '../../assets/explorer/icon-saved-inverse.svg'
 
-defineProps<{ menuOpen: boolean }>()
+/** `periodId` is the period on screen: its matches are listed first. */
+const props = defineProps<{ menuOpen: boolean; periodId: number }>()
 const emit = defineEmits<{ select: [slug: string, periodId: number]; locale: [code: string]; search: [query: string]; saved: []; menu: [] }>()
 
 const { t, locale } = useI18n()
@@ -37,7 +38,7 @@ function onInput(e: Event) {
     const q = query.value.trim()
     if (q.length < 2) { results.value = []; return }
     await eventsStore.loadAll()
-    if (q === query.value.trim()) results.value = eventsStore.search(q)
+    if (q === query.value.trim()) results.value = eventsStore.search(q, undefined, props.periodId)
   }, 200)
 }
 const showResults = computed(() => open.value && query.value.trim().length >= 2)

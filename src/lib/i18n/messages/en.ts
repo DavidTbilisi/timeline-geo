@@ -58,6 +58,7 @@ export const engineMessagesEn = {
     interpretive: 'Chronology is interpretive',
     viewStatistics: 'View statistics',
     timeline: 'Timeline',
+    backToTimeline: 'Back to timeline',
     all: 'All',
     people: 'People',
     events: 'Events',
@@ -106,6 +107,7 @@ export const engineMessagesEn = {
       subtitle: 'Two lives in this timeline’s chronology',
       needSecond: 'Choose a second person to compare.',
       needPerson: 'Select a person with a recorded lifespan, then choose Compare.',
+      choose: 'Choose someone from this period to start.',
       change: 'Change people',
       remove: 'Remove {name}',
       chart: 'Lifespan overlap',
@@ -162,7 +164,9 @@ export const engineMessagesEn = {
       selected: 'Selected',
       parents: 'Parents',
       connection: 'Connection',
+      // the two connections the compare view can name
       parentChild: 'Parent and child',
+      siblings: 'Siblings',
     },
     genealogy: {
       open: 'Open full genealogy',

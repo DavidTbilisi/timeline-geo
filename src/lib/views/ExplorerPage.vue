@@ -91,8 +91,10 @@ function applyFilters(state: ExplorerFilterState) {
 
 // On a phone the period navigation is a drawer, opened from the header.
 const menuOpen = ref(false)
+const main = ref<HTMLElement | null>(null)
 watch(period, (p) => {
   menuOpen.value = false
+  main.value?.scrollTo({ top: 0 }) // a new period starts at its heading
   range.from = range.to = null
   void eventsStore.loadPeriod(p.id)
 }, { immediate: true })
@@ -173,11 +175,14 @@ const connection = computed(() => {
   if (a.parents?.includes(b.slug) || b.parents?.includes(a.slug)) return 'parentChild'
   return a.parents?.some((p) => b.parents?.includes(p)) ? 'siblings' : null
 })
-function openCompare() {
+/** Start with whoever shared the most years with the selected person. */
+function pairUp() {
   const a = compareA.value
-  // Start with whoever shared the most years with the selected person.
   const partner = a && lives.value.filter((e) => e !== a).sort((x, y) => overlap(a, y) - overlap(a, x))[0]
   compareSlug.value = partner?.slug ?? null
+}
+function openCompare() {
+  pairUp()
   void show('compare')
 }
 /** Compare from a search result: the person may belong to another period, whose people load after the move. */
@@ -188,6 +193,12 @@ function compareFound() {
   if (e.period === period.value.id) return openCompare()
   compareSlug.value = null
   void router.push({ params: { slug: config.byId[e.period].slug }, query: { view: 'compare' } })
+}
+/** A person picked in the compare view: the one to compare with, or the first one when the view opened without a person. */
+function pickCompared(slug: string) {
+  if (compareA.value) return void (compareSlug.value = slug)
+  pickedSlug.value = slug
+  pairUp()
 }
 function removeCompared(which: 'a' | 'b') {
   // Dropping the selected person leaves the other one selected.
@@ -261,6 +272,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
       <ExplorerHeader
         v-else
         :menu-open="menuOpen"
+        :period-id="period.id"
         @select="select"
         @locale="setLocale"
         @search="show('search', $event)"
@@ -280,7 +292,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         @click="folded.sidebar = !folded.sidebar"
       />
 
-      <main class="tlx-main">
+      <main ref="main" class="tlx-main">
         <div class="tlx-heading">
           <div>
             <p class="tlx-label">{{ l(config.title) }}<span>/</span>{{ l(config.eraById[period.era]?.name) }}</p>
@@ -292,9 +304,14 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           </button>
         </div>
 
-        <div class="tlx-controls">
+        <!-- The canvas's controls leave with it: another view keeps the way back, and the period overview its zoom. -->
+        <div class="tlx-controls" :class="{ 'is-away': view !== 'timeline' }">
           <span class="tlx-label tlx-controls-label">{{ t('explorer.view') }}</span>
-          <button type="button" class="tlx-chip tlx-chip--view" :aria-pressed="view === 'timeline'" @click="show('timeline')">{{ t('explorer.timeline') }}</button>
+          <button type="button" class="tlx-chip tlx-chip--view" :aria-pressed="view === 'timeline'" data-testid="explorer-timeline" @click="show('timeline')">
+            <template v-if="view === 'timeline'">{{ t('explorer.timeline') }}</template>
+            <template v-else>←&nbsp;&nbsp;{{ t('explorer.backToTimeline') }}</template>
+          </button>
+          <template v-if="view === 'timeline'">
           <button
             v-for="f in filters"
             :key="f.id"
@@ -304,7 +321,6 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             :aria-label="t(f.label)"
             :title="t(f.label)"
             :data-testid="`explorer-filter-${f.id}`"
-            :disabled="view !== 'timeline'"
             @click="filter = f.id"
           >
             <img v-if="f.icon" :src="f.icon" width="18" height="18" alt="" />
@@ -316,7 +332,6 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
               class="tlx-chip"
               :class="{ 'is-active': range.from != null || range.to != null }"
               :aria-expanded="filtersOpen"
-              :disabled="view !== 'timeline'"
               data-testid="explorer-filters-open"
               @click="filtersOpen = !filtersOpen"
             >
@@ -337,19 +352,19 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             class="tlx-chip tlx-chip--fullscreen"
             :aria-label="t('explorer.fullscreen')"
             :title="t('explorer.fullscreen')"
-            :disabled="view !== 'timeline'"
             data-testid="explorer-fullscreen"
             @click="toggleFullscreen"
           >
             <img :src="iconFullscreen" width="18" height="18" alt="" />
           </button>
-          <div class="tlx-chip tlx-zoom">
-            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view !== 'timeline'" data-testid="explorer-zoom-out" @click="zoomBy(-0.25)">−</button>
+          </template>
+          <div v-if="view === 'timeline' || view === 'periods'" class="tlx-chip tlx-zoom">
+            <button type="button" :aria-label="t('timeline.zoomOut')" :disabled="view === 'periods'" data-testid="explorer-zoom-out" @click="zoomBy(-0.25)">−</button>
             <span data-testid="explorer-zoom">{{ view === 'periods' ? 25 : Math.round(zoom * 100) }}%</span>
             <button
               type="button"
               :aria-label="t('timeline.zoomIn')"
-              :disabled="view === 'periods' ? false : view !== 'timeline' || zoom >= ZOOM_MAX"
+              :disabled="view === 'timeline' && zoom >= ZOOM_MAX"
               data-testid="explorer-zoom-in"
               @click="zoomBy(0.25)"
             >
@@ -367,6 +382,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
               :selected-slug="selected?.slug ?? null"
               :family-slugs="familySlugs"
               :zoom="zoom"
+              :picked="selected?.slug === pickedSlug"
               @select="select"
               @dating="panel = 'dating'"
             />
@@ -388,7 +404,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           :people="lives"
           :a="compareA"
           :b="compareB"
-          @pick="compareSlug = $event"
+          @pick="pickCompared"
           @remove="removeCompared"
         />
         <ExplorerPeriods v-else-if="view === 'periods'" :period="period" @zoom-in="show('timeline')" />
@@ -396,6 +412,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           v-else-if="view === 'search'"
           :query="searchQuery"
           :picked="found"
+          :period-id="period.id"
           @search="show('search', $event)"
           @pick="found = $event"
           @view="select"

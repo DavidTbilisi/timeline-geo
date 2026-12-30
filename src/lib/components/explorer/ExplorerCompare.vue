@@ -8,7 +8,8 @@ import { formatDateRange, formatYear } from '../../layout'
 /**
  * Two lifespans side by side (Figma "Timeline / Compare people").
  * `a` is the selected person, `b` the one compared with; `people` are the
- * period's people with a recorded lifespan, to pick `b` from.
+ * period's people with a recorded lifespan, to pick `b` from, or `a` when
+ * the view opens with no person selected.
  */
 const props = defineProps<{ people: LaidOutEvent[]; a: LaidOutEvent | null; b: LaidOutEvent | null }>()
 const emit = defineEmits<{ pick: [slug: string]; remove: [which: 'a' | 'b'] }>()
@@ -55,7 +56,7 @@ function pick(e: Event) {
   <section class="tlx-workspace tlx-compare" data-testid="explorer-compare" :aria-label="t('explorer.compare.label')">
     <p class="tlx-label">{{ t('explorer.compare.label') }}&nbsp;&nbsp;/&nbsp;&nbsp;{{ t('explorer.people') }}</p>
     <h2 class="tlx-serif">{{ title }}</h2>
-    <p class="tlx-hint">{{ t(a && b ? 'explorer.compare.subtitle' : a ? 'explorer.compare.needSecond' : 'explorer.compare.needPerson') }}</p>
+    <p class="tlx-hint">{{ t(a && b ? 'explorer.compare.subtitle' : a ? 'explorer.compare.needSecond' : people.length ? 'explorer.compare.choose' : 'explorer.compare.needPerson') }}</p>
 
     <div class="tlx-pills">
       <button
@@ -70,6 +71,11 @@ function pick(e: Event) {
       >
         {{ l(p.title) }}&nbsp;&nbsp;×
       </button>
+      <template v-if="!a">
+        <button v-for="p in people" :key="p.slug" type="button" class="tlx-pill" :data-slug="p.slug" @click="emit('pick', p.slug)">
+          {{ l(p.title) }} · {{ range(p) }}
+        </button>
+      </template>
       <select v-if="a && others.length" class="tlx-pill" :aria-label="t('explorer.compare.change')" data-testid="explorer-compare-pick" @change="pick">
         <option value="">{{ t('explorer.compare.change') }}</option>
         <option v-for="p in others" :key="p.slug" :value="p.slug">{{ l(p.title) }} · {{ range(p) }}</option>

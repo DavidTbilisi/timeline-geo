@@ -24,6 +24,19 @@ test.describe('Explorer view', () => {
     await expect(page.locator('[data-testid="explorer-range"]')).not.toBeEmpty()
   })
 
+  test('the canvas is as tall as its rows: the page scrolls and the year row stays in view', async ({ page }) => {
+    // A laptop screen, where a canvas with a height of its own showed a quarter of its rows.
+    await page.setViewportSize({ width: 1440, height: 900 })
+    const scroll = page.locator('.tlx-scroll')
+    expect(await scroll.evaluate((el) => el.scrollHeight - el.clientHeight)).toBe(0)
+    // The period opens at its heading, on the first row of people.
+    await expect(page.locator('.tlx-heading h1')).toBeInViewport()
+    expect(await scroll.evaluate((el) => el.querySelector('.tlx-person')!.getBoundingClientRect().bottom < innerHeight)).toBe(true)
+    await page.locator('.tlx-main').evaluate((el) => el.scrollTo({ top: el.scrollHeight }))
+    await expect(page.locator('.tlx-heading h1')).not.toBeInViewport()
+    await expect(page.locator('.tlx-years')).toBeInViewport()
+  })
+
   test('hovering a person shows their age at the year under the mouse', async ({ page }) => {
     const moses = page.locator('.tlx-person[data-slug="moses"]')
     const age = page.locator('[data-testid="explorer-age"]')
@@ -96,6 +109,14 @@ test.describe('Explorer view', () => {
     await page.click('[data-testid="explorer-notes-action"]')
     await expect(page.locator('[data-testid="explorer-stats"]')).toHaveCount(0)
     await expect(page.locator('.tlx-person[data-slug="moses"]')).toHaveCount(1)
+  })
+
+  test('another view drops the canvas controls and keeps one way back', async ({ page }) => {
+    await page.click('[data-testid="explorer-stats-open"]')
+    await expect(page.locator('.tlx-controls button')).toHaveCount(1)
+    await page.click('[data-testid="explorer-timeline"]')
+    await expect(page.locator('.tlx-canvas')).toHaveCount(1)
+    await expect(page.locator('[data-testid="explorer-filter-all"]')).toBeVisible()
   })
 
   test('the statistics view is in the URL, so a reload keeps it', async ({ page }) => {
@@ -190,6 +211,9 @@ test.describe('Explorer view', () => {
     const ancestors = page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')
     await expect(ancestors.first()).toHaveAttribute('data-slug', 'jesse')
     await expect(ancestors.last()).toHaveAttribute('data-slug', 'adam')
+    // Jacob's dates end with his age, "(147)": the table leaves it to the column beside them.
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '(147)' })).toHaveCount(0)
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '147' })).toHaveCount(1)
     await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/David/)
     // Jesse belongs to the period before: the page moves there with him.
     await ancestors.first().click()
@@ -221,13 +245,23 @@ test.describe('Explorer view', () => {
     await moses.click()
     await page.click('[data-testid="explorer-compare-open"]')
     await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
-    // The first partner is whoever shared the most years: Miriam, Moses' sister.
-    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
+    // The first partner is whoever shared the most years: Miriam, Moses' sister. The connection is named, not shown as a message key.
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).not.toContainText('explorer.')
     await page.selectOption('[data-testid="explorer-compare-pick"]', 'joshua')
     // Moses 1526–1406 BC and Joshua 1468–1358 BC were both alive for 62 years.
     await expect(page.locator('[data-testid="explorer-compare-overlap"]')).toContainText('62')
     await page.click('[data-testid="explorer-notes-action"]')
     await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
+  })
+
+  test('compare opened without a person offers the period\'s people to start from', async ({ page }) => {
+    // The period opens on an event, so nobody is selected yet.
+    await page.goto('/explore/egypt-to-canaan?view=compare')
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(0)
+    await page.click('[data-testid="explorer-compare"] .tlx-pill[data-slug="moses"]')
+    // Moses becomes the selected person, compared with whoever shared the most years: Miriam.
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
   })
 
   test('zooming out past the canvas shows every period, and a period block opens it', async ({ page }) => {
@@ -260,6 +294,9 @@ test.describe('Explorer view', () => {
   })
 
   test('the sidebar navigates between periods and stays in the Explorer', async ({ page }) => {
+    // Each period shows the years it spans; the last one is open-ended.
+    await expect(page.locator('.tlx-nav-item[href$="/explore/united-kingdom"] small')).toHaveText(/^1100–930 /)
+    await expect(page.locator('.tlx-nav-item small').last()).toHaveText(/^1840 .*–$/)
     await page.click('.tlx-nav-item[href$="/explore/the-judges"]')
     await expect(page).toHaveURL(/\/explore\/the-judges$/)
     await expect(page.locator('.tlx-nav-item.router-link-exact-active')).toHaveAttribute('href', /the-judges$/)
@@ -335,5 +372,24 @@ test.describe('Explorer view', () => {
     await expect(page.locator('.tlx.is-contrast.is-calm')).toHaveCount(1)
     await expect(page.locator('.tlx-frame')).toHaveCSS('zoom', '1.15')
     await expect(page.locator('[data-testid="explorer-text-larger"]')).toHaveAttribute('aria-pressed', 'true')
+  })
+})
+
+test.describe('Explorer view on a touch screen', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true })
+
+  test('tapping a person shows their age at the tapped year, until the next tap elsewhere', async ({ page }) => {
+    await page.goto('/explore/egypt-to-canaan')
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    const age = page.locator('[data-testid="explorer-age"]')
+    // Scrolling hides the label, so the bar is brought into view before the tap.
+    await moses.scrollIntoViewIfNeeded()
+    // Moses 1526–1406 BC: the bar's width is his 120 years.
+    const perYear = (await moses.boundingBox())!.width / 120
+    await moses.tap({ position: { x: 45.5 * perYear, y: 24 } })
+    await expect(age).toHaveText(/Moses.*\b45\b.*1481/)
+    await expect(moses).toHaveClass(/is-selected/)
+    await page.locator('.tlx-band > .tlx-label').first().tap()
+    await expect(age).toHaveCount(0)
   })
 })

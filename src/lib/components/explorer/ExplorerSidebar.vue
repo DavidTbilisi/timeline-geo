@@ -1,14 +1,23 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import type { ResolvedPeriod } from '../../types'
 import { useTimelineConfig } from '../../config'
 import { useLocalized } from '../../i18n'
+import { formatDateRange, formatYear } from '../../layout'
 
 const emit = defineEmits<{ locale: [code: string] }>()
 
 const { t, locale } = useI18n()
 const { l } = useLocalized()
 const config = useTimelineConfig()
+
+/** The years a period spans on the timeline: up to the next period's first year, and open-ended for the last. */
+function years(p: ResolvedPeriod) {
+  const labels = { bc: t('timeline.bc'), ad: t('timeline.ad') }
+  const next = config.periods[p.index + 1]
+  return next ? formatDateRange(p.startYear, next.startYear, labels) : `${formatYear(p.startYear, labels)}–`
+}
 </script>
 
 <template>
@@ -21,6 +30,7 @@ const config = useTimelineConfig()
     <nav :aria-label="t('explorer.navigateByPeriod')">
       <RouterLink v-for="p in config.periods" :key="p.id" class="tlx-nav-item" :to="{ params: { slug: p.slug } }">
         {{ l(p.name) }}
+        <small>{{ years(p) }}</small>
       </RouterLink>
     </nav>
 
