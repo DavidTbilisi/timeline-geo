@@ -162,7 +162,9 @@ export const engineMessagesEn = {
       selected: 'Selected',
       parents: 'Parents',
       connection: 'Connection',
+      // the two connections the compare view can name
       parentChild: 'Parent and child',
+      siblings: 'Siblings',
     },
     genealogy: {
       open: 'Open full genealogy',

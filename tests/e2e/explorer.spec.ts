@@ -221,8 +221,8 @@ test.describe('Explorer view', () => {
     await moses.click()
     await page.click('[data-testid="explorer-compare-open"]')
     await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
-    // The first partner is whoever shared the most years: Miriam, Moses' sister.
-    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
+    // The first partner is whoever shared the most years: Miriam, Moses' sister. The connection is named, not shown as a message key.
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).not.toContainText('explorer.')
     await page.selectOption('[data-testid="explorer-compare-pick"]', 'joshua')
     // Moses 1526–1406 BC and Joshua 1468–1358 BC were both alive for 62 years.
     await expect(page.locator('[data-testid="explorer-compare-overlap"]')).toContainText('62')

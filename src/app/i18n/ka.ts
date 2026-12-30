@@ -160,6 +160,7 @@ export default {
       parents: 'მშობლები',
       connection: 'კავშირი',
       parentChild: 'მშობელი და შვილი',
+      siblings: 'და-ძმები',
     },
     genealogy: {
       open: 'სრული გენეალოგიის გახსნა',
