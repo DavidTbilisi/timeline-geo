@@ -10,9 +10,10 @@ import { htmlToPlainText } from '../../utils/htmlText'
 
 /**
  * Search results as a page (Figma "Timeline / Search and source details").
- * `picked` is the highlighted result, shown in the details panel beside it.
+ * `picked` is the highlighted result, shown in the details panel beside it;
+ * `periodId` is the period on screen, whose matches are listed first.
  */
-const props = defineProps<{ query: string; picked: LaidOutEvent | null }>()
+const props = defineProps<{ query: string; picked: LaidOutEvent | null; periodId: number }>()
 const emit = defineEmits<{ search: [query: string]; pick: [event: LaidOutEvent | null]; view: [slug: string, periodId: number] }>()
 
 const { t } = useI18n()
@@ -31,7 +32,7 @@ const results = ref<LaidOutEvent[]>([])
 watch(() => props.query, async (q) => {
   draft.value = q
   await eventsStore.loadAll()
-  if (q === props.query) results.value = eventsStore.search(q, LIMIT)
+  if (q === props.query) results.value = eventsStore.search(q, LIMIT, props.periodId)
 }, { immediate: true })
 
 const shown = computed(() =>

@@ -272,6 +272,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
       <ExplorerHeader
         v-else
         :menu-open="menuOpen"
+        :period-id="period.id"
         @select="select"
         @locale="setLocale"
         @search="show('search', $event)"
@@ -411,6 +412,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           v-else-if="view === 'search'"
           :query="searchQuery"
           :picked="found"
+          :period-id="period.id"
           @search="show('search', $event)"
           @pick="found = $event"
           @view="select"

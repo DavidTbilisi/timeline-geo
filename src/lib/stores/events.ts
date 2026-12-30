@@ -94,11 +94,16 @@ export const useEventsStore = defineStore('events', () => {
    * are demoted by adding `PERIOD_TIER_OFFSET` so a direct title match
    * always outranks a period-name fallback. See #55, #56.
    *
+   * Accents are ignored. With `nearPeriod` (the period on screen), that
+   * period's title matches come right after an exact title. See #101.
+   *
    * Until events ship with translated titles, period-name matching is the
    * main way non-English queries return results at all.
    */
-  function search(query: string, limit = 20): LaidOutEvent[] {
-    const q = query.trim().toLowerCase()
+  function search(query: string, limit = 20, nearPeriod?: number): LaidOutEvent[] {
+    // Accents are ignored on both sides: "lefevre" finds "Lefèvre".
+    const fold = (text: string) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+    const q = fold(query.trim())
     if (!q) return []
     const t0 = performance.now()
     const locales = config.locales.available
@@ -120,7 +125,7 @@ export const useEventsStore = defineStore('events', () => {
       let best = Infinity
       for (const loc of locales) {
         const text = value[loc]
-        if (text) best = Math.min(best, tier(text.toLowerCase()))
+        if (text) best = Math.min(best, tier(fold(text)))
       }
       return best
     }
@@ -132,6 +137,8 @@ export const useEventsStore = defineStore('events', () => {
     const scored: Scored[] = []
     for (const e of allEvents.value) {
       let score = bestTier(e.title)
+      // An exact title wins from anywhere; after it, the titles of the period being viewed come before the rest.
+      if (e.period === nearPeriod && score > 1 && score < Infinity) score = 1 + score / 10
       if (score === Infinity) {
         const period = config.byId[e.period]
         if (period) {
