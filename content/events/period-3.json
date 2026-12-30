@@ -10,6 +10,7 @@
     "parents": [
       "terah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Abraham",
       "ka": "აბრაამი"
@@ -36,6 +37,7 @@
     "parents": [
       "terah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Sarah",
       "ka": "სარა"
@@ -62,6 +64,7 @@
     "parents": [
       "haran"
     ],
+    "region": "canaan",
     "title": {
       "en": "Lot",
       "ka": "ლოტი"
@@ -84,6 +87,7 @@
     "start": -1915,
     "end": -1809,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Marriage of Abraham and Sarah",
       "ka": "აბრაამისა და სარას ქორწინება"
@@ -106,6 +110,7 @@
     "start": -1906,
     "end": -1850,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Marriage of Nahor and Milcah",
       "ka": "ნაქორისა და მილქას ქორწინება"
@@ -128,6 +133,7 @@
     "start": -1896,
     "end": -1896,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Terah Leaves Ur for City of Haran",
       "ka": "თარა ტოვებს ურს და მიდის ქალაქ ხარანში"
@@ -150,6 +156,7 @@
     "start": -1871,
     "end": -1871,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Abram Called and Departs Haran",
       "ka": "აბრამის მოწოდება და ხარანიდან წასვლა"
@@ -172,6 +179,7 @@
     "start": -1871,
     "end": -1871,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Famine in the Land",
       "ka": "შიმშილობა ქვეყანაში"
@@ -194,6 +202,7 @@
     "start": -1871,
     "end": -1871,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Sarah and Egyptian King",
       "ka": "სარა და ეგვიპტის მეფე"
@@ -216,6 +225,7 @@
     "start": -1867,
     "end": -1867,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Lot Moves to Sodom",
       "ka": "ლოტი სოდომში გადადის"
@@ -238,6 +248,7 @@
     "start": -1866,
     "end": -1866,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Abram Delivers Sodom from Four Kings",
       "ka": "აბრამი იხსნის სოდომს ოთხი მეფისგან"
@@ -260,6 +271,7 @@
     "start": -1866,
     "end": -1866,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Abram Blessed by Melchizedek",
       "ka": "მელქისედეკი აკურთხებს აბრამს"
@@ -282,6 +294,7 @@
     "start": -1865,
     "end": -1865,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "God's Covenant with Abram / Smoking Furnace",
       "ka": "ღვთის აღთქმა აბრამთან / მბოლავი ღუმელი"
@@ -305,6 +318,7 @@
     "end": -1760,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Laban",
       "ka": "ლაბანი"
@@ -331,6 +345,7 @@
     "parents": [
       "abraham"
     ],
+    "region": "canaan",
     "title": {
       "en": "Ishmael",
       "ka": "ისმაელი"
@@ -353,6 +368,7 @@
     "start": -1852,
     "end": -1852,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Abram becomes Abraham, Covenant of Circumcision",
       "ka": "აბრამი ხდება აბრაამი, წინადაცვეთის აღთქმა"
@@ -380,6 +396,7 @@
       "abraham",
       "sarah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Isaac",
       "ka": "ისაკი"
@@ -402,6 +419,7 @@
     "start": -1845,
     "end": -1845,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Lot and Daughters Dwell in a Cave",
       "ka": "ლოტი და მისი ასულები გამოქვაბულში ცხოვრობენ"
@@ -424,6 +442,7 @@
     "start": -1845,
     "end": -1845,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Sodom Destroyed",
       "ka": "სოდომის განადგურება"
@@ -446,6 +465,7 @@
     "start": -1843,
     "end": -1843,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Ishmael Mocks Isaac",
       "ka": "ისმაელი დასცინის ისაკს"
@@ -468,6 +488,7 @@
     "start": -1826,
     "end": -1826,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Abraham's Call to Sacrifice Isaac",
       "ka": "აბრაამის მოწოდება ისაკის შესაწირად"
@@ -491,6 +512,7 @@
     "end": -1825,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Rebekah",
       "ka": "რებეკა"
@@ -513,6 +535,7 @@
     "start": -1806,
     "end": -1806,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Isaac & Rebekah Married",
       "ka": "ისაკისა და რებეკას ქორწინება"
@@ -540,6 +563,7 @@
       "isaac",
       "rebekah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jacob",
       "ka": "იაკობი"
@@ -567,6 +591,7 @@
       "rebekah",
       "isaac"
     ],
+    "region": "canaan",
     "title": {
       "en": "Esau",
       "ka": "ესავი"
@@ -589,6 +614,7 @@
     "start": -1755,
     "end": -1755,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Esau Sells Birthright to Jacob",
@@ -612,6 +638,7 @@
     "start": -1748,
     "end": -1748,
     "type": "major",
+    "region": "canaan",
     "title": {
       "en": "Famine in the Land",
       "ka": "შიმშილობა ქვეყანაში"
@@ -634,6 +661,7 @@
     "start": -1746,
     "end": -1746,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Esau Marries Two Wives",
       "ka": "ესავი ორ ცოლს ირთავს"
@@ -660,6 +688,7 @@
     "parents": [
       "laban"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Leah",
       "ka": "ლეა"
@@ -686,6 +715,7 @@
     "parents": [
       "laban"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Rachel",
       "ka": "რახელი"
@@ -709,6 +739,7 @@
     "end": -1665,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Zilpah",
       "ka": "ზილფა"
@@ -732,6 +763,7 @@
     "end": -1659,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Bilhah",
       "ka": "ბილჰა"
@@ -754,6 +786,7 @@
     "start": -1709,
     "end": -1709,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jacob Fled Canaan, Jacob's Ladder",
       "ka": "იაკობი გარბის ქანაანიდან, იაკობის კიბე"
@@ -776,6 +809,7 @@
     "start": -1709,
     "end": -1709,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Esau Marries Third Wife",
       "ka": "ესავი მესამე ცოლს ირთავს"
@@ -798,6 +832,7 @@
     "start": -1702,
     "end": -1702,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Jacob Finishes First 7 Years for Laban",
       "ka": "იაკობი ასრულებს პირველ 7 წელს ლაბანთან"
@@ -820,6 +855,7 @@
     "start": -1702,
     "end": -1702,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Jacob Marries Leah and Rachel",
       "ka": "იაკობი ირთავს ლეას და რახელს"
@@ -847,6 +883,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Reuben",
       "ka": "რეუბენი"
@@ -874,6 +911,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Simeon",
       "ka": "სიმეონი"
@@ -901,6 +939,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Levi",
       "ka": "ლევი"
@@ -928,6 +967,7 @@
       "jacob",
       "bilhah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Dan",
       "ka": "დანი"
@@ -955,6 +995,7 @@
       "jacob",
       "zilpah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Gad",
       "ka": "გადი"
@@ -982,6 +1023,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Judah",
       "ka": "იუდა"
@@ -1009,6 +1051,7 @@
       "jacob",
       "bilhah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Naphtali",
       "ka": "ნაფთალი"
@@ -1036,6 +1079,7 @@
       "jacob",
       "zilpah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Asher",
       "ka": "აშერი"
@@ -1063,6 +1107,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Issachar",
       "ka": "ისაქარი"
@@ -1090,6 +1135,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Zebulun",
       "ka": "ზებულუნი"
@@ -1112,6 +1158,7 @@
     "start": -1695,
     "end": -1695,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Jacob Finishes Next 7 Years for Laban",
       "ka": "იაკობი ასრულებს მომდევნო 7 წელს ლაბანთან"
@@ -1139,6 +1186,7 @@
       "jacob",
       "leah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Dinah",
       "ka": "დინა"
@@ -1166,6 +1214,7 @@
       "jacob",
       "rachel"
     ],
+    "region": "egypt",
     "title": {
       "en": "Joseph",
       "ka": "იოსები"
@@ -1188,6 +1237,7 @@
     "start": -1689,
     "end": -1689,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Jacob Leaves Haran",
       "ka": "იაკობი ტოვებს ხარანს"
@@ -1210,6 +1260,7 @@
     "start": -1689,
     "end": -1689,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jacob Wrestles Angel",
       "ka": "იაკობი ერკინება ანგელოზს"
@@ -1232,6 +1283,7 @@
     "start": -1680,
     "end": -1680,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Dinah Incident",
       "ka": "დინას ამბავი"
@@ -1259,6 +1311,7 @@
       "jacob",
       "rachel"
     ],
+    "region": "canaan",
     "title": {
       "en": "Benjamin",
       "ka": "ბენიამინი"
@@ -1281,6 +1334,7 @@
     "start": -1680,
     "end": -1680,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Reuben Lays with Bilhah",
       "ka": "რეუბენი წვება ბილჰასთან"
@@ -1303,6 +1357,7 @@
     "start": -1679,
     "end": -1679,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jacob Comes to Hebron",
       "ka": "იაკობი მოდის ხებრონში"
@@ -1325,6 +1380,7 @@
     "start": -1678,
     "end": -1678,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Joseph's Dreams",
       "ka": "იოსების სიზმრები"
@@ -1347,6 +1403,7 @@
     "start": -1678,
     "end": -1678,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Joseph Taken to Egypt",
       "ka": "იოსები მიჰყავთ ეგვიპტეში"
@@ -1369,6 +1426,7 @@
     "start": -1678,
     "end": -1677,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Judah Leaves, Marries a Canaanite",
       "ka": "იუდა მიდის და ქანაანელ ქალს ირთავს"
@@ -1391,6 +1449,7 @@
     "start": -1668,
     "end": -1668,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Potiphar's Wife Incident",
       "ka": "ფოტიფარის ცოლის ამბავი"
@@ -1413,6 +1472,7 @@
     "start": -1668,
     "end": -1665,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Joseph Cast into Prison",
       "ka": "იოსებს საპყრობილეში აგდებენ"
@@ -1435,6 +1495,7 @@
     "start": -1666,
     "end": -1666,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Joseph - Butler and Baker Cast into Prison",
       "ka": "იოსები — მწდე და მეპურე საპყრობილეში"
@@ -1457,6 +1518,7 @@
     "start": -1665,
     "end": -1665,
     "type": "major",
+    "region": "egypt",
     "size": "small",
     "title": {
       "en": "Joseph Interprets Pharaoh's Dream & Freed",
@@ -1484,6 +1546,7 @@
     "parents": [
       "joseph"
     ],
+    "region": "egypt",
     "title": {
       "en": "Manasseh",
       "ka": "მანასე"
@@ -1510,6 +1573,7 @@
     "parents": [
       "joseph"
     ],
+    "region": "egypt",
     "title": {
       "en": "Ephraim",
       "ka": "ეფრემი"
@@ -1532,6 +1596,7 @@
     "start": -1659,
     "end": -1659,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Judah Impregnates Tamar",
       "ka": "თამარი ორსულდება იუდასგან"
@@ -1558,6 +1623,7 @@
     "parents": [
       "judah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Pharez (or Perez)",
       "ka": "ფარეზი (ან ფერეცი)"
@@ -1580,6 +1646,7 @@
     "start": -1658,
     "end": -1658,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "7 Year Drought, Joseph's Brothers Come to Egypt",
       "ka": "შვიდწლიანი გვალვა, იოსების ძმები მოდიან ეგვიპტეში"
@@ -1602,6 +1669,7 @@
     "start": -1656,
     "end": -1656,
     "type": "major",
+    "region": "egypt",
     "size": "small",
     "title": {
       "en": "Jacob and Family Come to Egypt",

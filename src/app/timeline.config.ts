@@ -1,8 +1,9 @@
-import { defineTimelineConfig, articleTab, relatedTab, imagesTab, videoTab, type Period, type Era, type DetailTabPlugin } from '@lib/index'
+import { defineTimelineConfig, articleTab, relatedTab, imagesTab, videoTab, type Period, type Era, type Region, type DetailTabPlugin } from '@lib/index'
 import DetailScriptures from './components/DetailScriptures.vue'
 import IntroSplash from './components/IntroSplash.vue'
 import periods from '@content/periods.json'
 import eras from '@content/eras.json'
+import regions from '@content/regions.json'
 import site from '@content/site.json'
 import faq from '@content/faq.json'
 import { bibleLoaders } from './loaders'
@@ -28,6 +29,7 @@ export const bibleConfig = defineTimelineConfig({
   },
   periods: periods as Period[],
   eras: eras as Era[],
+  regions: regions as Region[],
   layout: {
     // The source site's stage is wider than the projection of endYear.
     stageWidth: 68000,
@@ -50,6 +52,7 @@ export const bibleConfig = defineTimelineConfig({
     baseUrl: import.meta.env.BASE_URL,
     paperBg: 'css/img/paper-bg.jpg',
     gridLines: 'css/img/vert-lines.png',
+    regionMap: 'region-map.svg',
   },
   theme: {
     fonts: {

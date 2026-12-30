@@ -6,6 +6,7 @@
     "start": 35,
     "end": 35,
     "type": "major",
+    "region": "syria",
     "title": {
       "en": "Conversion of Paul",
       "ka": "პავლეს მოქცევა"
@@ -28,6 +29,7 @@
     "start": 35,
     "end": 38,
     "type": "major",
+    "region": "syria",
     "size": "small",
     "title": {
       "en": "Paul in Damascus and Arabia",
@@ -51,6 +53,7 @@
     "start": 38,
     "end": 38,
     "type": "major",
+    "region": "syria",
     "size": "small",
     "title": {
       "en": "Paul's Escape from Damascus",
@@ -74,6 +77,7 @@
     "start": 43,
     "end": 44,
     "type": "minor",
+    "region": "syria",
     "title": {
       "en": "Barnabas and Paul's Mission in Antioch",
       "ka": "ბარნაბასა და პავლეს მისია ანტიოქიაში"
@@ -96,6 +100,7 @@
     "start": 44,
     "end": 44,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "James the Brother of John is Martyred / Peter Imprisoned",
       "ka": "იაკობის, იოანეს ძმის, მოწამეობა / პეტრეს დაპატიმრება"
@@ -118,6 +123,7 @@
     "start": 45,
     "end": 45,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Barnabas and Paul take Famine Relief to Jerusalem",
       "ka": "ბარნაბასა და პავლეს შიმშილობის დროს შემწეობა მიაქვთ იერუსალიმში"
@@ -140,6 +146,7 @@
     "start": 47,
     "end": 49,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "Paul's First Missionary Journey Ending in Antioch",
       "ka": "პავლეს პირველი მისიონერული მოგზაურობა, სრულდება ანტიოქიაში"
@@ -162,6 +169,7 @@
     "start": 49,
     "end": 49,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jerusalem Council",
       "ka": "იერუსალიმის კრება"
@@ -184,6 +192,7 @@
     "start": 49,
     "end": 52,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "Paul's Second Missionary Journey",
       "ka": "პავლეს მეორე მისიონერული მოგზაურობა"
@@ -206,6 +215,7 @@
     "start": 51,
     "end": 51,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "Paul Arrives at Corinth",
       "ka": "პავლე ჩადის კორინთოში"
@@ -228,6 +238,7 @@
     "start": 51,
     "end": 51,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "1 Thessalonians Written",
       "ka": "თესალონიკელთა მიმართ 1-ლი წერილის დაწერა"
@@ -250,6 +261,7 @@
     "start": 51,
     "end": 52,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "2 Thessalonians Written",
       "ka": "თესალონიკელთა მიმართ მე-2 წერილის დაწერა"
@@ -272,6 +284,7 @@
     "start": 52,
     "end": 52,
     "type": "minor",
+    "region": "syria",
     "title": {
       "en": "End of Paul's Second Missionary Journey",
       "ka": "პავლეს მეორე მისიონერული მოგზაურობის დასასრული"
@@ -294,6 +307,7 @@
     "start": 53,
     "end": 57,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "Paul's Third Missionary Journey",
       "ka": "პავლეს მესამე მისიონერული მოგზაურობა"
@@ -316,6 +330,7 @@
     "start": 56,
     "end": 56,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "1 Corinthians Written",
       "ka": "კორინთელთა მიმართ 1-ლი წერილის დაწერა"
@@ -338,6 +353,7 @@
     "start": 57,
     "end": 57,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "2 Corinthians Written",
       "ka": "კორინთელთა მიმართ მე-2 წერილის დაწერა"
@@ -360,6 +376,7 @@
     "start": 57,
     "end": 58,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "Romans Written",
       "ka": "რომაელთა მიმართ წერილის დაწერა"
@@ -382,6 +399,7 @@
     "start": 58,
     "end": 60,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Paul Imprisoned Two Years at Caesarea",
       "ka": "პავლეს ორწლიანი პატიმრობა კესარიაში"
@@ -404,6 +422,7 @@
     "start": 60,
     "end": 60,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Paul's Journey to Rome",
       "ka": "პავლეს მგზავრობა რომში"
@@ -426,6 +445,7 @@
     "start": 60,
     "end": 62,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Ephesians, Colossians, Philemon Written",
       "ka": "ეფესელთა, კოლასელთა და ფილიმონის მიმართ წერილების დაწერა"
@@ -448,6 +468,7 @@
     "start": 61,
     "end": 62,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Paul Imprisoned in Rome Two Years",
       "ka": "პავლეს ორწლიანი პატიმრობა რომში"
@@ -470,6 +491,7 @@
     "start": 62,
     "end": 62,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Philippians Written",
       "ka": "ფილიპელთა მიმართ წერილის დაწერა"
@@ -492,6 +514,7 @@
     "start": 63,
     "end": 67,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "Paul Travels in Crete, Asia Minor, and Macedonia",
       "ka": "პავლე მოგზაურობს კრეტაზე, მცირე აზიასა და მაკედონიაში"
@@ -514,6 +537,7 @@
     "start": 63,
     "end": 63,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "1 Peter Written",
       "ka": "პეტრეს 1-ლი წერილის დაწერა"
@@ -536,6 +560,7 @@
     "start": 65,
     "end": 65,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "1 Timothy Written",
       "ka": "ტიმოთეს მიმართ 1-ლი წერილის დაწერა"
@@ -558,6 +583,7 @@
     "start": 65,
     "end": 65,
     "type": "minor",
+    "region": "greece",
     "title": {
       "en": "Titus Written",
       "ka": "ტიტეს მიმართ წერილის დაწერა"
@@ -580,6 +606,7 @@
     "start": 65,
     "end": 65,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "2 Peter Written",
       "ka": "პეტრეს მე-2 წერილის დაწერა"
@@ -602,6 +629,7 @@
     "start": 66,
     "end": 66,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "2 Timothy Written",
       "ka": "ტიმოთეს მიმართ მე-2 წერილის დაწერა"
@@ -624,6 +652,7 @@
     "start": 67,
     "end": 67,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Death of Paul",
       "ka": "პავლეს სიკვდილი"
@@ -669,6 +698,7 @@
     "start": 90,
     "end": 90,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "1 John Written",
       "ka": "იოანეს 1-ლი წერილის დაწერა"
@@ -691,6 +721,7 @@
     "start": 91,
     "end": 91,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "2 John Written",
       "ka": "იოანეს მე-2 წერილის დაწერა"
@@ -713,6 +744,7 @@
     "start": 92,
     "end": 92,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "3 John Written",
       "ka": "იოანეს მე-3 წერილის დაწერა"
@@ -735,6 +767,7 @@
     "start": 95,
     "end": 95,
     "type": "minor",
+    "region": "asia-minor",
     "title": {
       "en": "Revelation Written",
       "ka": "გამოცხადების დაწერა"
@@ -757,6 +790,7 @@
     "start": 306,
     "end": 337,
     "type": "major",
+    "region": "italy",
     "size": "small",
     "title": {
       "en": "Roman Reign of Constantine the Great",
@@ -780,6 +814,7 @@
     "start": 312,
     "end": 312,
     "type": "major",
+    "region": "italy",
     "size": "small",
     "title": {
       "en": "Constantine Converts to Christianity",
@@ -803,6 +838,7 @@
     "start": 313,
     "end": 313,
     "type": "major",
+    "region": "italy",
     "size": "small",
     "title": {
       "en": "Edict of Milan (Edict of Toleration)",

@@ -1,6 +1,6 @@
 import type { ZodType } from 'zod'
-import { periodSchema, eraSchema, eventSchema, detailSchema, siteSchema } from './index'
-import type { PeriodInput, EraInput, EventInput, DetailInput } from './index'
+import { periodSchema, eraSchema, regionSchema, eventSchema, detailSchema, siteSchema } from './index'
+import type { PeriodInput, EraInput, RegionInput, EventInput, DetailInput } from './index'
 
 export interface Finding {
   level: 'error' | 'warning'
@@ -12,6 +12,8 @@ export interface Finding {
 export interface DatasetInput {
   periods: unknown
   eras: unknown
+  /** Regions an event may name in `region`. */
+  regions?: unknown
   site?: unknown
   /** Event arrays keyed by the period id they were loaded for. */
   events?: Record<string, unknown>
@@ -108,6 +110,14 @@ export function validateDataset(input: DatasetInput): DatasetReport {
     if (sorted[i].startYear === sorted[i - 1].startYear) warnings.push({ level: 'warning', where: `periods (${sorted[i].slug})`, message: `starts in the same year as ${sorted[i - 1].slug}` })
   }
 
+  // ── regions ──
+  const regionIds = new Set<string>()
+  for (const r of parseList<RegionInput>(regionSchema, input.regions ?? [], 'regions', errors)) {
+    if (regionIds.has(r.id)) errors.push({ level: 'error', where: `regions (id ${r.id})`, message: 'duplicate region id' })
+    regionIds.add(r.id)
+    if (locales) checkLocales(r.name, `regions (${r.id}).name`, locales, warnings)
+  }
+
   // ── events ──
   const eventSlugs = new Map<string, string>()
   const eventIds = new Map<number, string>()
@@ -126,6 +136,7 @@ export function validateDataset(input: DatasetInput): DatasetReport {
       if (eventIds.has(e.id)) errors.push({ level: 'error', where: at, message: `duplicate event id ${e.id} (also in ${eventIds.get(e.id)})` })
       eventIds.set(e.id, where)
       if (e.end < e.start) errors.push({ level: 'error', where: at, message: `end (${e.end}) is before start (${e.start})` })
+      if (e.region != null && !regionIds.has(e.region)) errors.push({ level: 'error', where: at, message: `region "${e.region}" is not in the regions list` })
       for (const parent of e.parents ?? []) parentLinks.push({ at, slug: e.slug, parent })
       if (e.layout?.row != null && (e.layout.row < 0 || e.layout.row > maxRows)) errors.push({ level: 'error', where: at, message: `layout.row ${e.layout.row} is outside 0..${maxRows}` })
       if (locales) {

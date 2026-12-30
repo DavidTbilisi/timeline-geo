@@ -6,6 +6,7 @@
     "start": -1444,
     "end": -1444,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "12 Spies Enter Canaan",
@@ -29,6 +30,7 @@
     "start": -1444,
     "end": -1444,
     "type": "minor",
+    "region": "sinai",
     "title": {
       "en": "Korah's Rebellion",
       "ka": "კორახის ამბოხი"
@@ -55,6 +57,7 @@
     "parents": [
       "naasson-or-nahshon"
     ],
+    "region": "canaan",
     "title": {
       "en": "Salmon",
       "ka": "სალმონი"
@@ -77,6 +80,7 @@
     "start": -1408,
     "end": -1408,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Balak Summons Balaam",
@@ -100,6 +104,7 @@
     "start": -1408,
     "end": -1408,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Balaam Curses Israel",
@@ -123,6 +128,7 @@
     "start": -1406,
     "end": -1406,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Israel Enters Canaan",
@@ -146,6 +152,7 @@
     "start": -1406,
     "end": -1400,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Israelite Invasion",
       "ka": "ისრაელიანთა შეჭრა"
@@ -168,6 +175,7 @@
     "start": -1405,
     "end": -1405,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Joshua Called, Sun & Moon Stand Still",
       "ka": "იესო ნავეს ძის მოწოდება, მზე და მთვარე ჩერდება"
@@ -194,6 +202,7 @@
     "parents": [
       "salmon"
     ],
+    "region": "canaan",
     "title": {
       "en": "Boaz",
       "ka": "ბოოზი"
@@ -216,6 +225,7 @@
     "start": -1400,
     "end": -1400,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Division of Canaan",
       "ka": "ქანაანის დანაწილება"
@@ -238,6 +248,7 @@
     "start": -1399,
     "end": -1399,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Joshua Claims Territory",
       "ka": "იესო ნავეს ძე იკავებს მიწებს"
@@ -260,6 +271,7 @@
     "start": -1230,
     "end": -1230,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Ruth and Naomi Come to Bethlehem",
@@ -284,6 +296,7 @@
     "end": -1217,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Ehud",
       "ka": "ეჰუდი"
@@ -310,6 +323,7 @@
     "parents": [
       "boaz"
     ],
+    "region": "canaan",
     "title": {
       "en": "Obed",
       "ka": "იობედი"
@@ -332,6 +346,7 @@
     "start": -1297,
     "end": -1297,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Ehud Slays King Eglon",
@@ -356,6 +371,7 @@
     "end": -1152,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Gideon",
       "ka": "გედეონი"
@@ -379,6 +395,7 @@
     "end": -1099,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Eli",
       "ka": "ელი"
@@ -401,6 +418,7 @@
     "start": -1171,
     "end": -1171,
     "type": "major",
+    "region": "canaan",
     "title": {
       "en": "Shechem Destroyed",
       "ka": "შექემის განადგურება"
@@ -424,6 +442,7 @@
     "end": -1017,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Samuel",
       "ka": "სამუელი"
@@ -446,6 +465,7 @@
     "start": -1143,
     "end": -1143,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Prophetic Call of Samuel",
@@ -469,6 +489,7 @@
     "start": -1143,
     "end": -1055,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Samuel Judges Israel",
@@ -492,6 +513,7 @@
     "start": -1142,
     "end": -1142,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Philistines Capture Ark",
@@ -519,6 +541,7 @@
     "parents": [
       "obed"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jesse",
       "ka": "იესე"
@@ -542,6 +565,7 @@
     "end": -1079,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Samson",
       "ka": "სამსონი"
@@ -564,6 +588,7 @@
     "start": -1115,
     "end": -1075,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Philistine Oppression",

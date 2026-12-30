@@ -74,6 +74,7 @@
     "start": 1177,
     "end": 1177,
     "type": "minor",
+    "region": "france",
     "title": {
       "en": "Peter Waldo Establishes “Waldenses” Church",
       "ka": "პეტრე ვალდო აარსებს „ვალდენსთა“ ეკლესიას"
@@ -97,6 +98,7 @@
     "end": 1284,
     "type": "minor",
     "kind": "person",
+    "region": "spain",
     "title": {
       "en": "King Alfonso the Wise",
       "ka": "მეფე ალფონსო ბრძენი"
@@ -120,6 +122,7 @@
     "end": 1384,
     "type": "major",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "John Wycliffe",
       "ka": "ჯონ უიკლიფი"
@@ -143,6 +146,7 @@
     "end": 1415,
     "type": "major",
     "kind": "person",
+    "region": "bohemia",
     "size": "small",
     "title": {
       "en": "Jan Hus (John Huss)",
@@ -166,6 +170,7 @@
     "start": 1378,
     "end": 1417,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "The Great Papal Schism",
       "ka": "პაპობის დიდი განხეთქილება"
@@ -189,6 +194,7 @@
     "end": 1416,
     "type": "minor",
     "kind": "person",
+    "region": "bohemia",
     "title": {
       "en": "Jerome of Prague",
       "ka": "იერონიმე პრაღელი"
@@ -211,6 +217,7 @@
     "start": 1381,
     "end": 1532,
     "type": "major",
+    "region": "britain",
     "title": {
       "en": "The Lollards",
       "ka": "ლოლარდები"
@@ -233,6 +240,7 @@
     "start": 1410,
     "end": 1410,
     "type": "minor",
+    "region": "bohemia",
     "title": {
       "en": "Jan Hus (John Huss) Excommunicated",
       "ka": "იან ჰუსის განკვეთა ეკლესიიდან"
@@ -255,6 +263,7 @@
     "start": 1414,
     "end": 1418,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Council of Constance",
       "ka": "კონსტანცის კრება"
@@ -277,6 +286,7 @@
     "start": 1431,
     "end": 1449,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Council of Basel",
       "ka": "ბაზელის კრება"
@@ -300,6 +310,7 @@
     "end": 1536,
     "type": "minor",
     "kind": "person",
+    "region": "france",
     "title": {
       "en": "Jacques Lefèvre",
       "ka": "ჟაკ ლეფევრი"
@@ -322,6 +333,7 @@
     "start": 1456,
     "end": 1456,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Gutenberg Bible",
       "ka": "გუტენბერგის ბიბლია"
@@ -345,6 +357,7 @@
     "end": 1536,
     "type": "minor",
     "kind": "person",
+    "region": "low-countries",
     "title": {
       "en": "Desiderius Erasmus",
       "ka": "ერაზმ როტერდამელი"
@@ -368,6 +381,7 @@
     "end": 1534,
     "type": "minor",
     "kind": "person",
+    "region": "france",
     "title": {
       "en": "Guillaume Briconnet",
       "ka": "გიიომ ბრისონე"
@@ -391,6 +405,7 @@
     "end": 1521,
     "type": "minor",
     "kind": "person",
+    "region": "italy",
     "title": {
       "en": "Pope Leo X",
       "ka": "პაპი ლეო X"
@@ -414,6 +429,7 @@
     "end": 1535,
     "type": "minor",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "Thomas More",
       "ka": "თომას მორი"
@@ -437,6 +453,7 @@
     "end": 1546,
     "type": "major",
     "kind": "person",
+    "region": "germany",
     "title": {
       "en": "Martin Luther",
       "ka": "მარტინ ლუთერი"
@@ -460,6 +477,7 @@
     "end": 1531,
     "type": "major",
     "kind": "person",
+    "region": "switzerland",
     "title": {
       "en": "Ulrich Zwingli",
       "ka": "ულრიხ ცვინგლი"
@@ -483,6 +501,7 @@
     "end": 1555,
     "type": "minor",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "Hugh Latimer",
       "ka": "ჰიუ ლატიმერი"
@@ -506,6 +525,7 @@
     "end": 1556,
     "type": "minor",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "Thomas Cranmer",
       "ka": "თომას კრანმერი"
@@ -529,6 +549,7 @@
     "end": 1565,
     "type": "minor",
     "kind": "person",
+    "region": "switzerland",
     "title": {
       "en": "William Farel",
       "ka": "გიიომ ფარელი"
@@ -552,6 +573,7 @@
     "end": 1536,
     "type": "major",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "William Tyndale",
       "ka": "უილიამ ტინდეილი"
@@ -575,6 +597,7 @@
     "end": 1552,
     "type": "minor",
     "kind": "person",
+    "region": "scandinavia",
     "title": {
       "en": "Olaf Petri",
       "ka": "ოლაუს პეტრი"
@@ -598,6 +621,7 @@
     "end": 1561,
     "type": "minor",
     "kind": "person",
+    "region": "scandinavia",
     "title": {
       "en": "Hans Tausen",
       "ka": "ჰანს ტაუსენი"
@@ -621,6 +645,7 @@
     "end": 1561,
     "type": "minor",
     "kind": "person",
+    "region": "low-countries",
     "title": {
       "en": "Menno Simons",
       "ka": "მენო სიმონსი"
@@ -644,6 +669,7 @@
     "end": 1560,
     "type": "minor",
     "kind": "person",
+    "region": "germany",
     "title": {
       "en": "Philipp Melanchthon",
       "ka": "ფილიპ მელანხთონი"
@@ -667,6 +693,7 @@
     "end": 1573,
     "type": "minor",
     "kind": "person",
+    "region": "scandinavia",
     "title": {
       "en": "Laurentius Petri",
       "ka": "ლაურენტიუს პეტრი"
@@ -690,6 +717,7 @@
     "end": 1564,
     "type": "major",
     "kind": "person",
+    "region": "switzerland",
     "title": {
       "en": "John Calvin",
       "ka": "ჟან კალვინი"
@@ -712,6 +740,7 @@
     "start": 1510,
     "end": 1510,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Luther Travels to Rome",
       "ka": "ლუთერი მიემგზავრება რომში"
@@ -734,6 +763,7 @@
     "start": 1512,
     "end": 1512,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Luther Begins Lecturing at Wittenburg",
       "ka": "ლუთერი იწყებს ლექციების კითხვას ვიტენბერგში"
@@ -757,6 +787,7 @@
     "end": 1572,
     "type": "major",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "John Knox",
       "ka": "ჯონ ნოქსი"
@@ -779,6 +810,7 @@
     "start": 1516,
     "end": 1516,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Erasmus' New Testament",
       "ka": "ერაზმის ახალი აღთქმა"
@@ -801,6 +833,7 @@
     "start": 1517,
     "end": 1517,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Luther Nails the Ninety-Five Theses",
       "ka": "ლუთერი აკრავს 95 თეზისს"

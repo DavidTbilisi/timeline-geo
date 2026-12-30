@@ -42,9 +42,11 @@ The page keeps its view in the query string, so a view can be linked and survive
 | `?view=search&q=…` | search results as a page |
 | `?view=genealogy&q=<slug>` | a person's recorded ancestors and descendants, generation by generation |
 | `?view=saved` | saved entries by period, a link to share, and display settings |
-| `?sel=<slug>&zoom=125&show=people&from=-1500&to=-1400` | a shared link: applied once on load, then removed from the address |
+| `?sel=<slug>&zoom=125&show=people&from=-1500&to=-1400&region=egypt` | a shared link: applied once on load, then removed from the address |
 
 People who list `parents` (see [content-schema.md](content-schema.md)) get a family list in the details panel and a family tree.
+
+With `config.regions`, the filters popover offers the regions of the period's entries, and the details panel names the entry's region and marks it on `assets.regionMap`.
 
 `installRouterLogging(router)` logs navigations through the engine logger (on when `config.debug`).
 

@@ -6,6 +6,7 @@
     "start": -930,
     "end": -930,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Division of Israel",
       "ka": "ისრაელის გაყოფა"
@@ -28,6 +29,7 @@
     "start": -930,
     "end": -930,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Unknown Prophet Curses Jeroboam's Altar",
       "ka": "უცნობი წინასწარმეტყველი წყევლის იერობოამის სამსხვერპლოს"
@@ -50,6 +52,7 @@
     "start": -928,
     "end": -928,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Rehoboam Forsakes Righteousness",
       "ka": "რობოამი ტოვებს სიმართლეს"
@@ -72,6 +75,7 @@
     "start": -926,
     "end": -926,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Solomon's Temple Sacked by Shishak",
       "ka": "შიშაკი ძარცვავს სოლომონის ტაძარს"
@@ -95,6 +99,7 @@
     "end": -853,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Ahab",
       "ka": "აქაბი"
@@ -117,6 +122,7 @@
     "start": -915,
     "end": -915,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jeroboam I's Child Dies",
       "ka": "კვდება იერობოამ I-ის შვილი"
@@ -143,6 +149,7 @@
     "parents": [
       "rehoboam"
     ],
+    "region": "canaan",
     "title": {
       "en": "Abijah",
       "ka": "აბია"
@@ -169,6 +176,7 @@
     "parents": [
       "baasha"
     ],
+    "region": "canaan",
     "title": {
       "en": "Elah",
       "ka": "ელა"
@@ -221,6 +229,7 @@
     "parents": [
       "asa"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jehoshaphat",
       "ka": "იოშაფატი"
@@ -244,6 +253,7 @@
     "end": -850,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Elijah",
       "ka": "ელია"
@@ -266,6 +276,7 @@
     "start": -900,
     "end": -900,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Palestine Invaded by Zerah",
       "ka": "ზერახი იჭრება პალესტინაში"
@@ -289,6 +300,7 @@
     "end": -841,
     "type": "minor",
     "kind": "person",
+    "region": "syria",
     "title": {
       "en": "Benhadad II",
       "ka": "ბენ-ჰადად II"
@@ -315,6 +327,7 @@
     "parents": [
       "ahab"
     ],
+    "region": "canaan",
     "title": {
       "en": "Athaliah",
       "ka": "ათალია"
@@ -338,6 +351,7 @@
     "end": -824,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Shalmaneser III",
       "ka": "სალმანასარ III"
@@ -387,6 +401,7 @@
     "end": -798,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Elisha",
       "ka": "ელისე"
@@ -409,6 +424,7 @@
     "start": -879,
     "end": -879,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Omri Builds Samaria",
       "ka": "ომრი აშენებს სამარიას"
@@ -435,6 +451,7 @@
     "parents": [
       "ahab"
     ],
+    "region": "canaan",
     "title": {
       "en": "Ahaziah",
       "ka": "ახაზია"
@@ -457,6 +474,7 @@
     "start": -877,
     "end": -877,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Omri Subdues Moabites",
       "ka": "ომრი იმორჩილებს მოაბელებს"
@@ -483,6 +501,7 @@
     "parents": [
       "ahab"
     ],
+    "region": "canaan",
     "title": {
       "en": "Joram",
       "ka": "იორამი"
@@ -505,6 +524,7 @@
     "start": -872,
     "end": -872,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Asa Contracts Disease in His Feet",
       "ka": "ასა ფეხებით ავადდება"
@@ -527,6 +547,7 @@
     "start": -870,
     "end": -870,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Obadiah Hides the Prophets of God",
@@ -550,6 +571,7 @@
     "start": -869,
     "end": -869,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jehoshaphat Sends Levites Out to Teach the Law",
       "ka": "იოშაფატი ლევიანებს რჯულის სასწავლებლად აგზავნის"
@@ -572,6 +594,7 @@
     "start": -869,
     "end": -866,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Three and One Half Years of No Rain",
       "ka": "სამწელიწადნახევარი უწვიმოდ"
@@ -620,6 +643,7 @@
     "start": -866,
     "end": -866,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb",
@@ -644,6 +668,7 @@
     "end": -800,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Gehazi",
       "ka": "გეხაზი"
@@ -670,6 +695,7 @@
     "parents": [
       "athaliah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Ahaziah",
       "ka": "ახაზია"
@@ -692,6 +718,7 @@
     "start": -855,
     "end": -855,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Ahab and Naboth's Vineyard",
@@ -715,6 +742,7 @@
     "start": -853,
     "end": -853,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Ahab Defeats Benhadad I of Syria",
       "ka": "აქაბი ამარცხებს სირიის მეფე ბენ-ჰადად I-ს"
@@ -737,6 +765,7 @@
     "start": -853,
     "end": -853,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Micaiah Prophesies Defeat of Ahab",
       "ka": "მიქაია წინასწარმეტყველებს აქაბის დამარცხებას"
@@ -759,6 +788,7 @@
     "start": -853,
     "end": -853,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Ahab Battles with Jehoshaphat Against Syrians",
       "ka": "აქაბი და იოშაფატი ებრძვიან სირიელებს"
@@ -781,6 +811,7 @@
     "start": -853,
     "end": -853,
     "type": "minor",
+    "region": "syria",
     "title": {
       "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad",
       "ka": "აქაბი ბენ-ჰადადთან კავშირში ებრძვის ასურელებს კარკართან"
@@ -803,6 +834,7 @@
     "start": -853,
     "end": -853,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Ahaziah of Israel Tries to Intimidate Elijah",
       "ka": "ისრაელის მეფე ახაზია ცდილობს ელიას დაშინებას"
@@ -825,6 +857,7 @@
     "start": -851,
     "end": -851,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jehoram of Judah Receives Letter from Elijah",
       "ka": "იუდას მეფე იეჰორამი იღებს წერილს ელიასგან"
@@ -847,6 +880,7 @@
     "start": -850,
     "end": -850,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Elisha Mocked by Youth at Bethel",
       "ka": "ყმაწვილები დასცინიან ელისეს ბეთელში"
@@ -870,6 +904,7 @@
     "end": -798,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Jehoahaz",
       "ka": "იეჰოახაზი"
@@ -892,6 +927,7 @@
     "start": -849,
     "end": -849,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Elisha and the Widow's Oil",
@@ -915,6 +951,7 @@
     "start": -848,
     "end": -848,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Elisha Purifies the Pot of Stew",
       "ka": "ელისე აუვნებლებს შეჭამანდს"
@@ -963,6 +1000,7 @@
     "start": -847,
     "end": -847,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Elisha Promises Shunammite Woman a Son",
       "ka": "ელისე შუნემელ ქალს ვაჟს ჰპირდება"
@@ -985,6 +1023,7 @@
     "start": -847,
     "end": -847,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Elisha Feeds 100 Men",
       "ka": "ელისე აპურებს 100 კაცს"
@@ -1007,6 +1046,7 @@
     "start": -846,
     "end": -846,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Elisha and Miracle of the Floating Ax Head",
@@ -1030,6 +1070,7 @@
     "start": -845,
     "end": -845,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Elisha Thwarts Syrian Ambushes",
@@ -1053,6 +1094,7 @@
     "start": -845,
     "end": -845,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Benhadad II Siege of Samaria and Deliverance",
       "ka": "ბენ-ჰადად II-ის მიერ სამარიის ალყა და ხსნა"
@@ -1075,6 +1117,7 @@
     "start": -843,
     "end": -843,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jehoram of Judah Struck with Bowel Disease",
       "ka": "იუდას მეფე იეჰორამს ნაწლავების სენი ეყრება"
@@ -1101,6 +1144,7 @@
     "parents": [
       "ahaziah-6th-king"
     ],
+    "region": "canaan",
     "title": {
       "en": "Joash (or Jehoash)",
       "ka": "იოაში (ან იეჰოაში)"
@@ -1123,6 +1167,7 @@
     "start": -841,
     "end": -841,
     "type": "minor",
+    "region": "syria",
     "title": {
       "en": "Shalmaneser III Defeats Hazael",
       "ka": "სალმანასარ III ამარცხებს ხაზაელს"
@@ -1145,6 +1190,7 @@
     "start": -839,
     "end": -839,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Elisha Warns Shunammite Woman of 7 Year Famine",
       "ka": "ელისე აფრთხილებს შუნემელ ქალს შვიდწლიან შიმშილობაზე"
@@ -1167,6 +1213,7 @@
     "start": -832,
     "end": -832,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Shunammite Woman's Land Restored",
@@ -1190,6 +1237,7 @@
     "start": -830,
     "end": -830,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Naaman Healed, Gehazi Leprous",
@@ -1243,6 +1291,7 @@
     "parents": [
       "jehoahaz"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jehoash",
       "ka": "იეჰოაში"
@@ -1266,6 +1315,7 @@
     "end": -720,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Jonah",
       "ka": "იონა"
@@ -1292,6 +1342,7 @@
     "parents": [
       "joash-or-jehoash"
     ],
+    "region": "canaan",
     "title": {
       "en": "Amaziah",
       "ka": "ამაცია"
@@ -1318,6 +1369,7 @@
     "parents": [
       "jehoash"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jeroboam II",
       "ka": "იერობოამ II"
@@ -1344,6 +1396,7 @@
     "parents": [
       "amaziah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Uzziah",
       "ka": "უზია"
@@ -1392,6 +1445,7 @@
     "start": -790,
     "end": -790,
     "type": "major",
+    "region": "mesopotamia",
     "title": {
       "en": "Jonah to Ninevah",
       "ka": "იონა მიდის ნინევეში"
@@ -1414,6 +1468,7 @@
     "start": -790,
     "end": -770,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Uzziah Azariah, Prosperous Time",
@@ -1467,6 +1522,7 @@
     "parents": [
       "jeroboam-ii"
     ],
+    "region": "canaan",
     "title": {
       "en": "Zechariah",
       "ka": "ზაქარია"
@@ -1493,6 +1549,7 @@
     "parents": [
       "uzziah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jotham",
       "ka": "იოთამი"
@@ -1516,6 +1573,7 @@
     "end": -722,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Shalmaneser V",
       "ka": "სალმანასარ V"
@@ -1539,6 +1597,7 @@
     "end": -740,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Pekahiah",
       "ka": "ფეკახია"
@@ -1588,6 +1647,7 @@
     "end": -686,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Isaiah",
       "ka": "ესაია"
@@ -1611,6 +1671,7 @@
     "end": -705,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Sargon II",
       "ka": "სარგონ II"
@@ -1633,6 +1694,7 @@
     "start": -757,
     "end": -757,
     "type": "major",
+    "region": "canaan",
     "title": {
       "en": "Great Earthquake",
       "ka": "დიდი მიწისძვრა"
@@ -1659,6 +1721,7 @@
     "parents": [
       "jotham"
     ],
+    "region": "canaan",
     "title": {
       "en": "Ahaz",
       "ka": "ახაზი"
@@ -1711,6 +1774,7 @@
     "parents": [
       "ahaz"
     ],
+    "region": "canaan",
     "title": {
       "en": "Hezekiah",
       "ka": "ეზეკია"
@@ -1737,6 +1801,7 @@
     "parents": [
       "sargon-ii"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Sennacherib",
       "ka": "სინაქერიბი"
@@ -1759,6 +1824,7 @@
     "start": -734,
     "end": -734,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Immanuel",
       "ka": "ემანუელი"
@@ -1781,6 +1847,7 @@
     "start": -732,
     "end": -539,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Babylon taken by Chaldeans",
       "ka": "ქალდეველები იღებენ ბაბილონს"
@@ -1829,6 +1896,7 @@
     "start": -727,
     "end": -727,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Reformation-Passover Celebrated in Judah",
       "ka": "რეფორმა და პასექის აღნიშვნა იუდაში"
@@ -1851,6 +1919,7 @@
     "start": -725,
     "end": -722,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Second Invasion of Israel from Assyria",
       "ka": "ასურეთის მეორე შეჭრა ისრაელში"
@@ -1873,6 +1942,7 @@
     "start": -725,
     "end": -725,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Assyria Invades Northern Kingdom",
       "ka": "ასურეთი იჭრება ჩრდილოეთ სამეფოში"
@@ -1895,6 +1965,7 @@
     "start": -722,
     "end": -722,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Fall of Samaria",
       "ka": "სამარიის დაცემა"
@@ -1918,6 +1989,7 @@
     "end": -610,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Hilkiah",
       "ka": "ხილკია"
@@ -1970,6 +2042,7 @@
     "parents": [
       "sennacherib"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Esarhaddon",
       "ka": "ასარჰადონი"
@@ -1992,6 +2065,7 @@
     "start": -710,
     "end": -710,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Invasion of Philistines",
@@ -2019,6 +2093,7 @@
     "parents": [
       "hezekiah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Manasseh",
       "ka": "მანასე"
@@ -2041,6 +2116,7 @@
     "start": -702,
     "end": -702,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers",
       "ka": "მზე 10 საფეხურით უკან იხევს, ეზეკია იკურნება"
@@ -2063,6 +2139,7 @@
     "start": -701,
     "end": -701,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Assyria Conquers World, Sennacherib Invades Judah",
       "ka": "ასურეთი იპყრობს ქვეყნებს, სინაქერიბი იჭრება იუდაში"
@@ -2085,6 +2162,7 @@
     "start": -697,
     "end": -697,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Isaiah Prophecy Concerning Cyrus II",
       "ka": "ესაიას წინასწარმეტყველება კიროს II-ზე"
@@ -2137,6 +2215,7 @@
     "parents": [
       "esarhaddon"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Ashurbanipal",
       "ka": "აშურბანიპალი"
@@ -2159,6 +2238,7 @@
     "start": -690,
     "end": -609,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Zephaniah Calls for Reform",
       "ka": "სოფონია რეფორმისკენ მოუწოდებს"
@@ -2181,6 +2261,7 @@
     "start": -689,
     "end": -689,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Sennacherib Razes Babylon",
       "ka": "სინაქერიბი ანგრევს ბაბილონს"
@@ -2203,6 +2284,7 @@
     "start": -689,
     "end": -689,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Sennacherib's 2nd Invasion of Jerusalem",
@@ -2227,6 +2309,7 @@
     "end": -610,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Nahum",
       "ka": "ნაუმი"
@@ -2249,6 +2332,7 @@
     "start": -681,
     "end": -676,
     "type": "major",
+    "region": "mesopotamia",
     "title": {
       "en": "Babylon Rebuilding",
       "ka": "ბაბილონის აღდგენა"
@@ -2297,6 +2381,7 @@
     "start": -675,
     "end": -675,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Esarhaddon Assyria Invades Egypt",
       "ka": "ასურეთის მეფე ასარჰადონი იჭრება ეგვიპტეში"
@@ -2323,6 +2408,7 @@
     "parents": [
       "manasseh-king-of-judah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Amon",
       "ka": "ამონი"
@@ -2345,6 +2431,7 @@
     "start": -663,
     "end": -663,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Nahum Refers to Fall of Thebes",
       "ka": "ნაუმი ახსენებს თებეს დაცემას"
@@ -2393,6 +2480,7 @@
     "start": -662,
     "end": -662,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nahum Predicts Fall of Ninevah",
       "ka": "ნაუმი წინასწარმეტყველებს ნინევეს დაცემას"
@@ -2419,6 +2507,7 @@
     "parents": [
       "amon"
     ],
+    "region": "canaan",
     "title": {
       "en": "Josiah",
       "ka": "იოშია"
@@ -2467,6 +2556,7 @@
     "start": -645,
     "end": -645,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Ashurbanipal Defeats Elam",
       "ka": "აშურბანიპალი ამარცხებს ელამს"
@@ -2490,6 +2580,7 @@
     "end": -570,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Jeremiah",
       "ka": "იერემია"
@@ -2542,6 +2633,7 @@
     "parents": [
       "josiah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jehoiakim",
       "ka": "იეჰოიაკიმი"
@@ -2564,6 +2656,7 @@
     "start": -633,
     "end": -633,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Josiah Consecrates Himself to God",
@@ -2588,6 +2681,7 @@
     "end": -562,
     "type": "major",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Nebuchadnezzar II",
       "ka": "ნაბუქოდონოსორ II"
@@ -2614,6 +2708,7 @@
     "parents": [
       "josiah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jehoahaz",
       "ka": "იეჰოახაზი"
@@ -2637,6 +2732,7 @@
     "end": -571,
     "type": "major",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Ezekiel",
       "ka": "ეზეკიელი"
@@ -2659,6 +2755,7 @@
     "start": -622,
     "end": -622,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Josiah Finds Law, Keeps Passover",
@@ -2683,6 +2780,7 @@
     "end": -530,
     "type": "major",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel",
       "ka": "დანიელი"

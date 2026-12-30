@@ -6,6 +6,7 @@
     "start": -1650,
     "end": -1650,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Joseph and End of 7 Year Drought",
       "ka": "იოსები და შვიდწლიანი გვალვის დასასრული"
@@ -32,6 +33,7 @@
     "parents": [
       "pharez-or-perez"
     ],
+    "region": "egypt",
     "title": {
       "en": "Esrom (or Hezron)",
       "ka": "ესრომი (ან ხეცრონი)"
@@ -58,6 +60,7 @@
     "parents": [
       "esrom-or-hezron"
     ],
+    "region": "egypt",
     "title": {
       "en": "Aram (or Ram)",
       "ka": "არამი (ან რამი)"
@@ -84,6 +87,7 @@
     "parents": [
       "aram-or-ram"
     ],
+    "region": "egypt",
     "title": {
       "en": "Aminadab (or Amminidab)",
       "ka": "ამინადაბი"
@@ -107,6 +111,7 @@
     "end": -1445,
     "type": "minor",
     "kind": "person",
+    "region": "egypt",
     "title": {
       "en": "Amram",
       "ka": "ამრამი"
@@ -129,6 +134,7 @@
     "start": -1561,
     "end": -1561,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Egyptians Drive out Hyksos, New Kingdom Egyptian",
       "ka": "ეგვიპტელები აძევებენ ჰიქსოსებს, ეგვიპტის ახალი სამეფო"
@@ -155,6 +161,7 @@
     "parents": [
       "amram"
     ],
+    "region": "egypt",
     "title": {
       "en": "Miriam",
       "ka": "მირიამი"
@@ -181,6 +188,7 @@
     "parents": [
       "amram"
     ],
+    "region": "egypt",
     "title": {
       "en": "Aaron",
       "ka": "აარონი"
@@ -207,6 +215,7 @@
     "parents": [
       "amram"
     ],
+    "region": "sinai",
     "title": {
       "en": "Moses",
       "ka": "მოსე"
@@ -233,6 +242,7 @@
     "parents": [
       "aminadab-or-amminidab"
     ],
+    "region": "sinai",
     "title": {
       "en": "Naasson (or Nahshon)",
       "ka": "ნაასონი (ან ნახშონი)"
@@ -255,6 +265,7 @@
     "start": -1513,
     "end": -1513,
     "type": "major",
+    "region": "egypt",
     "size": "small",
     "title": {
       "en": "Moses Begins Military Training",
@@ -278,6 +289,7 @@
     "start": -1486,
     "end": -1486,
     "type": "minor",
+    "region": "sinai",
     "title": {
       "en": "Moses Flees",
       "ka": "მოსეს გაქცევა"
@@ -301,6 +313,7 @@
     "end": -1384,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Caleb",
       "ka": "ქალებ იეფუნეს ძე"
@@ -324,6 +337,7 @@
     "end": -1358,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Joshua",
       "ka": "იესო ნავეს ძე"
@@ -347,6 +361,7 @@
     "end": -1316,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Othniel",
       "ka": "ყოთნიელი"
@@ -373,6 +388,7 @@
     "parents": [
       "aaron"
     ],
+    "region": "sinai",
     "title": {
       "en": "Eleazar",
       "ka": "ელეაზარი"
@@ -395,6 +411,7 @@
     "start": -1446,
     "end": -1446,
     "type": "minor",
+    "region": "sinai",
     "title": {
       "en": "Moses' Prophetic Call",
       "ka": "მოსეს წინასწარმეტყველური მოწოდება"
@@ -417,6 +434,7 @@
     "start": -1446,
     "end": -1446,
     "type": "major",
+    "region": "egypt",
     "size": "small",
     "title": {
       "en": "Exodus and The Red Sea Crossing",
@@ -440,6 +458,7 @@
     "start": -1446,
     "end": -1446,
     "type": "minor",
+    "region": "sinai",
     "title": {
       "en": "Giving of the Ten Commandments",
       "ka": "ათი მცნების გადაცემა"

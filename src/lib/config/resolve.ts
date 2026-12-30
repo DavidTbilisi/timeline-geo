@@ -94,6 +94,7 @@ export function resolveConfig(config: TimelineConfig): ResolvedTimelineConfig {
     },
     periods,
     eras: config.eras,
+    regions: config.regions ?? [],
     layout,
     routes: {
       home: config.routes?.home ?? '/',
@@ -108,6 +109,7 @@ export function resolveConfig(config: TimelineConfig): ResolvedTimelineConfig {
       baseUrl: config.assets?.baseUrl ?? '/',
       paperBg: config.assets?.paperBg,
       gridLines: config.assets?.gridLines,
+      regionMap: config.assets?.regionMap,
       detailImageBase: config.assets?.detailImageBase ?? 'media/images/original/',
     },
     theme: { fonts: config.theme?.fonts ?? {}, pageBackground: config.theme?.pageBackground, cssVars: config.theme?.cssVars ?? {}, look: config.theme?.look ?? 'classic' },

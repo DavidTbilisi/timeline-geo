@@ -74,6 +74,7 @@ describe('validateDataset', () => {
     const r = validateDataset({
       periods: read('content/periods.json'),
       eras: read('content/eras.json'),
+      regions: read('content/regions.json'),
       site: read('content/site.json'),
       events: readDir('content/events'),
       details: readDir('public/data/details', /^([^_].*)\.json$/),
@@ -88,6 +89,12 @@ describe('validateDataset', () => {
     const r = validateDataset({ ...good, events: { ...good.events, 1: [{ ...good.events[1][0], parents: ['b', 'ghost', 'a'] }] } })
     expect(r.warnings.map(w => w.message)).toContain('parent slug "ghost" is not an event')
     expect(r.errors.map(e => e.message)).toEqual(['lists itself as a parent'])
+  })
+
+  it('rejects an event region that is not in the regions list', () => {
+    const events = { ...good.events, 1: [{ ...good.events[1][0], region: 'north' }] }
+    expect(validateDataset({ ...good, events, regions: [{ id: 'north', name: { en: 'North' } }] }).errors).toEqual([])
+    expect(validateDataset({ ...good, events }).errors.map(e => e.message)).toEqual(['region "north" is not in the regions list'])
   })
 
   it('passes the example content', () => {

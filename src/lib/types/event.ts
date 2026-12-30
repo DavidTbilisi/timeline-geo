@@ -33,6 +33,8 @@ export interface TimelineEventInput {
   kind?: 'person'
   /** Slugs of this person's parents, for those with an entry of their own. The Explorer view derives siblings and children from them. */
   parents?: string[]
+  /** Id of the region (`config.regions`) where this happened or this person mainly lived. Omit when no place is known. */
+  region?: string
   /** `'small'` renders a compact major card. Defaults to `'normal'`. */
   size?: 'normal' | 'small'
   title: LocalizedString

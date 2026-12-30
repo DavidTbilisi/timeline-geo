@@ -7,6 +7,7 @@
     "end": -1010,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Saul",
       "ka": "საული"
@@ -33,6 +34,7 @@
     "parents": [
       "saul"
     ],
+    "region": "canaan",
     "title": {
       "en": "Jonathan",
       "ka": "იონათანი"
@@ -59,6 +61,7 @@
     "parents": [
       "saul"
     ],
+    "region": "canaan",
     "title": {
       "en": "Ishbosheth",
       "ka": "იშბოშეთი"
@@ -81,6 +84,7 @@
     "start": -1042,
     "end": -1042,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Jonathan and Armorbearer Attack",
@@ -108,6 +112,7 @@
     "parents": [
       "jesse"
     ],
+    "region": "canaan",
     "title": {
       "en": "David",
       "ka": "დავითი"
@@ -130,6 +135,7 @@
     "start": -1029,
     "end": -1029,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David a Shepherd Boy",
@@ -153,6 +159,7 @@
     "start": -1029,
     "end": -1029,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Rejection of Saul",
       "ka": "საულის უარყოფა"
@@ -175,6 +182,7 @@
     "start": -1029,
     "end": -1029,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David Anointed by Samuel",
@@ -198,6 +206,7 @@
     "start": -1027,
     "end": -1027,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Slays His Lions",
       "ka": "დავითი კლავს ლომებს"
@@ -220,6 +229,7 @@
     "start": -1026,
     "end": -1026,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Plays for Saul",
       "ka": "დავითი უკრავს საულისთვის"
@@ -242,6 +252,7 @@
     "start": -1025,
     "end": -1025,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David and Goliath",
       "ka": "დავითი და გოლიათი"
@@ -264,6 +275,7 @@
     "start": -1024,
     "end": -1024,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Saul's Hatred Against David Begins",
       "ka": "იწყება საულის სიძულვილი დავითისადმი"
@@ -286,6 +298,7 @@
     "start": -1021,
     "end": -1021,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Escapes to Samuel",
       "ka": "დავითი გარბის სამუელთან"
@@ -308,6 +321,7 @@
     "start": -1020,
     "end": -1020,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Goes to Ahimelech, Priest at Nob",
       "ka": "დავითი მიდის ნობში, მღვდელ ახიმელექთან"
@@ -330,6 +344,7 @@
     "start": -1019,
     "end": -1019,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Flees to Gath, Feigns Insanity",
       "ka": "დავითი გარბის გათში და თავს იგიჟიანებს"
@@ -352,6 +367,7 @@
     "start": -1018,
     "end": -1018,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David in Cave at Adullam",
       "ka": "დავითი ადულამის გამოქვაბულში"
@@ -374,6 +390,7 @@
     "start": -1017,
     "end": -1017,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Consults Ephod, Flees to Wilderness of Ziph",
       "ka": "დავითი ეკითხება ეფოდს, გარბის ზიფის უდაბნოში"
@@ -396,6 +413,7 @@
     "start": -1017,
     "end": -1017,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Philistine Invasion While Saul Seeks David",
       "ka": "ფილისტიმელთა შემოსევა, სანამ საული დავითს დაეძებს"
@@ -418,6 +436,7 @@
     "start": -1016,
     "end": -1016,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Flees to En Gedi, Clips Saul's garment",
       "ka": "დავითი გარბის ენ-გედში, ჭრის საულის სამოსის კალთას"
@@ -444,6 +463,7 @@
     "parents": [
       "jonathan"
     ],
+    "region": "canaan",
     "title": {
       "en": "Mephibosheth",
       "ka": "მეფიბოშეთი"
@@ -466,6 +486,7 @@
     "start": -1015,
     "end": -1015,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Flees to Wilderness of Paran",
       "ka": "დავითი გარბის ფარანის უდაბნოში"
@@ -488,6 +509,7 @@
     "start": -1015,
     "end": -1015,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Marries Abigail",
       "ka": "დავითი ირთავს აბიგაილს"
@@ -510,6 +532,7 @@
     "start": -1014,
     "end": -1014,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Spares Saul's Life a 2nd Time",
       "ka": "დავითი მეორედ ინდობს საულის სიცოცხლეს"
@@ -532,6 +555,7 @@
     "start": -1014,
     "end": -1014,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Received Ziklag from King Achish",
       "ka": "დავითი იღებს ციკლაგს მეფე აქიშისგან"
@@ -554,6 +578,7 @@
     "start": -1010,
     "end": -1010,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Deliverance of Jabesh, Israel Unified",
       "ka": "იაბეშის ხსნა, ისრაელის გაერთიანება"
@@ -576,6 +601,7 @@
     "start": -1010,
     "end": -1010,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Philistine Raid at Gilboa, Saul Consults Witch",
@@ -603,6 +629,7 @@
     "parents": [
       "david"
     ],
+    "region": "canaan",
     "title": {
       "en": "Amnon",
       "ka": "ამნონი"
@@ -626,6 +653,7 @@
     "end": -937,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Bathsheba",
       "ka": "ბერსაბე"
@@ -652,6 +680,7 @@
     "parents": [
       "david"
     ],
+    "region": "canaan",
     "title": {
       "en": "Absalom",
       "ka": "აბესალომი"
@@ -674,6 +703,7 @@
     "start": -1003,
     "end": -970,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David King over United Israel",
       "ka": "დავითი — გაერთიანებული ისრაელის მეფე"
@@ -696,6 +726,7 @@
     "start": -1003,
     "end": -1003,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David Conquers Jerusalem from Jebusites",
@@ -719,6 +750,7 @@
     "start": -1003,
     "end": -997,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Defeats Enemies, Extends Territory",
       "ka": "დავითი ამარცხებს მტრებს და აფართოებს სამეფოს"
@@ -741,6 +773,7 @@
     "start": -997,
     "end": -997,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David Lays Plans for the Temple",
@@ -764,6 +797,7 @@
     "start": -997,
     "end": -997,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David Shows Kindness to Mephibosheth",
@@ -787,6 +821,7 @@
     "start": -992,
     "end": -992,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "David's Adultery with Bathsheba",
@@ -810,6 +845,7 @@
     "start": -991,
     "end": -991,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Rebuked by Nathan",
       "ka": "ნათანი ამხელს დავითს"
@@ -832,6 +868,7 @@
     "start": -991,
     "end": -991,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David's Child from Adultery Dies, 1st Judgment",
       "ka": "კვდება დავითის მრუშობით შობილი შვილი, პირველი სასჯელი"
@@ -854,6 +891,7 @@
     "start": -991,
     "end": -991,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Wrote Psalm 32",
       "ka": "დავითი წერს 32-ე ფსალმუნს"
@@ -881,6 +919,7 @@
       "david",
       "bathsheba"
     ],
+    "region": "canaan",
     "title": {
       "en": "Solomon",
       "ka": "სოლომონი"
@@ -903,6 +942,7 @@
     "start": -989,
     "end": -989,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Amnon Rapes His Sister",
       "ka": "ამნონი აუპატიურებს თავის დას"
@@ -925,6 +965,7 @@
     "start": -987,
     "end": -987,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Absalom Murders Amnon, 2nd Judgment",
       "ka": "აბესალომი კლავს ამნონს, მეორე სასჯელი"
@@ -947,6 +988,7 @@
     "start": -984,
     "end": -984,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Absalom Returns to Jerusalem from Geshur",
@@ -970,6 +1012,7 @@
     "start": -982,
     "end": -982,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Absalom Reconciled to David",
       "ka": "აბესალომი ურიგდება დავითს"
@@ -992,6 +1035,7 @@
     "start": -978,
     "end": -978,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Flees Jerusalem",
       "ka": "დავითი გარბის იერუსალიმიდან"
@@ -1014,6 +1058,7 @@
     "start": -974,
     "end": -974,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "David Numbers Israel",
       "ka": "დავითი აღრიცხავს ისრაელს"
@@ -1040,6 +1085,7 @@
     "parents": [
       "solomon"
     ],
+    "region": "canaan",
     "title": {
       "en": "Rehoboam",
       "ka": "რობოამი"
@@ -1062,6 +1108,7 @@
     "start": -971,
     "end": -971,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Rebellion of Adonijah, 4th Judgment",
       "ka": "ადონიას ამბოხი, მეოთხე სასჯელი"
@@ -1084,6 +1131,7 @@
     "start": -969,
     "end": -969,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Hiram Offers Skill and Resources to Solomon",
@@ -1107,6 +1155,7 @@
     "start": -967,
     "end": -967,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Solomon Marries Daughter of Pharaoh",
       "ka": "სოლომონი ირთავს ფარაონის ასულს"
@@ -1129,6 +1178,7 @@
     "start": -967,
     "end": -967,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Pharaoh Conquers Gezer, Dowry for Daughter",
       "ka": "ფარაონი იპყრობს გეზერს, მზითევი ასულისთვის"
@@ -1151,6 +1201,7 @@
     "start": -967,
     "end": -967,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Solomon Receives Wisdom",
       "ka": "სოლომონი იღებს სიბრძნეს"
@@ -1173,6 +1224,7 @@
     "start": -959,
     "end": -959,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Lord Speaks to Solomon 2nd Time",
@@ -1196,6 +1248,7 @@
     "start": -946,
     "end": -946,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Solomon Completes His Palace",
       "ka": "სოლომონი ასრულებს თავის სასახლეს"
@@ -1218,6 +1271,7 @@
     "start": -946,
     "end": -946,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Hiram Inspects His Payment in Cities",
       "ka": "ხირამი ათვალიერებს საზღაურად მიღებულ ქალაქებს"
@@ -1240,6 +1294,7 @@
     "start": -945,
     "end": -931,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Solomon Fortifies Cities",
       "ka": "სოლომონი ამაგრებს ქალაქებს"
@@ -1262,6 +1317,7 @@
     "start": -945,
     "end": -945,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Arrival of Queen of Sheba",
       "ka": "საბას დედოფლის სტუმრობა"
@@ -1311,6 +1367,7 @@
     "parents": [
       "abijah"
     ],
+    "region": "canaan",
     "title": {
       "en": "Asa",
       "ka": "ასა"
@@ -1334,6 +1391,7 @@
     "end": -909,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Nadab",
       "ka": "ნადაბი"
@@ -1357,6 +1415,7 @@
     "end": -886,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Baasha",
       "ka": "ბააშა"

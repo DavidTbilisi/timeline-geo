@@ -39,6 +39,14 @@ export interface ResolvedPeriod extends Period {
   index: number
 }
 
+/** A place entries can be tagged with (`event.region`), for the Explorer's region filter and map. */
+export interface Region {
+  id: string
+  name: LocalizedString
+  /** Where the region sits on `assets.regionMap`, in percent from its left and top edge. No map is shown without it. */
+  map?: { x: number; y: number }
+}
+
 /** A group of consecutive periods shown as one arch on the landing page. */
 export interface Era {
   id: number

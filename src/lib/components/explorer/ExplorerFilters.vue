@@ -2,25 +2,30 @@
 import { reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { formatYear, parseYear } from '../../layout'
+import { useLocalized } from '../../i18n'
+import type { Region } from '../../types'
 
-/** What the Explorer canvas shows: a year range (null = open end) and which bands. */
+/** What the Explorer canvas shows: a year range (null = open end), one region (null = all) and which bands. */
 export interface ExplorerFilterState {
   from: number | null
   to: number | null
+  region: string | null
   people: boolean
   events: boolean
 }
 
 /** The "Filter timeline" popover (Figma "Timeline / Expanded filters"). Nothing changes until it is applied. */
-const props = defineProps<{ state: ExplorerFilterState; bcByDefault: boolean }>()
+const props = defineProps<{ state: ExplorerFilterState; bcByDefault: boolean; regions: Region[] }>()
 const emit = defineEmits<{ apply: [state: ExplorerFilterState]; close: [] }>()
 
 const { t } = useI18n()
+const { l } = useLocalized()
 const labels = () => ({ bc: t('timeline.bc'), ad: t('timeline.ad') })
 const shown = (year: number | null) => (year == null ? '' : formatYear(year, labels()))
 const draft = reactive({
   from: shown(props.state.from),
   to: shown(props.state.to),
+  region: props.state.region,
   people: props.state.people,
   events: props.state.events,
 })
@@ -28,14 +33,14 @@ const year = (text: string) => (text.trim() ? parseYear(text, labels(), props.bc
 const invalid = (text: string) => !!text.trim() && year(text) === null
 
 function clear() {
-  Object.assign(draft, { from: '', to: '', people: true, events: true })
+  Object.assign(draft, { from: '', to: '', region: null, people: true, events: true })
 }
 function apply() {
   if (invalid(draft.from) || invalid(draft.to) || !(draft.people || draft.events)) return
   let from = year(draft.from)
   let to = year(draft.to)
   if (from != null && to != null && from > to) [from, to] = [to, from]
-  emit('apply', { from, to, people: draft.people, events: draft.events })
+  emit('apply', { from, to, region: draft.region, people: draft.people, events: draft.events })
 }
 </script>
 
@@ -72,6 +77,14 @@ function apply() {
         data-testid="explorer-filter-to"
       />
     </div>
+
+    <template v-if="regions.length">
+      <p class="tlx-label">{{ t('explorer.region') }}</p>
+      <select v-model="draft.region" :aria-label="t('explorer.region')" data-testid="explorer-filter-region">
+        <option :value="null">{{ t('explorer.filter.allRegions') }}</option>
+        <option v-for="r in regions" :key="r.id" :value="r.id">{{ l(r.name) }}</option>
+      </select>
+    </template>
 
     <p class="tlx-label">{{ t('explorer.filter.contentTypes') }}</p>
     <div class="tlx-filters-types">

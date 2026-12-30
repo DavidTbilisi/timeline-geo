@@ -2,7 +2,9 @@
 import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { EventDetail, LaidOutEvent, ResolvedPeriod } from '../../types'
+import { useTimelineConfig } from '../../config'
 import { useLocalized } from '../../i18n'
+import { resolveAsset } from '../../theme'
 import type { Family } from '../../layout'
 import { useEventsStore } from '../../stores/events'
 import { useFavoritesStore } from '../../stores/favorites'
@@ -14,6 +16,7 @@ const emit = defineEmits<{ select: [slug: string, periodId: number]; open: [slug
 
 const { t } = useI18n()
 const { l } = useLocalized()
+const config = useTimelineConfig()
 const eventsStore = useEventsStore()
 const favStore = useFavoritesStore()
 const dateLabel = useEventDates()
@@ -32,6 +35,17 @@ const overview = computed(() =>
   htmlToPlainText(l(detail.value?.description))
   || t(person.value ? 'explorer.overviewPerson' : 'explorer.overviewEvent', { period: periodName.value }),
 )
+const region = computed(() => config.regions.find((r) => r.id === props.event?.region))
+// Enlarged map: at any background size, the point x% y% of the image sits at x% y% of the box, so the marker needs no more maths.
+const map = computed(() => {
+  const at = region.value?.map
+  const image = config.assets.regionMap
+  if (!at || !image) return null
+  return {
+    box: { backgroundImage: `url("${resolveAsset(config, image)}")`, backgroundPosition: `${at.x}% ${at.y}%` },
+    marker: { left: `${at.x}%`, top: `${at.y}%` },
+  }
+})
 const saved = computed(() => !!props.event && favStore.isFavorite(props.event.slug))
 function toggleSaved() {
   const e = props.event
@@ -101,6 +115,14 @@ async function pickRelated(slug: string) {
         <div>
           <dt class="tlx-label">{{ t('explorer.dateInTimeline') }}</dt>
           <dd>{{ htmlToPlainText(dateLabel(event)) }}</dd>
+        </div>
+        <div v-if="region" data-testid="explorer-region">
+          <dt class="tlx-label">{{ t('explorer.region') }}</dt>
+          <dd>{{ l(region.name) }}</dd>
+          <dd v-if="map" class="tlx-map" data-testid="explorer-map">
+            <div aria-hidden="true" :style="map.box"><span :style="map.marker" /></div>
+            {{ t('explorer.regionNote') }}
+          </dd>
         </div>
       </dl>
       <button type="button" class="tlx-details-open" @click="emit('open', event.slug)">
