@@ -1,0 +1,189 @@
+[
+  {
+    "id": "egypt",
+    "name": {
+      "en": "Egypt",
+      "ka": "ეგვიპტე"
+    },
+    "map": {
+      "x": 58.1,
+      "y": 83.8
+    }
+  },
+  {
+    "id": "sinai",
+    "name": {
+      "en": "Sinai and Midian",
+      "ka": "სინა და მიდიანი"
+    },
+    "map": {
+      "x": 62.6,
+      "y": 83.0
+    }
+  },
+  {
+    "id": "canaan",
+    "name": {
+      "en": "Canaan and Israel",
+      "ka": "ქანაანი და ისრაელი"
+    },
+    "map": {
+      "x": 63.8,
+      "y": 75.2
+    }
+  },
+  {
+    "id": "syria",
+    "name": {
+      "en": "Syria",
+      "ka": "სირია"
+    },
+    "map": {
+      "x": 65.7,
+      "y": 68.5
+    }
+  },
+  {
+    "id": "mesopotamia",
+    "name": {
+      "en": "Mesopotamia",
+      "ka": "მესოპოტამია"
+    },
+    "map": {
+      "x": 75.0,
+      "y": 71.0
+    }
+  },
+  {
+    "id": "persia",
+    "name": {
+      "en": "Persia",
+      "ka": "სპარსეთი"
+    },
+    "map": {
+      "x": 86.5,
+      "y": 76.2
+    }
+  },
+  {
+    "id": "asia-minor",
+    "name": {
+      "en": "Asia Minor",
+      "ka": "მცირე აზია"
+    },
+    "map": {
+      "x": 58.8,
+      "y": 58.2
+    }
+  },
+  {
+    "id": "greece",
+    "name": {
+      "en": "Greece and Macedonia",
+      "ka": "საბერძნეთი და მაკედონია"
+    },
+    "map": {
+      "x": 46.5,
+      "y": 56.8
+    }
+  },
+  {
+    "id": "italy",
+    "name": {
+      "en": "Italy",
+      "ka": "იტალია"
+    },
+    "map": {
+      "x": 33.4,
+      "y": 49.5
+    }
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "ka": "ესპანეთი"
+    },
+    "map": {
+      "x": 10.8,
+      "y": 55.5
+    }
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "ka": "საფრანგეთი"
+    },
+    "map": {
+      "x": 19.5,
+      "y": 36.2
+    }
+  },
+  {
+    "id": "britain",
+    "name": {
+      "en": "Britain",
+      "ka": "ბრიტანეთი"
+    },
+    "map": {
+      "x": 14.3,
+      "y": 23.5
+    }
+  },
+  {
+    "id": "low-countries",
+    "name": {
+      "en": "Low Countries",
+      "ka": "ნიდერლანდები"
+    },
+    "map": {
+      "x": 23.0,
+      "y": 25.0
+    }
+  },
+  {
+    "id": "germany",
+    "name": {
+      "en": "Germany",
+      "ka": "გერმანია"
+    },
+    "map": {
+      "x": 30.8,
+      "y": 27.5
+    }
+  },
+  {
+    "id": "switzerland",
+    "name": {
+      "en": "Switzerland",
+      "ka": "შვეიცარია"
+    },
+    "map": {
+      "x": 27.3,
+      "y": 37.8
+    }
+  },
+  {
+    "id": "bohemia",
+    "name": {
+      "en": "Bohemia",
+      "ka": "ბოჰემია"
+    },
+    "map": {
+      "x": 35.9,
+      "y": 30.3
+    }
+  },
+  {
+    "id": "scandinavia",
+    "name": {
+      "en": "Scandinavia",
+      "ka": "სკანდინავია"
+    },
+    "map": {
+      "x": 35.8,
+      "y": 8.0
+    }
+  }
+]

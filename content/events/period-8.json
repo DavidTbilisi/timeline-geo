@@ -7,6 +7,7 @@
     "end": -588,
     "type": "minor",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Ezekiel's Wife",
       "ka": "ეზეკიელის ცოლი"
@@ -59,6 +60,7 @@
     "parents": [
       "jehoiakim"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Jehoiachin",
       "ka": "იეჰოიაქინი"
@@ -81,6 +83,7 @@
     "start": -606,
     "end": 2020,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 2 - Nebuchadnezzar's Dream",
       "ka": "დანიელი 2 — ნაბუქოდონოსორის სიზმარი"
@@ -104,6 +107,7 @@
     "start": -606,
     "end": 476,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 7 - Four Great Beasts",
       "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
@@ -126,6 +130,7 @@
     "start": -605,
     "end": -605,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 1, Daniel Captive",
       "ka": "დანიელი 1 — დანიელი ტყვეობაში"
@@ -152,6 +157,7 @@
     "parents": [
       "nebuchadnezzar-ii"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Evil-Merodach",
       "ka": "ევილ-მეროდაქი"
@@ -197,6 +203,7 @@
     "start": -597,
     "end": -597,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "2nd Invasion of Jerusalem by Babylon",
       "ka": "ბაბილონის მეორე ლაშქრობა იერუსალიმზე"
@@ -219,6 +226,7 @@
     "start": -597,
     "end": -597,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Ezekiel Taken Captive",
       "ka": "ეზეკიელი ტყვედ მიჰყავთ"
@@ -241,6 +249,7 @@
     "start": -594,
     "end": -594,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 3, Golden Image",
       "ka": "დანიელი 3 — ოქროს კერპი"
@@ -263,6 +272,7 @@
     "start": -588,
     "end": -588,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jerusalem's Final Siege Begins Jan 15",
       "ka": "იწყება იერუსალიმის უკანასკნელი ალყა, 15 იანვარი"
@@ -285,6 +295,7 @@
     "start": -586,
     "end": -586,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Judah Falls, Aug 15",
       "ka": "იუდას დაცემა, 15 აგვისტო"
@@ -307,6 +318,7 @@
     "start": -586,
     "end": -586,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Fall of Jerusalem July 19",
       "ka": "იერუსალიმის დაცემა, 19 ივლისი"
@@ -330,6 +342,7 @@
     "end": -539,
     "type": "major",
     "kind": "person",
+    "region": "mesopotamia",
     "title": {
       "en": "Belshazzar",
       "ka": "ბელშაცარი"
@@ -353,6 +366,7 @@
     "end": -522,
     "type": "minor",
     "kind": "person",
+    "region": "persia",
     "title": {
       "en": "Cambyses",
       "ka": "კამბისე"
@@ -375,6 +389,7 @@
     "start": -570,
     "end": -570,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nebuchadnezzar Dreams of Tree & Humiliated",
       "ka": "ნაბუქოდონოსორის სიზმარი ხეზე და მისი დამდაბლება"
@@ -397,6 +412,7 @@
     "start": -563,
     "end": -563,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nebuchadnezzar's Sanity Returns",
       "ka": "ნაბუქოდონოსორს გონება უბრუნდება"
@@ -419,6 +435,7 @@
     "start": -560,
     "end": -560,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Jehoiachin Released from Prison",
       "ka": "იეჰოიაქინს ათავისუფლებენ საპყრობილიდან"
@@ -441,6 +458,7 @@
     "start": -559,
     "end": -559,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Cyrus II Unites Persia",
       "ka": "კიროს II აერთიანებს სპარსეთს"
@@ -464,6 +482,7 @@
     "end": -522,
     "type": "minor",
     "kind": "person",
+    "region": "persia",
     "title": {
       "en": "Cambyses II",
       "ka": "კამბისე II"
@@ -486,6 +505,7 @@
     "start": -553,
     "end": -539,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Belshazzar King - Babylon Waning",
       "ka": "მეფე ბელშაცარი — ბაბილონის დაისი"
@@ -508,6 +528,7 @@
     "start": -539,
     "end": -539,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Cyrus II Conquers Babylon Oct 29",
       "ka": "კიროს II იპყრობს ბაბილონს, 29 ოქტომბერი"
@@ -530,6 +551,7 @@
     "start": -539,
     "end": 2020,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Daniel 8 - Ram, Goat and Little Horn",
       "ka": "დანიელი 8 — ვერძი, ვაცი და პატარა რქა"
@@ -553,6 +575,7 @@
     "start": -539,
     "end": 2020,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 11 - King of the North/South",
       "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
@@ -576,6 +599,7 @@
     "start": -538,
     "end": -538,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Daniel 9, Prayer Concerning 70 Years",
       "ka": "დანიელი 9 — ლოცვა 70 წლის შესახებ"
@@ -598,6 +622,7 @@
     "start": -537,
     "end": -537,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Cyrus II First Decree, Resettlement Begins",
       "ka": "კიროს II-ის პირველი ბრძანებულება, იწყება დაბრუნება"
@@ -620,6 +645,7 @@
     "start": -536,
     "end": -444,
     "type": "major",
+    "region": "canaan",
     "title": {
       "en": "Jerusalem Rebuilt",
       "ka": "იერუსალიმის აღდგენა"
@@ -642,6 +668,7 @@
     "start": -520,
     "end": -520,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jerusalem Temple Resume Building",
       "ka": "იერუსალიმის ტაძრის მშენებლობა ახლდება"
@@ -665,6 +692,7 @@
     "end": -465,
     "type": "major",
     "kind": "person",
+    "region": "persia",
     "title": {
       "en": "Xerxes I",
       "ka": "ქსერქსე I"
@@ -688,6 +716,7 @@
     "end": -401,
     "type": "major",
     "kind": "person",
+    "region": "persia",
     "title": {
       "en": "Esther",
       "ka": "ესთერი"
@@ -711,6 +740,7 @@
     "end": -423,
     "type": "major",
     "kind": "person",
+    "region": "persia",
     "title": {
       "en": "Artaxerxes I",
       "ka": "არტაქსერქსე I"
@@ -733,6 +763,7 @@
     "start": -483,
     "end": -483,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Queen Vashti  Falls into Disfavor",
       "ka": "დედოფალი ვაშთი კარგავს მეფის წყალობას"
@@ -778,6 +809,7 @@
     "start": -474,
     "end": -474,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Haman's Death Decree April 474",
       "ka": "ჰამანის სასიკვდილო ბრძანებულება, ძვ. წ. 474 წლის აპრილი"
@@ -800,6 +832,7 @@
     "start": -474,
     "end": -474,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Jews Delivered, Mordecai Elevated",
       "ka": "იუდეველთა ხსნა, მორდექაის აღზევება"
@@ -823,6 +856,7 @@
     "end": -403,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Nehemiah",
       "ka": "ნეემია"
@@ -872,6 +906,7 @@
     "parents": [
       "artaxerxes-i"
     ],
+    "region": "persia",
     "title": {
       "en": "Darius II",
       "ka": "დარიოს II"
@@ -894,6 +929,7 @@
     "start": -457,
     "end": -457,
     "type": "minor",
+    "region": "persia",
     "title": {
       "en": "Artaxerxes I Decree",
       "ka": "არტაქსერქსე I-ის ბრძანებულება"
@@ -1017,6 +1053,7 @@
     "parents": [
       "darius-ii"
     ],
+    "region": "persia",
     "title": {
       "en": "Artaxerxes II",
       "ka": "არტაქსერქსე II"
@@ -1039,6 +1076,7 @@
     "start": -444,
     "end": -444,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Nehemiah Starts to Build Walls of Jerusalem",
       "ka": "ნეემია იწყებს იერუსალიმის გალავნის შენებას"
@@ -1061,6 +1099,7 @@
     "start": -444,
     "end": -432,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Nehemiah's 1st Term",
       "ka": "ნეემიას პირველი ვადა"
@@ -1083,6 +1122,7 @@
     "start": -444,
     "end": -444,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Ezra, Public Reading of the Law",
       "ka": "ეზრა საჯაროდ კითხულობს რჯულს"
@@ -1105,6 +1145,7 @@
     "start": -444,
     "end": -444,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Nehemiah, Walls Rebuilt",
       "ka": "ნეემია, გალავანი აღდგენილია"
@@ -1153,6 +1194,7 @@
     "start": -432,
     "end": -432,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nehemiah Returns to Babylon",
       "ka": "ნეემია ბრუნდება ბაბილონში"
@@ -1202,6 +1244,7 @@
     "parents": [
       "artaxerxes-ii"
     ],
+    "region": "persia",
     "title": {
       "en": "Artaxerxes III",
       "ka": "არტაქსერქსე III"
@@ -1300,6 +1343,7 @@
     "end": -323,
     "type": "major",
     "kind": "person",
+    "region": "greece",
     "size": "small",
     "title": {
       "en": "Alexander the Great",
@@ -1349,6 +1393,7 @@
     "start": -331,
     "end": -331,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Arbela, Battle of - Decisive Victory over Persia",
       "ka": "არბელას ბრძოლა — გადამწყვეტი გამარჯვება სპარსეთზე"
@@ -1527,6 +1572,7 @@
     "start": -168,
     "end": -168,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Antiochus IV Persecutes Jews and Desecrates Temple",
       "ka": "ანტიოქოს IV დევნის იუდეველებს და ბილწავს ტაძარს"
@@ -1549,6 +1595,7 @@
     "start": -165,
     "end": -165,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Maccabees Restore Temple",
       "ka": "მაკაბელები აღადგენენ ტაძარს"
@@ -1571,6 +1618,7 @@
     "start": -164,
     "end": -63,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jews Independent under Hasmonean Dynasty",
       "ka": "იუდეველთა დამოუკიდებლობა ჰასმონელთა დინასტიის დროს"
@@ -1671,6 +1719,7 @@
     "start": -605,
     "end": -539,
     "type": "major",
+    "region": "mesopotamia",
     "size": "small",
     "title": {
       "en": "Daniel's Babylon Prophecies",
@@ -1694,6 +1743,7 @@
     "start": -539,
     "end": -331,
     "type": "major",
+    "region": "persia",
     "size": "small",
     "title": {
       "en": "Daniel's Medo-Persia Prophecies",
@@ -1717,6 +1767,7 @@
     "start": -323,
     "end": -168,
     "type": "major",
+    "region": "greece",
     "size": "small",
     "title": {
       "en": "Daniel's Greece Prophecies",
@@ -1740,6 +1791,7 @@
     "start": -168,
     "end": 476,
     "type": "major",
+    "region": "italy",
     "size": "small",
     "title": {
       "en": "Daniel's Rome Prophecies",

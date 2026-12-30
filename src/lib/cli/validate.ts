@@ -3,7 +3,7 @@
  *
  *   timeline-validate <contentDir> [detailsDir] [--events <dir>] [--locales en,ka] [--max-rows 24] [--json] [--quiet]
  *
- * <contentDir> holds periods.json, eras.json and optionally site.json and an
+ * <contentDir> holds periods.json, eras.json and optionally regions.json, site.json and an
  * events/ folder (period-<id>.json). Details are read from [detailsDir]
  * (one <slug>.json per event). Exit code 1 when there are errors; warnings
  * never fail the run.
@@ -53,6 +53,7 @@ export function main(argv = process.argv.slice(2)): number {
 
   const periods = load(join(contentDir, 'periods.json'), true)
   const eras = load(join(contentDir, 'eras.json'), true)
+  const regions = load(join(contentDir, 'regions.json'), false)
   const site = load(join(contentDir, 'site.json'), false)
 
   const events: Record<string, unknown> = {}
@@ -77,6 +78,7 @@ export function main(argv = process.argv.slice(2)): number {
   const report = validateDataset({
     periods: periods ?? [],
     eras: eras ?? [],
+    regions,
     site,
     events,
     details,

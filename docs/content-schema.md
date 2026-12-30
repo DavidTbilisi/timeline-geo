@@ -38,6 +38,18 @@ Periods are sorted by `startYear`. Each one is linear; together they form a piec
 }
 ```
 
+## Region (`regions.json`, optional)
+
+```jsonc
+{
+  "id": "egypt",
+  "name": { "en": "Egypt" },
+  "map": { "x": 58, "y": 87 }   // optional; percent from the left and top edge of assets.regionMap
+}
+```
+
+Pass the list as `config.regions`. An event names one in `region`; `timeline-validate` reports a region that is not in the list.
+
 ## Event (`events/period-<id>.json`)
 
 ```jsonc
@@ -50,6 +62,7 @@ Periods are sorted by `startYear`. Each one is linear; together they form a piec
   "type": "major",             // "major" (card) | "minor" (pill)
   "kind": "person",            // optional; a person's lifespan (a bar in the Explorer view). Omit for events
   "parents": ["tomas-the-elder"],   // optional; slugs of this person's parents. The Explorer view derives siblings and children
+  "region": "egypt",           // optional; a region id. Omit when the place is unknown
   "size": "small",             // optional; compact major card
   "title": { "en": "Mira the Mapmaker" },
   "dates": { "en": "290–160 BC (130)" },   // optional; derived from the years when absent

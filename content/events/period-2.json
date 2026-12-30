@@ -228,6 +228,7 @@
     "start": -2280,
     "end": -2280,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Migration to Plain of Shinar",
       "ka": "გადასახლება სენაარის ველზე"
@@ -254,6 +255,7 @@
     "parents": [
       "cush"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Nimrod",
       "ka": "ნებროთი"
@@ -328,6 +330,7 @@
     "start": -2200,
     "end": -2200,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nimrod Founded Babylon",
       "ka": "ნებროთი აარსებს ბაბილონს"
@@ -376,6 +379,7 @@
     "start": -2197,
     "end": -2197,
     "type": "major",
+    "region": "mesopotamia",
     "size": "small",
     "title": {
       "en": "Tower of Babel, Division of Earth",
@@ -399,6 +403,7 @@
     "start": -2195,
     "end": -2195,
     "type": "minor",
+    "region": "mesopotamia",
     "title": {
       "en": "Nimrod Founded Nineveh",
       "ka": "ნებროთი აარსებს ნინევეს"
@@ -526,6 +531,7 @@
     "parents": [
       "nahor"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Terah",
       "ka": "თარა"
@@ -552,6 +558,7 @@
     "parents": [
       "terah"
     ],
+    "region": "mesopotamia",
     "title": {
       "en": "Haran",
       "ka": "არანი"

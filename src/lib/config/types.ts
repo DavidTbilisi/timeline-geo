@@ -1,7 +1,7 @@
 import type { App } from 'vue'
 import type { RouteRecordRaw } from 'vue-router'
 import type { LocaleCode, LocalizedString, MessageTree } from '../types/locale'
-import type { Period, ResolvedPeriod, Era } from '../types/period'
+import type { Period, ResolvedPeriod, Era, Region } from '../types/period'
 import type { TimelineEventInput } from '../types/event'
 import type { EventDetail } from '../types/detail'
 import type { DetailTabPlugin, LandingPanelPlugin } from '../plugins/types'
@@ -123,6 +123,8 @@ export interface TimelineConfig {
   locales: LocaleOptions
   periods: Period[]
   eras: Era[]
+  /** Places events can name in `region`. Turns on the Explorer's region filter and, with `assets.regionMap`, its map. */
+  regions?: Region[]
   layout?: LayoutOptions
   routes?: RouteOptions
   loaders: TimelineLoaders
@@ -139,6 +141,8 @@ export interface TimelineConfig {
     paperBg?: string
     /** Vertical grid-line texture over the paper (public path). */
     gridLines?: string
+    /** Map that the regions' `map` points refer to (public path). */
+    regionMap?: string
     /** Public path prefix for detail images; `images[].file` is appended. Defaults to `'media/images/original/'`. */
     detailImageBase?: string
   }
@@ -168,6 +172,7 @@ export interface ResolvedTimelineConfig {
   /** Periods sorted chronologically with geometry filled in. */
   periods: ResolvedPeriod[]
   eras: Era[]
+  regions: Region[]
   layout: ResolvedLayoutOptions
   routes: Required<RouteOptions>
   loaders: TimelineLoaders
@@ -176,7 +181,7 @@ export interface ResolvedTimelineConfig {
     detailTabs?: DetailTabPlugin[]
     landingPanels: LandingPanelPlugin[]
   }
-  assets: { baseUrl: string; paperBg?: string; gridLines?: string; detailImageBase: string }
+  assets: { baseUrl: string; paperBg?: string; gridLines?: string; regionMap?: string; detailImageBase: string }
   theme: { fonts: NonNullable<ThemeOptions['fonts']>; pageBackground?: string; cssVars: Record<string, string>; look: TimelineLook }
   i18n: { messages: Record<LocaleCode, MessageTree> }
   content: { welcome?: ContentOptions['welcome']; faq: FaqEntry[] }

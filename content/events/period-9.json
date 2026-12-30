@@ -7,6 +7,7 @@
     "end": -44,
     "type": "major",
     "kind": "person",
+    "region": "italy",
     "title": {
       "en": "Julius Caesar",
       "ka": "იულიუს კეისარი"
@@ -30,6 +31,7 @@
     "end": 3,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Simeon",
       "ka": "სიმეონი"
@@ -53,6 +55,7 @@
     "end": 7,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Anna",
       "ka": "ანა"
@@ -102,6 +105,7 @@
     "end": -4,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Herod the Great",
       "ka": "ჰეროდე დიდი"
@@ -124,6 +128,7 @@
     "start": -64,
     "end": -64,
     "type": "minor",
+    "region": "syria",
     "title": {
       "en": "Syria Seleucid Kingdom  Annexed by Rome",
       "ka": "რომი იერთებს სირიას, სელევკიდების სამეფოს"
@@ -146,6 +151,7 @@
     "start": -64,
     "end": -64,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Pompey Destroys Jerusalem",
       "ka": "პომპეუსი ანგრევს იერუსალიმს"
@@ -169,6 +175,7 @@
     "end": 14,
     "type": "major",
     "kind": "person",
+    "region": "italy",
     "title": {
       "en": "Augustus Caesar",
       "ka": "ავგუსტუს კეისარი"
@@ -221,6 +228,7 @@
     "parents": [
       "heli"
     ],
+    "region": "canaan",
     "title": {
       "en": "Joseph",
       "ka": "იოსები"
@@ -243,6 +251,7 @@
     "start": -30,
     "end": -30,
     "type": "minor",
+    "region": "egypt",
     "title": {
       "en": "Egypt Made a Roman Province",
       "ka": "ეგვიპტე რომის პროვინცია ხდება"
@@ -269,6 +278,7 @@
     "parents": [
       "herod-the-great"
     ],
+    "region": "canaan",
     "title": {
       "en": "Herod Antipas",
       "ka": "ჰეროდე ანტიპა"
@@ -292,6 +302,7 @@
     "end": 31,
     "type": "major",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Jesus",
       "ka": "იესო"
@@ -315,6 +326,7 @@
     "end": 65,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "Peter",
       "ka": "პეტრე"
@@ -338,6 +350,7 @@
     "end": 99,
     "type": "minor",
     "kind": "person",
+    "region": "canaan",
     "title": {
       "en": "John",
       "ka": "იოანე"
@@ -361,6 +374,7 @@
     "end": 67,
     "type": "minor",
     "kind": "person",
+    "region": "asia-minor",
     "title": {
       "en": "Paul",
       "ka": "პავლე"
@@ -383,6 +397,7 @@
     "start": 25,
     "end": 27,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "John the Baptist's Ministry",
@@ -406,6 +421,7 @@
     "start": 27,
     "end": 27,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Baptism of Christ",
       "ka": "ქრისტეს ნათლობა"
@@ -428,6 +444,7 @@
     "start": 27,
     "end": 28,
     "type": "major",
+    "region": "canaan",
     "size": "small",
     "title": {
       "en": "Christ's Early Ministry",
@@ -451,6 +468,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Rejection by Sanhedrin",
       "ka": "უარყოფა სინედრიონის მიერ"
@@ -473,6 +491,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Demoniac in the Synagogue",
       "ka": "ეშმაკეული სინაგოგაში"
@@ -495,6 +514,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Peter's Mother-in-law Healed",
       "ka": "პეტრეს სიდედრის განკურნება"
@@ -517,6 +537,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The First Leper Healed",
       "ka": "პირველი კეთროვნის განკურნება"
@@ -539,6 +560,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Call of Levi Matthew",
       "ka": "ლევი მათეს მოწოდება"
@@ -561,6 +583,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Man with a Withered Hand",
       "ka": "ხელგამხმარი კაცი"
@@ -583,6 +606,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Appointment of the Twelve Disciples",
       "ka": "თორმეტი მოწაფის დადგენა"
@@ -605,6 +629,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Sermon on the Mount",
       "ka": "მთაზე ქადაგება"
@@ -627,6 +652,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Centurion's Servant Healed",
       "ka": "ასისთავის მსახურის განკურნება"
@@ -649,6 +675,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Two Blind Men Healed",
       "ka": "ორი ბრმის განკურნება"
@@ -671,6 +698,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "A Mute Demoniac is Healed",
       "ka": "მუნჯი ეშმაკეულის განკურნება"
@@ -693,6 +721,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Storm on the Lake",
       "ka": "ქარიშხალი ტბაზე"
@@ -715,6 +744,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Demoniacs of Gadara",
       "ka": "გადარელი ეშმაკეულები"
@@ -737,6 +767,7 @@
     "start": 29,
     "end": 29,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Inquiry by John's Disciples",
       "ka": "იოანეს მოწაფეების შეკითხვა"
@@ -759,6 +790,7 @@
     "start": 30,
     "end": 30,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "John the Baptist Imprisoned",
       "ka": "იოანე ნათლისმცემლის დაპატიმრება"
@@ -781,6 +813,7 @@
     "start": 30,
     "end": 30,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Martyrdom of John the Baptist",
       "ka": "იოანე ნათლისმცემლის მოწამეობრივი სიკვდილი"
@@ -803,6 +836,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Jesus Foretells His Death",
       "ka": "იესო წინასწარ ამბობს თავის სიკვდილს"
@@ -825,6 +859,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Zacchaeus",
       "ka": "ზაქე"
@@ -847,6 +882,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Triumphal Entry",
       "ka": "დიდებით შესვლა იერუსალიმში"
@@ -869,6 +905,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Celebration of the Passover",
       "ka": "პასექის აღნიშვნა"
@@ -891,6 +928,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Washing the Disciples' Feet",
       "ka": "მოწაფეებისთვის ფეხების დაბანა"
@@ -913,6 +951,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Betrayer Revealed",
       "ka": "გამცემის გამჟღავნება"
@@ -935,6 +974,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Night Trial before Sanhedrin",
       "ka": "ღამის სამსჯავრო სინედრიონის წინაშე"
@@ -957,6 +997,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Day Trial before Sanhedrin",
       "ka": "დღის სამსჯავრო სინედრიონის წინაშე"
@@ -979,6 +1020,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Judas' Confession and Suicide",
       "ka": "იუდას აღიარება და თვითმკვლელობა"
@@ -1001,6 +1043,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "First Trial before Pilate",
       "ka": "პირველი სამსჯავრო პილატეს წინაშე"
@@ -1023,6 +1066,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "Second Trial before Pilate",
       "ka": "მეორე სამსჯავრო პილატეს წინაშე"
@@ -1045,6 +1089,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Crucifixion",
       "ka": "ჯვარცმა"
@@ -1067,6 +1112,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Resurrection",
       "ka": "აღდგომა"
@@ -1089,6 +1135,7 @@
     "start": 31,
     "end": 31,
     "type": "minor",
+    "region": "canaan",
     "title": {
       "en": "The Ascension",
       "ka": "ამაღლება"
@@ -1111,6 +1158,7 @@
     "start": 34,
     "end": 34,
     "type": "major",
+    "region": "canaan",
     "title": {
       "en": "Stoning of Stephen",
       "ka": "სტეფანეს ჩაქოლვა"

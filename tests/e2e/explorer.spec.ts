@@ -140,6 +140,34 @@ test.describe('Explorer view', () => {
     await expect(page.locator('.tlx-person[data-slug="joshua"]')).toHaveCount(0)
   })
 
+  test('a region filter hides the other regions, travels in the share link and ends with the period', async ({ page }) => {
+    await page.click('[data-testid="explorer-filters-open"]')
+    await page.selectOption('[data-testid="explorer-filter-region"]', 'sinai')
+    await page.click('[data-testid="explorer-filter-apply"]')
+    await expect(page.locator('.tlx-point[data-slug="moses-flees"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-point[data-slug="exodus-and-the-red-sea-crossing"]')).toHaveCount(0)
+
+    await page.click('[data-testid="explorer-saved-open"]')
+    const link = await page.inputValue('[data-testid="explorer-share-link"]')
+    expect(link).toContain('region=sinai')
+    await page.goto(link)
+    await expect(page.locator('.tlx-point[data-slug="moses-flees"]')).toHaveCount(1)
+    await expect(page.locator('.tlx-point[data-slug="exodus-and-the-red-sea-crossing"]')).toHaveCount(0)
+    await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
+
+    await page.locator('.tlx-overview-periods a').last().click()
+    await expect(page.locator('.tlx-point[data-slug="israel-enters-canaan"]')).toHaveCount(1)
+  })
+
+  test('the details panel maps the region of an entry, and shows none without a region', async ({ page }) => {
+    await page.goto('/explore/egypt-to-canaan?sel=moses')
+    await expect(page.locator('[data-testid="explorer-region"]')).toContainText('სინა და მიდიანი')
+    await expect(page.locator('[data-testid="explorer-map"]')).toBeVisible()
+    await page.goto('/explore/first-generation?sel=adam')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('ადამი')
+    await expect(page.locator('[data-testid="explorer-region"]')).toHaveCount(0)
+  })
+
   test('the filters popover refuses text that is not a year', async ({ page }) => {
     await page.click('[data-testid="explorer-filters-open"]')
     await page.fill('[data-testid="explorer-filter-from"]', 'soon')

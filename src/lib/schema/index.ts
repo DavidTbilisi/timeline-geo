@@ -32,6 +32,12 @@ export const eraSchema = z.object({
   arch: z.object({ left: z.number(), width: z.number() }).optional(),
 })
 
+export const regionSchema = z.object({
+  id: z.string().min(1),
+  name: localizedStringSchema,
+  map: z.object({ x: z.number().min(0).max(100), y: z.number().min(0).max(100) }).optional(),
+})
+
 export const eventLayoutSchema = z.object({
   row: z.number().int().optional(),
   left: z.number().optional(),
@@ -49,6 +55,7 @@ export const eventSchema = z.object({
   type: z.enum(['major', 'minor']),
   kind: z.literal('person').optional(),
   parents: z.array(z.string().min(1)).optional(),
+  region: z.string().min(1).optional(),
   size: z.enum(['normal', 'small']).optional(),
   title: localizedStringSchema,
   dates: localizedStringSchema.optional(),
@@ -78,6 +85,7 @@ export const siteSchema = z.object({
 export const schemas = {
   period: periodSchema,
   era: eraSchema,
+  region: regionSchema,
   event: eventSchema,
   detail: detailSchema,
   site: siteSchema,
@@ -85,6 +93,7 @@ export const schemas = {
 
 export type PeriodInput = z.infer<typeof periodSchema>
 export type EraInput = z.infer<typeof eraSchema>
+export type RegionInput = z.infer<typeof regionSchema>
 export type EventInput = z.infer<typeof eventSchema>
 export type DetailInput = z.infer<typeof detailSchema>
 export type SiteInput = z.infer<typeof siteSchema>

@@ -6,6 +6,7 @@
     "start": 1520,
     "end": 1520,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Zwingli Begins His Ministry",
       "ka": "ცვინგლი იწყებს მსახურებას"
@@ -28,6 +29,7 @@
     "start": 1520,
     "end": 1520,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Leipzig Debate",
       "ka": "ლაიფციგის დისპუტი"
@@ -50,6 +52,7 @@
     "start": 1520,
     "end": 1520,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Exsurge Domine",
       "ka": "ბულა „Exsurge Domine“"
@@ -72,6 +75,7 @@
     "start": 1521,
     "end": 1521,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Luther Excommunicated",
       "ka": "ლუთერის განკვეთა ეკლესიიდან"
@@ -94,6 +98,7 @@
     "start": 1521,
     "end": 1521,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Diet of Worms",
       "ka": "ვორმსის რაიხსტაგი"
@@ -116,6 +121,7 @@
     "start": 1521,
     "end": 1522,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Luther's New Testament",
       "ka": "ლუთერის ახალი აღთქმა"
@@ -138,6 +144,7 @@
     "start": 1523,
     "end": 1523,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "The Zurich Disputations",
       "ka": "ციურიხის დისპუტები"
@@ -160,6 +167,7 @@
     "start": 1523,
     "end": 1525,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "The Anabaptist Movement",
       "ka": "ანაბაპტისტური მოძრაობა"
@@ -182,6 +190,7 @@
     "start": 1524,
     "end": 1525,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "The Peasant's Revolt",
       "ka": "გლეხთა აჯანყება"
@@ -204,6 +213,7 @@
     "start": 1525,
     "end": 1525,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Luther Marries Katherine von Bora",
       "ka": "ლუთერი ქორწინდება კატარინა ფონ ბორაზე"
@@ -226,6 +236,7 @@
     "start": 1527,
     "end": 1527,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "Sack of Rome",
       "ka": "რომის აოხრება"
@@ -248,6 +259,7 @@
     "start": 1529,
     "end": 1529,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Marburg Colloquy",
       "ka": "მარბურგის დისპუტი"
@@ -270,6 +282,7 @@
     "start": 1530,
     "end": 1530,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Diet of Augsburg",
       "ka": "აუგსბურგის რაიხსტაგი"
@@ -292,6 +305,7 @@
     "start": 1533,
     "end": 1533,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "Thomas Cranmer Appointed Archbishop of Canterbury",
       "ka": "თომას კრანმერი ინიშნება კენტერბერიის არქიეპისკოპოსად"
@@ -314,6 +328,7 @@
     "start": 1534,
     "end": 1534,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "Henry VIII Accepted as Head of the English Church",
       "ka": "ჰენრი VIII აღიარებულია ინგლისის ეკლესიის მეთაურად"
@@ -336,6 +351,7 @@
     "start": 1535,
     "end": 1535,
     "type": "major",
+    "region": "britain",
     "size": "small",
     "title": {
       "en": "First Full English Bible Published",
@@ -359,6 +375,7 @@
     "start": 1536,
     "end": 1540,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "Dissolution of English Monasteries",
       "ka": "ინგლისის მონასტრების გაუქმება"
@@ -381,6 +398,7 @@
     "start": 1537,
     "end": 1537,
     "type": "minor",
+    "region": "scandinavia",
     "title": {
       "en": "Implementation of Lutheran Reformation in Denmark",
       "ka": "ლუთერული რეფორმაციის გატარება დანიაში"
@@ -403,6 +421,7 @@
     "start": 1538,
     "end": 1538,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Calvin Sent Away from Geneva",
       "ka": "კალვინს აძევებენ ჟენევიდან"
@@ -425,6 +444,7 @@
     "start": 1539,
     "end": 1539,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "Publication of the \"Great Bible\" in England",
       "ka": "„დიდი ბიბლიის“ გამოცემა ინგლისში"
@@ -447,6 +467,7 @@
     "start": 1539,
     "end": 1540,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "The Act of Six Articles",
       "ka": "ექვსი მუხლის აქტი"
@@ -469,6 +490,7 @@
     "start": 1540,
     "end": 2020,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "The Jesuits",
       "ka": "იეზუიტები"
@@ -492,6 +514,7 @@
     "start": 1541,
     "end": 1541,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Diet of Regensburg",
       "ka": "რეგენსბურგის რაიხსტაგი"
@@ -514,6 +537,7 @@
     "start": 1541,
     "end": 1541,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Calvin's Ecclesiastical Ordinances Established",
       "ka": "მტკიცდება კალვინის საეკლესიო წესდებები"
@@ -536,6 +560,7 @@
     "start": 1542,
     "end": 1908,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "The Roman Inquisition",
       "ka": "რომის ინკვიზიცია"
@@ -558,6 +583,7 @@
     "start": 1545,
     "end": 1545,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "The Council of Trent",
       "ka": "ტრიდენტის კრება"
@@ -580,6 +606,7 @@
     "start": 1545,
     "end": 1648,
     "type": "major",
+    "region": "italy",
     "size": "small",
     "title": {
       "en": "The Catholic Counter-Reformation",
@@ -604,6 +631,7 @@
     "end": 1553,
     "type": "minor",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "King Edward VI",
       "ka": "მეფე ედუარდ VI"
@@ -626,6 +654,7 @@
     "start": 1555,
     "end": 1555,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Peace of Augsburg",
       "ka": "აუგსბურგის ზავი"
@@ -648,6 +677,7 @@
     "start": 1559,
     "end": 1559,
     "type": "minor",
+    "region": "switzerland",
     "title": {
       "en": "Geneva Academy",
       "ka": "ჟენევის აკადემია"
@@ -670,6 +700,7 @@
     "start": 1559,
     "end": 1966,
     "type": "minor",
+    "region": "italy",
     "title": {
       "en": "The Index of Prohibited Books",
       "ka": "აკრძალულ წიგნთა ინდექსი"
@@ -693,6 +724,7 @@
     "end": 1609,
     "type": "major",
     "kind": "person",
+    "region": "low-countries",
     "title": {
       "en": "Jacobus Arminius",
       "ka": "იაკობ არმინიუსი"
@@ -715,6 +747,7 @@
     "start": 1563,
     "end": 1598,
     "type": "minor",
+    "region": "france",
     "title": {
       "en": "Wars of Religion in France",
       "ka": "რელიგიური ომები საფრანგეთში"
@@ -737,6 +770,7 @@
     "start": 1563,
     "end": 1563,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "The Heidelberg Catechism",
       "ka": "ჰაიდელბერგის კატეხიზმო"
@@ -759,6 +793,7 @@
     "start": 1570,
     "end": 1570,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "Elizabeth I Excommunicated",
       "ka": "ელისაბედ I-ის განკვეთა ეკლესიიდან"
@@ -781,6 +816,7 @@
     "start": 1572,
     "end": 1572,
     "type": "minor",
+    "region": "france",
     "title": {
       "en": "St. Bartholomew's Day Massacre",
       "ka": "ბართლომეს ღამე"
@@ -803,6 +839,7 @@
     "start": 1580,
     "end": 1580,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "The Book of Concord",
       "ka": "თანხმობის წიგნი"
@@ -825,6 +862,7 @@
     "start": 1618,
     "end": 1619,
     "type": "minor",
+    "region": "low-countries",
     "title": {
       "en": "Synod of Dort",
       "ka": "დორდრეხტის სინოდი"
@@ -847,6 +885,7 @@
     "start": 1618,
     "end": 1648,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "Thirty Years' War",
       "ka": "ოცდაათწლიანი ომი"
@@ -870,6 +909,7 @@
     "end": 1688,
     "type": "minor",
     "kind": "person",
+    "region": "britain",
     "title": {
       "en": "John Bunyan",
       "ka": "ჯონ ბანიანი"
@@ -892,6 +932,7 @@
     "start": 1642,
     "end": 1651,
     "type": "minor",
+    "region": "britain",
     "title": {
       "en": "The English Civil War",
       "ka": "ინგლისის სამოქალაქო ომი"
@@ -914,6 +955,7 @@
     "start": 1648,
     "end": 1648,
     "type": "minor",
+    "region": "germany",
     "title": {
       "en": "The Treaty of Westphalia",
       "ka": "ვესტფალიის ზავი"

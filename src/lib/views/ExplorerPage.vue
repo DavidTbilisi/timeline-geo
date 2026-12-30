@@ -72,19 +72,26 @@ const display = persisted<{ size: number; contrast: boolean; calm: boolean }>(`$
 const period = computed(() => config.bySlug[String(route.params.slug)] ?? config.periods[0])
 const events = computed(() => eventsStore.byPeriod[period.value.id] ?? [])
 
-// What the canvas shows: one band or both, within a year range. The range belongs to its period.
-// A shared link carries the selection, zoom and filters (?sel, ?zoom, ?show, ?from, ?to): they apply once, then leave the URL.
+// What the canvas shows: one band or both, within a year range and a region. Both belong to their period.
+// A shared link carries the selection, zoom and filters (?sel, ?zoom, ?show, ?from, ?to, ?region): they apply once, then leave the URL.
 const shared = route.query
 const sharedNumber = (v: unknown) => (typeof v === 'string' && v !== '' && Number.isFinite(Number(v)) ? Number(v) : null)
 const filter = ref<'all' | 'people' | 'events'>((['people', 'events'] as const).find((f) => f === shared.show) ?? 'all')
 const range = reactive<{ from: number | null; to: number | null }>({ from: null, to: null })
+const region = ref<string | null>(null)
+// The filter offers only the regions this period's entries are tagged with.
+const regions = computed(() => config.regions.filter((r) => events.value.some((e) => e.region === r.id)))
 const filtersOpen = ref(false)
 const shown = computed(() =>
-  events.value.filter((e) => (range.to == null || e.start <= range.to) && (range.from == null || e.end >= range.from)),
+  events.value.filter((e) =>
+    (range.to == null || e.start <= range.to)
+    && (range.from == null || e.end >= range.from)
+    && (region.value == null || e.region === region.value)),
 )
 function applyFilters(state: ExplorerFilterState) {
   range.from = state.from
   range.to = state.to
+  region.value = state.region
   filter.value = state.people && state.events ? 'all' : state.people ? 'people' : 'events'
   filtersOpen.value = false
 }
@@ -96,10 +103,12 @@ watch(period, (p) => {
   menuOpen.value = false
   main.value?.scrollTo({ top: 0 }) // a new period starts at its heading
   range.from = range.to = null
+  region.value = null
   void eventsStore.loadPeriod(p.id)
 }, { immediate: true })
 range.from = sharedNumber(shared.from)
 range.to = sharedNumber(shared.to)
+region.value = config.regions.find((r) => r.id === shared.region)?.id ?? null
 
 // The panel always shows something: the picked entry, else the period's first major event.
 // The genealogy view keeps its person in the URL (?q=<slug>), so a reload or a link picks them again.
@@ -225,10 +234,11 @@ const shareLink = computed(() => new URL(router.resolve({
     show: filter.value === 'all' ? undefined : filter.value,
     from: range.from ?? undefined,
     to: range.to ?? undefined,
+    region: region.value ?? undefined,
   },
 }).href, window.location.href).href)
-if (['sel', 'zoom', 'show', 'from', 'to'].some((k) => k in shared)) {
-  void router.replace({ query: { ...shared, sel: undefined, zoom: undefined, show: undefined, from: undefined, to: undefined } })
+if (['sel', 'zoom', 'show', 'from', 'to', 'region'].some((k) => k in shared)) {
+  void router.replace({ query: { ...shared, sel: undefined, zoom: undefined, show: undefined, from: undefined, to: undefined, region: undefined } })
 }
 
 // Full screen takes the whole view (the detail overlay included) and strips it down to the canvas.
@@ -330,7 +340,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             <button
               type="button"
               class="tlx-chip"
-              :class="{ 'is-active': range.from != null || range.to != null }"
+              :class="{ 'is-active': range.from != null || range.to != null || region != null }"
               :aria-expanded="filtersOpen"
               data-testid="explorer-filters-open"
               @click="filtersOpen = !filtersOpen"
@@ -340,8 +350,9 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
             <template v-if="filtersOpen">
               <div class="tlx-backdrop" @click="filtersOpen = false" />
               <ExplorerFilters
-                :state="{ ...range, people: filter !== 'events', events: filter !== 'people' }"
+                :state="{ ...range, region, people: filter !== 'events', events: filter !== 'people' }"
                 :bc-by-default="period.startYear < 0"
+                :regions="regions"
                 @apply="applyFilters"
                 @close="filtersOpen = false"
               />

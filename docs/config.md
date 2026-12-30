@@ -9,11 +9,12 @@ interface TimelineConfig {
   locales: LocaleOptions
   periods: Period[]
   eras: Era[]
+  regions?: Region[]               // places events can name in `region`: Explorer filter and map
   layout?: LayoutOptions
   routes?: RouteOptions
   loaders: TimelineLoaders
   plugins?: { detailTabs?: DetailTabPlugin[]; landingPanels?: LandingPanelPlugin[] }
-  assets?: { baseUrl?: string; paperBg?: string; gridLines?: string; detailImageBase?: string }
+  assets?: { baseUrl?: string; paperBg?: string; gridLines?: string; regionMap?: string; detailImageBase?: string }
   theme?: ThemeOptions
   i18n?: { messages?: Record<LocaleCode, MessageTree> }
   content?: { welcome?: { heading; body }; faq?: { q; a }[] }
