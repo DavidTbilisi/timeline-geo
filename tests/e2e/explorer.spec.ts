@@ -371,3 +371,22 @@ test.describe('Explorer view', () => {
     await expect(page.locator('[data-testid="explorer-text-larger"]')).toHaveAttribute('aria-pressed', 'true')
   })
 })
+
+test.describe('Explorer view on a touch screen', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true })
+
+  test('tapping a person shows their age at the tapped year, until the next tap elsewhere', async ({ page }) => {
+    await page.goto('/explore/egypt-to-canaan')
+    const moses = page.locator('.tlx-person[data-slug="moses"]')
+    const age = page.locator('[data-testid="explorer-age"]')
+    // Scrolling hides the label, so the bar is brought into view before the tap.
+    await moses.scrollIntoViewIfNeeded()
+    // Moses 1526–1406 BC: the bar's width is his 120 years.
+    const perYear = (await moses.boundingBox())!.width / 120
+    await moses.tap({ position: { x: 45.5 * perYear, y: 24 } })
+    await expect(age).toHaveText(/Moses.*\b45\b.*1481/)
+    await expect(moses).toHaveClass(/is-selected/)
+    await page.locator('.tlx-band > .tlx-label').first().tap()
+    await expect(age).toHaveCount(0)
+  })
+})

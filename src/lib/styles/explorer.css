@@ -397,7 +397,7 @@
 .tlx-medallion img { position: absolute; top: 0; left: 0; max-width: none; }
 .tlx-medallion img + img { top: 6.75px; left: 9.375px; }
 
-/* name and age under the mouse, above the hovered bar; placed inline, never takes the pointer */
+/* name and age under the pointer, above the bar; placed inline, never takes the pointer */
 .tlx-age { position: absolute; z-index: 5; padding: 4px 9px; border-radius: 6px; background: var(--tlx-sidebar); color: var(--tlx-dark-text); font-size: 11px; font-weight: 600; line-height: 14px; white-space: nowrap; pointer-events: none; }
 
 .tlx-guide { position: absolute; top: -1px; bottom: -29px; width: 1px; background: var(--tlx-accent); }

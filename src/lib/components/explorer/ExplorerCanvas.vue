@@ -94,11 +94,14 @@ const { isDragging, mount } = useDragScroll(
   (left) => { if (scroller.value) scroller.value.scrollLeft = left },
 )
 
-/** While the mouse is over a person's bar: their age at the year under it, shown above the bar. */
+/**
+ * A person's age at the year under the pointer, shown above their bar: while the mouse is over it, or
+ * after a tap, until the next press in the canvas or the next scroll.
+ */
 const tip = ref<{ left: number; top: number; shift: number; text: string } | null>(null)
-function showAge(e: PointerEvent, person: LaidOutEvent) {
+function showAge(e: MouseEvent, person: LaidOutEvent) {
   const canvas = scroller.value?.parentElement
-  if (e.pointerType !== 'mouse' || !canvas) return // a tap has no hover to end, so the label would stay
+  if (!canvas) return
   const view = canvas.getBoundingClientRect()
   const bar = (e.currentTarget as HTMLElement).getBoundingClientRect()
   const age = ageAt(e.clientX - bar.left, scale.value, person.end - person.start)
@@ -192,6 +195,10 @@ function pick(slug: string) {
   pickedHere = slug !== props.selectedSlug
   emit('select', slug)
 }
+function tap(e: MouseEvent, person: LaidOutEvent) {
+  pick(person.slug)
+  if (e.detail) showAge(e, person) // a touch has no hover, so the tap shows the age; a key press has no position
+}
 watch(() => props.selectedSlug, () => {
   if (pickedHere) pickedHere = false
   else void nextTick(() => reveal(glide()))
@@ -244,7 +251,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
     />
 
     <!-- focusable so the arrow keys scroll it -->
-    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" tabindex="0" @scroll.passive="measure">
+    <div ref="scroller" class="tlx-scroll" :class="{ 'is-dragging': isDragging }" tabindex="0" @scroll.passive="measure" @pointerdown="tip = null">
       <div class="tlx-track" :style="{ width: trackWidth + 'px' }">
         <div class="tlx-bands" :style="{ backgroundSize: `${step * scale}px 100%`, backgroundPositionX: PAD + 'px' }">
           <div v-if="people.length" class="tlx-band">
@@ -259,8 +266,8 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
                 :class="{ 'is-selected': it.event.slug === selectedSlug, 'is-family': familySlugs?.includes(it.event.slug) }"
                 :style="{ left: it.left + 'px', top: it.row * PERSON_PITCH + 'px', width: it.width + 'px' }"
                 :data-slug="it.event.slug"
-                @click="pick(it.event.slug)"
-                @pointermove="showAge($event, it.event)"
+                @click="tap($event, it.event)"
+                @pointermove="$event.pointerType === 'mouse' && showAge($event, it.event)"
                 @pointerleave="tip = null"
               >
                 <button type="button" :aria-pressed="it.event.slug === selectedSlug">
@@ -303,7 +310,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
       </div>
     </div>
 
-    <!-- for the mouse only: a screen reader has the name and dates on the bar's button -->
+    <!-- for a pointer only: a screen reader has the name and dates on the bar's button -->
     <p
       v-if="tip && !isDragging"
       class="tlx-age"
