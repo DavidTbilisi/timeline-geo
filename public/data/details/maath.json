@@ -10,7 +10,8 @@
     "en": "340&ndash;280 <span>BC</span>"
   },
   "description": {
-    "en": "Name possibly means &#34;small.&#34; Son of Mattathias and father of Naggai (or Nagge) listed in Luke&#39;s genealogy of Jesus Christ."
+    "en": "Maath is an ancestor of Jesus known only from Luke's genealogy, where he stands as the son of Mattathias and the father of Nagge (Luke 3:25-26). Nothing else is recorded about him.",
+    "ka": "მაათი იესოს წინაპარია, რომელიც მხოლოდ ლუკას საგვარტომო ნუსხიდანაა ცნობილი: იქ იგი მატათიას ძე და ნაგეს მამაა (ლუკა 3:25-26). მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-wjpas0487_8-6-2013 3-41-04 PM.jpg",
-      "caption": "Which was the son of <b>Maath</b>, which was the son of Mattathias, which was the son of Semei, which was the son of Joseph, which was the son of Juda, (Luke 3:26)"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

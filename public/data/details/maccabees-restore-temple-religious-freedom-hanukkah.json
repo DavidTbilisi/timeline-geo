@@ -10,10 +10,8 @@
     "en": "165 <span>BC</span>"
   },
   "description": {
-    "en": "The Maccabean revolt rises in responses to Antiochus IV persecution of the Jews and desecration of the Temple. They are able to regain control of the Temple area, clean and repair the Temple and reconsecrate it."
-  },
-  "article": {
-    "en": "The Festival of Dedication, also known as Hanukkah, celebrates the reconsecration of the Temple in Jerusalem after it was desecrated by Antiouchus IV. After the persecution of the Jews and desecration of the temple by Antiochus, the Maccabean revolt was able to regain for the Jews control of the temple area. They cleaned and repaired the Temple and reinstituted the traditional forms of worship on a newly built altar. The celebration lasted 8 days, and it commemorated annually by Jews to this day.<BR /><BR />"
+    "en": "After a series of victories over Seleucid armies, Judas Maccabeus and his followers enter Jerusalem, cleanse the defiled temple and build a new altar. The eight-day rededication, three years after the desecration, is remembered each year in the festival of Hanukkah.",
+    "ka": "სელევკიდების ლაშქრებზე რამდენიმე გამარჯვების შემდეგ იუდა მაკაბელი და მისი მომხრეები იერუსალიმში შედიან, წმენდენ წაბილწულ ტაძარს და ახალ სამსხვერპლოს აგებენ. ტაძრის რვადღიან ხელახალ კურთხევას, წაბილწვიდან სამი წლის შემდეგ, ყოველწლიურად ხანუქის დღესასწაული იხსენებს."
   },
   "related": [
     {
@@ -31,11 +29,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Stattler-Machabeusze_8-28-2013 2-12-38 PM.jpg",
-      "caption": "Maccabees, Wojciech Stattler, 1842"
-    }
-  ],
+  "images": [],
   "videos": []
 }

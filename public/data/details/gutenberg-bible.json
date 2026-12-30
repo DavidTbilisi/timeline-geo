@@ -10,10 +10,8 @@
     "en": "1456 <span>AD</span>"
   },
   "description": {
-    "en": "A Bible printed with movable type and the first major book produced on a printing press."
-  },
-  "article": {
-    "en": "The first edition of Jerome of Prague&#39;s Latin Vulgate was the first major book to be printed on the Gutenberg Press. As a result, it became known as the Gutenberg Bible and was printed circa 1455. Shortly thereafter, many other religious books were printed on the Gutenberg Press. As a result of this printing press, the Bible and other religious works were made available to the people at an affordable price. By 1501 there were more that 110 places in Europe that had at least one printing press. Some cities, like Venice, had numerous presses.<BR /><BR />As a result of the Gutenberg Press, the Protestant Reformation could spread like wildfire. It took merely two weeks for Luther&#39;s Ninety&#8212;five Theses to be distributed throughout Germany. The rest of Europe had access to Luther&#39;s work within a month.<BR />"
+    "en": "Johannes Gutenberg completes a Latin Bible at Mainz, the first major book in Europe printed with movable metal type. Printing makes books far cheaper and faster to produce, which later helps spread the Scriptures and the ideas of the Reformation.",
+    "ka": "იოჰან გუტენბერგი მაინცში ასრულებს ლათინურ ბიბლიას — ევროპაში პირველ დიდ წიგნს, რომელიც მოძრავი ლითონის ასოებით იბეჭდება. ბეჭდვა წიგნს აიაფებს და მის დამზადებას აჩქარებს, რაც მოგვიანებით წმინდა წერილისა და რეფორმაციის იდეების გავრცელებას უწყობს ხელს."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Cuttenburg Bible small_2-26-2013 5-20-53 PM.jpg",
-      "caption": "Page from Gutenberg&#39;s Bible"
-    }
-  ],
+  "images": [],
   "videos": []
 }

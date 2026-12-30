@@ -1,17 +1,13 @@
-import { test as base, expect } from '@playwright/test'
+import { test as base, expect, type Page } from '@playwright/test'
 
 /**
  * 1x1 transparent PNG used to fulfill image requests in tests.
  *
- * Reference images live under `public/media/images/**` but are gitignored
- * (re-fetchable via `npm run fetch:images`). CI doesn't fetch them, so
- * requests fall through to Vite's SPA fallback (200 + index.html). The
- * browser fails to decode HTML as an image and fires `onError`, which
- * makes `DetailImages` drop the image from `validImages` and hide the
- * pagination dots — flaking `detail-media.spec.ts:27`.
- *
- * Routing all image requests to a known-good PNG keeps the test
- * hermetic and removes the need to fetch hundreds of MB in CI.
+ * The dataset has no pictures (issue #17), so no file exists under
+ * `public/media/images/**`: a request falls through to Vite's SPA fallback
+ * (200 + index.html), the browser fails to decode HTML as an image and
+ * `DetailImages` drops it. Routing all image requests to a known-good PNG
+ * lets the tests that give an entry pictures (see `withMedia`) show them.
  */
 const TINY_PNG = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==',
@@ -23,8 +19,7 @@ const TINY_PNG = Buffer.from(
  *
  * - Pre-seeds sessionStorage so the IntroSplash overlay (LandingPage.vue)
  *   never appears in tests — it normally blocks pointer events on first visit.
- * - Intercepts `/media/images/**` requests and returns a 1x1 PNG so tests
- *   don't depend on the gitignored real-image set being present.
+ * - Intercepts `/media/images/**` requests and returns a 1x1 PNG.
  */
 export const test = base.extend({
   page: async ({ page }, use) => {
@@ -55,5 +50,24 @@ export const test = base.extend({
     await use(page)
   },
 })
+
+/**
+ * Gives one entry pictures and videos for a test of the Images and Video
+ * tabs: the dataset itself has none (issue #17). Call before `page.goto`.
+ */
+export async function withMedia(page: Page, slug: string, { images = 0, videos = 0 }) {
+  const upTo = (n: number) => Array.from({ length: n }, (_, i) => i + 1)
+  await page.route(`**/data/details/${slug}.json`, async (route) => {
+    const response = await route.fetch()
+    await route.fulfill({
+      response,
+      json: {
+        ...(await response.json()),
+        images: upTo(images).map((n) => ({ file: `test-${n}.jpg`, caption: `Picture ${n}` })),
+        videos: upTo(videos).map((n) => ({ title: `Video ${n}`, caption: '', filename: 'media/videos/empty.mp4' })),
+      },
+    })
+  })
+}
 
 export { expect }

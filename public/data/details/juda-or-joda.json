@@ -10,7 +10,8 @@
     "en": "430&ndash;380 <span>BC</span>"
   },
   "description": {
-    "en": "Juda"
+    "en": "Juda, also spelled Joda, is an ancestor of Jesus named only in Luke's genealogy, the son of Joanna and the father of Joseph, also called Josech (Luke 3:26-27). Nothing else is recorded about him.",
+    "ka": "იუდა, სხვა დაწერილობით იოდა, იესოს წინაპარია, რომელიც მხოლოდ ლუკას საგვარტომო ნუსხაში იხსენიება: იოანას ძე და იოსების, იგივე იოსექის, მამა (ლუკა 3:26-27). მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-Juda_8-6-2013 3-19-37 PM.jpg",
-      "caption": "Which was the son of Maath, which was the son of Mattathias, which was the son of Semei, which was the son of Joseph, which was the son of <b>Juda</b>, (Luke 3:26)"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

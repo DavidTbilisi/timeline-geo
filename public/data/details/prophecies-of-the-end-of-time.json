@@ -11,10 +11,8 @@
     "ka": "34–მომავალი"
   },
   "description": {
-    "en": "The Bible foretells events that will take place before Christ&#39;s return. Most of these prophecies are found in Daniel and Revelation, but also in Matthew 24, Mark 13, and Luke 21."
-  },
-  "article": {
-    "en": "Believing that &#34;all scripture is given by inspiration of God&#34; (2 Tim. 3:16), most Christians accept the validity of Bible prophecy (here understood in the limited sense of predictive prophecy). The Bible is replete with instances when God foretold future events to enable humans to cooperate intelligently with His divine purpose for them. However, when Christians speak of &#34;prophecies and prophetic interpretation,&#34; they refer most often to the prophecies of Daniel and the Revelation and to scattered eschatological passages elsewhere in both the Old and the New Testaments.<BR />"
+    "en": "On the Mount of Olives Jesus foretells the fall of the Temple, wars, false messiahs, persecution and his return (Matthew 24). In the historicist reading this timeline follows, the prophecies of Daniel and Revelation grouped here span history from the apostles to the end.",
+    "ka": "ზეთისხილის მთაზე იესო წინასწარმეტყველებს ტაძრის დანგრევას, ომებს, ცრუ მესიებს, დევნასა და თავის დაბრუნებას (მათე 24). ისტორიცისტული განმარტებით, რომელსაც ეს ქრონოლოგია მიჰყვება, აქ თავმოყრილი დანიელისა და გამოცხადების წინასწარმეტყველებები მოციქულთა დროიდან აღსასრულამდე ისტორიას მოიცავს."
   },
   "related": [
     {
@@ -186,24 +184,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "91726832_11_sm_2-27-2013 11-45-33 AM.jpg",
-      "caption": "Mosaic in St. Mark&#39;s Basilica depicting the angels standing guard over the seven churches of Asia."
-    },
-    {
-      "file": "7 Angels_Z_sm_2-27-2013 11-45-33 AM.jpg",
-      "caption": "Drawing of the seven angels and the seven trumpets."
-    },
-    {
-      "file": "IMG_6022_2_flat_no_lines_sm_2-27-2013 11-45-33 AM.jpg",
-      "caption": "The woman of Revelation 12."
-    },
-    {
-      "file": "satan on earth_Z_2-27-2013 11-45-33 AM.jpg",
-      "caption": "&#39;Inferno&#34; by Steven Creitz."
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

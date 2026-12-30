@@ -10,10 +10,8 @@
     "en": "1559&ndash;1966 <span>AD</span>"
   },
   "description": {
-    "en": "An official list of books that the Catholic Church considered heretical. Catholics were forbidden to read any book on the list until 1966."
-  },
-  "article": {
-    "en": "Prior to the Index of Prohibited Books, there were many books that were forbidden and even burned (including Bibles) by the Catholic Church. When Pope Paul IV wrote the first draft of the Index in 1559, it was a direct defense against Protestantism. In 1564 Pope Pius IV published an updated Index. The next pope, Pius V (1566&#8212;1572), established the Congregation of the Index, which continued to review books that were published. As new books hit the market, the Index of Prohibited Books continued to grow.<BR /><BR />When the Index was first published, it included books by the prominent Reformers: Luther, Zwingli, Calvin, Erasmus, etc. The final edition (the 20th) of the Index was published in 1948 under the reign of Pope Pius XII (1939&#8212;1958). Pope Paul VI finally abolished the Index of Prohibited Books in 1966 shortly after Vatican II (1962&#8212;1965).<BR />"
+    "en": "Pope Paul IV issues the first Roman Index of Prohibited Books, a list of works Catholics may not read or print without permission. Revised many times, it includes Protestant writings and many Bible translations and remains in force until 1966.",
+    "ka": "პაპი პავლე IV გამოსცემს რომის პირველ აკრძალულ წიგნთა ინდექსს — იმ თხზულებათა სიას, რომელთა კითხვა და ბეჭდვა კათოლიკეებს ნებართვის გარეშე ეკრძალებათ. მრავალჯერ გადამუშავებული ინდექსი მოიცავს პროტესტანტულ ნაწერებსა და ბიბლიის ბევრ თარგმანს და ძალაში 1966 წლამდე რჩება."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Index_Librorum_Prohibitorum_1_2-26-2013 12-22-05 PM.jpg",
-      "caption": "The Index Librorum Prohibitorum (&#34;List of Prohibited Books&#34;) is a list of publications which the Catholic Church censored for being a danger to itself and its members. Title page of the 1564 edition, printed in Venice."
-    }
-  ],
+  "images": [],
   "videos": []
 }

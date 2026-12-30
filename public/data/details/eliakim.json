@@ -10,10 +10,8 @@
     "en": "455&ndash;392 <span>BC</span>"
   },
   "description": {
-    "en": "A descendant of Zerubbabel (KJV &#34;Zorobabel&#34;) who appears in Matthew&#39;s genealogy of Jesus Christ (Mt 1:13)."
-  },
-  "article": {
-    "en": "Eliakim (e?&#8212;li`a&#8212;kim). [Heb. &#39;Elyaq&#238;m, &#34;God establishes.&#34; <BR /> A descendant of Zerubbabel (KJV &#34;Zorobabel&#34;) who appears in Matthew&#39;s genealogy of Jesus Christ (Mt 1:13).<BR />"
+    "en": "Eliakim is listed in Matthew's genealogy of Jesus as the son of Abiud and the father of Azor, among the generations after the exile (Matthew 1:13). Nothing else is recorded about him.",
+    "ka": "ელიაკიმი მათეს სახარებაში, იესოს საგვარტომო ნუსხაში აბიუდის ძედ და აზორის მამად არის დასახელებული, გადასახლების შემდგომ თაობებს შორის (მათე 1:13). მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -31,11 +29,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-eliakim_8-6-2013 3-04-12 PM.jpg",
-      "caption": "And Zorobabel begat Abiud; and Abiud begat <b>Eliakim</b>; and Eliakim begat Azor; (Matthew 1:13)"
-    }
-  ],
+  "images": [],
   "videos": []
 }

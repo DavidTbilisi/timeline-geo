@@ -25,12 +25,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-Semei_8-6-2013 3-23-53 PM.jpg",
-      "caption": "Which was the son of Maath, which was the son of Mattathias, which was the son of <b>Semei</b>, which was the son of Joseph, which was the son of Juda, (Luke 3:26)"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [
@@ -44,5 +39,9 @@
         ]
       }
     ]
+  },
+  "description": {
+    "en": "Semei, or Semein, is an ancestor of Jesus listed in Luke's genealogy between Joseph (Josech), his father, and Mattathias, his son (Luke 3:26). No other mention of him survives.",
+    "ka": "სემეი, იგივე სემეინი, იესოს წინაპარია, რომელიც ლუკას საგვარტომო ნუსხაში მამამისს, იოსებს (იოსექს), და თავის ძეს, მატათიას, შორის არის ჩაწერილი (ლუკა 3:26). მის შესახებ სხვა ცნობა არ შემონახულა."
   }
 }

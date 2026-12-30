@@ -10,7 +10,8 @@
     "en": "55 <span>BC</span>&ndash;10 <span>AD</span>"
   },
   "description": {
-    "en": "Father of Joseph in the line of our Lord&#39;s ancestry (Luke 3:23)."
+    "en": "Heli is named in Luke's genealogy of Jesus as the son of Matthat and the father of Joseph, the husband of Mary (Luke 3:23). Nothing else is recorded about him.",
+    "ka": "ელი ლუკას სახარების საგვარტომო ნუსხაში იხსენიება, როგორც მატათის ძე და იოსების, მარიამის ქმრის, მამა (ლუკა 3:23). მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-lwjas0171_8-6-2013 3-41-26 PM.jpg",
-      "caption": "And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of <b>Heli</b>, (Luke 3:23)"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

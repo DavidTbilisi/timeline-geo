@@ -10,10 +10,8 @@
     "en": "1510 <span>AD</span>"
   },
   "description": {
-    "en": "Although Luther did travel to Rome in 1510, the truth behind the various stories is uncertain."
-  },
-  "article": {
-    "en": "Martin Luther&#39;s journey to Rome is perhaps one of the most confused stories of his life, full of legend and mystery. At different times, even Luther contradicted himself when relating the story to others. In addition, the first two biographers of Luther&#39;s life, Melanchthon and Mathesius, share different stories of Luther&#39;s journey. Unfortunately, the truth of Luther&#39;s journey to Rome will remain a mystery.<BR /><BR />Nevertheless, Luther did travel to Rome in 1510, but at this time he was not mature enough in his faith to realize all of the abuses of Rome. It wasn&#39;t until October 31, 1517, that the Ninety&#8212;five Theses were made public. Furthermore, it wasn&#39;t until 1519 that Luther began to believe that the pope was the antichrist."
+    "en": "Martin Luther, then an Augustinian friar, travels on foot to Rome on business for his order. He visits the city's holy places as a pilgrim; he later says the worldliness he saw there troubled him, though accounts of the journey vary.",
+    "ka": "მარტინ ლუთერი, მაშინ ავგუსტინელი ბერი, თავისი ორდენის საქმეზე ფეხით მიემგზავრება რომში. იგი მომლოცველივით მოივლის ქალაქის სიწმინდეებს; მოგვიანებით ამბობს, რომ იქ ნანახმა ამქვეყნიურობამ შეაშფოთა, თუმცა ამ მოგზაურობის შესახებ ცნობები განსხვავებულია."
   },
   "related": [
     {
@@ -24,23 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "IMG_8625_2-26-2013 4-52-44 PM.JPG",
-      "caption": "Road leading to Rome"
-    },
-    {
-      "file": "IMG_0091_2-26-2013 4-52-44 PM.JPG",
-      "caption": "Streets of Rome"
-    },
-    {
-      "file": "IMG_8792_2-26-2013 4-52-44 PM.JPG",
-      "caption": "Luther would have seen the Colosseum."
-    },
-    {
-      "file": "92831905_2-26-2013 4-15-16 PM.jpg",
-      "caption": "Portrait of Martin Luther by Lucas Cranach the Elder."
-    }
-  ],
+  "images": [],
   "videos": []
 }

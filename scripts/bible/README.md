@@ -1,11 +1,9 @@
 # Bible dataset tooling
 
-These scripts belong to the first consumer of the engine, not to the package. They talk to one source site and exist to refresh or migrate the committed content; a new dataset needs its own ingest, not these.
+These scripts belong to the first consumer of the engine, not to the package. A new dataset needs its own ingest, not these. The detail files in `public/data/details/` are edited by hand or through `scripts/translate.mjs`: the scraper that first filled them was removed when the copied text was replaced with original descriptions (issue #17).
 
 | script | what it does |
 |---|---|
-| `fetchDetails.mjs` | pulls event detail JSON from `timeline.biblehistory.com`, caches the raw responses under `scripts/cache/details/`, and maps them into `public/data/details/<slug>.json` without touching locally authored translations |
-| `fetchImages.mjs` | mirrors card thumbnails (`content/events/*.json → image`) and detail images (`images[].file`) into `public/media/` (gitignored; CI runs it on deploy). Best-effort: the app hides thumbnails whose request fails, so the script exits 0 on partial mirrors (`--strict` to change that) and gives up after `--probe` (10) failures with no successes, which means the origin is unreachable. The origin blocks GitHub's runners, so deploys currently ship without mirrored images; `--origin` points it elsewhere. |
 | `fetchFonts.mjs` | self-hosts Noto Sans/Serif Georgian and rewrites `src/app/styles/noto-georgian.css` |
 | `migrateContent.mjs` | the one-off that converted the original `titleEn`/`titleKa` schema into locale-keyed JSON (kept as documentation of the change) |
 

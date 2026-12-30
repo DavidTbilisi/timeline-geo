@@ -10,10 +10,8 @@
     "en": "65 <span>AD</span>"
   },
   "description": {
-    "en": "Peter wrote the book of 2 Peter. According to the letter (1:13&#8212;14) he expected to die soon. Tradition is that he died under the hand of Nero, which would place this book around a.d. 65. It was probably written from Rome."
-  },
-  "article": {
-    "en": "Second Peter is addressed to &#34;them that have obtained like precious faith with us&#34; ch.ch. chapter 1:1, presumably referring to the readers of the first epistle see p.p. page 547. This appears to be confirmed by ch. 3:1. Peter must have been martyred no later than a.d. 65. His second epistle is thought to have been written shortly before this date. There is no evidence to determine where the epistle was written, most probably it was Rome."
+    "en": "Peter writes knowing that his death is near and wishing to leave his readers a reminder of the truth. He warns against false teachers and against scoffers who deny the Lord's return, which will come like a thief (2 Peter 1:13-15; 3:3-10).",
+    "ka": "პეტრე წერს, რადგან იცის, რომ მისი სიკვდილი ახლოსაა, და სურს მკითხველებს ჭეშმარიტების შეხსენება დაუტოვოს. იგი აფრთხილებს მათ ცრუ მოძღვრებისა და იმ დამცინავთა შესახებ, რომლებიც უარყოფენ უფლის დაბრუნებას — ის დღე კი ქურდივით მოვა (2 პეტრე 1:13-15; 3:3-10)."
   },
   "related": [
     {
@@ -24,20 +22,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "118300582_2-28-2013 10-35-30 AM.jpg",
-      "caption": "The second epistle general of Peter"
-    },
-    {
-      "file": "147090912_2-28-2013 10-35-30 AM.jpg",
-      "caption": "St. Peter&#39;s square in Vatican City, Rome"
-    },
-    {
-      "file": "92821560_2-28-2013 10-35-30 AM.jpg",
-      "caption": "Marble bust of Nero at the Musei Capitolini, Rome."
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

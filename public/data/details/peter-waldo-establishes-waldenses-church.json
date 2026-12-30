@@ -10,10 +10,8 @@
     "en": "1177 <span>AD</span>"
   },
   "description": {
-    "en": "Peter Waldo is the commonly accepted founder of the Waldensian church."
-  },
-  "article": {
-    "en": "Different sources attribute the establishment of the Waldensian movement to various people and historical periods, but the Waldenses themselves credit Peter Waldo. Waldo&#39;s street preaching began in Lyon in the year 1177A.D."
+    "en": "Peter Waldo, a wealthy merchant of Lyon, gives away his property and begins preaching in the language of the people, with parts of Scripture translated for them. His followers, the Waldenses, are condemned by the church and persecuted for centuries.",
+    "ka": "ლიონელი მდიდარი ვაჭარი პეტრე ვალდო ქონებას არიგებს და ხალხის ენაზე იწყებს ქადაგებას; მისი დაკვეთით წმინდა წერილის ნაწილებს სახალხო ენაზე თარგმნიან. მის მიმდევრებს, ვალდენსებს, ეკლესია გმობს და საუკუნეების განმავლობაში დევნის."
   },
   "related": [
     {
@@ -24,19 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "WaldoAtLutherDenkmal_2-27-2013 12-18-17 PM.jpg",
-      "caption": "Statue of Peter Waldo at the Luther Memorial at Worms, Germany"
-    },
-    {
-      "file": "wal_8-6-2013 12-24-44 PM.jpg",
-      "caption": "Waldensian"
-    },
-    {
-      "file": "wal2_8-6-2013 12-24-44 PM.jpg",
-      "caption": "Waldensian"
-    }
-  ],
+  "images": [],
   "videos": []
 }

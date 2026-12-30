@@ -10,7 +10,8 @@
     "en": "105&ndash;50 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;joined&#34; or &#34;attached.&#34; He is the son of Melki or Melchi and father of Matthat, a Judahite listed in Luke&#39;s genealogy of Jesus Christ. Note, there are two Levi&#39;s listed in Luke&#39;s genealogy, plus a few others in Scripture."
+    "en": "Levi, the son of Melchi, is an ancestor of Jesus in Luke's genealogy and the father of Matthat, whose son Heli is listed next to Joseph, the husband of Mary (Luke 3:23-24). Nothing else is recorded about him.",
+    "ka": "ლევი, მელქის ძე, იესოს წინაპარია ლუკას საგვარტომო ნუსხაში და მატათის მამა; მატათის ძე ელი კი ნუსხაში მარიამის ქმრის, იოსების, გვერდით დგას (ლუკა 3:23-24). ლევის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

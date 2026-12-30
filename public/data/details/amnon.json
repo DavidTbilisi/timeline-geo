@@ -10,7 +10,8 @@
     "en": "1010&ndash;987 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;faithful&#34; or &#34;trustworthy.&#34; He is the eldest son of David by Ahinoam. When Amnon rapes his sister Tamar, Absalom, her brother, seeks revenge and has Amnon murdered."
+    "en": "David's firstborn son, born at Hebron to Ahinoam of Jezreel (2 Samuel 3:2). He rapes his half-sister Tamar, and two years later her brother Absalom has him killed at a sheep-shearing feast (2 Samuel 13).",
+    "ka": "დავითის პირმშო, რომელიც ხებრონში იბადება იზრეყელელი ახინოამისგან (2 სამუელი 3:2). იგი აუპატიურებს თავის ნახევარდას, თამარს, და ორი წლის შემდეგ თამარის ძმა აბესალომი ცხვრის პარსვის ლხინზე აკვლევინებს მას (2 სამუელი 13)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Jan_Steen_001.jpg",
-      "caption": "Oil on oak panel drawing of Amnon and Tamar in 1661-1670 by Jan Steen"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

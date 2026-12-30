@@ -10,10 +10,8 @@
     "en": "1572 <span>AD</span>"
   },
   "description": {
-    "en": "Consisted of angry mobs killing thousands of Huguenots over a period of several days."
-  },
-  "article": {
-    "en": "During the French Reformation, there were intermittent wars between the Huguenots and the Catholics. During a relative time of peace, a great massacre began in Paris.<BR /><BR />The killing started on August 23, 1572, (St. Bartholomew&#39;s Day) when many Huguenot leaders were killed in their beds or murdered as they tried to escape. The bloodthirsty mobs continued to move throughout Paris, killing anyone in their path over a three&#8212;day period. The violence eventually spread to other cities, and thousands more were slaughtered. About 20,000 people were killed during the massacre and, apparently, the River Rhone turned blood red with numerous corpses floating downstream.<BR />"
+    "en": "On St Bartholomew's Day in August 1572, Huguenot leaders gathered in Paris for a royal wedding are murdered, beginning with Admiral Coligny. Mobs then kill thousands of Protestants in the capital and in other French towns over the following weeks.",
+    "ka": "ბართლომეს ღამეს, 1572 წლის აგვისტოში, პარიზში სამეფო ქორწილზე შეკრებილ ჰუგენოტთა წინამძღოლებს ხოცავენ; პირველი ადმირალი კოლინი იღუპება. შემდგომ კვირებში ბრბო ათასობით პროტესტანტს კლავს დედაქალაქსა და საფრანგეთის სხვა ქალაქებში."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Francois_Dubois_001_2-26-2013 11-42-27 AM.jpg",
-      "caption": "Painting by Fran&#231;ois Dubois, a Huguenot painter born circa 1529 in Amiens, who settled in Switzerland. Although Dubois did not witness the massacre, he depicts Admiral Coligny&#39;s body hanging out of a window at the rear to the right. To the left rear, Catherine de&#39; Medici is shown emerging from the Ch&#226;teau du Louvre to inspect a heap of bodies."
-    },
-    {
-      "file": "Huns_003_2-26-2013 11-42-27 AM.jpg",
-      "caption": "Preparation for the St. Bartholomew&#39;s Day massacre, 19th-century painting by Carl Jacob Wilhelm Huhn"
-    }
-  ],
+  "images": [],
   "videos": []
 }

@@ -10,7 +10,8 @@
     "en": "180&ndash;120 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;increaser&#34; or &#34;may he add.&#34; He is the son of Mattathias and father of Jannai (or Janna), a Judahite listed in Luke&#39;s genealogy of Jesus Christ. There are several Joseph&#39;s in this genealogy and elsewhere in Scripture."
+    "en": "Joseph, the son of Mattathias, is an ancestor of Jesus in Luke's genealogy and the father of Janna (Luke 3:24-25). He is one of several men named Joseph in that list, and nothing else is recorded about him.",
+    "ka": "იოსები, მატათიას ძე, იესოს წინაპარია ლუკას საგვარტომო ნუსხაში და იანას მამა (ლუკა 3:24-25). ამ ნუსხაში იოსების სახელით რამდენიმე კაცია ნახსენები და ის ერთ-ერთი მათგანია; მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

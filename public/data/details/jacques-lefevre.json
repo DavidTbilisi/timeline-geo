@@ -10,10 +10,8 @@
     "en": "1455&ndash;1536 <span>AD</span>"
   },
   "description": {
-    "en": "Also known as Jacob Faber Stapulensis, a French theologian who was a predecessor of the Protestant reformation in France."
-  },
-  "article": {
-    "en": "Jacques Lefèvre was born to humble parents around 1455. A French humanist theologian, he devoted his life to studying the Bible. He produced a number of commentaries and translated the Bible into French. He completed the New Testament in 1523 and the Old Testament in 1528. His translation of the entire Bible was published in 1530. Lefèvre died around 1536.<BR />"
+    "en": "Jacques Lefèvre d'Étaples is a French humanist and biblical scholar. He writes commentaries on Paul's letters that stress grace, translates the Bible into French, and influences early reformers such as William Farel while remaining within the Catholic Church.",
+    "ka": "ჟაკ ლეფევრი ფრანგი ჰუმანისტი და ბიბლიის მკვლევარია. იგი წერს პავლეს ეპისტოლეების განმარტებებს, სადაც მადლს გამოკვეთს, ბიბლიას ფრანგულად თარგმნის და გავლენას ახდენს ადრეულ რეფორმატორებზე, მათ შორის გიიომ ფარელზე, თუმცა თვითონ კათოლიკურ ეკლესიაში რჩება."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "FaberStapulensis_2-26-2013 5-20-26 PM.jpg",
-      "caption": "Portrat of Lefèvre d&#39;Étaples."
-    },
-    {
-      "file": "82090076_2-26-2013 5-20-26 PM.jpg",
-      "caption": "Map of France."
-    }
-  ],
+  "images": [],
   "videos": []
 }

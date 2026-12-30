@@ -10,10 +10,8 @@
     "en": "1516 <span>AD</span>"
   },
   "description": {
-    "en": "Published an annotated Greek New Testament with a new Latin translation, based on several different manuscripts."
-  },
-  "article": {
-    "en": "In 1516 Desiderius Erasmus published a new translation of the New Testament into Latin. In this same publication, Erasmus provided annotations to the original Greek text. This Greek compilation of the New Testament became the first published edition of the Greek New Testament in history. A second edition was produced in 1519, which had a tremendous influence on Luther&#39;s German translation. The third edition was published in 1522. <BR /><BR /><BR />"
+    "en": "Erasmus publishes at Basel the first printed edition of the Greek New Testament to reach the public, with his own new Latin translation beside it. Luther and Tyndale later use his text for their German and English translations.",
+    "ka": "ერაზმი ბაზელში გამოსცემს ბერძნული ახალი აღთქმის პირველ ნაბეჭდ გამოცემას, რომელიც მკითხველამდე აღწევს, და მას საკუთარ ახალ ლათინურ თარგმანს ურთავს. მოგვიანებით ლუთერი და ტინდეილი ერაზმის ახალ აღთქმას იყენებენ გერმანული და ინგლისური თარგმანებისთვის."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Holbein-erasmus_2-26-2013 4-07-32 PM.jpg",
-      "caption": "Portrait of Desiderius Erasmus of Rotterdam by Hans Holbein the Younger in 1523 located at the National Gallery."
-    }
-  ],
+  "images": [],
   "videos": []
 }

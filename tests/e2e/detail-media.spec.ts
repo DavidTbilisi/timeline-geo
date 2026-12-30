@@ -1,11 +1,16 @@
-import { test, expect } from './fixtures'
+import { test, expect, withMedia } from './fixtures'
 
 /**
  * Tests for the Images and Video tabs introduced in the detail panel redesign.
- * Uses julius-caesar which has both images (3) and a video (1).
- * Uses abraham which has multiple videos (12).
+ * The dataset has no pictures or videos, so the tests give two entries some:
+ * julius-caesar gets images (3) and a video (1), abraham gets several videos (3).
  */
 test.describe('Detail Panel – Media tabs', () => {
+  test.beforeEach(async ({ page }) => {
+    await withMedia(page, 'julius-caesar', { images: 3, videos: 1 })
+    await withMedia(page, 'abraham', { videos: 3 })
+  })
+
   test.describe('Images tab', () => {
     test.beforeEach(async ({ page }) => {
       await page.goto('/event/julius-caesar')
@@ -89,11 +94,11 @@ test.describe('Detail Panel – Media tabs', () => {
     })
   })
 
-  test('Video tab is absent for an event without videos', async ({ page }) => {
-    // 1-corinthians-written has 0 videos — confirmed by inspecting public/data/details
+  test('Images and Video tabs are absent for an event without pictures or videos', async ({ page }) => {
     await page.goto('/event/1-corinthians-written')
     await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 8000 })
     await expect(page.locator('[data-testid="tab-article"]')).toBeVisible({ timeout: 8000 })
+    await expect(page.locator('[data-testid="tab-images"]')).toHaveCount(0)
     await expect(page.locator('[data-testid="tab-video"]')).toHaveCount(0)
   })
 })

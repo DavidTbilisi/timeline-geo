@@ -10,10 +10,8 @@
     "en": "1561 <span>BC</span>"
   },
   "description": {
-    "en": "The New Kingdom of Egyptian history begins with the expulsion of the Hyksos from the northern part of Egypt where they had been ruling as the fifteenth Egyptian dynasty."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Egyptian rulers from Thebes defeat the Hyksos, foreign kings who had held northern Egypt, and drive them out of the Nile Delta. Egypt is reunited and the New Kingdom begins, an age of powerful pharaohs and conquest abroad.",
+    "ka": "თებეს ეგვიპტელი მმართველები ამარცხებენ ჰიქსოსებს — უცხოელ მეფეებს, რომლებიც ჩრდილოეთ ეგვიპტეს ფლობდნენ — და ნილოსის დელტიდან აძევებენ მათ. ეგვიპტე კვლავ ერთიანდება და იწყება ახალი სამეფო, ძლევამოსილი ფარაონებისა და დაპყრობითი ლაშქრობების ხანა."
   },
   "related": [
     {
@@ -23,11 +21,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Karnak Temple, Kamose stele, wars against Hyksos, tb011105957_5-7-2013 3-32-35 PM.jpg",
-      "caption": "Karnak Temple, Kamose stele, wars against Hyksos"
-    }
-  ],
+  "images": [],
   "videos": []
 }

@@ -10,10 +10,8 @@
     "en": "31 <span>AD</span>"
   },
   "description": {
-    "en": "In Jesus&#39; second trial before Pilate, the governor thinks to free Christ by offering to release one of two prisoners. The crowd votes for Barabbas and shouts to crucify Christ. Pilate washes his hands and sends Christ away to be executed."
-  },
-  "article": {
-    "en": "The Gospels mention Pilate principally in connection with the trial of Jesus. At that time he was in the midst of his term of office. Knowing that he was extremely unpopular, he was anxious to please the Jews in a matter that cost him nothing, although he realized that the accusations brought against Jesus were false."
+    "en": "Pilate offers to release Jesus under the Passover custom, but the crowd, urged on by the chief priests, asks for Barabbas and demands crucifixion. Pilate has Jesus flogged, presents him to the people and finally hands him over to be crucified (Matthew 27:15-26; John 19:5-16).",
+    "ka": "პილატე პასექის ჩვეულებისამებრ იესოს გათავისუფლებას სთავაზობს, მაგრამ მღვდელმთავრებისგან წაქეზებული ბრბო ბარაბას ითხოვს და იესოს ჯვარცმას მოითხოვს. პილატე ბრძანებს იესოს გაშოლტვას, ხალხს უჩვენებს მას და ბოლოს ჯვარზე საცმელად გადასცემს (მათე 27:15-26; იოანე 19:5-16)."
   },
   "related": [
     {
@@ -23,24 +21,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "92832140_2-28-2013 4-59-10 PM.jpg",
-      "caption": "Art depicting Jesus before Pilate"
-    },
-    {
-      "file": "Eccehomo1_2-28-2013 4-59-10 PM.jpg",
-      "caption": "Ecce Homo (&#34;Behold the Man&#34;), Antonio Ciseri&#39;s depiction of Pilate presenting a scourged Jesus to the people of Jerusalem in 1871."
-    },
-    {
-      "file": "What-is-truth02_2-28-2013 4-59-10 PM.jpg",
-      "caption": "Christ and Pilate (&#34;What is truth?&#34;) painting by Nikolai Ge in 1890."
-    },
-    {
-      "file": "GoodSalt-prcas0827_8-7-2013 9-57-45 AM.jpg",
-      "caption": "Jesus before Pilate"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

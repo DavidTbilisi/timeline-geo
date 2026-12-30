@@ -10,10 +10,8 @@
     "en": "1538 <span>AD</span>"
   },
   "description": {
-    "en": "Calvin was sent away from Geneva in 1538 after protesting a decision to use unleavened bread for the Eucharist."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "The Geneva city council expels John Calvin and William Farel after they clash with the magistrates over church discipline and the Lord's Supper. Calvin settles in Strasbourg, where he serves a congregation of French refugees until Geneva calls him back.",
+    "ka": "ჟენევის საქალაქო საბჭო ჟან კალვინსა და გიიომ ფარელს აძევებს, რადგან ისინი ხელისუფლებას საეკლესიო დისციპლინისა და უფლის სერობის საკითხებზე უპირისპირდებიან. კალვინი სტრასბურგში სახლდება და ფრანგ ლტოლვილთა მრევლს ემსახურება, ვიდრე ჟენევა უკან არ მოიწვევს."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-prcas2429_8-28-2013 3-19-07 PM.jpg",
-      "caption": "John Calvin"
-    }
-  ],
+  "images": [],
   "videos": []
 }

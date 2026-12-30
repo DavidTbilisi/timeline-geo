@@ -10,7 +10,8 @@
     "en": "907&ndash;827 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;fulness.&#34; He is the son of Menan and an ancestor of Jesus Christ listed in Luke&#39;s genealogy. He does not show up anywhere else in the Bible."
+    "en": "Melea is an ancestor of Jesus in Luke's genealogy, listed as the son of Menan and the father of Eliakim. Scripture records nothing more about him (Luke 3:31).",
+    "ka": "მელეა იესოს წინაპარია ლუკას სახარების საგვარტომო ნუსხაში, სადაც ის მაინანის ძედ და ელიაკიმის მამად არის დასახელებული. წმინდა წერილი მის შესახებ სხვას არაფერს გვაუწყებს (ლუკა 3:31)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

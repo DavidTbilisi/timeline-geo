@@ -10,10 +10,8 @@
     "en": "1410 <span>AD</span>"
   },
   "description": {
-    "en": "Huss&#39;s attempts at reform were halted by his excommunication from the church in 1410 by &#34;antipope&#34; Alexander V."
-  },
-  "article": {
-    "en": "Pope Alexander V empowered the Archbishop to take action against all forms of Wycliffism, including the Hussite reforms, in his papal bull dated 20 December 1409. It mandated the surrender of all his books, the revocation of his doctrines, and the cessation of free preaching. Hus appealed to the pope after the bull&#39;s publication in 1410 to no avail. Hus and his followers were excommunicated, and all Wycliffe&#39;s material was burned."
+    "en": "The archbishop of Prague excommunicates Jan Hus after he keeps preaching and defending Wycliffe's writings despite a ban. Hus continues his work with wide support in Prague, and his conflict with the church hierarchy deepens.",
+    "ka": "პრაღის არქიეპისკოპოსი იან ჰუსს ეკლესიიდან განკვეთს, რადგან იგი აკრძალვის მიუხედავად ქადაგებას და უიკლიფის ნაწერების დაცვას განაგრძობს. ჰუსი საქმიანობას არ წყვეტს, პრაღაში მას ბევრი უჭერს მხარს და დაპირისპირება საეკლესიო ხელისუფლებასთან მწვავდება."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "iStock_000018819337Small_2-26-2013 5-55-20 PM.jpg",
-      "caption": "Jan Hus, a 15th century heretic, is a symbol of Czech nationalism - and so is his monument. Plopped down in Old Town Square during the Cezch National Revival in 1915, Jan Hus keeps watch over Prague and foreign invaders at bay. Seasonal flowers are planted at the base of the monument. Tourists often gather here to rest on the benches or to get a shot of themselves in front of the statue."
-    },
-    {
-      "file": "Antipope_Alexander_V.JPG",
-      "caption": "Portrait of Pope Alexander V in the 15th century."
-    }
-  ],
+  "images": [],
   "videos": []
 }

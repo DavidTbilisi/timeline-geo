@@ -10,10 +10,8 @@
     "en": "1221&ndash;1284 <span>AD</span>"
   },
   "description": {
-    "en": "Ordered that the Bible be translated into Spanish. The Biblia Alfonsina is one of the earliest translations of the Bible into a common language in Western Europe."
-  },
-  "article": {
-    "en": "Alfonso X, also called &#34;the Wise,&#34; was king of Castile. He was born on November 23, 1221, and died on April 4, 1284. Near the end of his life, Alfonso the Wise commissioned a Bible to be printed in the Spanish language. The Biblia Alfonsina was published in 1280 and is one of the earliest translations of the Bible into a common language.<BR /><BR />"
+    "en": "Alfonso X, king of Castile and León, is a patron of scholars, law and astronomy. Under his direction a version of the Bible is produced in Castilian, one of the earliest in a spoken language of western Europe.",
+    "ka": "ალფონსო X, კასტილიისა და ლეონის მეფე, სწავლულების, სამართლისა და ასტრონომიის მფარველია. მისი ბრძანებით ბიბლია კასტილიურ ენაზე ითარგმნება — ეს ერთ-ერთი უადრესი თარგმანია დასავლეთ ევროპის სასაუბრო ენებზე."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-lwjas0332_8-7-2013 9-49-12 AM.jpg",
-      "caption": "The Kingdom of Castile in Spain"
-    },
-    {
-      "file": "Castle in Castile small_2-26-2013 5-58-56 PM.jpg",
-      "caption": "Alarc&#243;n castle,view from the second gate, Spain. The location of residency for many of the Castile kings."
-    }
-  ],
+  "images": [],
   "videos": []
 }

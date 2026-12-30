@@ -10,10 +10,8 @@
     "en": "1559&ndash;"
   },
   "description": {
-    "en": "Began in 1559 to teach students Protestant doctrines as understood by John Calvin. Eventually evolved into the University of Geneva, which is still active today."
-  },
-  "article": {
-    "en": "The Geneva Academy was established as a learning center to educate people in the way that John Calvin considered best. It opened on June 5, 1559, and Theodore Beza was its first rector.<BR /><BR />The Geneva Academy was very prosperous in its early years and played a critical role in spreading the Calvinist message to other countries. The vast majority of students at the academy were from countries other than Switzerland, although at first, mostly from France. The men that came to study at this institution went back to their homes and spread Calvinist doctrines. Calvin died five years after the academy was opened, but it continued to grow. Over time, the Geneva Academy developed into the University of Geneva, which remains in Switzerland today.<BR />"
+    "en": "John Calvin founds the Geneva Academy in 1559, with Theodore Beza as its first rector. It trains pastors and teachers who carry Reformed teaching to France, the Netherlands, Scotland and beyond, and it later grows into the University of Geneva.",
+    "ka": "ჟან კალვინი 1559 წელს აარსებს ჟენევის აკადემიას, რომლის პირველი რექტორი თეოდორ ბეზაა. აქ აღზრდილ მწყემსებსა და მასწავლებლებს რეფორმირებული მოძღვრება საფრანგეთში, ნიდერლანდებში, შოტლანდიასა და სხვაგან მიაქვთ; მოგვიანებით აკადემია ჟენევის უნივერსიტეტად იქცევა."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "462px-Theodore-de-Beze-2_8-7-2013 9-11-50 AM.jpg",
-      "caption": "Theodore Beza, Öl auf Holz, 1577"
-    }
-  ],
+  "images": [],
   "videos": []
 }

@@ -10,10 +10,8 @@
     "en": "31 <span>AD</span>"
   },
   "description": {
-    "en": "After Pilate&#39;s trial, soldiers strip Jesus, put a scarlet robe on Him and a crown of thorns and mockingly bow to Him as King of the Jews. They whip Him and lead Him away to be crucified with two thieves."
-  },
-  "article": {
-    "en": "Jesus was crucified. Crucifixion is the act of fixing a condemned person to a cross, either by tying the hands and feet to it or by fixing them to it by driving nails through them. As with Christ, it was common to scourge victims prior to crucifixion, and then to require them to carry the cross, or one beam of it, to the place of execution (Jn 19:1, 17). In 1968 several Jewish tombs were discovered north of Jerusalem. One of them, dating to the 1st cent. A.D., contained the bones of a man by the name of Jehohanan, who at the time of death was 24 to 28 years old. The evidence showed that he had been crucified. Both his heel bones were discovered transfixed by a large nail and the shin bones were found intentionally broken. It was the first time that the remains of a crucified individual were found in an archaeological excavation in Palestine."
+    "en": "Soldiers mock Jesus with a crown of thorns and crucify him at Golgotha between two criminals. Darkness covers the land for three hours; when he dies the Temple curtain is torn and the centurion calls him the Son of God (Matthew 27:27-56; John 19:17-37).",
+    "ka": "ჯარისკაცები იესოს ეკლის გვირგვინს ადგამენ, დასცინიან და გოლგოთაზე ორ ავაზაკს შორის ჯვარს აცვამენ. სამი საათით ქვეყანას წყვდიადი ფარავს; როცა იგი კვდება, ტაძრის ფარდა იხევა, ასისთავი კი მას ღვთის ძეს უწოდებს (მათე 27:27-56; იოანე 19:17-37)."
   },
   "related": [
     {
@@ -23,41 +21,8 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "461px-The_Death_of_Jesus_001_8-8-2013 3-30-02 PM.jpg",
-      "caption": "The Crucifixion of Jesus Christ, James Jacques Joseph Tissot, 1886 - 1894 "
-    },
-    {
-      "file": "147051574_2-28-2013 4-52-27 PM.jpg",
-      "caption": "Christ carrying the cross to Golgotha."
-    },
-    {
-      "file": "GoodSalt-Crucifixion_8-5-2013 4-32-15 PM.jpg",
-      "caption": "Jesus on the cross."
-    },
-    {
-      "file": "Joseph_of_Arimathaea_8-8-2013 3-33-01 PM.jpg",
-      "caption": "Joseph of Arimathea seeking the body of Jesus from Pilate, James Jacques Joseph Tissot, 1886 - 1894"
-    }
-  ],
-  "videos": [
-    {
-      "title": "The Power of the Cross",
-      "caption": "What is the position, purpose and the power of the cross?  Can it be applied to our lives today?",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2707.mp4"
-    },
-    {
-      "title": "Days of Destiny,Part 4: Calvary",
-      "caption": "The fourth of a six part series on the high points in the life of Christ. This sermon focuses on the crucifixion. Covered are Pilate&#39;s judgment hall to the declaration by a Roman soldier, &#34;Truly this was the son of God.&#34;",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2619.mp4"
-    },
-    {
-      "title": "A Dying Man&#39;s Last Words",
-      "caption": "The seven last statements made by Jesus when dying on the cross and their practical application to our lives today.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2115.mp4"
-    }
-  ],
+  "images": [],
+  "videos": [],
   "extensions": {
     "scriptures": [
       {

@@ -10,10 +10,8 @@
     "en": "1580 <span>AD</span>"
   },
   "description": {
-    "en": "A collection of 10 creedal documents that synthesize the Lutheran faith."
-  },
-  "article": {
-    "en": "The Book of Concord is considered a synthesis of the Lutheran Faith. It is a compilation of ten creedal documents, which remain authoritative for the Lutheran community. It was first published in 1580."
+    "en": "The Book of Concord gathers the confessional writings of the Lutheran churches in one volume, among them the Augsburg Confession, Luther's two catechisms and the Formula of Concord. Published fifty years after the Augsburg Confession, it settles disputes among Lutherans.",
+    "ka": "„თანხმობის წიგნი“ ერთ ტომში აერთიანებს ლუთერული ეკლესიების სარწმუნოებრივ დოკუმენტებს, მათ შორის აუგსბურგის აღმსარებლობას, ლუთერის ორ კატეხიზმოსა და თანხმობის ფორმულას. იგი აუგსბურგის აღმსარებლობიდან ორმოცდაათი წლის შემდეგ გამოდის და ლუთერელთა შორის დავებს წერტილს უსვამს."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Concordia_Dresden_1580_-_fba_2-26-2013 11-38-37 AM.jpg",
-      "caption": "Title page from the 1580 German Edition of the Book of Concord"
-    }
-  ],
+  "images": [],
   "videos": []
 }

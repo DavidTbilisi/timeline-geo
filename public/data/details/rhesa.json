@@ -10,7 +10,8 @@
     "en": "470&ndash;390 <span>BC</span>"
   },
   "description": {
-    "en": "Name may mean &#34;affection.&#34; He is the son of Zerubbabel or Zorobabel and mentioned in Luke&#39;s genealogy of Jesus Christ."
+    "en": "Rhesa is an ancestor of Jesus known only from Luke's genealogy, where he is the son of Zerubbabel and the father of Joanna (Luke 3:27). Nothing else is recorded about him.",
+    "ka": "რესა იესოს წინაპარია, რომელიც მხოლოდ ლუკას საგვარტომო ნუსხიდანაა ცნობილი: იქ იგი ზერუბაბელის ძე და იოანას მამაა (ლუკა 3:27). მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -21,12 +22,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-rhesa_8-6-2013 3-02-19 PM.jpg",
-      "caption": "Which was the son of Joanna, which was the son of <b>Rhesa</b>, which was the son of Zorobabel, which was the son of Salathiel, which was the son of Neri"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

@@ -10,7 +10,8 @@
     "en": "360&ndash;300 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;gift of Yahweh.&#34; He is the son of Semei or Semein and father of Maath, a Judahite listed in Luke&#39;s genealogy of Jesus Christ. There is another Mattathias just a few generations later as well."
+    "en": "Mattathias, the son of Semei, is an ancestor of Jesus in Luke's genealogy and the father of Maath (Luke 3:26). He is one of two men of that name in the list, and nothing else is recorded about him.",
+    "ka": "მატათია, სემეის ძე, იესოს წინაპარია ლუკას საგვარტომო ნუსხაში და მაათის მამა (ლუკა 3:26). ამ ნუსხაში ამ სახელით ორი კაცია ნახსენები და ის ერთ-ერთი მათგანია; მის შესახებ სხვა არაფერია ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

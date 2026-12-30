@@ -10,10 +10,8 @@
     "en": "1518&ndash;1438 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;high&#34; or &#34;exalted.&#34; He is the son of Esrom (or Hezron), a descendent of Judah and thus listed in the geneaologies of Matthew and Luke as an ancestor of David and Jesus Christ. He has a brother whose name is Jerahmeel."
-  },
-  "article": {
-    "en": "A Judahite, son of Hezron and brother of Jerahmeel. He was an ancestor of King David and of Jesus Christ (Ruth 4:19 1 Chr 2:9). He is called Aram in Mt 1:3 Lk 3:33 KJV, but Arni in Lk 3:33, RSV, on the basis of a different Greek text."
+    "en": "An ancestor of David and of Jesus known only from genealogies: a man of the tribe of Judah, the son of Hezron and father of Amminadab (Ruth 4:19; Matthew 1:3). Nothing else is recorded about him.",
+    "ka": "დავითისა და იესოს წინაპარი, რომელიც მხოლოდ საგვარტომო ნუსხებიდანაა ცნობილი: იუდას ტომის კაცი, ესრომის ძე და ამინადაბის მამა (რუთი 4:19; მათე 1:3). მის შესახებ სხვა არაფერია ჩაწერილი."
   },
   "related": [
     {
@@ -31,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "aram_8-6-2013 12-44-57 PM.jpg",
-      "caption": "Perez, Hezron, Ram on canvas, Michelangelo Buonarroti "
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

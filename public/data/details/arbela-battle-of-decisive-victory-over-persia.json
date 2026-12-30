@@ -10,7 +10,8 @@
     "en": "331 <span>BC</span>"
   },
   "description": {
-    "en": "In 331 Alexander attacked the heart of the Persian Empire against Darius. The battle took place at  Arbela and, though he escaped, Darius was totally defeated. Alexander then headed south and took Babylon, Susa and Persepolis."
+    "en": "Alexander the Great defeats the much larger army of Darius III on the plain of Gaugamela, near Arbela in northern Mesopotamia. Darius flees and is later killed by his own nobles, and Babylon, Susa and Persepolis fall to Alexander, ending Persian rule.",
+    "ka": "ალექსანდრე მაკედონელი გავგამელას ველზე, ჩრდილოეთ მესოპოტამიაში, არბელას მახლობლად, ამარცხებს დარიოს III-ის გაცილებით მრავალრიცხოვან ლაშქარს. დარიოსი გარბის და მოგვიანებით მას საკუთარი დიდებულები კლავენ; ბაბილონი, სუზა და პერსეპოლისი ალექსანდრეს ხელში გადადის და სპარსეთის ბატონობა სრულდება."
   },
   "related": [
     {
@@ -21,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Battle_of_Gaugamela_Arbela.PNG",
-      "caption": "Battle of Gaugamela (Arbela) by anonymous. Picture taken by Mathiasrex Maciej Szczepanczyk."
-    }
-  ],
+  "images": [],
   "videos": []
 }

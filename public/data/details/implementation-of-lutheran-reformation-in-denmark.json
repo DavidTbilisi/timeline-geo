@@ -10,10 +10,8 @@
     "en": "1537 <span>AD</span>"
   },
   "description": {
-    "en": "Christian III, king of Denmark, implemented Lutheranism in his realm upon coming to the throne in around 1536."
-  },
-  "article": {
-    "en": "Christian II was the king of Denmark when the Reformation began. Although he was initially interested in Lutheranism, he quickly rejected it. However, in 1523, he lost his throne to Frederick I.<BR /><BR />Some time later, Christian II began trying to regain his throne. Frederick I died in 1533, but political unrest continued. Civil war followed for three years in Denmark, and Christian III was eventually victorious. Christian III, unlike Christian II, was committed to Lutheranism and declared the country Lutheran in 1536. When Christian III was crowned king in 1537, a Lutheran pastor placed the royal crown on the king&#39;s head.<BR />"
+    "en": "After winning a civil war, King Christian III removes the Catholic bishops and makes Denmark Lutheran. A church ordinance prepared with Luther's colleague Johannes Bugenhagen organizes the new church, and Bugenhagen ordains its first superintendents.",
+    "ka": "სამოქალაქო ომში გამარჯვების შემდეგ მეფე კრისტიან III კათოლიკე ეპისკოპოსებს თანამდებობიდან ხსნის და დანიას ლუთერულ ქვეყნად აქცევს. ახალ ეკლესიას აწესრიგებს საეკლესიო წესდება, რომელიც ლუთერის თანამშრომელ იოჰანეს ბუგენჰაგენთან ერთად მზადდება; ბუგენჰაგენივე აკურთხებს მის პირველ სუპერინტენდენტებს."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Christian_III_of_Denmark_2-26-2013 2-39-33 PM.jpg",
-      "caption": "Portrait of the Danish King Christian II by Jakob Binck in 1550."
-    }
-  ],
+  "images": [],
   "videos": []
 }

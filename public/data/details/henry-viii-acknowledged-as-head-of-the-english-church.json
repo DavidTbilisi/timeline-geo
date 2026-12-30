@@ -10,10 +10,8 @@
     "en": "1534 <span>AD</span>"
   },
   "description": {
-    "en": "As a result of the Act of Supremacy and Henry VIII&#39;s excommunication, the king was acknowledged as supreme head of the Church of England."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Parliament passes the Act of Supremacy, declaring Henry VIII the supreme head on earth of the Church of England. Papal authority in England ends, and those who refuse to accept the king's title, among them Thomas More, face death for treason.",
+    "ka": "პარლამენტი იღებს სუპრემატიის აქტს, რომლითაც ჰენრი VIII ინგლისის ეკლესიის უზენაეს მიწიერ მეთაურად ცხადდება. პაპის ძალაუფლება ინგლისში სრულდება, ხოლო ვინც მეფის ამ წოდებას არ აღიარებს, მათ შორის თომას მორს, ღალატისთვის სიკვდილით სჯიან."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "iStock_000008858855Small_2-26-2013 2-55-54 PM.jpg",
-      "caption": "King Henry VIII of England reigned from 1509 to 1547. One of the most famous monarchs of England, he launched of the English Reformation and broke with the Church in Rome, creating the Church of England. He had six wives including Anne Boleyn. Note engraving from 1855 photo and toning by D walker"
-    }
-  ],
+  "images": [],
   "videos": []
 }

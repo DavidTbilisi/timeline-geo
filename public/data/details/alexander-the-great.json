@@ -10,10 +10,8 @@
     "en": "356&ndash;323 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;defender of man.&#34; He is one of the greatest conquerors in history, the king of Macedonia who was tutored by Aristotle and conquered the known world by age 30. His kingdom is the belly of brass in Daniel&#39;s image of the nations."
-  },
-  "article": {
-    "en": "Alexander III was born in Pella in 356 B.C., was educated by Aristotle, and became king of Macedonia in 336 B.C. During his rule, he united the factions of Greece and led his nation to become the ultimate global power, establishing its presence and spreading its Hellenistic influence throughout the known world. Along the way, he founded more than 70 cities across three continents, spanning over two million square miles, from Macedonia to Egypt to India. He most notable achievement, of course, was conquering the Persian Empire against overwhelming odds. Alexander the Great is believed to have died from Malaria in 323 B.C. at the age of 32. Without a heir, his kingdom was divided between four Grecian generals, weakening Greece and paving the way for the eventual rise of the Roman Empire. The book of Daniel was written 250 years before his birth, yet it describes his country&#8212;the leopard&#8212;in great detail, accurately recording how quickly he would conquer the kingdoms of the world and how, after his death, Greece broke apart into four factions. See Daniel 8:1&#8212;22."
+    "en": "Alexander III of Macedon, the son of Philip II, invades the Persian Empire in 334 BC and conquers it within a decade, reaching Egypt and India. He dies in Babylon in 323 BC, and his generals divide the empire among themselves.",
+    "ka": "ალექსანდრე მაკედონელი, ფილიპე II-ის ძე, ძვ. წ. 334 წელს სპარსეთის იმპერიაში იჭრება და ათ წელიწადში იპყრობს მას, ეგვიპტიდან ინდოეთამდე. იგი ძვ. წ. 323 წელს ბაბილონში კვდება, მისი მხედართმთავრები კი იმპერიას ერთმანეთში ინაწილებენ."
   },
   "related": [
     {
@@ -24,23 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Aleksander-d-store_8-8-2013 1-08-59 PM.jpg",
-      "caption": "Alexander the Great bust, Ny Carlsberg Glyptotek"
-    },
-    {
-      "file": "Aristotle_tutoring_Alexander_3-20-2013 5-59-47 PM.jpg",
-      "caption": "Aristotle tutoring Alexander by J.L.G. Ferris in 1895."
-    },
-    {
-      "file": "BattleofIssus333BC-mosaic-detail1_8-8-2013 1-08-59 PM.jpg",
-      "caption": "Alexander in battle, Meister der Alexanderschlacht"
-    },
-    {
-      "file": "800px-Mid-nineteenth_century_reconstruction_of_Alexanders_funeral_procession_8-8-2013 1-08-59 PM.jpg",
-      "caption": "Alexander&#39;s funeral procession, Artist: unknown"
-    }
-  ],
+  "images": [],
   "videos": []
 }
