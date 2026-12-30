@@ -3,7 +3,8 @@
   "id": 1363,
   "period": 12,
   "title": {
-    "en": "The Act of Six Articles "
+    "en": "The Act of Six Articles ",
+    "ka": "ექვსი მუხლის აქტი"
   },
   "dates": {
     "en": "1539&ndash;1540 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

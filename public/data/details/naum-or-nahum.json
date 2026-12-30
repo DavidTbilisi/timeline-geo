@@ -3,7 +3,8 @@
   "id": 565,
   "period": 8,
   "title": {
-    "en": "Naum (or Nahum)"
+    "en": "Naum (or Nahum)",
+    "ka": "ნაუმი"
   },
   "dates": {
     "en": "260&ndash;180 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "esli",
       "title": {
-        "en": "Esli"
+        "en": "Esli",
+        "ka": "ესლი"
       }
     },
     {
       "slug": "amos",
       "title": {
-        "en": "Amos"
+        "en": "Amos",
+        "ka": "ამოსი"
       }
     }
   ],

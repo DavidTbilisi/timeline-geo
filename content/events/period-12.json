@@ -7,7 +7,8 @@
     "end": 1520,
     "type": "minor",
     "title": {
-      "en": "Zwingli Begins His Ministry"
+      "en": "Zwingli Begins His Ministry",
+      "ka": "ცვინგლი იწყებს მსახურებას"
     },
     "dates": {
       "en": "1519 AD"
@@ -28,7 +29,8 @@
     "end": 1520,
     "type": "minor",
     "title": {
-      "en": "Leipzig Debate"
+      "en": "Leipzig Debate",
+      "ka": "ლაიფციგის დისპუტი"
     },
     "dates": {
       "en": "1519 AD"
@@ -49,7 +51,8 @@
     "end": 1520,
     "type": "minor",
     "title": {
-      "en": "Exsurge Domine"
+      "en": "Exsurge Domine",
+      "ka": "ბულა „Exsurge Domine“"
     },
     "dates": {
       "en": "1520 AD"
@@ -70,7 +73,8 @@
     "end": 1521,
     "type": "minor",
     "title": {
-      "en": "Luther Excommunicated"
+      "en": "Luther Excommunicated",
+      "ka": "ლუთერის განკვეთა ეკლესიიდან"
     },
     "dates": {
       "en": "1521 AD"
@@ -91,7 +95,8 @@
     "end": 1521,
     "type": "minor",
     "title": {
-      "en": "Diet of Worms"
+      "en": "Diet of Worms",
+      "ka": "ვორმსის რაიხსტაგი"
     },
     "dates": {
       "en": "1521 AD"
@@ -112,7 +117,8 @@
     "end": 1522,
     "type": "minor",
     "title": {
-      "en": "Luther's New Testament"
+      "en": "Luther's New Testament",
+      "ka": "ლუთერის ახალი აღთქმა"
     },
     "dates": {
       "en": "1521–1522 AD"
@@ -133,7 +139,8 @@
     "end": 1523,
     "type": "minor",
     "title": {
-      "en": "The Zurich Disputations"
+      "en": "The Zurich Disputations",
+      "ka": "ციურიხის დისპუტები"
     },
     "dates": {
       "en": "1523 AD"
@@ -154,7 +161,8 @@
     "end": 1525,
     "type": "minor",
     "title": {
-      "en": "The Anabaptist Movement"
+      "en": "The Anabaptist Movement",
+      "ka": "ანაბაპტისტური მოძრაობა"
     },
     "dates": {
       "en": "1523–1525 AD"
@@ -175,7 +183,8 @@
     "end": 1525,
     "type": "minor",
     "title": {
-      "en": "The Peasant's Revolt"
+      "en": "The Peasant's Revolt",
+      "ka": "გლეხთა აჯანყება"
     },
     "dates": {
       "en": "1524–1525 AD"
@@ -196,7 +205,8 @@
     "end": 1525,
     "type": "minor",
     "title": {
-      "en": "Luther Marries Katherine von Bora"
+      "en": "Luther Marries Katherine von Bora",
+      "ka": "ლუთერი ქორწინდება კატარინა ფონ ბორაზე"
     },
     "dates": {
       "en": "1525 AD"
@@ -217,7 +227,8 @@
     "end": 1527,
     "type": "minor",
     "title": {
-      "en": "Sack of Rome"
+      "en": "Sack of Rome",
+      "ka": "რომის აოხრება"
     },
     "dates": {
       "en": "1527 AD"
@@ -238,7 +249,8 @@
     "end": 1529,
     "type": "minor",
     "title": {
-      "en": "Marburg Colloquy"
+      "en": "Marburg Colloquy",
+      "ka": "მარბურგის დისპუტი"
     },
     "dates": {
       "en": "1529 AD"
@@ -259,7 +271,8 @@
     "end": 1530,
     "type": "minor",
     "title": {
-      "en": "Diet of Augsburg"
+      "en": "Diet of Augsburg",
+      "ka": "აუგსბურგის რაიხსტაგი"
     },
     "dates": {
       "en": "1530 AD"
@@ -280,7 +293,8 @@
     "end": 1533,
     "type": "minor",
     "title": {
-      "en": "Thomas Cranmer Appointed Archbishop of Canterbury"
+      "en": "Thomas Cranmer Appointed Archbishop of Canterbury",
+      "ka": "თომას კრანმერი ინიშნება კენტერბერიის არქიეპისკოპოსად"
     },
     "dates": {
       "en": "1533 AD"
@@ -301,7 +315,8 @@
     "end": 1534,
     "type": "minor",
     "title": {
-      "en": "Henry VIII Accepted as Head of the English Church"
+      "en": "Henry VIII Accepted as Head of the English Church",
+      "ka": "ჰენრი VIII აღიარებულია ინგლისის ეკლესიის მეთაურად"
     },
     "dates": {
       "en": "1534 AD"
@@ -323,7 +338,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "First Full English Bible Published"
+      "en": "First Full English Bible Published",
+      "ka": "გამოდის პირველი სრული ინგლისური ბიბლია"
     },
     "dates": {
       "en": "1535 AD"
@@ -345,7 +361,8 @@
     "end": 1540,
     "type": "minor",
     "title": {
-      "en": "Dissolution of English Monasteries"
+      "en": "Dissolution of English Monasteries",
+      "ka": "ინგლისის მონასტრების გაუქმება"
     },
     "dates": {
       "en": "1536–1540 AD"
@@ -366,7 +383,8 @@
     "end": 1537,
     "type": "minor",
     "title": {
-      "en": "Implementation of Lutheran Reformation in Denmark"
+      "en": "Implementation of Lutheran Reformation in Denmark",
+      "ka": "ლუთერული რეფორმაციის გატარება დანიაში"
     },
     "dates": {
       "en": "1537 AD"
@@ -387,7 +405,8 @@
     "end": 1538,
     "type": "minor",
     "title": {
-      "en": "Calvin Sent Away from Geneva"
+      "en": "Calvin Sent Away from Geneva",
+      "ka": "კალვინს აძევებენ ჟენევიდან"
     },
     "dates": {
       "en": "1538 AD"
@@ -408,7 +427,8 @@
     "end": 1539,
     "type": "minor",
     "title": {
-      "en": "Publication of the \"Great Bible\" in England"
+      "en": "Publication of the \"Great Bible\" in England",
+      "ka": "„დიდი ბიბლიის“ გამოცემა ინგლისში"
     },
     "dates": {
       "en": "1539 AD"
@@ -429,7 +449,8 @@
     "end": 1540,
     "type": "minor",
     "title": {
-      "en": "The Act of Six Articles"
+      "en": "The Act of Six Articles",
+      "ka": "ექვსი მუხლის აქტი"
     },
     "dates": {
       "en": "1539–1540 AD"
@@ -450,10 +471,12 @@
     "end": 2020,
     "type": "minor",
     "title": {
-      "en": "The Jesuits"
+      "en": "The Jesuits",
+      "ka": "იეზუიტები"
     },
     "dates": {
-      "en": "1540–Future"
+      "en": "1540–Future",
+      "ka": "1540–მომავალი"
     },
     "layout": {
       "row": 17,
@@ -471,7 +494,8 @@
     "end": 1541,
     "type": "minor",
     "title": {
-      "en": "Diet of Regensburg"
+      "en": "Diet of Regensburg",
+      "ka": "რეგენსბურგის რაიხსტაგი"
     },
     "dates": {
       "en": "1541 AD"
@@ -492,7 +516,8 @@
     "end": 1541,
     "type": "minor",
     "title": {
-      "en": "Calvin's Ecclesiastical Ordinances Established"
+      "en": "Calvin's Ecclesiastical Ordinances Established",
+      "ka": "მტკიცდება კალვინის საეკლესიო წესდებები"
     },
     "dates": {
       "en": "1541 AD"
@@ -513,7 +538,8 @@
     "end": 1908,
     "type": "minor",
     "title": {
-      "en": "The Roman Inquisition"
+      "en": "The Roman Inquisition",
+      "ka": "რომის ინკვიზიცია"
     },
     "dates": {
       "en": "1542–1908 AD"
@@ -534,7 +560,8 @@
     "end": 1545,
     "type": "minor",
     "title": {
-      "en": "The Council of Trent"
+      "en": "The Council of Trent",
+      "ka": "ტრიდენტის კრება"
     },
     "dates": {
       "en": "1545 AD"
@@ -556,7 +583,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "The Catholic Counter-Reformation"
+      "en": "The Catholic Counter-Reformation",
+      "ka": "კათოლიკური კონტრრეფორმაცია"
     },
     "dates": {
       "en": "1545–1648 AD"
@@ -579,7 +607,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "King Edward VI"
+      "en": "King Edward VI",
+      "ka": "მეფე ედუარდ VI"
     },
     "dates": {
       "en": "1547–1553 AD"
@@ -600,7 +629,8 @@
     "end": 1555,
     "type": "minor",
     "title": {
-      "en": "Peace of Augsburg"
+      "en": "Peace of Augsburg",
+      "ka": "აუგსბურგის ზავი"
     },
     "dates": {
       "en": "1555 AD"
@@ -621,7 +651,8 @@
     "end": 1559,
     "type": "minor",
     "title": {
-      "en": "Geneva Academy"
+      "en": "Geneva Academy",
+      "ka": "ჟენევის აკადემია"
     },
     "dates": {
       "en": "1559–1553 AD"
@@ -642,7 +673,8 @@
     "end": 1966,
     "type": "minor",
     "title": {
-      "en": "The Index of Prohibited Books"
+      "en": "The Index of Prohibited Books",
+      "ka": "აკრძალულ წიგნთა ინდექსი"
     },
     "dates": {
       "en": "1559–1966 AD"
@@ -664,7 +696,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Jacobus Arminius"
+      "en": "Jacobus Arminius",
+      "ka": "იაკობ არმინიუსი"
     },
     "dates": {
       "en": "1560–1609 AD"
@@ -686,7 +719,8 @@
     "end": 1598,
     "type": "minor",
     "title": {
-      "en": "Wars of Religion in France"
+      "en": "Wars of Religion in France",
+      "ka": "რელიგიური ომები საფრანგეთში"
     },
     "dates": {
       "en": "1563–1598 AD"
@@ -707,7 +741,8 @@
     "end": 1563,
     "type": "minor",
     "title": {
-      "en": "The Heidelberg Catechism"
+      "en": "The Heidelberg Catechism",
+      "ka": "ჰაიდელბერგის კატეხიზმო"
     },
     "dates": {
       "en": "1563 AD"
@@ -728,7 +763,8 @@
     "end": 1570,
     "type": "minor",
     "title": {
-      "en": "Elizabeth I Excommunicated"
+      "en": "Elizabeth I Excommunicated",
+      "ka": "ელისაბედ I-ის განკვეთა ეკლესიიდან"
     },
     "dates": {
       "en": "1570 AD"
@@ -749,7 +785,8 @@
     "end": 1572,
     "type": "minor",
     "title": {
-      "en": "St. Bartholomew's Day Massacre"
+      "en": "St. Bartholomew's Day Massacre",
+      "ka": "ბართლომეს ღამე"
     },
     "dates": {
       "en": "1572 AD"
@@ -770,7 +807,8 @@
     "end": 1580,
     "type": "minor",
     "title": {
-      "en": "The Book of Concord"
+      "en": "The Book of Concord",
+      "ka": "თანხმობის წიგნი"
     },
     "dates": {
       "en": "1580 AD"
@@ -791,7 +829,8 @@
     "end": 1619,
     "type": "minor",
     "title": {
-      "en": "Synod of Dort"
+      "en": "Synod of Dort",
+      "ka": "დორდრეხტის სინოდი"
     },
     "dates": {
       "en": "1618–1619 AD"
@@ -812,7 +851,8 @@
     "end": 1648,
     "type": "minor",
     "title": {
-      "en": "Thirty Years' War"
+      "en": "Thirty Years' War",
+      "ka": "ოცდაათწლიანი ომი"
     },
     "dates": {
       "en": "1618–1648 AD"
@@ -834,7 +874,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "John Bunyan"
+      "en": "John Bunyan",
+      "ka": "ჯონ ბანიანი"
     },
     "dates": {
       "en": "1628–1688 AD"
@@ -855,7 +896,8 @@
     "end": 1651,
     "type": "minor",
     "title": {
-      "en": "The English Civil War"
+      "en": "The English Civil War",
+      "ka": "ინგლისის სამოქალაქო ომი"
     },
     "dates": {
       "en": "1642–1651 AD"
@@ -876,7 +918,8 @@
     "end": 1648,
     "type": "minor",
     "title": {
-      "en": "The Treaty of Westphalia"
+      "en": "The Treaty of Westphalia",
+      "ka": "ვესტფალიის ზავი"
     },
     "dates": {
       "en": "1648 AD"
@@ -898,7 +941,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Beast Rises from the Earth"
+      "en": "Beast Rises from the Earth",
+      "ka": "მხეცი ამოდის მიწიდან"
     },
     "dates": {
       "en": "1776–1789 AD"
@@ -921,7 +965,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Church of Philadelphia, Great Enlightenment Age"
+      "en": "Church of Philadelphia, Great Enlightenment Age",
+      "ka": "ფილადელფიის ეკლესია, დიდი განმანათლებლობის ხანა"
     },
     "dates": {
       "en": "1755–1844 AD"

@@ -3,7 +3,8 @@
   "id": 820,
   "period": 6,
   "title": {
-    "en": "Amnon"
+    "en": "Amnon",
+    "ka": "ამნონი"
   },
   "dates": {
     "en": "1010&ndash;987 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     },
     {
       "slug": "amnon-rapes-his-sister",
       "title": {
-        "en": "Amnon Rapes His Sister"
+        "en": "Amnon Rapes His Sister",
+        "ka": "ამნონი აუპატიურებს თავის დას"
       }
     }
   ],

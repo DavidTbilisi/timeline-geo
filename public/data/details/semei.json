@@ -3,7 +3,8 @@
   "id": 552,
   "period": 8,
   "title": {
-    "en": "Semei"
+    "en": "Semei",
+    "ka": "სემეი"
   },
   "dates": {
     "en": "380&ndash;300 <span>BC</span>"
@@ -12,13 +13,15 @@
     {
       "slug": "joseph-or-josech",
       "title": {
-        "en": "Joseph (or Josech)"
+        "en": "Joseph (or Josech)",
+        "ka": "იოსები (ან იოსექი)"
       }
     },
     {
       "slug": "mattathias-son-of-semei",
       "title": {
-        "en": "Mattathias"
+        "en": "Mattathias",
+        "ka": "მატათია"
       }
     }
   ],

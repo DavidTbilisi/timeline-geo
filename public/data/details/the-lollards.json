@@ -3,7 +3,8 @@
   "id": 1312,
   "period": 11,
   "title": {
-    "en": "The Lollards "
+    "en": "The Lollards ",
+    "ka": "ლოლარდები"
   },
   "dates": {
     "en": "1381&ndash;1532 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

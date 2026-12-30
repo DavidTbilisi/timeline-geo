@@ -3,7 +3,8 @@
   "id": 609,
   "period": 8,
   "title": {
-    "en": "Joseph (or Josech)"
+    "en": "Joseph (or Josech)",
+    "ka": "იოსები (ან იოსექი)"
   },
   "dates": {
     "en": "400&ndash;312 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "juda-or-joda",
       "title": {
-        "en": "Juda (or Joda)"
+        "en": "Juda (or Joda)",
+        "ka": "იუდა (ან იოდა)"
       }
     },
     {
       "slug": "semei",
       "title": {
-        "en": "Semei"
+        "en": "Semei",
+        "ka": "სემეი"
       }
     }
   ],

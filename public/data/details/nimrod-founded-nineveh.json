@@ -3,7 +3,8 @@
   "id": 625,
   "period": 2,
   "title": {
-    "en": "Nimrod Founded Nineveh"
+    "en": "Nimrod Founded Nineveh",
+    "ka": "ნებროთი აარსებს ნინევეს"
   },
   "dates": {
     "en": "2195 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nimrod",
       "title": {
-        "en": "Nimrod"
+        "en": "Nimrod",
+        "ka": "ნებროთი"
       }
     }
   ],

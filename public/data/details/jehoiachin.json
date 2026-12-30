@@ -3,7 +3,8 @@
   "id": 458,
   "period": 8,
   "title": {
-    "en": "Jehoiachin"
+    "en": "Jehoiachin",
+    "ka": "იეჰოიაქინი"
   },
   "dates": {
     "en": "616&ndash;597 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jehoiakim",
       "title": {
-        "en": "Jehoiakim"
+        "en": "Jehoiakim",
+        "ka": "იეჰოიაკიმი"
       }
     }
   ],

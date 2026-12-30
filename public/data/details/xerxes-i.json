@@ -3,7 +3,8 @@
   "id": 518,
   "period": 8,
   "title": {
-    "en": "Xerxes I"
+    "en": "Xerxes I",
+    "ka": "ქსერქსე I"
   },
   "dates": {
     "en": "519&ndash;465 <span>BC</span>"
@@ -24,13 +25,15 @@
     {
       "slug": "artaxerxes-i",
       "title": {
-        "en": "Artaxerxes I"
+        "en": "Artaxerxes I",
+        "ka": "არტაქსერქსე I"
       }
     },
     {
       "slug": "queen-vashti-falls-into-disfavor",
       "title": {
-        "en": "Queen Vashti  Falls into Disfavor"
+        "en": "Queen Vashti  Falls into Disfavor",
+        "ka": "დედოფალი ვაშთი კარგავს მეფის წყალობას"
       }
     }
   ],

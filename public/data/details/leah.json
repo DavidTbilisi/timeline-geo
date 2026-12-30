@@ -3,7 +3,8 @@
   "id": 683,
   "period": 3,
   "title": {
-    "en": "Leah"
+    "en": "Leah",
+    "ka": "ლეა"
   },
   "dates": {
     "en": "1726&ndash;1660 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "laban",
       "title": {
-        "en": "Laban"
+        "en": "Laban",
+        "ka": "ლაბანი"
       }
     }
   ],

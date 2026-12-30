@@ -3,7 +3,8 @@
   "id": 679,
   "period": 9,
   "title": {
-    "en": "Jesus"
+    "en": "Jesus",
+    "ka": "იესო"
   },
   "dates": {
     "en": "4 <span>BC</span>&ndash;31 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph-husband-of-mary",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     },
     {
@@ -30,7 +32,8 @@
     {
       "slug": "christs-early-ministry",
       "title": {
-        "en": "Christ's Early Ministry"
+        "en": "Christ's Early Ministry",
+        "ka": "ქრისტეს ადრეული მსახურება"
       }
     },
     {

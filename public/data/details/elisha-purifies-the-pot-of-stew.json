@@ -3,7 +3,8 @@
   "id": 936,
   "period": 7,
   "title": {
-    "en": "Elisha Purifies the Pot of Stew"
+    "en": "Elisha Purifies the Pot of Stew",
+    "ka": "ელისე აუვნებლებს შეჭამანდს"
   },
   "dates": {
     "en": "848 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

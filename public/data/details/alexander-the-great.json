@@ -3,7 +3,8 @@
   "id": 553,
   "period": 8,
   "title": {
-    "en": "Alexander the Great"
+    "en": "Alexander the Great",
+    "ka": "ალექსანდრე მაკედონელი"
   },
   "dates": {
     "en": "356&ndash;323 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "arbela-battle-of-decisive-victory-over-persia",
       "title": {
-        "en": "Arbela, Battle of - Decisive Victory over Persia"
+        "en": "Arbela, Battle of - Decisive Victory over Persia",
+        "ka": "არბელას ბრძოლა — გადამწყვეტი გამარჯვება სპარსეთზე"
       }
     }
   ],

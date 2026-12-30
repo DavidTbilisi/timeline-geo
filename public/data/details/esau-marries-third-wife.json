@@ -3,7 +3,8 @@
   "id": 689,
   "period": 3,
   "title": {
-    "en": "Esau Marries Third Wife"
+    "en": "Esau Marries Third Wife",
+    "ka": "ესავი მესამე ცოლს ირთავს"
   },
   "dates": {
     "en": "1709 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "esau",
       "title": {
-        "en": "Esau"
+        "en": "Esau",
+        "ka": "ესავი"
       }
     }
   ],

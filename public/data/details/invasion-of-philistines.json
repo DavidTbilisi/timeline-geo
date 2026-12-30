@@ -3,7 +3,8 @@
   "id": 1013,
   "period": 7,
   "title": {
-    "en": "Invasion of Philistines"
+    "en": "Invasion of Philistines",
+    "ka": "ფილისტიმელთა შემოსევა"
   },
   "dates": {
     "en": "710 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "hezekiah",
       "title": {
-        "en": "Hezekiah"
+        "en": "Hezekiah",
+        "ka": "ეზეკია"
       }
     }
   ],

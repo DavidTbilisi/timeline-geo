@@ -3,10 +3,12 @@
   "id": 1261,
   "period": 13,
   "title": {
-    "en": "Paradise Restored "
+    "en": "Paradise Restored ",
+    "ka": "სამოთხის აღდგენა"
   },
   "dates": {
-    "en": "<span class=\"small\">After Millenium</span>"
+    "en": "<span class=\"small\">After Millenium</span>",
+    "ka": "ათასწლეულის შემდეგ"
   },
   "description": {
     "en": "After the millennium and the wicked are judged and destroyed, the earth is purified with fire and then God creates the earth new. The New Jerusalem has become the center of the universe. God&#39;s people will live forever on the earth."
@@ -18,7 +20,8 @@
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     }
   ],

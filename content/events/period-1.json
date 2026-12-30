@@ -8,7 +8,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Adam"
+      "en": "Adam",
+      "ka": "ადამი"
     },
     "dates": {
       "en": "3954–3024 BC (930)"
@@ -34,7 +35,8 @@
       "adam"
     ],
     "title": {
-      "en": "Cain"
+      "en": "Cain",
+      "ka": "კაენი"
     },
     "dates": {
       "en": "3900–3200 BC (~700)"
@@ -60,7 +62,8 @@
       "adam"
     ],
     "title": {
-      "en": "Abel"
+      "en": "Abel",
+      "ka": "აბელი"
     },
     "dates": {
       "en": "3897–3825 BC"
@@ -82,7 +85,8 @@
     "end": -3825,
     "type": "major",
     "title": {
-      "en": "Cain Marked"
+      "en": "Cain Marked",
+      "ka": "კაენის ნიშანი"
     },
     "dates": {
       "en": "3825 BC"
@@ -108,7 +112,8 @@
       "adam"
     ],
     "title": {
-      "en": "Seth"
+      "en": "Seth",
+      "ka": "სეთი"
     },
     "dates": {
       "en": "3824–2912 BC (912)"
@@ -134,7 +139,8 @@
       "seth"
     ],
     "title": {
-      "en": "Enos"
+      "en": "Enos",
+      "ka": "ენოსი"
     },
     "dates": {
       "en": "3719–2814 BC (905)"
@@ -160,7 +166,8 @@
       "enos"
     ],
     "title": {
-      "en": "Cainan"
+      "en": "Cainan",
+      "ka": "კაინანი"
     },
     "dates": {
       "en": "3629–2719 BC (910)"
@@ -186,7 +193,8 @@
       "cainan"
     ],
     "title": {
-      "en": "Mahalaleel"
+      "en": "Mahalaleel",
+      "ka": "მალელეილი"
     },
     "dates": {
       "en": "3559–2664 BC (895)"
@@ -212,7 +220,8 @@
       "mahalaleel"
     ],
     "title": {
-      "en": "Jared"
+      "en": "Jared",
+      "ka": "იარედი"
     },
     "dates": {
       "en": "3494–2532 BC (962)"
@@ -238,7 +247,8 @@
       "jared"
     ],
     "title": {
-      "en": "Enoch"
+      "en": "Enoch",
+      "ka": "ენოქი"
     },
     "dates": {
       "en": "3332–2967 BC (365)"
@@ -264,7 +274,8 @@
       "enoch"
     ],
     "title": {
-      "en": "Methuselah"
+      "en": "Methuselah",
+      "ka": "მათუსალა"
     },
     "dates": {
       "en": "3267–2298 BC (969)"
@@ -287,7 +298,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Enoch's Prophetic Ministry"
+      "en": "Enoch's Prophetic Ministry",
+      "ka": "ენოქის წინასწარმეტყველური მსახურება"
     },
     "dates": {
       "en": "3267–2967 BC"
@@ -313,7 +325,8 @@
       "methuselah"
     ],
     "title": {
-      "en": "Lamech"
+      "en": "Lamech",
+      "ka": "ლამექი"
     },
     "dates": {
       "en": "3080–2303 BC (777)"

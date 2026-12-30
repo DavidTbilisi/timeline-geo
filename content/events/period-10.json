@@ -7,7 +7,8 @@
     "end": 35,
     "type": "major",
     "title": {
-      "en": "Conversion of Paul"
+      "en": "Conversion of Paul",
+      "ka": "პავლეს მოქცევა"
     },
     "dates": {
       "en": "35 AD"
@@ -30,7 +31,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Paul in Damascus and Arabia"
+      "en": "Paul in Damascus and Arabia",
+      "ka": "პავლე დამასკოსა და არაბეთში"
     },
     "dates": {
       "en": "35–38 AD"
@@ -53,7 +55,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Paul's Escape from Damascus"
+      "en": "Paul's Escape from Damascus",
+      "ka": "პავლეს გაქცევა დამასკოდან"
     },
     "dates": {
       "en": "38 AD"
@@ -75,7 +78,8 @@
     "end": 44,
     "type": "minor",
     "title": {
-      "en": "Barnabas and Paul's Mission in Antioch"
+      "en": "Barnabas and Paul's Mission in Antioch",
+      "ka": "ბარნაბასა და პავლეს მისია ანტიოქიაში"
     },
     "dates": {
       "en": "43–44 AD"
@@ -96,7 +100,8 @@
     "end": 44,
     "type": "minor",
     "title": {
-      "en": "James the Brother of John is Martyred / Peter Imprisoned"
+      "en": "James the Brother of John is Martyred / Peter Imprisoned",
+      "ka": "იაკობის, იოანეს ძმის, მოწამეობა / პეტრეს დაპატიმრება"
     },
     "dates": {
       "en": "44 AD"
@@ -117,7 +122,8 @@
     "end": 45,
     "type": "minor",
     "title": {
-      "en": "Barnabas and Paul take Famine Relief to Jerusalem"
+      "en": "Barnabas and Paul take Famine Relief to Jerusalem",
+      "ka": "ბარნაბასა და პავლეს შიმშილობის დროს შემწეობა მიაქვთ იერუსალიმში"
     },
     "dates": {
       "en": "45 AD"
@@ -138,7 +144,8 @@
     "end": 49,
     "type": "minor",
     "title": {
-      "en": "Paul's First Missionary Journey Ending in Antioch"
+      "en": "Paul's First Missionary Journey Ending in Antioch",
+      "ka": "პავლეს პირველი მისიონერული მოგზაურობა, სრულდება ანტიოქიაში"
     },
     "dates": {
       "en": "47–49 AD"
@@ -159,7 +166,8 @@
     "end": 49,
     "type": "minor",
     "title": {
-      "en": "Jerusalem Council"
+      "en": "Jerusalem Council",
+      "ka": "იერუსალიმის კრება"
     },
     "dates": {
       "en": "49 AD"
@@ -180,7 +188,8 @@
     "end": 52,
     "type": "minor",
     "title": {
-      "en": "Paul's Second Missionary Journey"
+      "en": "Paul's Second Missionary Journey",
+      "ka": "პავლეს მეორე მისიონერული მოგზაურობა"
     },
     "dates": {
       "en": "49–52 AD"
@@ -201,7 +210,8 @@
     "end": 51,
     "type": "minor",
     "title": {
-      "en": "Paul Arrives at Corinth"
+      "en": "Paul Arrives at Corinth",
+      "ka": "პავლე ჩადის კორინთოში"
     },
     "dates": {
       "en": "51 AD"
@@ -222,7 +232,8 @@
     "end": 51,
     "type": "minor",
     "title": {
-      "en": "1 Thessalonians Written"
+      "en": "1 Thessalonians Written",
+      "ka": "თესალონიკელთა მიმართ 1-ლი წერილის დაწერა"
     },
     "dates": {
       "en": "51 AD"
@@ -243,7 +254,8 @@
     "end": 52,
     "type": "minor",
     "title": {
-      "en": "2 Thessalonians Written"
+      "en": "2 Thessalonians Written",
+      "ka": "თესალონიკელთა მიმართ მე-2 წერილის დაწერა"
     },
     "dates": {
       "en": "51–52 AD"
@@ -264,7 +276,8 @@
     "end": 52,
     "type": "minor",
     "title": {
-      "en": "End of Paul's Second Missionary Journey"
+      "en": "End of Paul's Second Missionary Journey",
+      "ka": "პავლეს მეორე მისიონერული მოგზაურობის დასასრული"
     },
     "dates": {
       "en": "52 AD"
@@ -285,7 +298,8 @@
     "end": 57,
     "type": "minor",
     "title": {
-      "en": "Paul's Third Missionary Journey"
+      "en": "Paul's Third Missionary Journey",
+      "ka": "პავლეს მესამე მისიონერული მოგზაურობა"
     },
     "dates": {
       "en": "53–57 AD"
@@ -306,7 +320,8 @@
     "end": 56,
     "type": "minor",
     "title": {
-      "en": "1 Corinthians Written"
+      "en": "1 Corinthians Written",
+      "ka": "კორინთელთა მიმართ 1-ლი წერილის დაწერა"
     },
     "dates": {
       "en": "56 AD"
@@ -327,7 +342,8 @@
     "end": 57,
     "type": "minor",
     "title": {
-      "en": "2 Corinthians Written"
+      "en": "2 Corinthians Written",
+      "ka": "კორინთელთა მიმართ მე-2 წერილის დაწერა"
     },
     "dates": {
       "en": "57 AD"
@@ -348,7 +364,8 @@
     "end": 58,
     "type": "minor",
     "title": {
-      "en": "Romans Written"
+      "en": "Romans Written",
+      "ka": "რომაელთა მიმართ წერილის დაწერა"
     },
     "dates": {
       "en": "57–58 AD"
@@ -369,7 +386,8 @@
     "end": 60,
     "type": "minor",
     "title": {
-      "en": "Paul Imprisoned Two Years at Caesarea"
+      "en": "Paul Imprisoned Two Years at Caesarea",
+      "ka": "პავლეს ორწლიანი პატიმრობა კესარიაში"
     },
     "dates": {
       "en": "58–60 AD"
@@ -390,7 +408,8 @@
     "end": 60,
     "type": "minor",
     "title": {
-      "en": "Paul's Journey to Rome"
+      "en": "Paul's Journey to Rome",
+      "ka": "პავლეს მგზავრობა რომში"
     },
     "dates": {
       "en": "60 AD"
@@ -411,7 +430,8 @@
     "end": 62,
     "type": "minor",
     "title": {
-      "en": "Ephesians, Colossians, Philemon Written"
+      "en": "Ephesians, Colossians, Philemon Written",
+      "ka": "ეფესელთა, კოლასელთა და ფილიმონის მიმართ წერილების დაწერა"
     },
     "dates": {
       "en": "60–62 AD"
@@ -432,7 +452,8 @@
     "end": 62,
     "type": "minor",
     "title": {
-      "en": "Paul Imprisoned in Rome Two Years"
+      "en": "Paul Imprisoned in Rome Two Years",
+      "ka": "პავლეს ორწლიანი პატიმრობა რომში"
     },
     "dates": {
       "en": "61–62 AD"
@@ -453,7 +474,8 @@
     "end": 62,
     "type": "minor",
     "title": {
-      "en": "Philippians Written"
+      "en": "Philippians Written",
+      "ka": "ფილიპელთა მიმართ წერილის დაწერა"
     },
     "dates": {
       "en": "62 AD"
@@ -474,7 +496,8 @@
     "end": 67,
     "type": "minor",
     "title": {
-      "en": "Paul Travels in Crete, Asia Minor, and Macedonia"
+      "en": "Paul Travels in Crete, Asia Minor, and Macedonia",
+      "ka": "პავლე მოგზაურობს კრეტაზე, მცირე აზიასა და მაკედონიაში"
     },
     "dates": {
       "en": "63–67 AD"
@@ -495,7 +518,8 @@
     "end": 63,
     "type": "minor",
     "title": {
-      "en": "1 Peter Written"
+      "en": "1 Peter Written",
+      "ka": "პეტრეს 1-ლი წერილის დაწერა"
     },
     "dates": {
       "en": "63 AD"
@@ -516,7 +540,8 @@
     "end": 65,
     "type": "minor",
     "title": {
-      "en": "1 Timothy Written"
+      "en": "1 Timothy Written",
+      "ka": "ტიმოთეს მიმართ 1-ლი წერილის დაწერა"
     },
     "dates": {
       "en": "65 AD"
@@ -537,7 +562,8 @@
     "end": 65,
     "type": "minor",
     "title": {
-      "en": "Titus Written"
+      "en": "Titus Written",
+      "ka": "ტიტეს მიმართ წერილის დაწერა"
     },
     "dates": {
       "en": "65 AD"
@@ -558,7 +584,8 @@
     "end": 65,
     "type": "minor",
     "title": {
-      "en": "2 Peter Written"
+      "en": "2 Peter Written",
+      "ka": "პეტრეს მე-2 წერილის დაწერა"
     },
     "dates": {
       "en": "65 AD"
@@ -579,7 +606,8 @@
     "end": 66,
     "type": "minor",
     "title": {
-      "en": "2 Timothy Written"
+      "en": "2 Timothy Written",
+      "ka": "ტიმოთეს მიმართ მე-2 წერილის დაწერა"
     },
     "dates": {
       "en": "66 AD"
@@ -600,7 +628,8 @@
     "end": 67,
     "type": "minor",
     "title": {
-      "en": "Death of Paul"
+      "en": "Death of Paul",
+      "ka": "პავლეს სიკვდილი"
     },
     "dates": {
       "en": "67 AD"
@@ -621,10 +650,12 @@
     "end": 2020,
     "type": "major",
     "title": {
-      "en": "Seven Trumpets"
+      "en": "Seven Trumpets",
+      "ka": "შვიდი საყვირი"
     },
     "dates": {
-      "en": "70–Future"
+      "en": "70–Future",
+      "ka": "70–მომავალი"
     },
     "image": "media/images/t/7 Angels_Z_sm_2-27-2013 1-31-57 PM.jpg",
     "layout": {
@@ -643,7 +674,8 @@
     "end": 90,
     "type": "minor",
     "title": {
-      "en": "1 John Written"
+      "en": "1 John Written",
+      "ka": "იოანეს 1-ლი წერილის დაწერა"
     },
     "dates": {
       "en": "90 AD"
@@ -664,7 +696,8 @@
     "end": 91,
     "type": "minor",
     "title": {
-      "en": "2 John Written"
+      "en": "2 John Written",
+      "ka": "იოანეს მე-2 წერილის დაწერა"
     },
     "dates": {
       "en": "91 AD"
@@ -685,7 +718,8 @@
     "end": 92,
     "type": "minor",
     "title": {
-      "en": "3 John Written"
+      "en": "3 John Written",
+      "ka": "იოანეს მე-3 წერილის დაწერა"
     },
     "dates": {
       "en": "92 AD"
@@ -706,7 +740,8 @@
     "end": 95,
     "type": "minor",
     "title": {
-      "en": "Revelation Written"
+      "en": "Revelation Written",
+      "ka": "გამოცხადების დაწერა"
     },
     "dates": {
       "en": "95 AD"
@@ -728,7 +763,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Roman Reign of Constantine the Great"
+      "en": "Roman Reign of Constantine the Great",
+      "ka": "კონსტანტინე დიდის მმართველობა რომში"
     },
     "dates": {
       "en": "306–337 AD"
@@ -751,7 +787,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Constantine Converts to Christianity"
+      "en": "Constantine Converts to Christianity",
+      "ka": "კონსტანტინე იღებს ქრისტიანობას"
     },
     "dates": {
       "en": "312 AD"
@@ -774,7 +811,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Edict of Milan (Edict of Toleration)"
+      "en": "Edict of Milan (Edict of Toleration)",
+      "ka": "მილანის ედიქტი (შემწყნარებლობის ედიქტი)"
     },
     "dates": {
       "en": "313 AD"
@@ -797,7 +835,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Church of Smyrna, Age of Martyrdom"
+      "en": "Church of Smyrna, Age of Martyrdom",
+      "ka": "სმირნის ეკლესია, მოწამეობის ხანა"
     },
     "dates": {
       "en": "100–313 AD (~213)"
@@ -820,7 +859,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Church of Pergamos, Age of Popularity"
+      "en": "Church of Pergamos, Age of Popularity",
+      "ka": "პერგამონის ეკლესია, პოპულარობის ხანა"
     },
     "dates": {
       "en": "313–538 AD"

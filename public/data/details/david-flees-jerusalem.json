@@ -3,7 +3,8 @@
   "id": 846,
   "period": 6,
   "title": {
-    "en": "David Flees Jerusalem"
+    "en": "David Flees Jerusalem",
+    "ka": "დავითი გარბის იერუსალიმიდან"
   },
   "dates": {
     "en": "978 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

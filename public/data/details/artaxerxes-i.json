@@ -3,7 +3,8 @@
   "id": 530,
   "period": 8,
   "title": {
-    "en": "Artaxerxes I"
+    "en": "Artaxerxes I",
+    "ka": "არტაქსერქსე I"
   },
   "dates": {
     "en": "490&ndash;423 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "xerxes-i",
       "title": {
-        "en": "Xerxes I"
+        "en": "Xerxes I",
+        "ka": "ქსერქსე I"
       }
     },
     {
       "slug": "darius-ii",
       "title": {
-        "en": "Darius II"
+        "en": "Darius II",
+        "ka": "დარიოს II"
       }
     },
     {
       "slug": "artaxerxes-i-decree",
       "title": {
-        "en": "Artaxerxes I Decree"
+        "en": "Artaxerxes I Decree",
+        "ka": "არტაქსერქსე I-ის ბრძანებულება"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 657,
   "period": 3,
   "title": {
-    "en": "God's Covenant with Abram / Smoking Furnace"
+    "en": "God's Covenant with Abram / Smoking Furnace",
+    "ka": "ღვთის აღთქმა აბრამთან / მბოლავი ღუმელი"
   },
   "dates": {
     "en": "1865 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

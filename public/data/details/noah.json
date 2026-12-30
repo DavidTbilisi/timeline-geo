@@ -3,7 +3,8 @@
   "id": 674,
   "period": 2,
   "title": {
-    "en": "Noah"
+    "en": "Noah",
+    "ka": "ნოე"
   },
   "dates": {
     "en": "2898&ndash;1948 <span>BC</span>"
@@ -18,31 +19,36 @@
     {
       "slug": "lamech",
       "title": {
-        "en": "Lamech"
+        "en": "Lamech",
+        "ka": "ლამექი"
       }
     },
     {
       "slug": "noahs-preaching",
       "title": {
-        "en": "Noah's Preaching"
+        "en": "Noah's Preaching",
+        "ka": "ნოეს ქადაგება"
       }
     },
     {
       "slug": "japheth",
       "title": {
-        "en": "Japheth"
+        "en": "Japheth",
+        "ka": "იაფეთი"
       }
     },
     {
       "slug": "shem",
       "title": {
-        "en": "Shem"
+        "en": "Shem",
+        "ka": "სემი"
       }
     },
     {
       "slug": "ham",
       "title": {
-        "en": "Ham"
+        "en": "Ham",
+        "ka": "ქამი"
       }
     }
   ],

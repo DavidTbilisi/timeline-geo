@@ -3,7 +3,8 @@
   "id": 771,
   "period": 5,
   "title": {
-    "en": "Jesse"
+    "en": "Jesse",
+    "ka": "იესე"
   },
   "dates": {
     "en": "1140&ndash;1020 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "obed",
       "title": {
-        "en": "Obed"
+        "en": "Obed",
+        "ka": "იობედი"
       }
     },
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

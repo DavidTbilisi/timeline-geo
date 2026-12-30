@@ -3,7 +3,8 @@
   "id": 789,
   "period": 6,
   "title": {
-    "en": "David a Shepherd Boy"
+    "en": "David a Shepherd Boy",
+    "ka": "დავითი — მწყემსი ყმაწვილი"
   },
   "dates": {
     "en": "1029 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

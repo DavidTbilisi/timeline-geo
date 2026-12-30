@@ -3,7 +3,8 @@
   "id": 1314,
   "period": 11,
   "title": {
-    "en": "The Great Papal Schism "
+    "en": "The Great Papal Schism ",
+    "ka": "პაპობის დიდი განხეთქილება"
   },
   "dates": {
     "en": "1378&ndash;1417 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

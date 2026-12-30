@@ -3,7 +3,8 @@
   "id": 466,
   "period": 8,
   "title": {
-    "en": "Daniel 1, Daniel Captive"
+    "en": "Daniel 1, Daniel Captive",
+    "ka": "დანიელი 1 — დანიელი ტყვეობაში"
   },
   "dates": {
     "en": "605 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel",
       "title": {
-        "en": "Daniel"
+        "en": "Daniel",
+        "ka": "დანიელი"
       }
     }
   ],

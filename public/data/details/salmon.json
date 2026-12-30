@@ -3,7 +3,8 @@
   "id": 744,
   "period": 5,
   "title": {
-    "en": "Salmon"
+    "en": "Salmon",
+    "ka": "სალმონი"
   },
   "dates": {
     "en": "1333&ndash;1233 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "naasson-or-nahshon",
       "title": {
-        "en": "Naasson (or Nahshon)"
+        "en": "Naasson (or Nahshon)",
+        "ka": "ნაასონი (ან ნახშონი)"
       }
     },
     {
       "slug": "boaz",
       "title": {
-        "en": "Boaz"
+        "en": "Boaz",
+        "ka": "ბოოზი"
       }
     }
   ],

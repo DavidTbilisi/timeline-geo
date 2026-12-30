@@ -3,7 +3,8 @@
   "id": 733,
   "period": 4,
   "title": {
-    "en": "Eleazar"
+    "en": "Eleazar",
+    "ka": "ელეაზარი"
   },
   "dates": {
     "en": "1463&ndash;1353 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "aaron",
       "title": {
-        "en": "Aaron"
+        "en": "Aaron",
+        "ka": "აარონი"
       }
     }
   ],

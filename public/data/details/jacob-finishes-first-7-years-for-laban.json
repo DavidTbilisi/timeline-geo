@@ -3,7 +3,8 @@
   "id": 690,
   "period": 3,
   "title": {
-    "en": "Jacob Finishes First 7 Years for Laban"
+    "en": "Jacob Finishes First 7 Years for Laban",
+    "ka": "იაკობი ასრულებს პირველ 7 წელს ლაბანთან"
   },
   "dates": {
     "en": "1702 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

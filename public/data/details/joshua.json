@@ -3,7 +3,8 @@
   "id": 732,
   "period": 4,
   "title": {
-    "en": "Joshua"
+    "en": "Joshua",
+    "ka": "იესო ნავეს ძე"
   },
   "dates": {
     "en": "1468&ndash;1358 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "joshua-called-sun-moon-stand-still",
       "title": {
-        "en": "Joshua Called, Sun & Moon Stand Still"
+        "en": "Joshua Called, Sun & Moon Stand Still",
+        "ka": "იესო ნავეს ძის მოწოდება, მზე და მთვარე ჩერდება"
       }
     },
     {
       "slug": "joshua-claims-territory",
       "title": {
-        "en": "Joshua Claims Territory"
+        "en": "Joshua Claims Territory",
+        "ka": "იესო ნავეს ძე იკავებს მიწებს"
       }
     }
   ],

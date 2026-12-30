@@ -3,7 +3,8 @@
   "id": 1336,
   "period": 11,
   "title": {
-    "en": "Luther Begins Lecturing at Wittenburg "
+    "en": "Luther Begins Lecturing at Wittenburg ",
+    "ka": "ლუთერი იწყებს ლექციების კითხვას ვიტენბერგში"
   },
   "dates": {
     "en": "1512&ndash;"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

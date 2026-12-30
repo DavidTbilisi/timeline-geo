@@ -3,7 +3,8 @@
   "id": 549,
   "period": 8,
   "title": {
-    "en": "Nehemiah Returns to Babylon"
+    "en": "Nehemiah Returns to Babylon",
+    "ka": "ნეემია ბრუნდება ბაბილონში"
   },
   "dates": {
     "en": "432 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nehemiah",
       "title": {
-        "en": "Nehemiah"
+        "en": "Nehemiah",
+        "ka": "ნეემია"
       }
     }
   ],

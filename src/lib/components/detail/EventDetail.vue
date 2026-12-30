@@ -5,6 +5,7 @@ import { useEventsStore } from '../../stores/events'
 import { useFavoritesStore } from '../../stores/favorites'
 import { useTimelineConfig } from '../../config/inject'
 import { useLocalized } from '../../i18n/localized'
+import { useEventDates } from '../../composables/useEventDates'
 import { useTimelineNav } from '../../router/useTimelineNav'
 import { builtinDetailTabs } from '../../plugins/builtinTabs'
 import type { DetailTabPlugin } from '../../plugins/types'
@@ -20,6 +21,7 @@ const nav = useTimelineNav()
 const route = useRoute()
 const { t } = useI18n()
 const { l } = useLocalized()
+const dateLabel = useEventDates()
 const config = useTimelineConfig()
 
 const detail = ref<DetailType | null>(null)
@@ -33,7 +35,7 @@ const periodData = computed(() => {
 })
 const periodColor = computed(() => periodData.value?.color ?? '#555')
 const title = computed(() => detail.value ? l(detail.value.title) : '')
-const dates = computed(() => detail.value ? l(detail.value.dates) : '')
+const dates = computed(() => detail.value ? dateLabel(detail.value) : '')
 const periodName = computed(() => periodData.value ? l(periodData.value.name) : '')
 
 // Tabs come from config.plugins.detailTabs (default: the built-ins), sorted

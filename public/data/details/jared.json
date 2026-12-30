@@ -3,7 +3,8 @@
   "id": 669,
   "period": 1,
   "title": {
-    "en": "Jared"
+    "en": "Jared",
+    "ka": "იარედი"
   },
   "dates": {
     "en": "3494&ndash;2532 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "mahalaleel",
       "title": {
-        "en": "Mahalaleel"
+        "en": "Mahalaleel",
+        "ka": "მალელეილი"
       }
     },
     {
       "slug": "enoch",
       "title": {
-        "en": "Enoch"
+        "en": "Enoch",
+        "ka": "ენოქი"
       }
     }
   ],

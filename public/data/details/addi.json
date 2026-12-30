@@ -3,7 +3,8 @@
   "id": 474,
   "period": 7,
   "title": {
-    "en": "Addi"
+    "en": "Addi",
+    "ka": "ადი"
   },
   "dates": {
     "en": "647&ndash;547 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "cosam",
       "title": {
-        "en": "Cosam"
+        "en": "Cosam",
+        "ka": "კოსამი"
       }
     },
     {
       "slug": "melchi",
       "title": {
-        "en": "Melchi"
+        "en": "Melchi",
+        "ka": "მელქი"
       }
     }
   ],

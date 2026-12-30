@@ -3,7 +3,8 @@
   "id": 1017,
   "period": 3,
   "title": {
-    "en": "Joseph"
+    "en": "Joseph",
+    "ka": "იოსები"
   },
   "dates": {
     "en": "1695&ndash;1585 <span>BC</span>"
@@ -18,61 +19,71 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     },
     {
       "slug": "josephs-dreams",
       "title": {
-        "en": "Joseph's Dreams"
+        "en": "Joseph's Dreams",
+        "ka": "იოსების სიზმრები"
       }
     },
     {
       "slug": "joseph-taken-to-egypt",
       "title": {
-        "en": "Joseph Taken to Egypt"
+        "en": "Joseph Taken to Egypt",
+        "ka": "იოსები მიჰყავთ ეგვიპტეში"
       }
     },
     {
       "slug": "joseph-cast-into-prison",
       "title": {
-        "en": "Joseph Cast into Prison"
+        "en": "Joseph Cast into Prison",
+        "ka": "იოსებს საპყრობილეში აგდებენ"
       }
     },
     {
       "slug": "joseph-butler-and-baker-cast-into-prison",
       "title": {
-        "en": "Joseph - Butler and Baker Cast into Prison"
+        "en": "Joseph - Butler and Baker Cast into Prison",
+        "ka": "იოსები — მწდე და მეპურე საპყრობილეში"
       }
     },
     {
       "slug": "joseph-freed-pharaohs-dream-7-years-of-plenty",
       "title": {
-        "en": "Joseph Interprets Pharaoh's Dream & Freed"
+        "en": "Joseph Interprets Pharaoh's Dream & Freed",
+        "ka": "იოსები ხსნის ფარაონის სიზმარს და თავისუფლდება"
       }
     },
     {
       "slug": "manasseh",
       "title": {
-        "en": "Manasseh"
+        "en": "Manasseh",
+        "ka": "მანასე"
       }
     },
     {
       "slug": "ephraim",
       "title": {
-        "en": "Ephraim"
+        "en": "Ephraim",
+        "ka": "ეფრემი"
       }
     },
     {
       "slug": "7-year-drought-josephs-brothers-come-to-egypt",
       "title": {
-        "en": "7 Year Drought, Joseph's Brothers Come to Egypt"
+        "en": "7 Year Drought, Joseph's Brothers Come to Egypt",
+        "ka": "შვიდწლიანი გვალვა, იოსების ძმები მოდიან ეგვიპტეში"
       }
     },
     {
       "slug": "joseph-and-end-of-7-year-drought",
       "title": {
-        "en": "Joseph and End of 7 Year Drought"
+        "en": "Joseph and End of 7 Year Drought",
+        "ka": "იოსები და შვიდწლიანი გვალვის დასასრული"
       }
     }
   ],

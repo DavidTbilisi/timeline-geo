@@ -3,7 +3,8 @@
   "id": 724,
   "period": 4,
   "title": {
-    "en": "Aminadab (or Amminidab)"
+    "en": "Aminadab (or Amminidab)",
+    "ka": "ამინადაბი"
   },
   "dates": {
     "en": "1448&ndash;1358 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "aram-or-ram",
       "title": {
-        "en": "Aram (or Ram)"
+        "en": "Aram (or Ram)",
+        "ka": "არამი (ან რამი)"
       }
     },
     {
       "slug": "naasson-or-nahshon",
       "title": {
-        "en": "Naasson (or Nahshon)"
+        "en": "Naasson (or Nahshon)",
+        "ka": "ნაასონი (ან ნახშონი)"
       }
     }
   ],

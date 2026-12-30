@@ -3,7 +3,8 @@
   "id": 709,
   "period": 3,
   "title": {
-    "en": "Reuben Lays with Bilhah"
+    "en": "Reuben Lays with Bilhah",
+    "ka": "რეუბენი წვება ბილჰასთან"
   },
   "dates": {
     "en": "1680 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "reuben",
       "title": {
-        "en": "Reuben"
+        "en": "Reuben",
+        "ka": "რეუბენი"
       }
     }
   ],

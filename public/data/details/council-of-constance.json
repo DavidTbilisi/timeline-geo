@@ -3,7 +3,8 @@
   "id": 1316,
   "period": 11,
   "title": {
-    "en": "Council of Constance "
+    "en": "Council of Constance ",
+    "ka": "კონსტანცის კრება"
   },
   "dates": {
     "en": "1414&ndash;1418 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

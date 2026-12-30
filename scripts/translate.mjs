@@ -16,7 +16,8 @@
  *   node scripts/translate.mjs --import out.csv --target ka
  *
  * Writes the `target` column into `<field>.<target>` of each detail (and of
- * the matching event for title/dates). Empty cells are skipped.
+ * the matching event for title/dates, and of every related list that names
+ * the entry, for title). Empty cells are skipped.
  *
  * Columns: slug,field,source,target
  */
@@ -111,5 +112,17 @@ if (importPath) {
     detailWrites++
   }
   for (const periodId of dirtyPeriods) writeJSON(resolve(EVENTS_DIR, `period-${periodId}.json`), eventsByPeriod.get(periodId))
-  log.info('import done', { rows: rows.length - 1, detailWrites, periodWrites: dirtyPeriods.size, skippedEmpty, skippedUnknownField, missingDetail, target })
+
+  // A detail's related list holds a copy of each linked entry's title, so a translated title goes there too.
+  const titles = new Map()
+  for (const [slug, translations] of bySlug) for (const t of translations) if (t.field === 'title') titles.set(slug, t.value)
+  let relatedWrites = 0
+  for (const slug of titles.size ? listJSON(DETAILS_DIR) : []) {
+    const detailPath = resolve(DETAILS_DIR, slug + '.json')
+    const detail = readJSON(detailPath)
+    const stale = (detail.related ?? []).filter((r) => titles.has(r.slug) && r.title?.[target] !== titles.get(r.slug))
+    for (const r of stale) r.title = { ...(r.title ?? {}), [target]: titles.get(r.slug) }
+    if (stale.length) { writeJSON(detailPath, detail); relatedWrites++ }
+  }
+  log.info('import done', { rows: rows.length - 1, detailWrites, periodWrites: dirtyPeriods.size, relatedWrites, skippedEmpty, skippedUnknownField, missingDetail, target })
 }

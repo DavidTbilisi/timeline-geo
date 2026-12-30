@@ -3,7 +3,8 @@
   "id": 437,
   "period": 7,
   "title": {
-    "en": "Elmodam (or Elmadam)"
+    "en": "Elmodam (or Elmadam)",
+    "ka": "ელმოდამი (ან ელმადამი)"
   },
   "dates": {
     "en": "679&ndash;587 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "er",
       "title": {
-        "en": "Er"
+        "en": "Er",
+        "ka": "ერი"
       }
     },
     {
       "slug": "cosam",
       "title": {
-        "en": "Cosam"
+        "en": "Cosam",
+        "ka": "კოსამი"
       }
     }
   ],

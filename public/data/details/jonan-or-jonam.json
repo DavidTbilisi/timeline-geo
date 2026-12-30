@@ -3,7 +3,8 @@
   "id": 901,
   "period": 7,
   "title": {
-    "en": "Jonan (or Jonam)"
+    "en": "Jonan (or Jonam)",
+    "ka": "იონანი (ან იონამი)"
   },
   "dates": {
     "en": "878&ndash;876 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "eliakim-son-of-melea",
       "title": {
-        "en": "Eliakim"
+        "en": "Eliakim",
+        "ka": "ელიაკიმი"
       }
     },
     {
       "slug": "joseph-son-of-jonan",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

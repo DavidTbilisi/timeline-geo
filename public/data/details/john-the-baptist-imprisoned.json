@@ -3,7 +3,8 @@
   "id": 1042,
   "period": 9,
   "title": {
-    "en": "John the Baptist Imprisoned"
+    "en": "John the Baptist Imprisoned",
+    "ka": "იოანე ნათლისმცემლის დაპატიმრება"
   },
   "dates": {
     "en": "30 <span>AD</span>"
@@ -24,7 +25,8 @@
     {
       "slug": "martyrdom-of-john-the-baptist",
       "title": {
-        "en": "Martyrdom of John the Baptist"
+        "en": "Martyrdom of John the Baptist",
+        "ka": "იოანე ნათლისმცემლის მოწამეობრივი სიკვდილი"
       }
     }
   ],

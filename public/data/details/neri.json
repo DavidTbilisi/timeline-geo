@@ -3,7 +3,8 @@
   "id": 502,
   "period": 8,
   "title": {
-    "en": "Neri"
+    "en": "Neri",
+    "ka": "ნერი"
   },
   "dates": {
     "en": "620&ndash;530 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "melchi",
       "title": {
-        "en": "Melchi"
+        "en": "Melchi",
+        "ka": "მელქი"
       }
     },
     {
       "slug": "salathiel-or-shealtiel",
       "title": {
-        "en": "Salathiel (or Shealtiel)"
+        "en": "Salathiel (or Shealtiel)",
+        "ka": "სალათიელი (ან შეალთიელი)"
       }
     }
   ],

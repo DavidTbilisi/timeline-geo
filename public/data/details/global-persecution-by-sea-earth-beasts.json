@@ -3,10 +3,12 @@
   "id": 1247,
   "period": 13,
   "title": {
-    "en": "Global Persecution by Sea & Earth Beasts"
+    "en": "Global Persecution by Sea & Earth Beasts",
+    "ka": "საყოველთაო დევნა ზღვისა და მიწის მხეცების მიერ"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "Before Christ comes, the work of the &#34;beast from the earth&#34; and the &#34;beast from the sea&#34; will combine (Rev. 13:12, 15) to bring global persecution upon God&#39;s people, insisting on everyone worshiping the image of the beast."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

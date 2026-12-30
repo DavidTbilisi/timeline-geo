@@ -3,7 +3,8 @@
   "id": 1213,
   "period": 10,
   "title": {
-    "en": "2 Thessalonians Written"
+    "en": "2 Thessalonians Written",
+    "ka": "თესალონიკელთა მიმართ მე-2 წერილის დაწერა"
   },
   "dates": {
     "en": "51&ndash;52 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

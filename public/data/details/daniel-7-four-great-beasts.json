@@ -3,7 +3,8 @@
   "id": 1269,
   "period": 8,
   "title": {
-    "en": "Daniel 7 - Four Great Beasts"
+    "en": "Daniel 7 - Four Great Beasts",
+    "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
   },
   "dates": {
     "en": "606 <span>BC</span>&ndash;476 <span>AD</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "daniel",
       "title": {
-        "en": "Daniel"
+        "en": "Daniel",
+        "ka": "დანიელი"
       }
     },
     {
       "slug": "the-judgment",
       "title": {
-        "en": "The Judgment"
+        "en": "The Judgment",
+        "ka": "სამსჯავრო"
       }
     },
     {
       "slug": "christs-everlasting-kingdom",
       "title": {
-        "en": "Christ's Everlasting Kingdom"
+        "en": "Christ's Everlasting Kingdom",
+        "ka": "ქრისტეს საუკუნო სამეფო"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 703,
   "period": 3,
   "title": {
-    "en": "Zebulun"
+    "en": "Zebulun",
+    "ka": "ზებულუნი"
   },
   "dates": {
     "en": "1696&ndash;1597 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

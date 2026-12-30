@@ -3,7 +3,8 @@
   "id": 1356,
   "period": 12,
   "title": {
-    "en": "Henry VIII Accepted as Head of the English Church "
+    "en": "Henry VIII Accepted as Head of the English Church ",
+    "ka": "ჰენრი VIII აღიარებულია ინგლისის ეკლესიის მეთაურად"
   },
   "dates": {
     "en": "1534 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

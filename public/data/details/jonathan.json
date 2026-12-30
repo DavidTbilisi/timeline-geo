@@ -3,7 +3,8 @@
   "id": 783,
   "period": 6,
   "title": {
-    "en": "Jonathan"
+    "en": "Jonathan",
+    "ka": "იონათანი"
   },
   "dates": {
     "en": "1062&ndash;1010 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "saul",
       "title": {
-        "en": "Saul"
+        "en": "Saul",
+        "ka": "საული"
       }
     },
     {
       "slug": "jonathan-and-his-armorbearer-attack-philistines",
       "title": {
-        "en": "Jonathan and Armorbearer Attack"
+        "en": "Jonathan and Armorbearer Attack",
+        "ka": "იონათანისა და მისი მეაბჯრის თავდასხმა"
       }
     },
     {
       "slug": "mephibosheth",
       "title": {
-        "en": "Mephibosheth"
+        "en": "Mephibosheth",
+        "ka": "მეფიბოშეთი"
       }
     }
   ],

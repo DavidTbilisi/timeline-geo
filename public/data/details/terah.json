@@ -3,7 +3,8 @@
   "id": 629,
   "period": 2,
   "title": {
-    "en": "Terah"
+    "en": "Terah",
+    "ka": "თარა"
   },
   "dates": {
     "en": "2076&ndash;1871 <span>BC</span>"
@@ -18,31 +19,36 @@
     {
       "slug": "nahor",
       "title": {
-        "en": "Nahor"
+        "en": "Nahor",
+        "ka": "ნაქორი"
       }
     },
     {
       "slug": "haran",
       "title": {
-        "en": "Haran"
+        "en": "Haran",
+        "ka": "არანი"
       }
     },
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     },
     {
       "slug": "sarah",
       "title": {
-        "en": "Sarah"
+        "en": "Sarah",
+        "ka": "სარა"
       }
     },
     {
       "slug": "terah-leaves-ur-for-city-of-haran",
       "title": {
-        "en": "Terah Leaves Ur for City of Haran"
+        "en": "Terah Leaves Ur for City of Haran",
+        "ka": "თარა ტოვებს ურს და მიდის ქალაქ ხარანში"
       }
     }
   ],

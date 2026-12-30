@@ -3,7 +3,8 @@
   "id": 1291,
   "period": 11,
   "title": {
-    "en": "The Two Beasts of Revelation 13"
+    "en": "The Two Beasts of Revelation 13",
+    "ka": "გამოცხადების მე-13 თავის ორი მხეცი"
   },
   "dates": {
     "en": "538&ndash;1798 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

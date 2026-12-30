@@ -3,7 +3,8 @@
   "id": 1028,
   "period": 9,
   "title": {
-    "en": "Christ's Early Ministry"
+    "en": "Christ's Early Ministry",
+    "ka": "ქრისტეს ადრეული მსახურება"
   },
   "dates": {
     "en": "27&ndash;28 <span>AD</span>"
@@ -15,19 +16,22 @@
     {
       "slug": "jesus",
       "title": {
-        "en": "Jesus"
+        "en": "Jesus",
+        "ka": "იესო"
       }
     },
     {
       "slug": "john-the-baptists-ministry",
       "title": {
-        "en": "John the Baptist's Ministry"
+        "en": "John the Baptist's Ministry",
+        "ka": "იოანე ნათლისმცემლის მსახურება"
       }
     },
     {
       "slug": "baptism-of-christ",
       "title": {
-        "en": "Baptism of Christ"
+        "en": "Baptism of Christ",
+        "ka": "ქრისტეს ნათლობა"
       }
     },
     {

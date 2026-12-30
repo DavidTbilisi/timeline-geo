@@ -3,7 +3,8 @@
   "id": 723,
   "period": 4,
   "title": {
-    "en": "Aram (or Ram)"
+    "en": "Aram (or Ram)",
+    "ka": "არამი (ან რამი)"
   },
   "dates": {
     "en": "1518&ndash;1438 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "esrom-or-hezron",
       "title": {
-        "en": "Esrom (or Hezron)"
+        "en": "Esrom (or Hezron)",
+        "ka": "ესრომი (ან ხეცრონი)"
       }
     },
     {
       "slug": "aminadab-or-amminidab",
       "title": {
-        "en": "Aminadab (or Amminidab)"
+        "en": "Aminadab (or Amminidab)",
+        "ka": "ამინადაბი"
       }
     }
   ],

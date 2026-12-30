@@ -3,7 +3,8 @@
   "id": 921,
   "period": 7,
   "title": {
-    "en": "Ahab Defeats Benhadad I of Syria"
+    "en": "Ahab Defeats Benhadad I of Syria",
+    "ka": "აქაბი ამარცხებს სირიის მეფე ბენ-ჰადად I-ს"
   },
   "dates": {
     "en": "853 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

@@ -3,10 +3,12 @@
   "id": 1400,
   "period": 11,
   "title": {
-    "en": "Daniel's Divided Europe Prophecies"
+    "en": "Daniel's Divided Europe Prophecies",
+    "ka": "დანიელის წინასწარმეტყველებები დაყოფილ ევროპაზე"
   },
   "dates": {
-    "en": "476&ndash;Future"
+    "en": "476&ndash;Future",
+    "ka": "476–მომავალი"
   },
   "description": {
     "en": "The Bible describes the world power after the fall of Rome as a little horn in Daniel 8, as one of 11 horns mentioned in Daniel 7, and in Nebuchadnezzar&#39;s great dream of an image as the feet made of iron mixed with clay."
@@ -18,7 +20,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

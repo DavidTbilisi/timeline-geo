@@ -3,7 +3,8 @@
   "id": 476,
   "period": 8,
   "title": {
-    "en": "Jerusalem's Final Siege Begins Jan 15"
+    "en": "Jerusalem's Final Siege Begins Jan 15",
+    "ka": "იწყება იერუსალიმის უკანასკნელი ალყა, 15 იანვარი"
   },
   "dates": {
     "en": "588 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

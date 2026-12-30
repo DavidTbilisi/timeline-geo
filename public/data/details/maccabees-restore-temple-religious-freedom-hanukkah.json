@@ -3,7 +3,8 @@
   "id": 574,
   "period": 8,
   "title": {
-    "en": "Maccabees Restore Temple"
+    "en": "Maccabees Restore Temple",
+    "ka": "მაკაბელები აღადგენენ ტაძარს"
   },
   "dates": {
     "en": "165 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "antiochus-iv-persecutes-jews-and-desecrates-temple",
       "title": {
-        "en": "Antiochus IV Persecutes Jews and Desecrates Temple"
+        "en": "Antiochus IV Persecutes Jews and Desecrates Temple",
+        "ka": "ანტიოქოს IV დევნის იუდეველებს და ბილწავს ტაძარს"
       }
     },
     {
       "slug": "jews-independent-under-hasmonean-dynasty",
       "title": {
-        "en": "Jews Independent under Hasmonean Dynasty"
+        "en": "Jews Independent under Hasmonean Dynasty",
+        "ka": "იუდეველთა დამოუკიდებლობა ჰასმონელთა დინასტიის დროს"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1237,
   "period": 9,
   "title": {
-    "en": "Church of Ephesus, Apostolic Church Age"
+    "en": "Church of Ephesus, Apostolic Church Age",
+    "ka": "ეფესოს ეკლესია, სამოციქულო ეკლესიის ხანა"
   },
   "dates": {
     "en": "31&ndash;100 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

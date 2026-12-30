@@ -3,7 +3,8 @@
   "id": 861,
   "period": 6,
   "title": {
-    "en": "Solomon Completes His Palace"
+    "en": "Solomon Completes His Palace",
+    "ka": "სოლომონი ასრულებს თავის სასახლეს"
   },
   "dates": {
     "en": "946 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     },
     {
       "slug": "hiram-inspects-his-payment-in-cities",
       "title": {
-        "en": "Hiram Inspects His Payment in Cities"
+        "en": "Hiram Inspects His Payment in Cities",
+        "ka": "ხირამი ათვალიერებს საზღაურად მიღებულ ქალაქებს"
       }
     }
   ],

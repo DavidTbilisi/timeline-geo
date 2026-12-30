@@ -3,10 +3,12 @@
   "id": 1262,
   "period": 8,
   "title": {
-    "en": "Daniel 2 - Nebuchadnezzar's Dream"
+    "en": "Daniel 2 - Nebuchadnezzar's Dream",
+    "ka": "დანიელი 2 — ნაბუქოდონოსორის სიზმარი"
   },
   "dates": {
-    "en": "606 <span>BC</span>&ndash;Future"
+    "en": "606 <span>BC</span>&ndash;Future",
+    "ka": "606 ძვ.წ.–მომავალი"
   },
   "description": {
     "en": "Nebuchadnezzar, King of Babylon, has a dream of a great image. He awakens and is troubled by the dream. He calls for his wise men to tell him the dream. They cannot and are condemned to die. But Daniel prays and God reveals it to him."
@@ -18,13 +20,15 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     },
     {
       "slug": "gods-kingdom-setup-stone",
       "title": {
-        "en": "God's Kingdom Setup - Stone"
+        "en": "God's Kingdom Setup - Stone",
+        "ka": "ღვთის სამეფოს დამყარება — ქვა"
       }
     }
   ],

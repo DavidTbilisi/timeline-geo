@@ -3,7 +3,8 @@
   "id": 889,
   "period": 7,
   "title": {
-    "en": "Elijah"
+    "en": "Elijah",
+    "ka": "ელია"
   },
   "dates": {
     "en": "904&ndash;850 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "three-and-one-half-years-of-no-rain",
       "title": {
-        "en": "Three and One Half Years of No Rain"
+        "en": "Three and One Half Years of No Rain",
+        "ka": "სამწელიწადნახევარი უწვიმოდ"
       }
     },
     {
       "slug": "end-3-12-years-of-no-rain-elijah-runs-to-horeb",
       "title": {
-        "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb"
+        "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb",
+        "ka": "უწვიმობის 3½ წლის დასასრული, ელია გარბის ხორების მთაზე"
       }
     },
     {
       "slug": "ahaziah-of-israel-tries-to-intimidate-elijah",
       "title": {
-        "en": "Ahaziah of Israel Tries to Intimidate Elijah"
+        "en": "Ahaziah of Israel Tries to Intimidate Elijah",
+        "ka": "ისრაელის მეფე ახაზია ცდილობს ელიას დაშინებას"
       }
     },
     {
       "slug": "jehoram-of-judah-receives-prophetic-writing-from-elijah",
       "title": {
-        "en": "Jehoram of Judah Receives Letter from Elijah"
+        "en": "Jehoram of Judah Receives Letter from Elijah",
+        "ka": "იუდას მეფე იეჰორამი იღებს წერილს ელიასგან"
       }
     }
   ],

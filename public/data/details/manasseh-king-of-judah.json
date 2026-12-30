@@ -3,7 +3,8 @@
   "id": 1009,
   "period": 7,
   "title": {
-    "en": "Manasseh"
+    "en": "Manasseh",
+    "ka": "მანასე"
   },
   "dates": {
     "en": "709&ndash;642 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "hezekiah",
       "title": {
-        "en": "Hezekiah"
+        "en": "Hezekiah",
+        "ka": "ეზეკია"
       }
     },
     {
       "slug": "amon",
       "title": {
-        "en": "Amon"
+        "en": "Amon",
+        "ka": "ამონი"
       }
     }
   ],

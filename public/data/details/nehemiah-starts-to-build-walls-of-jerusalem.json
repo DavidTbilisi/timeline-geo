@@ -3,7 +3,8 @@
   "id": 540,
   "period": 8,
   "title": {
-    "en": "Nehemiah Starts to Build Walls of Jerusalem"
+    "en": "Nehemiah Starts to Build Walls of Jerusalem",
+    "ka": "ნეემია იწყებს იერუსალიმის გალავნის შენებას"
   },
   "dates": {
     "en": "444 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nehemiah",
       "title": {
-        "en": "Nehemiah"
+        "en": "Nehemiah",
+        "ka": "ნეემია"
       }
     }
   ],

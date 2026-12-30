@@ -3,7 +3,8 @@
   "id": 734,
   "period": 4,
   "title": {
-    "en": "Moses' Prophetic Call"
+    "en": "Moses' Prophetic Call",
+    "ka": "მოსეს წინასწარმეტყველური მოწოდება"
   },
   "dates": {
     "en": "1446 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "moses",
       "title": {
-        "en": "Moses"
+        "en": "Moses",
+        "ka": "მოსე"
       }
     }
   ],

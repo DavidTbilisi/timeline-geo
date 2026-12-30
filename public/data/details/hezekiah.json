@@ -3,7 +3,8 @@
   "id": 989,
   "period": 7,
   "title": {
-    "en": "Hezekiah"
+    "en": "Hezekiah",
+    "ka": "ეზეკია"
   },
   "dates": {
     "en": "741&ndash;686 <span>BC</span>"
@@ -18,31 +19,36 @@
     {
       "slug": "ahaz",
       "title": {
-        "en": "Ahaz"
+        "en": "Ahaz",
+        "ka": "ახაზი"
       }
     },
     {
       "slug": "reformationpassover-celebrated-in-judah-option-1",
       "title": {
-        "en": "Reformation-Passover Celebrated in Judah"
+        "en": "Reformation-Passover Celebrated in Judah",
+        "ka": "რეფორმა და პასექის აღნიშვნა იუდაში"
       }
     },
     {
       "slug": "invasion-of-philistines",
       "title": {
-        "en": "Invasion of Philistines"
+        "en": "Invasion of Philistines",
+        "ka": "ფილისტიმელთა შემოსევა"
       }
     },
     {
       "slug": "manasseh-king-of-judah",
       "title": {
-        "en": "Manasseh"
+        "en": "Manasseh",
+        "ka": "მანასე"
       }
     },
     {
       "slug": "sun-goes-back-10-degrees-hezekiah-recovers",
       "title": {
-        "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers"
+        "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers",
+        "ka": "მზე 10 საფეხურით უკან იხევს, ეზეკია იკურნება"
       }
     }
   ],

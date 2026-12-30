@@ -3,7 +3,8 @@
   "id": 873,
   "period": 6,
   "title": {
-    "en": "Baasha"
+    "en": "Baasha",
+    "ka": "ბააშა"
   },
   "dates": {
     "en": "933&ndash;886 <span>BC</span>"
@@ -24,7 +25,8 @@
     {
       "slug": "elah",
       "title": {
-        "en": "Elah"
+        "en": "Elah",
+        "ka": "ელა"
       }
     }
   ],

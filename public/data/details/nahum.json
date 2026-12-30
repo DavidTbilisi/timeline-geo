@@ -3,7 +3,8 @@
   "id": 417,
   "period": 7,
   "title": {
-    "en": "Nahum"
+    "en": "Nahum",
+    "ka": "ნაუმი"
   },
   "dates": {
     "en": "683&ndash;610 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "nahum-refers-to-fall-of-thebes",
       "title": {
-        "en": "Nahum Refers to Fall of Thebes"
+        "en": "Nahum Refers to Fall of Thebes",
+        "ka": "ნაუმი ახსენებს თებეს დაცემას"
       }
     },
     {
       "slug": "nahum-predicts-fall-of-ninevah",
       "title": {
-        "en": "Nahum Predicts Fall of Ninevah"
+        "en": "Nahum Predicts Fall of Ninevah",
+        "ka": "ნაუმი წინასწარმეტყველებს ნინევეს დაცემას"
       }
     }
   ],

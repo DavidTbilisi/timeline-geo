@@ -3,7 +3,8 @@
   "id": 490,
   "period": 8,
   "title": {
-    "en": "Nebuchadnezzar's Sanity Returns"
+    "en": "Nebuchadnezzar's Sanity Returns",
+    "ka": "ნაბუქოდონოსორს გონება უბრუნდება"
   },
   "dates": {
     "en": "563 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

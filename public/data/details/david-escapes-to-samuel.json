@@ -3,7 +3,8 @@
   "id": 800,
   "period": 6,
   "title": {
-    "en": "David Escapes to Samuel"
+    "en": "David Escapes to Samuel",
+    "ka": "დავითი გარბის სამუელთან"
   },
   "dates": {
     "en": "1021 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

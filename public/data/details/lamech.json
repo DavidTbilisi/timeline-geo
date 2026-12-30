@@ -3,7 +3,8 @@
   "id": 673,
   "period": 1,
   "title": {
-    "en": "Lamech"
+    "en": "Lamech",
+    "ka": "ლამექი"
   },
   "dates": {
     "en": "3080&ndash;2303 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "methuselah",
       "title": {
-        "en": "Methuselah"
+        "en": "Methuselah",
+        "ka": "მათუსალა"
       }
     },
     {
       "slug": "noah",
       "title": {
-        "en": "Noah"
+        "en": "Noah",
+        "ka": "ნოე"
       }
     }
   ],

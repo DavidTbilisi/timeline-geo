@@ -3,7 +3,8 @@
   "id": 1376,
   "period": 12,
   "title": {
-    "en": "Wars of Religion in France "
+    "en": "Wars of Religion in France ",
+    "ka": "რელიგიური ომები საფრანგეთში"
   },
   "dates": {
     "en": "1563&ndash;1598 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 445,
   "period": 7,
   "title": {
-    "en": "Nebuchadnezzar II"
+    "en": "Nebuchadnezzar II",
+    "ka": "ნაბუქოდონოსორ II"
   },
   "dates": {
     "en": "632&ndash;562 <span>BC</span>"
@@ -24,37 +25,43 @@
     {
       "slug": "evilmerodach",
       "title": {
-        "en": "Evil-Merodach"
+        "en": "Evil-Merodach",
+        "ka": "ევილ-მეროდაქი"
       }
     },
     {
       "slug": "2nd-invasion-of-jerusalem-by-babylon",
       "title": {
-        "en": "2nd Invasion of Jerusalem by Babylon"
+        "en": "2nd Invasion of Jerusalem by Babylon",
+        "ka": "ბაბილონის მეორე ლაშქრობა იერუსალიმზე"
       }
     },
     {
       "slug": "jerusalems-final-siege-begins-jan-15",
       "title": {
-        "en": "Jerusalem's Final Siege Begins Jan 15"
+        "en": "Jerusalem's Final Siege Begins Jan 15",
+        "ka": "იწყება იერუსალიმის უკანასკნელი ალყა, 15 იანვარი"
       }
     },
     {
       "slug": "judah-falls-aug-15",
       "title": {
-        "en": "Judah Falls, Aug 15"
+        "en": "Judah Falls, Aug 15",
+        "ka": "იუდას დაცემა, 15 აგვისტო"
       }
     },
     {
       "slug": "fall-of-jerusalem-july-19",
       "title": {
-        "en": "Fall of Jerusalem July 19"
+        "en": "Fall of Jerusalem July 19",
+        "ka": "იერუსალიმის დაცემა, 19 ივლისი"
       }
     },
     {
       "slug": "nebuchadnezzars-sanity-returns-after-7-yrs-converted",
       "title": {
-        "en": "Nebuchadnezzar's Sanity Returns"
+        "en": "Nebuchadnezzar's Sanity Returns",
+        "ka": "ნაბუქოდონოსორს გონება უბრუნდება"
       }
     }
   ],

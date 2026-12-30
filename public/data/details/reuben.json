@@ -3,7 +3,8 @@
   "id": 692,
   "period": 3,
   "title": {
-    "en": "Reuben"
+    "en": "Reuben",
+    "ka": "რეუბენი"
   },
   "dates": {
     "en": "1701&ndash;1611 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     },
     {
       "slug": "reuben-lays-with-bilhah",
       "title": {
-        "en": "Reuben Lays with Bilhah"
+        "en": "Reuben Lays with Bilhah",
+        "ka": "რეუბენი წვება ბილჰასთან"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1029,
   "period": 9,
   "title": {
-    "en": "John the Baptist's Ministry"
+    "en": "John the Baptist's Ministry",
+    "ka": "იოანე ნათლისმცემლის მსახურება"
   },
   "dates": {
     "en": "25&ndash;27 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "christs-early-ministry",
       "title": {
-        "en": "Christ's Early Ministry"
+        "en": "Christ's Early Ministry",
+        "ka": "ქრისტეს ადრეული მსახურება"
       }
     }
   ],

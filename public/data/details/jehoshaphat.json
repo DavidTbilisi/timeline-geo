@@ -3,7 +3,8 @@
   "id": 887,
   "period": 7,
   "title": {
-    "en": "Jehoshaphat"
+    "en": "Jehoshaphat",
+    "ka": "იოშაფატი"
   },
   "dates": {
     "en": "907&ndash;848 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "asa",
       "title": {
-        "en": "Asa"
+        "en": "Asa",
+        "ka": "ასა"
       }
     },
     {
       "slug": "jehoshaphat-sends-levites-out-to-teach-the-law",
       "title": {
-        "en": "Jehoshaphat Sends Levites Out to Teach the Law"
+        "en": "Jehoshaphat Sends Levites Out to Teach the Law",
+        "ka": "იოშაფატი ლევიანებს რჯულის სასწავლებლად აგზავნის"
       }
     }
   ],

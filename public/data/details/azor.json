@@ -3,7 +3,8 @@
   "id": 556,
   "period": 8,
   "title": {
-    "en": "Azor"
+    "en": "Azor",
+    "ka": "აზორი"
   },
   "dates": {
     "en": "435&ndash;341 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "eliakim",
       "title": {
-        "en": "Eliakim"
+        "en": "Eliakim",
+        "ka": "ელიაკიმი"
       }
     }
   ],

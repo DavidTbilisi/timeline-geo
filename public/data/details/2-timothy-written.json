@@ -3,7 +3,8 @@
   "id": 1231,
   "period": 10,
   "title": {
-    "en": "2 Timothy Written"
+    "en": "2 Timothy Written",
+    "ka": "ტიმოთეს მიმართ მე-2 წერილის დაწერა"
   },
   "dates": {
     "en": "66 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

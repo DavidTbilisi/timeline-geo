@@ -3,7 +3,8 @@
   "id": 1211,
   "period": 10,
   "title": {
-    "en": "Paul Arrives at Corinth"
+    "en": "Paul Arrives at Corinth",
+    "ka": "პავლე ჩადის კორინთოში"
   },
   "dates": {
     "en": "51 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

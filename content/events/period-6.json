@@ -8,7 +8,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Saul"
+      "en": "Saul",
+      "ka": "საული"
     },
     "dates": {
       "en": "1082–1010 BC (~72)"
@@ -34,7 +35,8 @@
       "saul"
     ],
     "title": {
-      "en": "Jonathan"
+      "en": "Jonathan",
+      "ka": "იონათანი"
     },
     "dates": {
       "en": "1062–1010 BC (~52)"
@@ -60,7 +62,8 @@
       "saul"
     ],
     "title": {
-      "en": "Ishbosheth"
+      "en": "Ishbosheth",
+      "ka": "იშბოშეთი"
     },
     "dates": {
       "en": "1050–1010 BC"
@@ -83,7 +86,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Jonathan and Armorbearer Attack"
+      "en": "Jonathan and Armorbearer Attack",
+      "ka": "იონათანისა და მისი მეაბჯრის თავდასხმა"
     },
     "dates": {
       "en": "1042 BC"
@@ -109,7 +113,8 @@
       "jesse"
     ],
     "title": {
-      "en": "David"
+      "en": "David",
+      "ka": "დავითი"
     },
     "dates": {
       "en": "1040–970 BC (70)"
@@ -132,7 +137,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David a Shepherd Boy"
+      "en": "David a Shepherd Boy",
+      "ka": "დავითი — მწყემსი ყმაწვილი"
     },
     "dates": {
       "en": "1029 BC"
@@ -154,7 +160,8 @@
     "end": -1029,
     "type": "minor",
     "title": {
-      "en": "Rejection of Saul"
+      "en": "Rejection of Saul",
+      "ka": "საულის უარყოფა"
     },
     "dates": {
       "en": "1029 BC"
@@ -176,7 +183,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David Anointed by Samuel"
+      "en": "David Anointed by Samuel",
+      "ka": "სამუელი სცხებს დავითს"
     },
     "dates": {
       "en": "1029 BC"
@@ -198,7 +206,8 @@
     "end": -1027,
     "type": "minor",
     "title": {
-      "en": "David Slays His Lions"
+      "en": "David Slays His Lions",
+      "ka": "დავითი კლავს ლომებს"
     },
     "dates": {
       "en": "1027 BC"
@@ -219,7 +228,8 @@
     "end": -1026,
     "type": "minor",
     "title": {
-      "en": "David Plays for Saul"
+      "en": "David Plays for Saul",
+      "ka": "დავითი უკრავს საულისთვის"
     },
     "dates": {
       "en": "1026 BC"
@@ -240,7 +250,8 @@
     "end": -1025,
     "type": "minor",
     "title": {
-      "en": "David and Goliath"
+      "en": "David and Goliath",
+      "ka": "დავითი და გოლიათი"
     },
     "dates": {
       "en": "1025 BC"
@@ -261,7 +272,8 @@
     "end": -1024,
     "type": "minor",
     "title": {
-      "en": "Saul's Hatred Against David Begins"
+      "en": "Saul's Hatred Against David Begins",
+      "ka": "იწყება საულის სიძულვილი დავითისადმი"
     },
     "dates": {
       "en": "1024 BC"
@@ -282,7 +294,8 @@
     "end": -1021,
     "type": "minor",
     "title": {
-      "en": "David Escapes to Samuel"
+      "en": "David Escapes to Samuel",
+      "ka": "დავითი გარბის სამუელთან"
     },
     "dates": {
       "en": "1021 BC"
@@ -303,7 +316,8 @@
     "end": -1020,
     "type": "minor",
     "title": {
-      "en": "David Goes to Ahimelech, Priest at Nob"
+      "en": "David Goes to Ahimelech, Priest at Nob",
+      "ka": "დავითი მიდის ნობში, მღვდელ ახიმელექთან"
     },
     "dates": {
       "en": "1020 BC"
@@ -324,7 +338,8 @@
     "end": -1019,
     "type": "minor",
     "title": {
-      "en": "David Flees to Gath, Feigns Insanity"
+      "en": "David Flees to Gath, Feigns Insanity",
+      "ka": "დავითი გარბის გათში და თავს იგიჟიანებს"
     },
     "dates": {
       "en": "1019 BC"
@@ -345,7 +360,8 @@
     "end": -1018,
     "type": "minor",
     "title": {
-      "en": "David in Cave at Adullam"
+      "en": "David in Cave at Adullam",
+      "ka": "დავითი ადულამის გამოქვაბულში"
     },
     "dates": {
       "en": "1018 BC"
@@ -366,7 +382,8 @@
     "end": -1017,
     "type": "minor",
     "title": {
-      "en": "David Consults Ephod, Flees to Wilderness of Ziph"
+      "en": "David Consults Ephod, Flees to Wilderness of Ziph",
+      "ka": "დავითი ეკითხება ეფოდს, გარბის ზიფის უდაბნოში"
     },
     "dates": {
       "en": "1017 BC"
@@ -387,7 +404,8 @@
     "end": -1017,
     "type": "minor",
     "title": {
-      "en": "Philistine Invasion While Saul Seeks David"
+      "en": "Philistine Invasion While Saul Seeks David",
+      "ka": "ფილისტიმელთა შემოსევა, სანამ საული დავითს დაეძებს"
     },
     "dates": {
       "en": "1017 BC"
@@ -408,7 +426,8 @@
     "end": -1016,
     "type": "minor",
     "title": {
-      "en": "David Flees to En Gedi, Clips Saul's garment"
+      "en": "David Flees to En Gedi, Clips Saul's garment",
+      "ka": "დავითი გარბის ენ-გედში, ჭრის საულის სამოსის კალთას"
     },
     "dates": {
       "en": "1016 BC"
@@ -433,7 +452,8 @@
       "jonathan"
     ],
     "title": {
-      "en": "Mephibosheth"
+      "en": "Mephibosheth",
+      "ka": "მეფიბოშეთი"
     },
     "dates": {
       "en": "1015–969 BC"
@@ -454,7 +474,8 @@
     "end": -1015,
     "type": "minor",
     "title": {
-      "en": "David Flees to Wilderness of Paran"
+      "en": "David Flees to Wilderness of Paran",
+      "ka": "დავითი გარბის ფარანის უდაბნოში"
     },
     "dates": {
       "en": "1015 BC"
@@ -475,7 +496,8 @@
     "end": -1015,
     "type": "minor",
     "title": {
-      "en": "David Marries Abigail"
+      "en": "David Marries Abigail",
+      "ka": "დავითი ირთავს აბიგაილს"
     },
     "dates": {
       "en": "1015 BC"
@@ -496,7 +518,8 @@
     "end": -1014,
     "type": "minor",
     "title": {
-      "en": "David Spares Saul's Life a 2nd Time"
+      "en": "David Spares Saul's Life a 2nd Time",
+      "ka": "დავითი მეორედ ინდობს საულის სიცოცხლეს"
     },
     "dates": {
       "en": "1014 BC"
@@ -517,7 +540,8 @@
     "end": -1014,
     "type": "minor",
     "title": {
-      "en": "David Received Ziklag from King Achish"
+      "en": "David Received Ziklag from King Achish",
+      "ka": "დავითი იღებს ციკლაგს მეფე აქიშისგან"
     },
     "dates": {
       "en": "1014 BC"
@@ -538,7 +562,8 @@
     "end": -1010,
     "type": "minor",
     "title": {
-      "en": "Deliverance of Jabesh, Israel Unified"
+      "en": "Deliverance of Jabesh, Israel Unified",
+      "ka": "იაბეშის ხსნა, ისრაელის გაერთიანება"
     },
     "dates": {
       "en": "1010 BC"
@@ -560,7 +585,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Philistine Raid at Gilboa, Saul Consults Witch"
+      "en": "Philistine Raid at Gilboa, Saul Consults Witch",
+      "ka": "ფილისტიმელთა თავდასხმა გილბოაზე, საული მიდის მისანთან"
     },
     "dates": {
       "en": "1010 BC"
@@ -586,7 +612,8 @@
       "david"
     ],
     "title": {
-      "en": "Amnon"
+      "en": "Amnon",
+      "ka": "ამნონი"
     },
     "dates": {
       "en": "1010–987 BC"
@@ -608,7 +635,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Bathsheba"
+      "en": "Bathsheba",
+      "ka": "ბერსაბე"
     },
     "dates": {
       "en": "1009–937 BC"
@@ -634,7 +662,8 @@
       "david"
     ],
     "title": {
-      "en": "Absalom"
+      "en": "Absalom",
+      "ka": "აბესალომი"
     },
     "dates": {
       "en": "1009–978 BC (~31)"
@@ -656,7 +685,8 @@
     "end": -970,
     "type": "minor",
     "title": {
-      "en": "David King over United Israel"
+      "en": "David King over United Israel",
+      "ka": "დავითი — გაერთიანებული ისრაელის მეფე"
     },
     "dates": {
       "en": "1003–970 BC"
@@ -678,7 +708,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David Conquers Jerusalem from Jebusites"
+      "en": "David Conquers Jerusalem from Jebusites",
+      "ka": "დავითი იებუსელებისგან იღებს იერუსალიმს"
     },
     "dates": {
       "en": "1003 BC"
@@ -700,7 +731,8 @@
     "end": -997,
     "type": "minor",
     "title": {
-      "en": "David Defeats Enemies, Extends Territory"
+      "en": "David Defeats Enemies, Extends Territory",
+      "ka": "დავითი ამარცხებს მტრებს და აფართოებს სამეფოს"
     },
     "dates": {
       "en": "1003–997 BC"
@@ -722,7 +754,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David Lays Plans for the Temple"
+      "en": "David Lays Plans for the Temple",
+      "ka": "დავითი გეგმავს ტაძრის აშენებას"
     },
     "dates": {
       "en": "997 BC"
@@ -745,7 +778,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David Shows Kindness to Mephibosheth"
+      "en": "David Shows Kindness to Mephibosheth",
+      "ka": "დავითი წყალობას უწევს მეფიბოშეთს"
     },
     "dates": {
       "en": "997 BC"
@@ -768,7 +802,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "David's Adultery with Bathsheba"
+      "en": "David's Adultery with Bathsheba",
+      "ka": "დავითის მრუშობა ბერსაბესთან"
     },
     "dates": {
       "en": "992 BC"
@@ -790,7 +825,8 @@
     "end": -991,
     "type": "minor",
     "title": {
-      "en": "David Rebuked by Nathan"
+      "en": "David Rebuked by Nathan",
+      "ka": "ნათანი ამხელს დავითს"
     },
     "dates": {
       "en": "991 BC"
@@ -811,7 +847,8 @@
     "end": -991,
     "type": "minor",
     "title": {
-      "en": "David's Child from Adultery Dies, 1st Judgment"
+      "en": "David's Child from Adultery Dies, 1st Judgment",
+      "ka": "კვდება დავითის მრუშობით შობილი შვილი, პირველი სასჯელი"
     },
     "dates": {
       "en": "991 BC"
@@ -832,7 +869,8 @@
     "end": -991,
     "type": "minor",
     "title": {
-      "en": "David Wrote Psalm 32"
+      "en": "David Wrote Psalm 32",
+      "ka": "დავითი წერს 32-ე ფსალმუნს"
     },
     "dates": {
       "en": "991 BC"
@@ -858,7 +896,8 @@
       "bathsheba"
     ],
     "title": {
-      "en": "Solomon"
+      "en": "Solomon",
+      "ka": "სოლომონი"
     },
     "dates": {
       "en": "989–931 BC (~58)"
@@ -880,7 +919,8 @@
     "end": -989,
     "type": "minor",
     "title": {
-      "en": "Amnon Rapes His Sister"
+      "en": "Amnon Rapes His Sister",
+      "ka": "ამნონი აუპატიურებს თავის დას"
     },
     "dates": {
       "en": "989 BC"
@@ -901,7 +941,8 @@
     "end": -987,
     "type": "minor",
     "title": {
-      "en": "Absalom Murders Amnon, 2nd Judgment"
+      "en": "Absalom Murders Amnon, 2nd Judgment",
+      "ka": "აბესალომი კლავს ამნონს, მეორე სასჯელი"
     },
     "dates": {
       "en": "987 BC"
@@ -923,7 +964,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Absalom Returns to Jerusalem from Geshur"
+      "en": "Absalom Returns to Jerusalem from Geshur",
+      "ka": "აბესალომი გეშურიდან იერუსალიმში ბრუნდება"
     },
     "dates": {
       "en": "984 BC"
@@ -945,7 +987,8 @@
     "end": -982,
     "type": "minor",
     "title": {
-      "en": "Absalom Reconciled to David"
+      "en": "Absalom Reconciled to David",
+      "ka": "აბესალომი ურიგდება დავითს"
     },
     "dates": {
       "en": "982 BC"
@@ -966,7 +1009,8 @@
     "end": -978,
     "type": "minor",
     "title": {
-      "en": "David Flees Jerusalem"
+      "en": "David Flees Jerusalem",
+      "ka": "დავითი გარბის იერუსალიმიდან"
     },
     "dates": {
       "en": "978 BC"
@@ -987,7 +1031,8 @@
     "end": -974,
     "type": "minor",
     "title": {
-      "en": "David Numbers Israel"
+      "en": "David Numbers Israel",
+      "ka": "დავითი აღრიცხავს ისრაელს"
     },
     "dates": {
       "en": "974 BC"
@@ -1012,7 +1057,8 @@
       "solomon"
     ],
     "title": {
-      "en": "Rehoboam"
+      "en": "Rehoboam",
+      "ka": "რობოამი"
     },
     "dates": {
       "en": "972–913 BC (~59)"
@@ -1034,7 +1080,8 @@
     "end": -971,
     "type": "minor",
     "title": {
-      "en": "Rebellion of Adonijah, 4th Judgment"
+      "en": "Rebellion of Adonijah, 4th Judgment",
+      "ka": "ადონიას ამბოხი, მეოთხე სასჯელი"
     },
     "dates": {
       "en": "971 BC"
@@ -1056,7 +1103,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Hiram Offers Skill and Resources to Solomon"
+      "en": "Hiram Offers Skill and Resources to Solomon",
+      "ka": "ხირამი სოლომონს ოსტატებსა და მასალას სთავაზობს"
     },
     "dates": {
       "en": "969 BC"
@@ -1078,7 +1126,8 @@
     "end": -967,
     "type": "minor",
     "title": {
-      "en": "Solomon Marries Daughter of Pharaoh"
+      "en": "Solomon Marries Daughter of Pharaoh",
+      "ka": "სოლომონი ირთავს ფარაონის ასულს"
     },
     "dates": {
       "en": "967 BC"
@@ -1099,7 +1148,8 @@
     "end": -967,
     "type": "minor",
     "title": {
-      "en": "Pharaoh Conquers Gezer, Dowry for Daughter"
+      "en": "Pharaoh Conquers Gezer, Dowry for Daughter",
+      "ka": "ფარაონი იპყრობს გეზერს, მზითევი ასულისთვის"
     },
     "dates": {
       "en": "967 BC"
@@ -1120,7 +1170,8 @@
     "end": -967,
     "type": "minor",
     "title": {
-      "en": "Solomon Receives Wisdom"
+      "en": "Solomon Receives Wisdom",
+      "ka": "სოლომონი იღებს სიბრძნეს"
     },
     "dates": {
       "en": "967 BC"
@@ -1142,7 +1193,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Lord Speaks to Solomon 2nd Time"
+      "en": "Lord Speaks to Solomon 2nd Time",
+      "ka": "უფალი მეორედ ელაპარაკება სოლომონს"
     },
     "dates": {
       "en": "959 BC"
@@ -1164,7 +1216,8 @@
     "end": -946,
     "type": "minor",
     "title": {
-      "en": "Solomon Completes His Palace"
+      "en": "Solomon Completes His Palace",
+      "ka": "სოლომონი ასრულებს თავის სასახლეს"
     },
     "dates": {
       "en": "946 BC"
@@ -1185,7 +1238,8 @@
     "end": -946,
     "type": "minor",
     "title": {
-      "en": "Hiram Inspects His Payment in Cities"
+      "en": "Hiram Inspects His Payment in Cities",
+      "ka": "ხირამი ათვალიერებს საზღაურად მიღებულ ქალაქებს"
     },
     "dates": {
       "en": "946 BC"
@@ -1206,7 +1260,8 @@
     "end": -931,
     "type": "minor",
     "title": {
-      "en": "Solomon Fortifies Cities"
+      "en": "Solomon Fortifies Cities",
+      "ka": "სოლომონი ამაგრებს ქალაქებს"
     },
     "dates": {
       "en": "945–931 BC"
@@ -1227,7 +1282,8 @@
     "end": -945,
     "type": "minor",
     "title": {
-      "en": "Arrival of Queen of Sheba"
+      "en": "Arrival of Queen of Sheba",
+      "ka": "საბას დედოფლის სტუმრობა"
     },
     "dates": {
       "en": "945 BC"
@@ -1249,7 +1305,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Menan"
+      "en": "Menan",
+      "ka": "მაინანი"
     },
     "dates": {
       "en": "937–857 BC"
@@ -1274,7 +1331,8 @@
       "abijah"
     ],
     "title": {
-      "en": "Asa"
+      "en": "Asa",
+      "ka": "ასა"
     },
     "dates": {
       "en": "936–870 BC"
@@ -1296,7 +1354,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Nadab"
+      "en": "Nadab",
+      "ka": "ნადაბი"
     },
     "dates": {
       "en": "933–909 BC (~24)"
@@ -1319,7 +1378,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Baasha"
+      "en": "Baasha",
+      "ka": "ბააშა"
     },
     "dates": {
       "en": "933–886 BC"

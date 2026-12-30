@@ -3,7 +3,8 @@
   "id": 727,
   "period": 4,
   "title": {
-    "en": "Moses Begins Military Training "
+    "en": "Moses Begins Military Training ",
+    "ka": "მოსე იწყებს სამხედრო წვრთნას"
   },
   "dates": {
     "en": "1513 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "moses",
       "title": {
-        "en": "Moses"
+        "en": "Moses",
+        "ka": "მოსე"
       }
     }
   ],

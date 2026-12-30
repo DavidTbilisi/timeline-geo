@@ -3,7 +3,8 @@
   "id": 624,
   "period": 2,
   "title": {
-    "en": "Nimrod Founded Babylon"
+    "en": "Nimrod Founded Babylon",
+    "ka": "ნებროთი აარსებს ბაბილონს"
   },
   "dates": {
     "en": "2200 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "cush",
       "title": {
-        "en": "Cush"
+        "en": "Cush",
+        "ka": "ქუში"
       }
     }
   ],

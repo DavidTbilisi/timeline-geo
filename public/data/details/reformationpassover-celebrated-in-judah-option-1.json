@@ -3,7 +3,8 @@
   "id": 997,
   "period": 7,
   "title": {
-    "en": "Reformation-Passover Celebrated in Judah"
+    "en": "Reformation-Passover Celebrated in Judah",
+    "ka": "რეფორმა და პასექის აღნიშვნა იუდაში"
   },
   "dates": {
     "en": "727 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "hezekiah",
       "title": {
-        "en": "Hezekiah"
+        "en": "Hezekiah",
+        "ka": "ეზეკია"
       }
     }
   ],

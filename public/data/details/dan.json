@@ -3,7 +3,8 @@
   "id": 697,
   "period": 3,
   "title": {
-    "en": "Dan "
+    "en": "Dan ",
+    "ka": "დანი"
   },
   "dates": {
     "en": "1699&ndash;1599 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

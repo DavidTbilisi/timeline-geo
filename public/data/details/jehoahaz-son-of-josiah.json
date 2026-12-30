@@ -3,7 +3,8 @@
   "id": 446,
   "period": 7,
   "title": {
-    "en": "Jehoahaz"
+    "en": "Jehoahaz",
+    "ka": "იეჰოახაზი"
   },
   "dates": {
     "en": "632&ndash;609 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "josiah",
       "title": {
-        "en": "Josiah"
+        "en": "Josiah",
+        "ka": "იოშია"
       }
     }
   ],

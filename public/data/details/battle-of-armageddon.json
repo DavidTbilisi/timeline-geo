@@ -3,10 +3,12 @@
   "id": 1253,
   "period": 13,
   "title": {
-    "en": "Battle of Armageddon "
+    "en": "Battle of Armageddon ",
+    "ka": "არმაგედონის ბრძოლა"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "The battle of Armageddon is a conflict between the forces of good and evil that will culminate just before the second coming of Christ. It is symbolic in nature, yet will end in the destruction of the wicked."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

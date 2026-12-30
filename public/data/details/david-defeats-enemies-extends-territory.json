@@ -3,7 +3,8 @@
   "id": 824,
   "period": 6,
   "title": {
-    "en": "David Defeats Enemies, Extends Territory"
+    "en": "David Defeats Enemies, Extends Territory",
+    "ka": "დავითი ამარცხებს მტრებს და აფართოებს სამეფოს"
   },
   "dates": {
     "en": "1003&ndash;997 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 902,
   "period": 7,
   "title": {
-    "en": "Athaliah"
+    "en": "Athaliah",
+    "ka": "ათალია"
   },
   "dates": {
     "en": "898&ndash;835 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

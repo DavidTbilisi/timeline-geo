@@ -3,7 +3,8 @@
   "id": 1220,
   "period": 10,
   "title": {
-    "en": "Paul Imprisoned Two Years at Caesarea"
+    "en": "Paul Imprisoned Two Years at Caesarea",
+    "ka": "პავლეს ორწლიანი პატიმრობა კესარიაში"
   },
   "dates": {
     "en": "58&ndash;60 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

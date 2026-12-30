@@ -3,7 +3,8 @@
   "id": 797,
   "period": 6,
   "title": {
-    "en": "Saul's Hatred Against David Begins"
+    "en": "Saul's Hatred Against David Begins",
+    "ka": "იწყება საულის სიძულვილი დავითისადმი"
   },
   "dates": {
     "en": "1024 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "saul",
       "title": {
-        "en": "Saul"
+        "en": "Saul",
+        "ka": "საული"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 575,
   "period": 8,
   "title": {
-    "en": "Janna (or Jannai)"
+    "en": "Janna (or Jannai)",
+    "ka": "იანა (ან იანაი)"
   },
   "dates": {
     "en": "155&ndash;96 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "joseph-son-of-mattathias",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     },
     {
       "slug": "melchi-or-melki",
       "title": {
-        "en": "Melchi (or Melki)"
+        "en": "Melchi (or Melki)",
+        "ka": "მელქი"
       }
     }
   ],

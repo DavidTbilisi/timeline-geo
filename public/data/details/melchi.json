@@ -3,7 +3,8 @@
   "id": 489,
   "period": 7,
   "title": {
-    "en": "Melchi"
+    "en": "Melchi",
+    "ka": "მელქი"
   },
   "dates": {
     "en": "635&ndash;537 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "addi",
       "title": {
-        "en": "Addi"
+        "en": "Addi",
+        "ka": "ადი"
       }
     },
     {
       "slug": "neri",
       "title": {
-        "en": "Neri"
+        "en": "Neri",
+        "ka": "ნერი"
       }
     }
   ],

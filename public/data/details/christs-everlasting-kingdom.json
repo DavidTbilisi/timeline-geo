@@ -3,10 +3,12 @@
   "id": 1276,
   "period": 13,
   "title": {
-    "en": "Christ's Everlasting Kingdom"
+    "en": "Christ's Everlasting Kingdom",
+    "ka": "ქრისტეს საუკუნო სამეფო"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "After a vision of four beasts and a judgment scene, Daniel sees &#34;One like the Son of Man,&#34; who was given &#34;an everlasting dominion.&#34; Here the kingdom of heaven is established forever. It will &#34;not pass away&#34; or &#34;be destroyed.&#34;"
@@ -18,19 +20,22 @@
     {
       "slug": "daniel-7-four-great-beasts",
       "title": {
-        "en": "Daniel 7 - Four Great Beasts"
+        "en": "Daniel 7 - Four Great Beasts",
+        "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
       }
     },
     {
       "slug": "return-of-christ",
       "title": {
-        "en": "Return of Christ "
+        "en": "Return of Christ ",
+        "ka": "ქრისტეს მეორედ მოსვლა"
       }
     },
     {
       "slug": "resurrection-and-translation-of-the-saints",
       "title": {
-        "en": "Resurrection and Translation of the Saints"
+        "en": "Resurrection and Translation of the Saints",
+        "ka": "წმინდანთა აღდგომა და ზეცად ატაცება"
       }
     }
   ],

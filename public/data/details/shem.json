@@ -3,7 +3,8 @@
   "id": 678,
   "period": 2,
   "title": {
-    "en": "Shem"
+    "en": "Shem",
+    "ka": "სემი"
   },
   "dates": {
     "en": "2396&ndash;1796 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "noah",
       "title": {
-        "en": "Noah"
+        "en": "Noah",
+        "ka": "ნოე"
       }
     },
     {
       "slug": "arphaxad",
       "title": {
-        "en": "Arphaxad"
+        "en": "Arphaxad",
+        "ka": "არფაქსადი"
       }
     }
   ],

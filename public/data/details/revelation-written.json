@@ -3,7 +3,8 @@
   "id": 1236,
   "period": 10,
   "title": {
-    "en": "Revelation Written"
+    "en": "Revelation Written",
+    "ka": "გამოცხადების დაწერა"
   },
   "dates": {
     "en": "95 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "john",
       "title": {
-        "en": "John"
+        "en": "John",
+        "ka": "იოანე"
       }
     }
   ],

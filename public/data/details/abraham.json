@@ -3,7 +3,8 @@
   "id": 640,
   "period": 3,
   "title": {
-    "en": "Abraham"
+    "en": "Abraham",
+    "ka": "აბრაამი"
   },
   "dates": {
     "en": "1946&ndash;1771 <span>BC</span>"
@@ -18,49 +19,57 @@
     {
       "slug": "terah",
       "title": {
-        "en": "Terah"
+        "en": "Terah",
+        "ka": "თარა"
       }
     },
     {
       "slug": "marriage-of-abraham-and-sarah",
       "title": {
-        "en": "Marriage of Abraham and Sarah"
+        "en": "Marriage of Abraham and Sarah",
+        "ka": "აბრაამისა და სარას ქორწინება"
       }
     },
     {
       "slug": "abram-called-and-departs-haran",
       "title": {
-        "en": "Abram Called and Departs Haran"
+        "en": "Abram Called and Departs Haran",
+        "ka": "აბრამის მოწოდება და ხარანიდან წასვლა"
       }
     },
     {
       "slug": "famine-in-the-land",
       "title": {
-        "en": "Famine in the Land"
+        "en": "Famine in the Land",
+        "ka": "შიმშილობა ქვეყანაში"
       }
     },
     {
       "slug": "sarah-and-egyptian-king",
       "title": {
-        "en": "Sarah and Egyptian King"
+        "en": "Sarah and Egyptian King",
+        "ka": "სარა და ეგვიპტის მეფე"
       }
     },
     {
       "slug": "abram-delivers-sodom-from-four-kings",
       "title": {
-        "en": "Abram Delivers Sodom from Four Kings"
+        "en": "Abram Delivers Sodom from Four Kings",
+        "ka": "აბრამი იხსნის სოდომს ოთხი მეფისგან"
       }
     },
     {
       "slug": "abram-blessed-by-melchizedek",
       "title": {
-        "en": "Abram Blessed by Melchizedek"
+        "en": "Abram Blessed by Melchizedek",
+        "ka": "მელქისედეკი აკურთხებს აბრამს"
       }
     },
     {
       "slug": "gods-covenant-with-abram-smoking-furnace",
       "title": {
-        "en": "God's Covenant with Abram / Smoking Furnace"
+        "en": "God's Covenant with Abram / Smoking Furnace",
+        "ka": "ღვთის აღთქმა აბრამთან / მბოლავი ღუმელი"
       }
     },
     {
@@ -72,25 +81,29 @@
     {
       "slug": "ishmael",
       "title": {
-        "en": "Ishmael"
+        "en": "Ishmael",
+        "ka": "ისმაელი"
       }
     },
     {
       "slug": "abram-becomes-abraham-covenant-of-circumcision",
       "title": {
-        "en": "Abram becomes Abraham, Covenant of Circumcision"
+        "en": "Abram becomes Abraham, Covenant of Circumcision",
+        "ka": "აბრამი ხდება აბრაამი, წინადაცვეთის აღთქმა"
       }
     },
     {
       "slug": "isaac",
       "title": {
-        "en": "Isaac"
+        "en": "Isaac",
+        "ka": "ისაკი"
       }
     },
     {
       "slug": "abrahams-call-to-sacrifice-isaac",
       "title": {
-        "en": "Abraham's Call to Sacrifice Isaac"
+        "en": "Abraham's Call to Sacrifice Isaac",
+        "ka": "აბრაამის მოწოდება ისაკის შესაწირად"
       }
     }
   ],

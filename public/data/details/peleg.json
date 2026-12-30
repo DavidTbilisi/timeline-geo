@@ -3,7 +3,8 @@
   "id": 621,
   "period": 2,
   "title": {
-    "en": "Peleg"
+    "en": "Peleg",
+    "ka": "ფალეგი"
   },
   "dates": {
     "en": "2197&ndash;1958 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "eber",
       "title": {
-        "en": "Eber"
+        "en": "Eber",
+        "ka": "ებერი"
       }
     },
     {
       "slug": "reu",
       "title": {
-        "en": "Reu"
+        "en": "Reu",
+        "ka": "რაგავი"
       }
     }
   ],

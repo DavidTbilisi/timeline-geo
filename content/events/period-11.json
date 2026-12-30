@@ -8,7 +8,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "1290 and 1335 Day Prophecies"
+      "en": "1290 and 1335 Day Prophecies",
+      "ka": "1290 და 1335 დღის წინასწარმეტყველებები"
     },
     "dates": {
       "en": "508–1798 AD"
@@ -30,7 +31,8 @@
     "end": 1798,
     "type": "major",
     "title": {
-      "en": "1260 Day Prophecy"
+      "en": "1260 Day Prophecy",
+      "ka": "1260 დღის წინასწარმეტყველება"
     },
     "dates": {
       "en": "538–1798 AD"
@@ -53,7 +55,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "The Two Beasts of Revelation 13"
+      "en": "The Two Beasts of Revelation 13",
+      "ka": "გამოცხადების მე-13 თავის ორი მხეცი"
     },
     "dates": {
       "en": "538–1798 AD"
@@ -75,7 +78,8 @@
     "end": 1177,
     "type": "minor",
     "title": {
-      "en": "Peter Waldo Establishes “Waldenses” Church"
+      "en": "Peter Waldo Establishes “Waldenses” Church",
+      "ka": "პეტრე ვალდო აარსებს „ვალდენსთა“ ეკლესიას"
     },
     "dates": {
       "en": "1177 AD"
@@ -97,7 +101,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "King Alfonso the Wise"
+      "en": "King Alfonso the Wise",
+      "ka": "მეფე ალფონსო ბრძენი"
     },
     "dates": {
       "en": "1221–1284 AD"
@@ -119,7 +124,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "John Wycliffe"
+      "en": "John Wycliffe",
+      "ka": "ჯონ უიკლიფი"
     },
     "dates": {
       "en": "1328–1384 AD"
@@ -143,7 +149,8 @@
     "kind": "person",
     "size": "small",
     "title": {
-      "en": "Jan Hus (John Huss)"
+      "en": "Jan Hus (John Huss)",
+      "ka": "იან ჰუსი"
     },
     "dates": {
       "en": "1372–1415 AD"
@@ -165,7 +172,8 @@
     "end": 1417,
     "type": "minor",
     "title": {
-      "en": "The Great Papal Schism"
+      "en": "The Great Papal Schism",
+      "ka": "პაპობის დიდი განხეთქილება"
     },
     "dates": {
       "en": "1378–1417 AD"
@@ -187,7 +195,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Jerome of Prague"
+      "en": "Jerome of Prague",
+      "ka": "იერონიმე პრაღელი"
     },
     "dates": {
       "en": "1379–1416 AD"
@@ -208,7 +217,8 @@
     "end": 1532,
     "type": "major",
     "title": {
-      "en": "The Lollards"
+      "en": "The Lollards",
+      "ka": "ლოლარდები"
     },
     "dates": {
       "en": "1381–1532 AD"
@@ -230,7 +240,8 @@
     "end": 1410,
     "type": "minor",
     "title": {
-      "en": "Jan Hus (John Huss) Excommunicated"
+      "en": "Jan Hus (John Huss) Excommunicated",
+      "ka": "იან ჰუსის განკვეთა ეკლესიიდან"
     },
     "dates": {
       "en": "1410 AD"
@@ -251,7 +262,8 @@
     "end": 1418,
     "type": "minor",
     "title": {
-      "en": "Council of Constance"
+      "en": "Council of Constance",
+      "ka": "კონსტანცის კრება"
     },
     "dates": {
       "en": "1414–1418 AD"
@@ -272,7 +284,8 @@
     "end": 1449,
     "type": "minor",
     "title": {
-      "en": "Council of Basel"
+      "en": "Council of Basel",
+      "ka": "ბაზელის კრება"
     },
     "dates": {
       "en": "1431–1449 AD"
@@ -294,7 +307,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Jacques Lefèvre"
+      "en": "Jacques Lefèvre",
+      "ka": "ჟაკ ლეფევრი"
     },
     "dates": {
       "en": "1455–1536 AD"
@@ -315,7 +329,8 @@
     "end": 1456,
     "type": "minor",
     "title": {
-      "en": "Gutenberg Bible"
+      "en": "Gutenberg Bible",
+      "ka": "გუტენბერგის ბიბლია"
     },
     "dates": {
       "en": "1456 AD"
@@ -337,7 +352,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Desiderius Erasmus"
+      "en": "Desiderius Erasmus",
+      "ka": "ერაზმ როტერდამელი"
     },
     "dates": {
       "en": "1466–1536 AD"
@@ -359,7 +375,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Guillaume Briconnet"
+      "en": "Guillaume Briconnet",
+      "ka": "გიიომ ბრისონე"
     },
     "dates": {
       "en": "1470–1534 AD"
@@ -381,7 +398,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Pope Leo X"
+      "en": "Pope Leo X",
+      "ka": "პაპი ლეო X"
     },
     "dates": {
       "en": "1475–1521 AD"
@@ -403,7 +421,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Thomas More"
+      "en": "Thomas More",
+      "ka": "თომას მორი"
     },
     "dates": {
       "en": "1478–1535 AD"
@@ -425,7 +444,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Martin Luther"
+      "en": "Martin Luther",
+      "ka": "მარტინ ლუთერი"
     },
     "dates": {
       "en": "1483–1546 AD (63)"
@@ -448,7 +468,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Ulrich Zwingli"
+      "en": "Ulrich Zwingli",
+      "ka": "ულრიხ ცვინგლი"
     },
     "dates": {
       "en": "1484–1531 AD (~47)"
@@ -471,7 +492,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Hugh Latimer"
+      "en": "Hugh Latimer",
+      "ka": "ჰიუ ლატიმერი"
     },
     "dates": {
       "en": "1485–1555 AD"
@@ -493,7 +515,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Thomas Cranmer"
+      "en": "Thomas Cranmer",
+      "ka": "თომას კრანმერი"
     },
     "dates": {
       "en": "1489–1556 AD"
@@ -515,7 +538,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "William Farel"
+      "en": "William Farel",
+      "ka": "გიიომ ფარელი"
     },
     "dates": {
       "en": "1489–1565 AD"
@@ -537,7 +561,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "William Tyndale"
+      "en": "William Tyndale",
+      "ka": "უილიამ ტინდეილი"
     },
     "dates": {
       "en": "1492–1536 AD (44)"
@@ -560,7 +585,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Olaf Petri"
+      "en": "Olaf Petri",
+      "ka": "ოლაუს პეტრი"
     },
     "dates": {
       "en": "1493–1552 AD"
@@ -582,7 +608,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Hans Tausen"
+      "en": "Hans Tausen",
+      "ka": "ჰანს ტაუსენი"
     },
     "dates": {
       "en": "1494–1561 AD"
@@ -604,7 +631,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Menno Simons"
+      "en": "Menno Simons",
+      "ka": "მენო სიმონსი"
     },
     "dates": {
       "en": "1496–1561 AD"
@@ -626,7 +654,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Philipp Melanchthon"
+      "en": "Philipp Melanchthon",
+      "ka": "ფილიპ მელანხთონი"
     },
     "dates": {
       "en": "1497–1560 AD"
@@ -648,7 +677,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Laurentius Petri"
+      "en": "Laurentius Petri",
+      "ka": "ლაურენტიუს პეტრი"
     },
     "dates": {
       "en": "1499–1573 AD"
@@ -670,7 +700,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "John Calvin"
+      "en": "John Calvin",
+      "ka": "ჟან კალვინი"
     },
     "dates": {
       "en": "1509–1564 AD (55)"
@@ -692,7 +723,8 @@
     "end": 1510,
     "type": "minor",
     "title": {
-      "en": "Luther Travels to Rome"
+      "en": "Luther Travels to Rome",
+      "ka": "ლუთერი მიემგზავრება რომში"
     },
     "dates": {
       "en": "1510 AD"
@@ -713,7 +745,8 @@
     "end": 1512,
     "type": "minor",
     "title": {
-      "en": "Luther Begins Lecturing at Wittenburg"
+      "en": "Luther Begins Lecturing at Wittenburg",
+      "ka": "ლუთერი იწყებს ლექციების კითხვას ვიტენბერგში"
     },
     "dates": {
       "en": "1512–1564 AD"
@@ -735,7 +768,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "John Knox"
+      "en": "John Knox",
+      "ka": "ჯონ ნოქსი"
     },
     "dates": {
       "en": "1513–1572 AD (59)"
@@ -757,7 +791,8 @@
     "end": 1516,
     "type": "minor",
     "title": {
-      "en": "Erasmus' New Testament"
+      "en": "Erasmus' New Testament",
+      "ka": "ერაზმის ახალი აღთქმა"
     },
     "dates": {
       "en": "1516 AD"
@@ -778,7 +813,8 @@
     "end": 1517,
     "type": "minor",
     "title": {
-      "en": "Luther Nails the Ninety-Five Theses"
+      "en": "Luther Nails the Ninety-Five Theses",
+      "ka": "ლუთერი აკრავს 95 თეზისს"
     },
     "dates": {
       "en": "1517 AD"
@@ -800,7 +836,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Church of Thyatira, Age of Adversity"
+      "en": "Church of Thyatira, Age of Adversity",
+      "ka": "თიატირის ეკლესია, გაჭირვების ხანა"
     },
     "dates": {
       "en": "538–1798 AD"
@@ -822,7 +859,8 @@
     "end": 1755,
     "type": "minor",
     "title": {
-      "en": "Church of Sardis, Reformation Age"
+      "en": "Church of Sardis, Reformation Age",
+      "ka": "სარდეს ეკლესია, რეფორმაციის ხანა"
     },
     "dates": {
       "en": "1517–1755 AD"
@@ -844,10 +882,12 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Daniel's Divided Europe Prophecies"
+      "en": "Daniel's Divided Europe Prophecies",
+      "ka": "დანიელის წინასწარმეტყველებები დაყოფილ ევროპაზე"
     },
     "dates": {
-      "en": "476–Future"
+      "en": "476–Future",
+      "ka": "476–მომავალი"
     },
     "image": "media/images/t/Statue_Feet_8-26-2013 5-37-28 PM.jpg",
     "layout": {

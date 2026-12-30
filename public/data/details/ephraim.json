@@ -3,7 +3,8 @@
   "id": 716,
   "period": 3,
   "title": {
-    "en": "Ephraim"
+    "en": "Ephraim",
+    "ka": "ეფრემი"
   },
   "dates": {
     "en": "1660&ndash;1570 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

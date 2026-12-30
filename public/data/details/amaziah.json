@@ -3,7 +3,8 @@
   "id": 954,
   "period": 7,
   "title": {
-    "en": "Amaziah"
+    "en": "Amaziah",
+    "ka": "ამაცია"
   },
   "dates": {
     "en": "821&ndash;767 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "joash-or-jehoash",
       "title": {
-        "en": "Joash (or Jehoash)"
+        "en": "Joash (or Jehoash)",
+        "ka": "იოაში (ან იეჰოაში)"
       }
     },
     {
       "slug": "uzziah",
       "title": {
-        "en": "Uzziah"
+        "en": "Uzziah",
+        "ka": "უზია"
       }
     }
   ],

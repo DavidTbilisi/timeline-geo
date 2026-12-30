@@ -3,7 +3,8 @@
   "id": 1027,
   "period": 9,
   "title": {
-    "en": "Baptism of Christ"
+    "en": "Baptism of Christ",
+    "ka": "ქრისტეს ნათლობა"
   },
   "dates": {
     "en": "27 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "christs-early-ministry",
       "title": {
-        "en": "Christ's Early Ministry"
+        "en": "Christ's Early Ministry",
+        "ka": "ქრისტეს ადრეული მსახურება"
       }
     }
   ],

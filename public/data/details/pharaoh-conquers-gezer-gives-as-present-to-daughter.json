@@ -3,7 +3,8 @@
   "id": 856,
   "period": 6,
   "title": {
-    "en": "Pharaoh Conquers Gezer, Dowry for Daughter"
+    "en": "Pharaoh Conquers Gezer, Dowry for Daughter",
+    "ka": "ფარაონი იპყრობს გეზერს, მზითევი ასულისთვის"
   },
   "dates": {
     "en": "967 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "solomon-marries-daughter-of-pharaoh",
       "title": {
-        "en": "Solomon Marries Daughter of Pharaoh"
+        "en": "Solomon Marries Daughter of Pharaoh",
+        "ka": "სოლომონი ირთავს ფარაონის ასულს"
       }
     }
   ],

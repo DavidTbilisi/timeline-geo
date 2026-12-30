@@ -3,7 +3,8 @@
   "id": 538,
   "period": 8,
   "title": {
-    "en": "Artaxerxes I Decree"
+    "en": "Artaxerxes I Decree",
+    "ka": "არტაქსერქსე I-ის ბრძანებულება"
   },
   "dates": {
     "en": "457 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "artaxerxes-i",
       "title": {
-        "en": "Artaxerxes I"
+        "en": "Artaxerxes I",
+        "ka": "არტაქსერქსე I"
       }
     }
   ],

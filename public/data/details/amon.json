@@ -3,7 +3,8 @@
   "id": 424,
   "period": 7,
   "title": {
-    "en": "Amon"
+    "en": "Amon",
+    "ka": "ამონი"
   },
   "dates": {
     "en": "665&ndash;641 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "manasseh-king-of-judah",
       "title": {
-        "en": "Manasseh"
+        "en": "Manasseh",
+        "ka": "მანასე"
       }
     },
     {
       "slug": "josiah",
       "title": {
-        "en": "Josiah"
+        "en": "Josiah",
+        "ka": "იოშია"
       }
     }
   ],

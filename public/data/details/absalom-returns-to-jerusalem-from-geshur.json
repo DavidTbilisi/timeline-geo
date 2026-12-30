@@ -3,7 +3,8 @@
   "id": 843,
   "period": 6,
   "title": {
-    "en": "Absalom Returns to Jerusalem from Geshur"
+    "en": "Absalom Returns to Jerusalem from Geshur",
+    "ka": "აბესალომი გეშურიდან იერუსალიმში ბრუნდება"
   },
   "dates": {
     "en": "984 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "absalom",
       "title": {
-        "en": "Absalom"
+        "en": "Absalom",
+        "ka": "აბესალომი"
       }
     }
   ],

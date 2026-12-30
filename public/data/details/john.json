@@ -3,7 +3,8 @@
   "id": 1295,
   "period": 9,
   "title": {
-    "en": "John"
+    "en": "John",
+    "ka": "იოანე"
   },
   "dates": {
     "en": "11&ndash;99 <span>AD</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "1-john-written",
       "title": {
-        "en": "1 John Written"
+        "en": "1 John Written",
+        "ka": "იოანეს 1-ლი წერილის დაწერა"
       }
     },
     {
       "slug": "2-john-written",
       "title": {
-        "en": "2 John Written"
+        "en": "2 John Written",
+        "ka": "იოანეს მე-2 წერილის დაწერა"
       }
     },
     {
       "slug": "3-john-written",
       "title": {
-        "en": "3 John Written"
+        "en": "3 John Written",
+        "ka": "იოანეს მე-3 წერილის დაწერა"
       }
     },
     {
       "slug": "revelation-written",
       "title": {
-        "en": "Revelation Written"
+        "en": "Revelation Written",
+        "ka": "გამოცხადების დაწერა"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 756,
   "period": 5,
   "title": {
-    "en": "Ehud Slays King Eglon"
+    "en": "Ehud Slays King Eglon",
+    "ka": "ეჰუდი კლავს მეფე ეგლონს"
   },
   "dates": {
     "en": "1297 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ehud",
       "title": {
-        "en": "Ehud"
+        "en": "Ehud",
+        "ka": "ეჰუდი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 423,
   "period": 7,
   "title": {
-    "en": "Esarhaddon"
+    "en": "Esarhaddon",
+    "ka": "ასარჰადონი"
   },
   "dates": {
     "en": "711&ndash;669 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "sennacherib",
       "title": {
-        "en": "Sennacherib"
+        "en": "Sennacherib",
+        "ka": "სინაქერიბი"
       }
     },
     {
       "slug": "ashurbanipal",
       "title": {
-        "en": "Ashurbanipal"
+        "en": "Ashurbanipal",
+        "ka": "აშურბანიპალი"
       }
     },
     {
       "slug": "esarhaddon-assyria-invades-egypt",
       "title": {
-        "en": "Esarhaddon Assyria Invades Egypt"
+        "en": "Esarhaddon Assyria Invades Egypt",
+        "ka": "ასურეთის მეფე ასარჰადონი იჭრება ეგვიპტეში"
       }
     }
   ],

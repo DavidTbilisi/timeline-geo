@@ -3,7 +3,8 @@
   "id": 922,
   "period": 7,
   "title": {
-    "en": "Ahab and Naboth's Vineyard"
+    "en": "Ahab and Naboth's Vineyard",
+    "ka": "აქაბი და ნაბოთის ვენახი"
   },
   "dates": {
     "en": "855 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

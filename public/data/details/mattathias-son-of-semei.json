@@ -3,7 +3,8 @@
   "id": 555,
   "period": 8,
   "title": {
-    "en": "Mattathias"
+    "en": "Mattathias",
+    "ka": "მატათია"
   },
   "dates": {
     "en": "360&ndash;300 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "semei",
       "title": {
-        "en": "Semei"
+        "en": "Semei",
+        "ka": "სემეი"
       }
     },
     {
       "slug": "maath",
       "title": {
-        "en": "Maath"
+        "en": "Maath",
+        "ka": "მაათი"
       }
     }
   ],

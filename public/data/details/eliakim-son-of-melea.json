@@ -3,7 +3,8 @@
   "id": 888,
   "period": 7,
   "title": {
-    "en": "Eliakim"
+    "en": "Eliakim",
+    "ka": "ელიაკიმი"
   },
   "dates": {
     "en": "887&ndash;807 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "melea",
       "title": {
-        "en": "Melea"
+        "en": "Melea",
+        "ka": "მელეა"
       }
     },
     {
       "slug": "jonan-or-jonam",
       "title": {
-        "en": "Jonan (or Jonam)"
+        "en": "Jonan (or Jonam)",
+        "ka": "იონანი (ან იონამი)"
       }
     }
   ],

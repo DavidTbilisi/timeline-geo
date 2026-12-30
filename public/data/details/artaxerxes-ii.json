@@ -3,7 +3,8 @@
   "id": 543,
   "period": 8,
   "title": {
-    "en": "Artaxerxes II"
+    "en": "Artaxerxes II",
+    "ka": "არტაქსერქსე II"
   },
   "dates": {
     "en": "445&ndash;359 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "darius-ii",
       "title": {
-        "en": "Darius II"
+        "en": "Darius II",
+        "ka": "დარიოს II"
       }
     }
   ],

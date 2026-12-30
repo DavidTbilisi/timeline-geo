@@ -3,7 +3,8 @@
   "id": 551,
   "period": 8,
   "title": {
-    "en": "Juda (or Joda)"
+    "en": "Juda (or Joda)",
+    "ka": "იუდა (ან იოდა)"
   },
   "dates": {
     "en": "430&ndash;380 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "joanna-or-joanan",
       "title": {
-        "en": "Joanna (or Joanan)"
+        "en": "Joanna (or Joanan)",
+        "ka": "იოანა (ან იოანანი)"
       }
     },
     {
       "slug": "joseph-or-josech",
       "title": {
-        "en": "Joseph (or Josech)"
+        "en": "Joseph (or Josech)",
+        "ka": "იოსები (ან იოსექი)"
       }
     }
   ],

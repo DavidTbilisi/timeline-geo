@@ -3,7 +3,8 @@
   "id": 1221,
   "period": 10,
   "title": {
-    "en": "Paul's Journey to Rome"
+    "en": "Paul's Journey to Rome",
+    "ka": "პავლეს მგზავრობა რომში"
   },
   "dates": {
     "en": "60 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

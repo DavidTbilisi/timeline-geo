@@ -3,7 +3,8 @@
   "id": 650,
   "period": 3,
   "title": {
-    "en": "Sarah and Egyptian King"
+    "en": "Sarah and Egyptian King",
+    "ka": "სარა და ეგვიპტის მეფე"
   },
   "dates": {
     "en": "1871 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

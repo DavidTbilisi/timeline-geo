@@ -3,7 +3,8 @@
   "id": 1294,
   "period": 9,
   "title": {
-    "en": "Paul"
+    "en": "Paul",
+    "ka": "პავლე"
   },
   "dates": {
     "en": "14&ndash;67 <span>AD</span>"
@@ -18,157 +19,183 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     },
     {
       "slug": "conversion-of-paul",
       "title": {
-        "en": "Conversion of Paul"
+        "en": "Conversion of Paul",
+        "ka": "პავლეს მოქცევა"
       }
     },
     {
       "slug": "paul-in-damascus-and-arabia",
       "title": {
-        "en": "Paul in Damascus and Arabia"
+        "en": "Paul in Damascus and Arabia",
+        "ka": "პავლე დამასკოსა და არაბეთში"
       }
     },
     {
       "slug": "pauls-escape-from-damascus",
       "title": {
-        "en": "Paul's Escape from Damascus"
+        "en": "Paul's Escape from Damascus",
+        "ka": "პავლეს გაქცევა დამასკოდან"
       }
     },
     {
       "slug": "barnabas-and-pauls-mission-in-antioch",
       "title": {
-        "en": "Barnabas and Paul's Mission in Antioch"
+        "en": "Barnabas and Paul's Mission in Antioch",
+        "ka": "ბარნაბასა და პავლეს მისია ანტიოქიაში"
       }
     },
     {
       "slug": "barnabas-and-paul-take-famine-relief-to-jerusalem",
       "title": {
-        "en": "Barnabas and Paul take Famine Relief to Jerusalem"
+        "en": "Barnabas and Paul take Famine Relief to Jerusalem",
+        "ka": "ბარნაბასა და პავლეს შიმშილობის დროს შემწეობა მიაქვთ იერუსალიმში"
       }
     },
     {
       "slug": "pauls-first-missionary-journey-ending-in-antioch",
       "title": {
-        "en": "Paul's First Missionary Journey Ending in Antioch"
+        "en": "Paul's First Missionary Journey Ending in Antioch",
+        "ka": "პავლეს პირველი მისიონერული მოგზაურობა, სრულდება ანტიოქიაში"
       }
     },
     {
       "slug": "pauls-second-missionary-journey",
       "title": {
-        "en": "Paul's Second Missionary Journey"
+        "en": "Paul's Second Missionary Journey",
+        "ka": "პავლეს მეორე მისიონერული მოგზაურობა"
       }
     },
     {
       "slug": "paul-arrives-at-corinth",
       "title": {
-        "en": "Paul Arrives at Corinth"
+        "en": "Paul Arrives at Corinth",
+        "ka": "პავლე ჩადის კორინთოში"
       }
     },
     {
       "slug": "1-thessalonians-written",
       "title": {
-        "en": "1 Thessalonians Written"
+        "en": "1 Thessalonians Written",
+        "ka": "თესალონიკელთა მიმართ 1-ლი წერილის დაწერა"
       }
     },
     {
       "slug": "2-thessalonians-written",
       "title": {
-        "en": "2 Thessalonians Written"
+        "en": "2 Thessalonians Written",
+        "ka": "თესალონიკელთა მიმართ მე-2 წერილის დაწერა"
       }
     },
     {
       "slug": "end-of-pauls-second-missionary-journey",
       "title": {
-        "en": "End of Paul's Second Missionary Journey"
+        "en": "End of Paul's Second Missionary Journey",
+        "ka": "პავლეს მეორე მისიონერული მოგზაურობის დასასრული"
       }
     },
     {
       "slug": "pauls-third-missionary-journey",
       "title": {
-        "en": "Paul's Third Missionary Journey"
+        "en": "Paul's Third Missionary Journey",
+        "ka": "პავლეს მესამე მისიონერული მოგზაურობა"
       }
     },
     {
       "slug": "1-corinthians-written",
       "title": {
-        "en": "1 Corinthians Written"
+        "en": "1 Corinthians Written",
+        "ka": "კორინთელთა მიმართ 1-ლი წერილის დაწერა"
       }
     },
     {
       "slug": "2-corinthians-written",
       "title": {
-        "en": "2 Corinthians Written"
+        "en": "2 Corinthians Written",
+        "ka": "კორინთელთა მიმართ მე-2 წერილის დაწერა"
       }
     },
     {
       "slug": "romans-written",
       "title": {
-        "en": "Romans Written"
+        "en": "Romans Written",
+        "ka": "რომაელთა მიმართ წერილის დაწერა"
       }
     },
     {
       "slug": "paul-imprisoned-two-years-at-caesarea",
       "title": {
-        "en": "Paul Imprisoned Two Years at Caesarea"
+        "en": "Paul Imprisoned Two Years at Caesarea",
+        "ka": "პავლეს ორწლიანი პატიმრობა კესარიაში"
       }
     },
     {
       "slug": "pauls-journey-to-rome",
       "title": {
-        "en": "Paul's Journey to Rome"
+        "en": "Paul's Journey to Rome",
+        "ka": "პავლეს მგზავრობა რომში"
       }
     },
     {
       "slug": "ephesians-colossians-philemon-written",
       "title": {
-        "en": "Ephesians, Colossians, Philemon Written"
+        "en": "Ephesians, Colossians, Philemon Written",
+        "ka": "ეფესელთა, კოლასელთა და ფილიმონის მიმართ წერილების დაწერა"
       }
     },
     {
       "slug": "paul-imprisoned-in-rome-two-years",
       "title": {
-        "en": "Paul Imprisoned in Rome Two Years"
+        "en": "Paul Imprisoned in Rome Two Years",
+        "ka": "პავლეს ორწლიანი პატიმრობა რომში"
       }
     },
     {
       "slug": "philippians-written",
       "title": {
-        "en": "Philippians Written"
+        "en": "Philippians Written",
+        "ka": "ფილიპელთა მიმართ წერილის დაწერა"
       }
     },
     {
       "slug": "paul-travels-in-crete-asia-minor-and-macedonia",
       "title": {
-        "en": "Paul Travels in Crete, Asia Minor, and Macedonia"
+        "en": "Paul Travels in Crete, Asia Minor, and Macedonia",
+        "ka": "პავლე მოგზაურობს კრეტაზე, მცირე აზიასა და მაკედონიაში"
       }
     },
     {
       "slug": "1-timothy-written",
       "title": {
-        "en": "1 Timothy Written"
+        "en": "1 Timothy Written",
+        "ka": "ტიმოთეს მიმართ 1-ლი წერილის დაწერა"
       }
     },
     {
       "slug": "titus-written",
       "title": {
-        "en": "Titus Written"
+        "en": "Titus Written",
+        "ka": "ტიტეს მიმართ წერილის დაწერა"
       }
     },
     {
       "slug": "2-timothy-written",
       "title": {
-        "en": "2 Timothy Written"
+        "en": "2 Timothy Written",
+        "ka": "ტიმოთეს მიმართ მე-2 წერილის დაწერა"
       }
     },
     {
       "slug": "death-of-paul",
       "title": {
-        "en": "Death of Paul"
+        "en": "Death of Paul",
+        "ka": "პავლეს სიკვდილი"
       }
     }
   ],

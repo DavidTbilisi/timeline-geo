@@ -3,7 +3,8 @@
   "id": 1240,
   "period": 11,
   "title": {
-    "en": "Church of Thyatira, Age of Adversity"
+    "en": "Church of Thyatira, Age of Adversity",
+    "ka": "თიატირის ეკლესია, გაჭირვების ხანა"
   },
   "dates": {
     "en": "538&ndash;1798 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

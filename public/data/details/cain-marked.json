@@ -3,7 +3,8 @@
   "id": 664,
   "period": 1,
   "title": {
-    "en": "Cain Marked"
+    "en": "Cain Marked",
+    "ka": "კაენის ნიშანი"
   },
   "dates": {
     "en": "3825 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "cain",
       "title": {
-        "en": "Cain"
+        "en": "Cain",
+        "ka": "კაენი"
       }
     }
   ],

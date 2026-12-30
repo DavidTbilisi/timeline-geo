@@ -3,7 +3,8 @@
   "id": 1223,
   "period": 10,
   "title": {
-    "en": "Ephesians, Colossians, Philemon Written"
+    "en": "Ephesians, Colossians, Philemon Written",
+    "ka": "ეფესელთა, კოლასელთა და ფილიმონის მიმართ წერილების დაწერა"
   },
   "dates": {
     "en": "60&ndash;62 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

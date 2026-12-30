@@ -3,7 +3,8 @@
   "id": 680,
   "period": 3,
   "title": {
-    "en": "Abraham's Call to Sacrifice Isaac"
+    "en": "Abraham's Call to Sacrifice Isaac",
+    "ka": "აბრაამის მოწოდება ისაკის შესაწირად"
   },
   "dates": {
     "en": "1826 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

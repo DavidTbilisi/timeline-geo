@@ -3,7 +3,8 @@
   "id": 914,
   "period": 7,
   "title": {
-    "en": "Jehoshaphat Sends Levites Out to Teach the Law"
+    "en": "Jehoshaphat Sends Levites Out to Teach the Law",
+    "ka": "იოშაფატი ლევიანებს რჯულის სასწავლებლად აგზავნის"
   },
   "dates": {
     "en": "869 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jehoshaphat",
       "title": {
-        "en": "Jehoshaphat"
+        "en": "Jehoshaphat",
+        "ka": "იოშაფატი"
       }
     }
   ],

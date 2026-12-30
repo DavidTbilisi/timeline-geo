@@ -3,7 +3,8 @@
   "id": 915,
   "period": 7,
   "title": {
-    "en": "Gehazi"
+    "en": "Gehazi",
+    "ka": "გეხაზი"
   },
   "dates": {
     "en": "864&ndash;800 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

@@ -11,7 +11,8 @@
       "lamech"
     ],
     "title": {
-      "en": "Noah"
+      "en": "Noah",
+      "ka": "ნოე"
     },
     "dates": {
       "en": "2898–1948 BC (950)"
@@ -33,7 +34,8 @@
     "end": -2298,
     "type": "major",
     "title": {
-      "en": "Noah's Preaching"
+      "en": "Noah's Preaching",
+      "ka": "ნოეს ქადაგება"
     },
     "dates": {
       "en": "2418–2298 BC (120)"
@@ -59,7 +61,8 @@
       "noah"
     ],
     "title": {
-      "en": "Japheth"
+      "en": "Japheth",
+      "ka": "იაფეთი"
     },
     "dates": {
       "en": "2398–1798 BC (~600)"
@@ -85,7 +88,8 @@
       "noah"
     ],
     "title": {
-      "en": "Ham"
+      "en": "Ham",
+      "ka": "ქამი"
     },
     "dates": {
       "en": "2343–1743 BC (~600)"
@@ -111,7 +115,8 @@
       "noah"
     ],
     "title": {
-      "en": "Shem"
+      "en": "Shem",
+      "ka": "სემი"
     },
     "dates": {
       "en": "2396–1796 BC (600)"
@@ -133,7 +138,8 @@
     "end": -2297,
     "type": "major",
     "title": {
-      "en": "Flood"
+      "en": "Flood",
+      "ka": "წარღვნა"
     },
     "dates": {
       "en": "2298–2297 BC"
@@ -155,7 +161,8 @@
     "end": -2297,
     "type": "minor",
     "title": {
-      "en": "Ham's Sin and Curse"
+      "en": "Ham's Sin and Curse",
+      "ka": "ქამის ცოდვა და წყევლა"
     },
     "dates": {
       "en": "2297 BC"
@@ -180,7 +187,8 @@
       "shem"
     ],
     "title": {
-      "en": "Arphaxad"
+      "en": "Arphaxad",
+      "ka": "არფაქსადი"
     },
     "dates": {
       "en": "2296–1858 BC (438)"
@@ -205,7 +213,8 @@
       "ham"
     ],
     "title": {
-      "en": "Cush"
+      "en": "Cush",
+      "ka": "ქუში"
     },
     "dates": {
       "en": "2295–1898 BC"
@@ -226,7 +235,8 @@
     "end": -2280,
     "type": "minor",
     "title": {
-      "en": "Migration to Plain of Shinar"
+      "en": "Migration to Plain of Shinar",
+      "ka": "გადასახლება სენაარის ველზე"
     },
     "dates": {
       "en": "2280 BC"
@@ -251,7 +261,8 @@
       "cush"
     ],
     "title": {
-      "en": "Nimrod"
+      "en": "Nimrod",
+      "ka": "ნებროთი"
     },
     "dates": {
       "en": "2268–1868 BC (~400)"
@@ -277,7 +288,8 @@
       "arphaxad"
     ],
     "title": {
-      "en": "Salah"
+      "en": "Salah",
+      "ka": "სალა"
     },
     "dates": {
       "en": "2261–1828 BC"
@@ -302,7 +314,8 @@
       "salah"
     ],
     "title": {
-      "en": "Eber"
+      "en": "Eber",
+      "ka": "ებერი"
     },
     "dates": {
       "en": "2231–1767 BC"
@@ -323,7 +336,8 @@
     "end": -2200,
     "type": "minor",
     "title": {
-      "en": "Nimrod Founded Babylon"
+      "en": "Nimrod Founded Babylon",
+      "ka": "ნებროთი აარსებს ბაბილონს"
     },
     "dates": {
       "en": "2200 BC"
@@ -348,7 +362,8 @@
       "eber"
     ],
     "title": {
-      "en": "Peleg"
+      "en": "Peleg",
+      "ka": "ფალეგი"
     },
     "dates": {
       "en": "2197–1958 BC"
@@ -370,7 +385,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Tower of Babel, Division of Earth"
+      "en": "Tower of Babel, Division of Earth",
+      "ka": "ბაბილონის გოდოლი, ქვეყნის დაყოფა"
     },
     "dates": {
       "en": "2197 BC"
@@ -392,7 +408,8 @@
     "end": -2195,
     "type": "minor",
     "title": {
-      "en": "Nimrod Founded Nineveh"
+      "en": "Nimrod Founded Nineveh",
+      "ka": "ნებროთი აარსებს ნინევეს"
     },
     "dates": {
       "en": "2195 BC"
@@ -414,7 +431,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Job"
+      "en": "Job",
+      "ka": "იობი"
     },
     "dates": {
       "en": "2185–1945 BC (~240)"
@@ -440,7 +458,8 @@
       "peleg"
     ],
     "title": {
-      "en": "Reu"
+      "en": "Reu",
+      "ka": "რაგავი"
     },
     "dates": {
       "en": "2167–1928 BC"
@@ -465,7 +484,8 @@
       "reu"
     ],
     "title": {
-      "en": "Serug"
+      "en": "Serug",
+      "ka": "სერუქი"
     },
     "dates": {
       "en": "2135–1905 BC"
@@ -490,7 +510,8 @@
       "serug"
     ],
     "title": {
-      "en": "Nahor"
+      "en": "Nahor",
+      "ka": "ნაქორი"
     },
     "dates": {
       "en": "2105–1957 BC"
@@ -515,7 +536,8 @@
       "nahor"
     ],
     "title": {
-      "en": "Terah"
+      "en": "Terah",
+      "ka": "თარა"
     },
     "dates": {
       "en": "2076–1871 BC (205)"
@@ -540,7 +562,8 @@
       "terah"
     ],
     "title": {
-      "en": "Haran"
+      "en": "Haran",
+      "ka": "არანი"
     },
     "dates": {
       "en": "1949–1879 BC"

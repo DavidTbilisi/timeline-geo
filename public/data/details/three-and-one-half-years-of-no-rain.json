@@ -3,7 +3,8 @@
   "id": 916,
   "period": 7,
   "title": {
-    "en": "Three and One Half Years of No Rain"
+    "en": "Three and One Half Years of No Rain",
+    "ka": "სამწელიწადნახევარი უწვიმოდ"
   },
   "dates": {
     "en": "869&ndash;866 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elijah",
       "title": {
-        "en": "Elijah"
+        "en": "Elijah",
+        "ka": "ელია"
       }
     }
   ],

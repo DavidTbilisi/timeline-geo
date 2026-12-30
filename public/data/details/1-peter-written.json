@@ -3,7 +3,8 @@
   "id": 1227,
   "period": 10,
   "title": {
-    "en": "1 Peter Written"
+    "en": "1 Peter Written",
+    "ka": "პეტრეს 1-ლი წერილის დაწერა"
   },
   "dates": {
     "en": "63 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "peter",
       "title": {
-        "en": "Peter"
+        "en": "Peter",
+        "ka": "პეტრე"
       }
     }
   ],

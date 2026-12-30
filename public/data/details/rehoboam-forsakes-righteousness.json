@@ -3,7 +3,8 @@
   "id": 877,
   "period": 7,
   "title": {
-    "en": "Rehoboam Forsakes Righteousness"
+    "en": "Rehoboam Forsakes Righteousness",
+    "ka": "რობოამი ტოვებს სიმართლეს"
   },
   "dates": {
     "en": "928 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "rehoboam",
       "title": {
-        "en": "Rehoboam"
+        "en": "Rehoboam",
+        "ka": "რობოამი"
       }
     }
   ],

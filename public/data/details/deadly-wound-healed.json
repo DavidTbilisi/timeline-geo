@@ -3,7 +3,8 @@
   "id": 1244,
   "period": 13,
   "title": {
-    "en": "The Deadly Wound"
+    "en": "The Deadly Wound",
+    "ka": "სასიკვდილო ჭრილობა"
   },
   "dates": {
     "en": "1798&ndash;1929 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

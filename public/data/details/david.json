@@ -3,7 +3,8 @@
   "id": 788,
   "period": 6,
   "title": {
-    "en": "David"
+    "en": "David",
+    "ka": "დავითი"
   },
   "dates": {
     "en": "1040&ndash;970 <span>BC</span>"
@@ -18,37 +19,43 @@
     {
       "slug": "jesse",
       "title": {
-        "en": "Jesse"
+        "en": "Jesse",
+        "ka": "იესე"
       }
     },
     {
       "slug": "david-a-shepherd-boy",
       "title": {
-        "en": "David a Shepherd Boy"
+        "en": "David a Shepherd Boy",
+        "ka": "დავითი — მწყემსი ყმაწვილი"
       }
     },
     {
       "slug": "david-anointed-by-samuel",
       "title": {
-        "en": "David Anointed by Samuel"
+        "en": "David Anointed by Samuel",
+        "ka": "სამუელი სცხებს დავითს"
       }
     },
     {
       "slug": "david-slays-his-lions",
       "title": {
-        "en": "David Slays His Lions"
+        "en": "David Slays His Lions",
+        "ka": "დავითი კლავს ლომებს"
       }
     },
     {
       "slug": "david-plays-for-saul",
       "title": {
-        "en": "David Plays for Saul"
+        "en": "David Plays for Saul",
+        "ka": "დავითი უკრავს საულისთვის"
       }
     },
     {
       "slug": "david-and-goliath",
       "title": {
-        "en": "David and Goliath"
+        "en": "David and Goliath",
+        "ka": "დავითი და გოლიათი"
       }
     },
     {
@@ -60,25 +67,29 @@
     {
       "slug": "david-escapes-to-samuel",
       "title": {
-        "en": "David Escapes to Samuel"
+        "en": "David Escapes to Samuel",
+        "ka": "დავითი გარბის სამუელთან"
       }
     },
     {
       "slug": "david-goes-to-ahimelech-priest-at-nob",
       "title": {
-        "en": "David Goes to Ahimelech, Priest at Nob"
+        "en": "David Goes to Ahimelech, Priest at Nob",
+        "ka": "დავითი მიდის ნობში, მღვდელ ახიმელექთან"
       }
     },
     {
       "slug": "david-flees-to-gath-feigns-insanity",
       "title": {
-        "en": "David Flees to Gath, Feigns Insanity"
+        "en": "David Flees to Gath, Feigns Insanity",
+        "ka": "დავითი გარბის გათში და თავს იგიჟიანებს"
       }
     },
     {
       "slug": "david-in-cave-at-adullam",
       "title": {
-        "en": "David in Cave at Adullam"
+        "en": "David in Cave at Adullam",
+        "ka": "დავითი ადულამის გამოქვაბულში"
       }
     },
     {
@@ -90,133 +101,155 @@
     {
       "slug": "david-consults-ephod-flees-to-wilderness-of-ziph",
       "title": {
-        "en": "David Consults Ephod, Flees to Wilderness of Ziph"
+        "en": "David Consults Ephod, Flees to Wilderness of Ziph",
+        "ka": "დავითი ეკითხება ეფოდს, გარბის ზიფის უდაბნოში"
       }
     },
     {
       "slug": "philistine-invasion-while-saul-seeks-david",
       "title": {
-        "en": "Philistine Invasion While Saul Seeks David"
+        "en": "Philistine Invasion While Saul Seeks David",
+        "ka": "ფილისტიმელთა შემოსევა, სანამ საული დავითს დაეძებს"
       }
     },
     {
       "slug": "david-flees-to-en-gedi-clips-sauls-garment",
       "title": {
-        "en": "David Flees to En Gedi, Clips Saul's garment"
+        "en": "David Flees to En Gedi, Clips Saul's garment",
+        "ka": "დავითი გარბის ენ-გედში, ჭრის საულის სამოსის კალთას"
       }
     },
     {
       "slug": "david-flees-to-wilderness-of-paran",
       "title": {
-        "en": "David Flees to Wilderness of Paran"
+        "en": "David Flees to Wilderness of Paran",
+        "ka": "დავითი გარბის ფარანის უდაბნოში"
       }
     },
     {
       "slug": "david-marries-abigail",
       "title": {
-        "en": "David Marries Abigail"
+        "en": "David Marries Abigail",
+        "ka": "დავითი ირთავს აბიგაილს"
       }
     },
     {
       "slug": "david-spares-sauls-life-a-2nd-time",
       "title": {
-        "en": "David Spares Saul's Life a 2nd Time"
+        "en": "David Spares Saul's Life a 2nd Time",
+        "ka": "დავითი მეორედ ინდობს საულის სიცოცხლეს"
       }
     },
     {
       "slug": "david-received-ziklag-from-king-achish",
       "title": {
-        "en": "David Received Ziklag from King Achish"
+        "en": "David Received Ziklag from King Achish",
+        "ka": "დავითი იღებს ციკლაგს მეფე აქიშისგან"
       }
     },
     {
       "slug": "amnon",
       "title": {
-        "en": "Amnon"
+        "en": "Amnon",
+        "ka": "ამნონი"
       }
     },
     {
       "slug": "absalom",
       "title": {
-        "en": "Absalom"
+        "en": "Absalom",
+        "ka": "აბესალომი"
       }
     },
     {
       "slug": "david-king-over-united-israel",
       "title": {
-        "en": "David King over United Israel"
+        "en": "David King over United Israel",
+        "ka": "დავითი — გაერთიანებული ისრაელის მეფე"
       }
     },
     {
       "slug": "david-conquers-jerusalem-from-jebusites",
       "title": {
-        "en": "David Conquers Jerusalem from Jebusites"
+        "en": "David Conquers Jerusalem from Jebusites",
+        "ka": "დავითი იებუსელებისგან იღებს იერუსალიმს"
       }
     },
     {
       "slug": "david-defeats-enemies-extends-territory",
       "title": {
-        "en": "David Defeats Enemies, Extends Territory"
+        "en": "David Defeats Enemies, Extends Territory",
+        "ka": "დავითი ამარცხებს მტრებს და აფართოებს სამეფოს"
       }
     },
     {
       "slug": "david-lays-plans-for-the-temple",
       "title": {
-        "en": "David Lays Plans for the Temple"
+        "en": "David Lays Plans for the Temple",
+        "ka": "დავითი გეგმავს ტაძრის აშენებას"
       }
     },
     {
       "slug": "david-shows-kindness-to-mephibosheth",
       "title": {
-        "en": "David Shows Kindness to Mephibosheth"
+        "en": "David Shows Kindness to Mephibosheth",
+        "ka": "დავითი წყალობას უწევს მეფიბოშეთს"
       }
     },
     {
       "slug": "davids-adultery-with-bathsheba",
       "title": {
-        "en": "David's Adultery with Bathsheba"
+        "en": "David's Adultery with Bathsheba",
+        "ka": "დავითის მრუშობა ბერსაბესთან"
       }
     },
     {
       "slug": "david-rebuked-by-nathan",
       "title": {
-        "en": "David Rebuked by Nathan"
+        "en": "David Rebuked by Nathan",
+        "ka": "ნათანი ამხელს დავითს"
       }
     },
     {
       "slug": "davids-child-from-adultery-dies-1st-judgment",
       "title": {
-        "en": "David's Child from Adultery Dies, 1st Judgment"
+        "en": "David's Child from Adultery Dies, 1st Judgment",
+        "ka": "კვდება დავითის მრუშობით შობილი შვილი, პირველი სასჯელი"
       }
     },
     {
       "slug": "david-wrote-psalm-32",
       "title": {
-        "en": "David Wrote Psalm 32"
+        "en": "David Wrote Psalm 32",
+        "ka": "დავითი წერს 32-ე ფსალმუნს"
       }
     },
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     },
     {
       "slug": "david-flees-jerusalem",
       "title": {
-        "en": "David Flees Jerusalem"
+        "en": "David Flees Jerusalem",
+        "ka": "დავითი გარბის იერუსალიმიდან"
       }
     },
     {
       "slug": "david-numbers-israel",
       "title": {
-        "en": "David Numbers Israel"
+        "en": "David Numbers Israel",
+        "ka": "დავითი აღრიცხავს ისრაელს"
       }
     },
     {
       "slug": "rebellion-of-adonijah-4th-judgment",
       "title": {
-        "en": "Rebellion of Adonijah, 4th Judgment"
+        "en": "Rebellion of Adonijah, 4th Judgment",
+        "ka": "ადონიას ამბოხი, მეოთხე სასჯელი"
       }
     }
   ],

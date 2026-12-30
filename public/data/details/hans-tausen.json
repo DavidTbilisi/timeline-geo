@@ -3,7 +3,8 @@
   "id": 1328,
   "period": 11,
   "title": {
-    "en": "Hans Tausen "
+    "en": "Hans Tausen ",
+    "ka": "ჰანს ტაუსენი"
   },
   "dates": {
     "en": "1494&ndash;1561 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

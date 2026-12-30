@@ -3,7 +3,8 @@
   "id": 711,
   "period": 3,
   "title": {
-    "en": "Joseph's Dreams"
+    "en": "Joseph's Dreams",
+    "ka": "იოსების სიზმრები"
   },
   "dates": {
     "en": "1678 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

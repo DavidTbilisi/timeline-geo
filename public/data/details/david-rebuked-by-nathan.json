@@ -3,7 +3,8 @@
   "id": 835,
   "period": 6,
   "title": {
-    "en": "David Rebuked by Nathan"
+    "en": "David Rebuked by Nathan",
+    "ka": "ნათანი ამხელს დავითს"
   },
   "dates": {
     "en": "991 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

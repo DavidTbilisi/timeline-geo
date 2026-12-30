@@ -3,7 +3,8 @@
   "id": 531,
   "period": 8,
   "title": {
-    "en": "Queen Vashti  Falls into Disfavor"
+    "en": "Queen Vashti  Falls into Disfavor",
+    "ka": "დედოფალი ვაშთი კარგავს მეფის წყალობას"
   },
   "dates": {
     "en": "483 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "xerxes-i",
       "title": {
-        "en": "Xerxes I"
+        "en": "Xerxes I",
+        "ka": "ქსერქსე I"
       }
     }
   ],

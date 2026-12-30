@@ -3,7 +3,8 @@
   "id": 677,
   "period": 2,
   "title": {
-    "en": "Ham"
+    "en": "Ham",
+    "ka": "ქამი"
   },
   "dates": {
     "en": "2343&ndash;1743 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "noah",
       "title": {
-        "en": "Noah"
+        "en": "Noah",
+        "ka": "ნოე"
       }
     },
     {
       "slug": "hams-sin-and-curse",
       "title": {
-        "en": "Ham's Sin and Curse"
+        "en": "Ham's Sin and Curse",
+        "ka": "ქამის ცოდვა და წყევლა"
       }
     },
     {
       "slug": "cush",
       "title": {
-        "en": "Cush"
+        "en": "Cush",
+        "ka": "ქუში"
       }
     }
   ],

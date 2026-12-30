@@ -3,7 +3,8 @@
   "id": 670,
   "period": 1,
   "title": {
-    "en": "Enoch"
+    "en": "Enoch",
+    "ka": "ენოქი"
   },
   "dates": {
     "en": "3332&ndash;2967 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "jared",
       "title": {
-        "en": "Jared"
+        "en": "Jared",
+        "ka": "იარედი"
       }
     },
     {
       "slug": "methuselah",
       "title": {
-        "en": "Methuselah"
+        "en": "Methuselah",
+        "ka": "მათუსალა"
       }
     },
     {
       "slug": "enochs-prophetic-ministry",
       "title": {
-        "en": "Enoch's Prophetic Ministry"
+        "en": "Enoch's Prophetic Ministry",
+        "ka": "ენოქის წინასწარმეტყველური მსახურება"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 443,
   "period": 7,
   "title": {
-    "en": "Jehoiakim"
+    "en": "Jehoiakim",
+    "ka": "იეჰოიაკიმი"
   },
   "dates": {
     "en": "634&ndash;598 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "josiah",
       "title": {
-        "en": "Josiah"
+        "en": "Josiah",
+        "ka": "იოშია"
       }
     },
     {
       "slug": "jehoiachin",
       "title": {
-        "en": "Jehoiachin"
+        "en": "Jehoiachin",
+        "ka": "იეჰოიაქინი"
       }
     }
   ],

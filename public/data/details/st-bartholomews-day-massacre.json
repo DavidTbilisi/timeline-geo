@@ -3,7 +3,8 @@
   "id": 1379,
   "period": 12,
   "title": {
-    "en": "St. Bartholomew's Day Massacre "
+    "en": "St. Bartholomew's Day Massacre ",
+    "ka": "ბართლომეს ღამე"
   },
   "dates": {
     "en": "1572 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

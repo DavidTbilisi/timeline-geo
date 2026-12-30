@@ -3,7 +3,8 @@
   "id": 924,
   "period": 7,
   "title": {
-    "en": "Ahab Battles with Jehoshaphat Against Syrians"
+    "en": "Ahab Battles with Jehoshaphat Against Syrians",
+    "ka": "აქაბი და იოშაფატი ებრძვიან სირიელებს"
   },
   "dates": {
     "en": "853 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

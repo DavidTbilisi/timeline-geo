@@ -3,7 +3,8 @@
   "id": 731,
   "period": 4,
   "title": {
-    "en": "Moses Flees"
+    "en": "Moses Flees",
+    "ka": "მოსეს გაქცევა"
   },
   "dates": {
     "en": "1486 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "moses",
       "title": {
-        "en": "Moses"
+        "en": "Moses",
+        "ka": "მოსე"
       }
     }
   ],

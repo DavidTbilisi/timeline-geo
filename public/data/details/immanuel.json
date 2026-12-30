@@ -3,7 +3,8 @@
   "id": 993,
   "period": 7,
   "title": {
-    "en": "Immanuel"
+    "en": "Immanuel",
+    "ka": "ემანუელი"
   },
   "dates": {
     "en": "734 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahaz",
       "title": {
-        "en": "Ahaz"
+        "en": "Ahaz",
+        "ka": "ახაზი"
       }
     }
   ],

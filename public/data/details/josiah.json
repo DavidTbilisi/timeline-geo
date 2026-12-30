@@ -3,7 +3,8 @@
   "id": 433,
   "period": 7,
   "title": {
-    "en": "Josiah"
+    "en": "Josiah",
+    "ka": "იოშია"
   },
   "dates": {
     "en": "649&ndash;609 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "amon",
       "title": {
-        "en": "Amon"
+        "en": "Amon",
+        "ka": "ამონი"
       }
     },
     {
       "slug": "jehoiakim",
       "title": {
-        "en": "Jehoiakim"
+        "en": "Jehoiakim",
+        "ka": "იეჰოიაკიმი"
       }
     },
     {
       "slug": "josiah-consecrates-himself-to-god",
       "title": {
-        "en": "Josiah Consecrates Himself to God"
+        "en": "Josiah Consecrates Himself to God",
+        "ka": "იოშია თავს უძღვნის ღმერთს"
       }
     },
     {
       "slug": "jehoahaz-son-of-josiah",
       "title": {
-        "en": "Jehoahaz"
+        "en": "Jehoahaz",
+        "ka": "იეჰოახაზი"
       }
     },
     {
@@ -48,7 +53,8 @@
     {
       "slug": "josiah-finds-law-keeps-passover",
       "title": {
-        "en": "Josiah Finds Law, Keeps Passover"
+        "en": "Josiah Finds Law, Keeps Passover",
+        "ka": "იოშია პოულობს რჯულის წიგნს, აღნიშნავს პასექს"
       }
     }
   ],

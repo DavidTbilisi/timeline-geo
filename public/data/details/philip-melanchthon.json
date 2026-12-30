@@ -3,7 +3,8 @@
   "id": 1330,
   "period": 11,
   "title": {
-    "en": "Philipp Melanchthon "
+    "en": "Philipp Melanchthon ",
+    "ka": "ფილიპ მელანხთონი"
   },
   "dates": {
     "en": "1497&ndash;1560 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 700,
   "period": 3,
   "title": {
-    "en": "Jacob Finishes Next 7 Years for Laban"
+    "en": "Jacob Finishes Next 7 Years for Laban",
+    "ka": "იაკობი ასრულებს მომდევნო 7 წელს ლაბანთან"
   },
   "dates": {
     "en": "1695 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

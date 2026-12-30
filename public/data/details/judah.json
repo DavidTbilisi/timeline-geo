@@ -3,7 +3,8 @@
   "id": 695,
   "period": 3,
   "title": {
-    "en": "Judah"
+    "en": "Judah",
+    "ka": "იუდა"
   },
   "dates": {
     "en": "1698&ndash;1598 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     },
     {
       "slug": "judah-leaves-marries-a-canaanite",
       "title": {
-        "en": "Judah Leaves, Marries a Canaanite"
+        "en": "Judah Leaves, Marries a Canaanite",
+        "ka": "იუდა მიდის და ქანაანელ ქალს ირთავს"
       }
     },
     {
       "slug": "judah-impregnates-tamar",
       "title": {
-        "en": "Judah Impregnates Tamar "
+        "en": "Judah Impregnates Tamar ",
+        "ka": "თამარი ორსულდება იუდასგან"
       }
     },
     {
       "slug": "pharez-or-perez",
       "title": {
-        "en": "Pharez (or Perez)"
+        "en": "Pharez (or Perez)",
+        "ka": "ფარეზი (ან ფერეცი)"
       }
     }
   ],

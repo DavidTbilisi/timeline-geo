@@ -3,7 +3,8 @@
   "id": 911,
   "period": 7,
   "title": {
-    "en": "Asa Contracts Disease in His Feet"
+    "en": "Asa Contracts Disease in His Feet",
+    "ka": "ასა ფეხებით ავადდება"
   },
   "dates": {
     "en": "872 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "asa",
       "title": {
-        "en": "Asa"
+        "en": "Asa",
+        "ka": "ასა"
       }
     }
   ],

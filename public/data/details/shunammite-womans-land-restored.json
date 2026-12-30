@@ -3,7 +3,8 @@
   "id": 944,
   "period": 7,
   "title": {
-    "en": "Shunammite Woman's Land Restored"
+    "en": "Shunammite Woman's Land Restored",
+    "ka": "შუნემელ ქალს მიწას უბრუნებენ"
   },
   "dates": {
     "en": "832 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

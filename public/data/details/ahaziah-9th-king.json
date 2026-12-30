@@ -3,7 +3,8 @@
   "id": 905,
   "period": 7,
   "title": {
-    "en": "Ahaziah"
+    "en": "Ahaziah",
+    "ka": "ახაზია"
   },
   "dates": {
     "en": "878&ndash;852 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     },
     {
       "slug": "joram",
       "title": {
-        "en": "Joram"
+        "en": "Joram",
+        "ka": "იორამი"
       }
     }
   ],

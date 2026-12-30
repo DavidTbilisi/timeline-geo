@@ -3,7 +3,8 @@
   "id": 603,
   "period": 3,
   "title": {
-    "en": "Esau Marries Two Wives"
+    "en": "Esau Marries Two Wives",
+    "ka": "ესავი ორ ცოლს ირთავს"
   },
   "dates": {
     "en": "1746 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "esau",
       "title": {
-        "en": "Esau"
+        "en": "Esau",
+        "ka": "ესავი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 850,
   "period": 6,
   "title": {
-    "en": "Rehoboam"
+    "en": "Rehoboam",
+    "ka": "რობოამი"
   },
   "dates": {
     "en": "972&ndash;913 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     },
     {
       "slug": "rehoboam-forsakes-righteousness",
       "title": {
-        "en": "Rehoboam Forsakes Righteousness"
+        "en": "Rehoboam Forsakes Righteousness",
+        "ka": "რობოამი ტოვებს სიმართლეს"
       }
     },
     {
       "slug": "solomons-temple-sacked-by-shishak",
       "title": {
-        "en": "Solomon's Temple Sacked by Shishak"
+        "en": "Solomon's Temple Sacked by Shishak",
+        "ka": "შიშაკი ძარცვავს სოლომონის ტაძარს"
       }
     },
     {
       "slug": "abijah",
       "title": {
-        "en": "Abijah"
+        "en": "Abijah",
+        "ka": "აბია"
       }
     }
   ],

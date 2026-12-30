@@ -3,7 +3,8 @@
   "id": 497,
   "period": 8,
   "title": {
-    "en": "Belshazzar King - Babylon Waning"
+    "en": "Belshazzar King - Babylon Waning",
+    "ka": "მეფე ბელშაცარი — ბაბილონის დაისი"
   },
   "dates": {
     "en": "553&ndash;539 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "belshazzar",
       "title": {
-        "en": "Belshazzar"
+        "en": "Belshazzar",
+        "ka": "ბელშაცარი"
       }
     }
   ],

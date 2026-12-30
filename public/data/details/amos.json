@@ -3,7 +3,8 @@
   "id": 567,
   "period": 8,
   "title": {
-    "en": "Amos"
+    "en": "Amos",
+    "ka": "ამოსი"
   },
   "dates": {
     "en": "230&ndash;170 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "naum-or-nahum",
       "title": {
-        "en": "Naum (or Nahum)"
+        "en": "Naum (or Nahum)",
+        "ka": "ნაუმი"
       }
     },
     {
       "slug": "mattathias-son-of-amos",
       "title": {
-        "en": "Mattathias"
+        "en": "Mattathias",
+        "ka": "მატათია"
       }
     }
   ],

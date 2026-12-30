@@ -3,7 +3,8 @@
   "id": 435,
   "period": 7,
   "title": {
-    "en": "Jeremiah"
+    "en": "Jeremiah",
+    "ka": "იერემია"
   },
   "dates": {
     "en": "643&ndash;570 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "hilkiah",
       "title": {
-        "en": "Hilkiah"
+        "en": "Hilkiah",
+        "ka": "ხილკია"
       }
     }
   ],

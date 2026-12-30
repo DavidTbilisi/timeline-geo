@@ -3,7 +3,8 @@
   "id": 610,
   "period": 8,
   "title": {
-    "en": "Eliakim"
+    "en": "Eliakim",
+    "ka": "ელიაკიმი"
   },
   "dates": {
     "en": "455&ndash;392 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "abiud",
       "title": {
-        "en": "Abiud"
+        "en": "Abiud",
+        "ka": "აბიუდი"
       }
     },
     {
       "slug": "azor",
       "title": {
-        "en": "Azor"
+        "en": "Azor",
+        "ka": "აზორი"
       }
     }
   ],

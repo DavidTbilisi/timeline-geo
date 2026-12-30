@@ -3,7 +3,8 @@
   "id": 1353,
   "period": 12,
   "title": {
-    "en": "Marburg Colloquy "
+    "en": "Marburg Colloquy ",
+    "ka": "მარბურგის დისპუტი"
   },
   "dates": {
     "en": "1529 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

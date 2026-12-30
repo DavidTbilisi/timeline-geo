@@ -3,10 +3,12 @@
   "id": 1367,
   "period": 12,
   "title": {
-    "en": "The Jesuits "
+    "en": "The Jesuits ",
+    "ka": "იეზუიტები"
   },
   "dates": {
-    "en": "1540&ndash;Future"
+    "en": "1540&ndash;Future",
+    "ka": "1540–მომავალი"
   },
   "description": {
     "en": "Founded by Ignatius in 1540 as a male religious order under the Roman Catholic Church."
@@ -18,7 +20,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

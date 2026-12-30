@@ -3,7 +3,8 @@
   "id": 675,
   "period": 2,
   "title": {
-    "en": "Noah's Preaching"
+    "en": "Noah's Preaching",
+    "ka": "ნოეს ქადაგება"
   },
   "dates": {
     "en": "2418&ndash;2298 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "noah",
       "title": {
-        "en": "Noah"
+        "en": "Noah",
+        "ka": "ნოე"
       }
     }
   ],

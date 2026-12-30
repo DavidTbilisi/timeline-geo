@@ -3,10 +3,12 @@
   "id": 1257,
   "period": 13,
   "title": {
-    "en": "Imprisonment of Satan on Earth / Judgment by Saints in Heaven "
+    "en": "Imprisonment of Satan on Earth / Judgment by Saints in Heaven ",
+    "ka": "სატანის შებორკვა დედამიწაზე / წმინდანთა სამსჯავრო ზეცაში"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი (1000)"
   },
   "description": {
     "en": "Millennium means &#34;1,000 years.&#34;  It is a period of time in Revelation 20 marked by two resurrections. The righteous dead are resurrected and join the righteous living in heaven. Satan is bound to the earth. The wicked rise at the end to be judged."
@@ -18,7 +20,8 @@
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     }
   ],

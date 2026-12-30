@@ -3,7 +3,8 @@
   "id": 1234,
   "period": 10,
   "title": {
-    "en": "2 John Written"
+    "en": "2 John Written",
+    "ka": "იოანეს მე-2 წერილის დაწერა"
   },
   "dates": {
     "en": "91 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "john",
       "title": {
-        "en": "John"
+        "en": "John",
+        "ka": "იოანე"
       }
     }
   ],

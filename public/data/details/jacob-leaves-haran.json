@@ -3,7 +3,8 @@
   "id": 705,
   "period": 3,
   "title": {
-    "en": "Jacob Leaves Haran"
+    "en": "Jacob Leaves Haran",
+    "ka": "იაკობი ტოვებს ხარანს"
   },
   "dates": {
     "en": "1689 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

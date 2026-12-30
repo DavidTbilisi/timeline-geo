@@ -3,7 +3,8 @@
   "id": 780,
   "period": 5,
   "title": {
-    "en": "Samuel Judges Israel"
+    "en": "Samuel Judges Israel",
+    "ka": "სამუელი განსჯის ისრაელს"
   },
   "dates": {
     "en": "1143&ndash;1055 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "samuel",
       "title": {
-        "en": "Samuel"
+        "en": "Samuel",
+        "ka": "სამუელი"
       }
     }
   ],

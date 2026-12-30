@@ -3,10 +3,12 @@
   "id": 1260,
   "period": 13,
   "title": {
-    "en": "Wicked are Destroyed Forever "
+    "en": "Wicked are Destroyed Forever ",
+    "ka": "ბოროტეულთა სამუდამო განადგურება"
   },
   "dates": {
-    "en": "<span class=\"small\">After Millenium</span>"
+    "en": "<span class=\"small\">After Millenium</span>",
+    "ka": "ათასწლეულის შემდეგ"
   },
   "description": {
     "en": "After the great white throne judgment at the end of the 1,000 years the wicked are destroyed. Fire comes down from heaven and consumes them. This lake of fire is spoken of as the second death and is eternal."
@@ -18,7 +20,8 @@
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     }
   ],

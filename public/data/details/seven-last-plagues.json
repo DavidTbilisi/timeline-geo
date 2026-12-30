@@ -3,10 +3,12 @@
   "id": 1252,
   "period": 13,
   "title": {
-    "en": "Seven Last Plagues "
+    "en": "Seven Last Plagues ",
+    "ka": "შვიდი უკანასკნელი სასჯელი"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "The seven last plagues spoken in Revelation 15 and 16 are God&#39;s divine wrath on unrepentant sinners who refuse His mercy. They fall after the close of probation and before Christ&#39;s second coming in a relatively short period of time in the future."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

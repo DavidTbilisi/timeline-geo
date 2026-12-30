@@ -3,7 +3,8 @@
   "id": 1239,
   "period": 10,
   "title": {
-    "en": "Church of Pergamos, Age of Popularity"
+    "en": "Church of Pergamos, Age of Popularity",
+    "ka": "პერგამონის ეკლესია, პოპულარობის ხანა"
   },
   "dates": {
     "en": "313&ndash;538 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

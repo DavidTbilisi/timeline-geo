@@ -3,7 +3,8 @@
   "id": 682,
   "period": 3,
   "title": {
-    "en": "Famine in the Land"
+    "en": "Famine in the Land",
+    "ka": "შიმშილობა ქვეყანაში"
   },
   "dates": {
     "en": "1748 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "isaac",
       "title": {
-        "en": "Isaac"
+        "en": "Isaac",
+        "ka": "ისაკი"
       }
     }
   ],

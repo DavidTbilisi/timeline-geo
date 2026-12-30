@@ -45,9 +45,9 @@ test.describe('Explorer view', () => {
     // Moses 1526–1406 BC: the bar's width is his 120 years.
     const perYear = (await moses.boundingBox())!.width / 120
     await moses.hover({ position: { x: 1, y: 24 } })
-    await expect(age).toHaveText(/Moses.*\b0\b.*1526/)
+    await expect(age).toHaveText(/მოსე.*\b0\b.*1526/)
     await moses.hover({ position: { x: 45.5 * perYear, y: 24 } })
-    await expect(age).toHaveText(/Moses.*\b45\b.*1481/)
+    await expect(age).toHaveText(/მოსე.*\b45\b.*1481/)
     await page.mouse.move(0, 0)
     await expect(age).toHaveCount(0)
   })
@@ -58,7 +58,7 @@ test.describe('Explorer view', () => {
     await moses.click()
     await expect(moses).toHaveClass(/is-selected/)
     await expect(page.locator('.tlx-point.is-selected')).toHaveCount(0)
-    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText(/Moses|მოსე/)
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('მოსე')
   })
 
   test('an event that lasts for years is an event, not a person', async ({ page }) => {
@@ -180,17 +180,17 @@ test.describe('Explorer view', () => {
     await moses.scrollIntoViewIfNeeded()
     await moses.click()
     // Amram is the parent with an entry; Miriam and Aaron share him.
-    await expect(page.locator('[data-testid="explorer-family-list"] li')).toHaveText([/Amram/, /Miriam/, /Aaron/])
+    await expect(page.locator('[data-testid="explorer-family-list"] li')).toHaveText([/ამრამი/, /მირიამი/, /აარონი/])
     await expect(page.locator('.tlx-person.is-family')).toHaveCount(3)
 
     await page.click('[data-testid="explorer-family-open"]')
-    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Moses/)
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/მოსე/)
     await page.click('.tlx-tree-row [data-slug="aaron"]')
-    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/Aaron/)
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/აარონი/)
     // Aaron's son is in the row after his own.
     await expect(page.locator('.tlx-tree').last().locator('[data-slug="eleazar"]')).toHaveCount(1)
     await page.click('[data-testid="explorer-notes-action"]')
-    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Aaron')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('აარონი')
   })
 
   test('the full genealogy lists every recorded generation and follows the person picked in it', async ({ page }) => {
@@ -200,10 +200,10 @@ test.describe('Explorer view', () => {
     await page.click('[data-testid="explorer-family-open"]')
     await page.click('[data-testid="explorer-genealogy-open"]')
     await expect(page).toHaveURL(/view=genealogy&q=moses$/)
-    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')).toHaveText(['Amram'])
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')).toHaveText(['ამრამი'])
     // The tree stays beside the page; a sibling picked in it becomes the page's person.
     await page.click('.tlx-tree-row [data-slug="aaron"]')
-    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('Aaron')
+    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('აარონი')
     await expect(page.locator('[data-testid="explorer-genealogy-descendants"] [data-slug="eleazar"]')).toHaveCount(1)
 
     // A long line in another period, opened from its link alone.
@@ -214,15 +214,15 @@ test.describe('Explorer view', () => {
     // Jacob's dates end with his age, "(147)": the table leaves it to the column beside them.
     await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '(147)' })).toHaveCount(0)
     await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '147' })).toHaveCount(1)
-    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/David/)
+    await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/დავითი/)
     // Jesse belongs to the period before: the page moves there with him.
     await ancestors.first().click()
     await expect(page).toHaveURL(/\/explore\/the-judges\?view=genealogy&q=jesse$/)
-    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('Jesse')
+    await expect(page.locator('[data-testid="explorer-genealogy"] h2')).toHaveText('იესე')
     // Back to details returns to the timeline with him selected.
     await page.click('[data-testid="explorer-notes-action"]')
     await expect(page).toHaveURL(/\/explore\/the-judges$/)
-    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Jesse')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('იესე')
   })
 
   test('on a phone the navigation is a drawer and the details follow the canvas', async ({ page }) => {
@@ -335,11 +335,11 @@ test.describe('Explorer view', () => {
     await expect(page).toHaveURL(/view=search&q=Moses/)
     await expect(page.locator('.tlx-results li')).toHaveCount(4)
     // The first result fills the details panel.
-    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('Moses')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).toHaveText('მოსე')
     await page.click('[data-testid="explorer-search-people"]')
     await expect(page.locator('.tlx-results li')).toHaveCount(1)
     await page.click('[data-testid="explorer-search-events"]')
-    await expect(page.locator('[data-testid="explorer-details"] h2')).not.toHaveText('Moses')
+    await expect(page.locator('[data-testid="explorer-details"] h2')).not.toHaveText('მოსე')
     await page.click('.tlx-result-view >> nth=0')
     await expect(page).toHaveURL(/\/explore\/egypt-to-canaan$/)
     await expect(page.locator('.tlx-point.is-selected')).toHaveCount(1)
@@ -387,7 +387,7 @@ test.describe('Explorer view on a touch screen', () => {
     // Moses 1526–1406 BC: the bar's width is his 120 years.
     const perYear = (await moses.boundingBox())!.width / 120
     await moses.tap({ position: { x: 45.5 * perYear, y: 24 } })
-    await expect(age).toHaveText(/Moses.*\b45\b.*1481/)
+    await expect(age).toHaveText(/მოსე.*\b45\b.*1481/)
     await expect(moses).toHaveClass(/is-selected/)
     await page.locator('.tlx-band > .tlx-label').first().tap()
     await expect(age).toHaveCount(0)

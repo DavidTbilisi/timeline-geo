@@ -3,7 +3,8 @@
   "id": 541,
   "period": 8,
   "title": {
-    "en": "Nehemiah's 1st Term"
+    "en": "Nehemiah's 1st Term",
+    "ka": "ნეემიას პირველი ვადა"
   },
   "dates": {
     "en": "444&ndash;432 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "nehemiah",
       "title": {
-        "en": "Nehemiah"
+        "en": "Nehemiah",
+        "ka": "ნეემია"
       }
     }
   ],

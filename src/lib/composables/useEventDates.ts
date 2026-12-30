@@ -12,10 +12,11 @@ import { formatDateRange } from '../layout'
 export function useEventDates() {
   const { locale, t } = useI18n()
   const { pick } = useLocalized()
-  return (event: Pick<TimelineEventInput, 'start' | 'end' | 'type' | 'dates'>): string => {
+  // A detail record has a label but no years, so the years are optional here.
+  return (event: Pick<TimelineEventInput, 'dates'> & Partial<Pick<TimelineEventInput, 'start' | 'end' | 'type'>>): string => {
     const labels = { bc: t('timeline.bc'), ad: t('timeline.ad') }
     const entry = pick(event.dates)
-    if (!entry) return formatDateRange(event.start, event.end, labels, { showDuration: event.type === 'major' })
+    if (!entry) return event.start == null || event.end == null ? '' : formatDateRange(event.start, event.end, labels, { showDuration: event.type === 'major' })
     return entry.locale === locale.value ? entry.text : localizeEraTokens(entry.text, labels)
   }
 }

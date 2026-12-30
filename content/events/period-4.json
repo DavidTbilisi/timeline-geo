@@ -7,7 +7,8 @@
     "end": -1650,
     "type": "minor",
     "title": {
-      "en": "Joseph and End of 7 Year Drought"
+      "en": "Joseph and End of 7 Year Drought",
+      "ka": "იოსები და შვიდწლიანი გვალვის დასასრული"
     },
     "dates": {
       "en": "1651 BC"
@@ -32,7 +33,8 @@
       "pharez-or-perez"
     ],
     "title": {
-      "en": "Esrom (or Hezron)"
+      "en": "Esrom (or Hezron)",
+      "ka": "ესრომი (ან ხეცრონი)"
     },
     "dates": {
       "en": "1588–1498 BC"
@@ -57,7 +59,8 @@
       "esrom-or-hezron"
     ],
     "title": {
-      "en": "Aram (or Ram)"
+      "en": "Aram (or Ram)",
+      "ka": "არამი (ან რამი)"
     },
     "dates": {
       "en": "1518–1438 BC"
@@ -82,7 +85,8 @@
       "aram-or-ram"
     ],
     "title": {
-      "en": "Aminadab (or Amminidab)"
+      "en": "Aminadab (or Amminidab)",
+      "ka": "ამინადაბი"
     },
     "dates": {
       "en": "1448–1358 BC"
@@ -104,7 +108,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Amram"
+      "en": "Amram",
+      "ka": "ამრამი"
     },
     "dates": {
       "en": "1582–1445 BC"
@@ -125,7 +130,8 @@
     "end": -1561,
     "type": "minor",
     "title": {
-      "en": "Egyptians Drive out Hyksos, New Kingdom Egyptian"
+      "en": "Egyptians Drive out Hyksos, New Kingdom Egyptian",
+      "ka": "ეგვიპტელები აძევებენ ჰიქსოსებს, ეგვიპტის ახალი სამეფო"
     },
     "dates": {
       "en": "1561 BC"
@@ -150,7 +156,8 @@
       "amram"
     ],
     "title": {
-      "en": "Miriam"
+      "en": "Miriam",
+      "ka": "მირიამი"
     },
     "dates": {
       "en": "1531–1405 BC (~126)"
@@ -176,7 +183,8 @@
       "amram"
     ],
     "title": {
-      "en": "Aaron"
+      "en": "Aaron",
+      "ka": "აარონი"
     },
     "dates": {
       "en": "1529–1406 BC (123)"
@@ -202,7 +210,8 @@
       "amram"
     ],
     "title": {
-      "en": "Moses"
+      "en": "Moses",
+      "ka": "მოსე"
     },
     "dates": {
       "en": "1526–1406 BC (120)"
@@ -228,7 +237,8 @@
       "aminadab-or-amminidab"
     ],
     "title": {
-      "en": "Naasson (or Nahshon)"
+      "en": "Naasson (or Nahshon)",
+      "ka": "ნაასონი (ან ნახშონი)"
     },
     "dates": {
       "en": "1383–1273 BC"
@@ -250,7 +260,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Moses Begins Military Training"
+      "en": "Moses Begins Military Training",
+      "ka": "მოსე იწყებს სამხედრო წვრთნას"
     },
     "dates": {
       "en": "1513 BC"
@@ -272,7 +283,8 @@
     "end": -1486,
     "type": "minor",
     "title": {
-      "en": "Moses Flees"
+      "en": "Moses Flees",
+      "ka": "მოსეს გაქცევა"
     },
     "dates": {
       "en": "1486 BC"
@@ -294,7 +306,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Caleb"
+      "en": "Caleb",
+      "ka": "ქალები"
     },
     "dates": {
       "en": "1484–1384 BC (~100)"
@@ -317,7 +330,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Joshua"
+      "en": "Joshua",
+      "ka": "იესო ნავეს ძე"
     },
     "dates": {
       "en": "1468–1358 BC (110)"
@@ -340,7 +354,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Othniel"
+      "en": "Othniel",
+      "ka": "ყოთნიელი"
     },
     "dates": {
       "en": "1425–1316 BC (~109)"
@@ -366,7 +381,8 @@
       "aaron"
     ],
     "title": {
-      "en": "Eleazar"
+      "en": "Eleazar",
+      "ka": "ელეაზარი"
     },
     "dates": {
       "en": "1463–1353 BC"
@@ -387,7 +403,8 @@
     "end": -1446,
     "type": "minor",
     "title": {
-      "en": "Moses' Prophetic Call"
+      "en": "Moses' Prophetic Call",
+      "ka": "მოსეს წინასწარმეტყველური მოწოდება"
     },
     "dates": {
       "en": "1446 BC"
@@ -409,7 +426,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Exodus and The Red Sea Crossing"
+      "en": "Exodus and The Red Sea Crossing",
+      "ka": "გამოსვლა და მეწამული ზღვის გადალახვა"
     },
     "dates": {
       "en": "1446 BC"
@@ -431,7 +449,8 @@
     "end": -1446,
     "type": "minor",
     "title": {
-      "en": "Giving of the Ten Commandments"
+      "en": "Giving of the Ten Commandments",
+      "ka": "ათი მცნების გადაცემა"
     },
     "dates": {
       "en": "1446 BC"

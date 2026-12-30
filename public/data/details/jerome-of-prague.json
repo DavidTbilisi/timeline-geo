@@ -3,7 +3,8 @@
   "id": 1315,
   "period": 11,
   "title": {
-    "en": "Jerome of Prague "
+    "en": "Jerome of Prague ",
+    "ka": "იერონიმე პრაღელი"
   },
   "dates": {
     "en": "1379&ndash;1416 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

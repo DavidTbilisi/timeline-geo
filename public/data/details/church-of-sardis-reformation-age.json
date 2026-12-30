@@ -3,7 +3,8 @@
   "id": 1241,
   "period": 11,
   "title": {
-    "en": "Church of Sardis, Reformation Age"
+    "en": "Church of Sardis, Reformation Age",
+    "ka": "სარდეს ეკლესია, რეფორმაციის ხანა"
   },
   "dates": {
     "en": "1517&ndash;1755 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

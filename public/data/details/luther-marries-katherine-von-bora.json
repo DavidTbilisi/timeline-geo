@@ -3,7 +3,8 @@
   "id": 1350,
   "period": 12,
   "title": {
-    "en": "Luther Marries Katherine von Bora "
+    "en": "Luther Marries Katherine von Bora ",
+    "ka": "ლუთერი ქორწინდება კატარინა ფონ ბორაზე"
   },
   "dates": {
     "en": "1525 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

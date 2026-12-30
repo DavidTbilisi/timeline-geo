@@ -8,7 +8,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "12 Spies Enter Canaan"
+      "en": "12 Spies Enter Canaan",
+      "ka": "12 მზვერავი შედის ქანაანში"
     },
     "dates": {
       "en": "1444 BC"
@@ -30,7 +31,8 @@
     "end": -1444,
     "type": "minor",
     "title": {
-      "en": "Korah's Rebellion"
+      "en": "Korah's Rebellion",
+      "ka": "კორახის ამბოხი"
     },
     "dates": {
       "en": "1444 BC"
@@ -55,7 +57,8 @@
       "naasson-or-nahshon"
     ],
     "title": {
-      "en": "Salmon"
+      "en": "Salmon",
+      "ka": "სალმონი"
     },
     "dates": {
       "en": "1333–1233 BC"
@@ -77,7 +80,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Balak Summons Balaam"
+      "en": "Balak Summons Balaam",
+      "ka": "ბალაკი იხმობს ბალაამს"
     },
     "dates": {
       "en": "1408 BC"
@@ -100,7 +104,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Balaam Curses Israel"
+      "en": "Balaam Curses Israel",
+      "ka": "ბალაამი წყევლის ისრაელს"
     },
     "dates": {
       "en": "1408 BC"
@@ -123,7 +128,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Israel Enters Canaan"
+      "en": "Israel Enters Canaan",
+      "ka": "ისრაელი შედის ქანაანში"
     },
     "dates": {
       "en": "1406 BC"
@@ -145,7 +151,8 @@
     "end": -1400,
     "type": "minor",
     "title": {
-      "en": "Israelite Invasion"
+      "en": "Israelite Invasion",
+      "ka": "ისრაელიანთა შეჭრა"
     },
     "dates": {
       "en": "1406–1400 BC"
@@ -166,7 +173,8 @@
     "end": -1405,
     "type": "minor",
     "title": {
-      "en": "Joshua Called, Sun & Moon Stand Still"
+      "en": "Joshua Called, Sun & Moon Stand Still",
+      "ka": "იესო ნავეს ძის მოწოდება, მზე და მთვარე ჩერდება"
     },
     "dates": {
       "en": "1405 BC"
@@ -191,7 +199,8 @@
       "salmon"
     ],
     "title": {
-      "en": "Boaz"
+      "en": "Boaz",
+      "ka": "ბოოზი"
     },
     "dates": {
       "en": "1273–1193 BC"
@@ -213,7 +222,8 @@
     "end": -1400,
     "type": "minor",
     "title": {
-      "en": "Division of Canaan"
+      "en": "Division of Canaan",
+      "ka": "ქანაანის დანაწილება"
     },
     "dates": {
       "en": "1400 BC"
@@ -234,7 +244,8 @@
     "end": -1399,
     "type": "minor",
     "title": {
-      "en": "Joshua Claims Territory"
+      "en": "Joshua Claims Territory",
+      "ka": "იესო ნავეს ძე იკავებს მიწებს"
     },
     "dates": {
       "en": "1399 BC"
@@ -256,7 +267,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Ruth and Naomi Come to Bethlehem"
+      "en": "Ruth and Naomi Come to Bethlehem",
+      "ka": "რუთი და ნაომი მოდიან ბეთლემში"
     },
     "dates": {
       "en": "1230 BC"
@@ -279,7 +291,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Ehud"
+      "en": "Ehud",
+      "ka": "ეჰუდი"
     },
     "dates": {
       "en": "1318–1217 BC (~101)"
@@ -305,7 +318,8 @@
       "boaz"
     ],
     "title": {
-      "en": "Obed"
+      "en": "Obed",
+      "ka": "იობედი"
     },
     "dates": {
       "en": "1203–1123 BC"
@@ -327,7 +341,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Ehud Slays King Eglon"
+      "en": "Ehud Slays King Eglon",
+      "ka": "ეჰუდი კლავს მეფე ეგლონს"
     },
     "dates": {
       "en": "1297 BC"
@@ -350,7 +365,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Gideon"
+      "en": "Gideon",
+      "ka": "გედეონი"
     },
     "dates": {
       "en": "1252–1152 BC (~100)"
@@ -373,7 +389,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Eli"
+      "en": "Eli",
+      "ka": "ელი"
     },
     "dates": {
       "en": "1197–1099 BC (~98)"
@@ -395,7 +412,8 @@
     "end": -1171,
     "type": "major",
     "title": {
-      "en": "Shechem Destroyed"
+      "en": "Shechem Destroyed",
+      "ka": "შექემის განადგურება"
     },
     "dates": {
       "en": "1171 BC"
@@ -418,7 +436,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Samuel"
+      "en": "Samuel",
+      "ka": "სამუელი"
     },
     "dates": {
       "en": "1129–1017 BC (~112)"
@@ -441,7 +460,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Prophetic Call of Samuel"
+      "en": "Prophetic Call of Samuel",
+      "ka": "სამუელის წინასწარმეტყველური მოწოდება"
     },
     "dates": {
       "en": "1143 BC"
@@ -464,7 +484,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Samuel Judges Israel"
+      "en": "Samuel Judges Israel",
+      "ka": "სამუელი განსჯის ისრაელს"
     },
     "dates": {
       "en": "1143–1055 BC"
@@ -487,7 +508,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Philistines Capture Ark"
+      "en": "Philistines Capture Ark",
+      "ka": "ფილისტიმელები იტაცებენ აღთქმის კიდობანს"
     },
     "dates": {
       "en": "1142 BC"
@@ -513,7 +535,8 @@
       "obed"
     ],
     "title": {
-      "en": "Jesse"
+      "en": "Jesse",
+      "ka": "იესე"
     },
     "dates": {
       "en": "1140–1020 BC"
@@ -535,7 +558,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Samson"
+      "en": "Samson",
+      "ka": "სამსონი"
     },
     "dates": {
       "en": "1119–1079 BC (~40)"
@@ -558,7 +582,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Philistine Oppression"
+      "en": "Philistine Oppression",
+      "ka": "ფილისტიმელთა ჩაგვრა"
     },
     "dates": {
       "en": "1115–1075 BC (40)"

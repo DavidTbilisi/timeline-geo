@@ -3,7 +3,8 @@
   "id": 1216,
   "period": 10,
   "title": {
-    "en": "1 Corinthians Written"
+    "en": "1 Corinthians Written",
+    "ka": "კორინთელთა მიმართ 1-ლი წერილის დაწერა"
   },
   "dates": {
     "en": "56 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

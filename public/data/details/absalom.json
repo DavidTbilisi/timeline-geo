@@ -3,7 +3,8 @@
   "id": 821,
   "period": 6,
   "title": {
-    "en": "Absalom"
+    "en": "Absalom",
+    "ka": "აბესალომი"
   },
   "dates": {
     "en": "1009&ndash;978 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     },
     {
       "slug": "absalom-murders-amnon-2nd-judgment",
       "title": {
-        "en": "Absalom Murders Amnon, 2nd Judgment"
+        "en": "Absalom Murders Amnon, 2nd Judgment",
+        "ka": "აბესალომი კლავს ამნონს, მეორე სასჯელი"
       }
     },
     {
       "slug": "absalom-returns-to-jerusalem-from-geshur",
       "title": {
-        "en": "Absalom Returns to Jerusalem from Geshur"
+        "en": "Absalom Returns to Jerusalem from Geshur",
+        "ka": "აბესალომი გეშურიდან იერუსალიმში ბრუნდება"
       }
     },
     {
       "slug": "absalom-reconciled-to-david",
       "title": {
-        "en": "Absalom Reconciled to David"
+        "en": "Absalom Reconciled to David",
+        "ka": "აბესალომი ურიგდება დავითს"
       }
     }
   ],

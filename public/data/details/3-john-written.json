@@ -3,7 +3,8 @@
   "id": 1235,
   "period": 10,
   "title": {
-    "en": "3 John Written"
+    "en": "3 John Written",
+    "ka": "იოანეს მე-3 წერილის დაწერა"
   },
   "dates": {
     "en": "92 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "john",
       "title": {
-        "en": "John"
+        "en": "John",
+        "ka": "იოანე"
       }
     }
   ],

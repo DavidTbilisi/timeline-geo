@@ -3,7 +3,8 @@
   "id": 418,
   "period": 7,
   "title": {
-    "en": "Jose"
+    "en": "Jose",
+    "ka": "იოსე"
   },
   "dates": {
     "en": "712&ndash;627 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "eliezer",
       "title": {
-        "en": "Eliezer"
+        "en": "Eliezer",
+        "ka": "ელიეზერი"
       }
     },
     {
       "slug": "er",
       "title": {
-        "en": "Er"
+        "en": "Er",
+        "ka": "ერი"
       }
     }
   ],

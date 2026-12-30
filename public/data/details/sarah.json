@@ -3,7 +3,8 @@
   "id": 641,
   "period": 3,
   "title": {
-    "en": "Sarah"
+    "en": "Sarah",
+    "ka": "სარა"
   },
   "dates": {
     "en": "1936&ndash;1809 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "terah",
       "title": {
-        "en": "Terah"
+        "en": "Terah",
+        "ka": "თარა"
       }
     }
   ],

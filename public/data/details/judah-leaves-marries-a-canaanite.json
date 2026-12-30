@@ -3,7 +3,8 @@
   "id": 712,
   "period": 3,
   "title": {
-    "en": "Judah Leaves, Marries a Canaanite"
+    "en": "Judah Leaves, Marries a Canaanite",
+    "ka": "იუდა მიდის და ქანაანელ ქალს ირთავს"
   },
   "dates": {
     "en": "1678&ndash;1677 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "judah",
       "title": {
-        "en": "Judah"
+        "en": "Judah",
+        "ka": "იუდა"
       }
     }
   ],

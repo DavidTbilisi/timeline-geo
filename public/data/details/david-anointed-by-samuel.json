@@ -3,7 +3,8 @@
   "id": 791,
   "period": 6,
   "title": {
-    "en": "David Anointed by Samuel"
+    "en": "David Anointed by Samuel",
+    "ka": "სამუელი სცხებს დავითს"
   },
   "dates": {
     "en": "1029 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

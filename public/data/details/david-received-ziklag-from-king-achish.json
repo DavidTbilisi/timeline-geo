@@ -3,7 +3,8 @@
   "id": 817,
   "period": 6,
   "title": {
-    "en": "David Received Ziklag from King Achish"
+    "en": "David Received Ziklag from King Achish",
+    "ka": "დავითი იღებს ციკლაგს მეფე აქიშისგან"
   },
   "dates": {
     "en": "1014 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 533,
   "period": 8,
   "title": {
-    "en": "Haman's Death Decree April 474"
+    "en": "Haman's Death Decree April 474",
+    "ka": "ჰამანის სასიკვდილო ბრძანებულება, ძვ. წ. 474 წლის აპრილი"
   },
   "dates": {
     "en": "474 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "esther",
       "title": {
-        "en": "Esther"
+        "en": "Esther",
+        "ka": "ესთერი"
       }
     }
   ],

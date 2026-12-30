@@ -3,10 +3,12 @@
   "id": 1255,
   "period": 13,
   "title": {
-    "en": "Return of Christ "
+    "en": "Return of Christ ",
+    "ka": "ქრისტეს მეორედ მოსვლა"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "The 2nd coming of Christ is the blessed hope of the church, the grand climax of the gospel. The Saviour&#39;s coming will be literal, personal, visible, & worldwide. The time of that event has not yet been revealed, but will come after the 7th plague."
@@ -18,7 +20,8 @@
     {
       "slug": "christs-everlasting-kingdom",
       "title": {
-        "en": "Christ's Everlasting Kingdom"
+        "en": "Christ's Everlasting Kingdom",
+        "ka": "ქრისტეს საუკუნო სამეფო"
       }
     }
   ],

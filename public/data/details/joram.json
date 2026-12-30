@@ -3,7 +3,8 @@
   "id": 906,
   "period": 7,
   "title": {
-    "en": "Joram"
+    "en": "Joram",
+    "ka": "იორამი"
   },
   "dates": {
     "en": "877&ndash;840 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahaziah-9th-king",
       "title": {
-        "en": "Ahaziah"
+        "en": "Ahaziah",
+        "ka": "ახაზია"
       }
     }
   ],

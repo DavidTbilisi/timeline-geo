@@ -3,10 +3,12 @@
   "id": 1277,
   "period": 8,
   "title": {
-    "en": "Daniel 8 - Ram, Goat and Little Horn"
+    "en": "Daniel 8 - Ram, Goat and Little Horn",
+    "ka": "დანიელი 8 — ვერძი, ვაცი და პატარა რქა"
   },
   "dates": {
-    "en": "539 <span>BC</span>&ndash;Future"
+    "en": "539 <span>BC</span>&ndash;Future",
+    "ka": "539 ძვ.წ.–მომავალი"
   },
   "description": {
     "en": "Daniel has another vision of a ram (Medo&#8212;Persia) and goat (Greece). The ram is strong and powerful, but the male goat comes and tramples the ram. Then a horn grows out of the four horns on the goat. It becomes exceedingly strong and exalts himself."
@@ -18,13 +20,15 @@
     {
       "slug": "daniel",
       "title": {
-        "en": "Daniel"
+        "en": "Daniel",
+        "ka": "დანიელი"
       }
     },
     {
       "slug": "sanctuary-cleansed-2300-day-prophecy",
       "title": {
-        "en": "2300 Day Prophecy"
+        "en": "2300 Day Prophecy",
+        "ka": "2300 დღის წინასწარმეტყველება"
       }
     }
   ],

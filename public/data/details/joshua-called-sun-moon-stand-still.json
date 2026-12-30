@@ -3,7 +3,8 @@
   "id": 746,
   "period": 5,
   "title": {
-    "en": "Joshua Called, Sun & Moon Stand Still"
+    "en": "Joshua Called, Sun & Moon Stand Still",
+    "ka": "იესო ნავეს ძის მოწოდება, მზე და მთვარე ჩერდება"
   },
   "dates": {
     "en": "1405 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joshua",
       "title": {
-        "en": "Joshua"
+        "en": "Joshua",
+        "ka": "იესო ნავეს ძე"
       }
     }
   ],

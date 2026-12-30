@@ -3,7 +3,8 @@
   "id": 957,
   "period": 7,
   "title": {
-    "en": "Uzziah"
+    "en": "Uzziah",
+    "ka": "უზია"
   },
   "dates": {
     "en": "808&ndash;739 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "amaziah",
       "title": {
-        "en": "Amaziah"
+        "en": "Amaziah",
+        "ka": "ამაცია"
       }
     },
     {
       "slug": "uzziah-azariah-prosperous-time",
       "title": {
-        "en": "Uzziah Azariah, Prosperous Time"
+        "en": "Uzziah Azariah, Prosperous Time",
+        "ka": "უზია (აზარია), კეთილდღეობის ხანა"
       }
     },
     {
       "slug": "jotham",
       "title": {
-        "en": "Jotham"
+        "en": "Jotham",
+        "ka": "იოთამი"
       }
     }
   ],

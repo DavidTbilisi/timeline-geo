@@ -3,7 +3,8 @@
   "id": 1210,
   "period": 10,
   "title": {
-    "en": "Paul's Second Missionary Journey"
+    "en": "Paul's Second Missionary Journey",
+    "ka": "პავლეს მეორე მისიონერული მოგზაურობა"
   },
   "dates": {
     "en": "49&ndash;52 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1324,
   "period": 11,
   "title": {
-    "en": "Ulrich Zwingli "
+    "en": "Ulrich Zwingli ",
+    "ka": "ულრიხ ცვინგლი"
   },
   "dates": {
     "en": "1484&ndash;1531 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

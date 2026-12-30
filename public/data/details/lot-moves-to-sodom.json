@@ -3,7 +3,8 @@
   "id": 651,
   "period": 3,
   "title": {
-    "en": "Lot Moves to Sodom"
+    "en": "Lot Moves to Sodom",
+    "ka": "ლოტი სოდომში გადადის"
   },
   "dates": {
     "en": "1867 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "lot",
       "title": {
-        "en": "Lot"
+        "en": "Lot",
+        "ka": "ლოტი"
       }
     }
   ],

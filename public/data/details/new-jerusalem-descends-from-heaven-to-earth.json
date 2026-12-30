@@ -3,10 +3,12 @@
   "id": 1258,
   "period": 13,
   "title": {
-    "en": "New Jerusalem Descends from Heaven to Earth "
+    "en": "New Jerusalem Descends from Heaven to Earth ",
+    "ka": "ახალი იერუსალიმი ჩამოდის ზეციდან დედამიწაზე"
   },
   "dates": {
-    "en": "<span class=\"small\">After Millenium</span>"
+    "en": "<span class=\"small\">After Millenium</span>",
+    "ka": "ათასწლეულის შემდეგ"
   },
   "description": {
     "en": "At the end of the millennium Christ, His people, and the Holy City (the New Jerusalem) return to this earth. Jesus comes as King over all the earth."
@@ -18,7 +20,8 @@
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     }
   ],

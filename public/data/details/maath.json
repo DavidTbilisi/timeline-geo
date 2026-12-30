@@ -3,7 +3,8 @@
   "id": 560,
   "period": 8,
   "title": {
-    "en": "Maath"
+    "en": "Maath",
+    "ka": "მაათი"
   },
   "dates": {
     "en": "340&ndash;280 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "mattathias-son-of-semei",
       "title": {
-        "en": "Mattathias"
+        "en": "Mattathias",
+        "ka": "მატათია"
       }
     },
     {
       "slug": "nagge-or-naggai",
       "title": {
-        "en": "Nagge (or Naggai)"
+        "en": "Nagge (or Naggai)",
+        "ka": "ნაგე (ან ნაგაი)"
       }
     }
   ],

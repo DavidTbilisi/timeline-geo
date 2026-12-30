@@ -3,7 +3,8 @@
   "id": 1205,
   "period": 10,
   "title": {
-    "en": "Barnabas and Paul's Mission in Antioch"
+    "en": "Barnabas and Paul's Mission in Antioch",
+    "ka": "ბარნაბასა და პავლეს მისია ანტიოქიაში"
   },
   "dates": {
     "en": "43&ndash;44 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

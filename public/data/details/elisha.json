@@ -3,7 +3,8 @@
   "id": 899,
   "period": 7,
   "title": {
-    "en": "Elisha"
+    "en": "Elisha",
+    "ka": "ელისე"
   },
   "dates": {
     "en": "885&ndash;798 <span>BC</span>"
@@ -18,73 +19,85 @@
     {
       "slug": "gehazi",
       "title": {
-        "en": "Gehazi"
+        "en": "Gehazi",
+        "ka": "გეხაზი"
       }
     },
     {
       "slug": "elisha-mocked-by-youth-at-bethel",
       "title": {
-        "en": "Elisha Mocked by Youth at Bethel"
+        "en": "Elisha Mocked by Youth at Bethel",
+        "ka": "ყმაწვილები დასცინიან ელისეს ბეთელში"
       }
     },
     {
       "slug": "elisha-and-the-widows-oil",
       "title": {
-        "en": "Elisha and the Widow's Oil"
+        "en": "Elisha and the Widow's Oil",
+        "ka": "ელისე და ქვრივის ზეთი"
       }
     },
     {
       "slug": "elisha-purifies-the-pot-of-stew",
       "title": {
-        "en": "Elisha Purifies the Pot of Stew"
+        "en": "Elisha Purifies the Pot of Stew",
+        "ka": "ელისე აუვნებლებს შეჭამანდს"
       }
     },
     {
       "slug": "elisha-promises-shunammite-woman-a-son",
       "title": {
-        "en": "Elisha Promises Shunammite Woman a Son"
+        "en": "Elisha Promises Shunammite Woman a Son",
+        "ka": "ელისე შუნემელ ქალს ვაჟს ჰპირდება"
       }
     },
     {
       "slug": "elisha-feeds-100-men",
       "title": {
-        "en": "Elisha Feeds 100 Men"
+        "en": "Elisha Feeds 100 Men",
+        "ka": "ელისე აპურებს 100 კაცს"
       }
     },
     {
       "slug": "elisha-and-miracle-of-the-floating-ax-head",
       "title": {
-        "en": "Elisha and Miracle of the Floating Ax Head"
+        "en": "Elisha and Miracle of the Floating Ax Head",
+        "ka": "ელისე და ამოტივტივებული ცულის სასწაული"
       }
     },
     {
       "slug": "elisha-thwarts-syrian-ambushes",
       "title": {
-        "en": "Elisha Thwarts Syrian Ambushes"
+        "en": "Elisha Thwarts Syrian Ambushes",
+        "ka": "ელისე ამხელს სირიელთა ჩასაფრებებს"
       }
     },
     {
       "slug": "benhadad-ii-siege-of-samaria-and-deliverance",
       "title": {
-        "en": "Benhadad II Siege of Samaria and Deliverance"
+        "en": "Benhadad II Siege of Samaria and Deliverance",
+        "ka": "ბენ-ჰადად II-ის მიერ სამარიის ალყა და ხსნა"
       }
     },
     {
       "slug": "elisha-warns-shunammite-woman-of-7-year-famine",
       "title": {
-        "en": "Elisha Warns Shunammite Woman of 7 Year Famine"
+        "en": "Elisha Warns Shunammite Woman of 7 Year Famine",
+        "ka": "ელისე აფრთხილებს შუნემელ ქალს შვიდწლიან შიმშილობაზე"
       }
     },
     {
       "slug": "shunammite-womans-land-restored",
       "title": {
-        "en": "Shunammite Woman's Land Restored"
+        "en": "Shunammite Woman's Land Restored",
+        "ka": "შუნემელ ქალს მიწას უბრუნებენ"
       }
     },
     {
       "slug": "naaman-healed-gehazi-leprous",
       "title": {
-        "en": "Naaman Healed, Gehazi Leprous"
+        "en": "Naaman Healed, Gehazi Leprous",
+        "ka": "ნაამანი იკურნება, გეხაზი კეთროვანდება"
       }
     }
   ],

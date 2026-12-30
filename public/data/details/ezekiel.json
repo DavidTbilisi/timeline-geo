@@ -3,7 +3,8 @@
   "id": 451,
   "period": 7,
   "title": {
-    "en": "Ezekiel"
+    "en": "Ezekiel",
+    "ka": "ეზეკიელი"
   },
   "dates": {
     "en": "622&ndash;571 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "ezekiels-wife",
       "title": {
-        "en": "Ezekiel's Wife"
+        "en": "Ezekiel's Wife",
+        "ka": "ეზეკიელის ცოლი"
       }
     },
     {
       "slug": "ezekiel-taken-captive",
       "title": {
-        "en": "Ezekiel Taken Captive"
+        "en": "Ezekiel Taken Captive",
+        "ka": "ეზეკიელი ტყვედ მიჰყავთ"
       }
     }
   ],

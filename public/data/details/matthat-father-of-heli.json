@@ -3,7 +3,8 @@
   "id": 583,
   "period": 9,
   "title": {
-    "en": "Matthat"
+    "en": "Matthat",
+    "ka": "მატათი"
   },
   "dates": {
     "en": "83&ndash;10 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "levi-son-of-melchi",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     },
     {
       "slug": "heli",
       "title": {
-        "en": "Heli"
+        "en": "Heli",
+        "ka": "ელი"
       }
     }
   ],

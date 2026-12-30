@@ -3,7 +3,8 @@
   "id": 857,
   "period": 6,
   "title": {
-    "en": "Solomon Receives Wisdom"
+    "en": "Solomon Receives Wisdom",
+    "ka": "სოლომონი იღებს სიბრძნეს"
   },
   "dates": {
     "en": "967 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     }
   ],

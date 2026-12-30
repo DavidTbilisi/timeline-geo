@@ -3,7 +3,8 @@
   "id": 1203,
   "period": 10,
   "title": {
-    "en": "Paul's Escape from Damascus"
+    "en": "Paul's Escape from Damascus",
+    "ka": "პავლეს გაქცევა დამასკოდან"
   },
   "dates": {
     "en": "38 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

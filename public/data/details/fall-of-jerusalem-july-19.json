@@ -3,7 +3,8 @@
   "id": 480,
   "period": 8,
   "title": {
-    "en": "Fall of Jerusalem July 19"
+    "en": "Fall of Jerusalem July 19",
+    "ka": "იერუსალიმის დაცემა, 19 ივლისი"
   },
   "dates": {
     "en": "586 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

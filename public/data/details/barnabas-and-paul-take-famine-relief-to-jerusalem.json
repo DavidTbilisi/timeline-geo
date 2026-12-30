@@ -3,7 +3,8 @@
   "id": 1207,
   "period": 10,
   "title": {
-    "en": "Barnabas and Paul take Famine Relief to Jerusalem"
+    "en": "Barnabas and Paul take Famine Relief to Jerusalem",
+    "ka": "ბარნაბასა და პავლეს შიმშილობის დროს შემწეობა მიაქვთ იერუსალიმში"
   },
   "dates": {
     "en": "45 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

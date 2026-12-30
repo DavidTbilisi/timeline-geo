@@ -3,7 +3,8 @@
   "id": 946,
   "period": 7,
   "title": {
-    "en": "Joash (or Jehoash)"
+    "en": "Joash (or Jehoash)",
+    "ka": "იოაში (ან იეჰოაში)"
   },
   "dates": {
     "en": "842&ndash;796 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "ahaziah-6th-king",
       "title": {
-        "en": "Ahaziah"
+        "en": "Ahaziah",
+        "ka": "ახაზია"
       }
     },
     {
       "slug": "amaziah",
       "title": {
-        "en": "Amaziah"
+        "en": "Amaziah",
+        "ka": "ამაცია"
       }
     },
     {
       "slug": "jeroboam-ii",
       "title": {
-        "en": "Jeroboam II"
+        "en": "Jeroboam II",
+        "ka": "იერობოამ II"
       }
     }
   ],

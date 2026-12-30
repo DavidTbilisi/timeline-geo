@@ -3,7 +3,8 @@
   "id": 1018,
   "period": 4,
   "title": {
-    "en": "Aaron"
+    "en": "Aaron",
+    "ka": "აარონი"
   },
   "dates": {
     "en": "1529&ndash;1406 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "amram",
       "title": {
-        "en": "Amram"
+        "en": "Amram",
+        "ka": "ამრამი"
       }
     },
     {
       "slug": "eleazar",
       "title": {
-        "en": "Eleazar"
+        "en": "Eleazar",
+        "ka": "ელეაზარი"
       }
     }
   ],

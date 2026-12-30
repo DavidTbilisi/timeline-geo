@@ -3,7 +3,8 @@
   "id": 1238,
   "period": 10,
   "title": {
-    "en": "Church of Smyrna, Age of Martyrdom"
+    "en": "Church of Smyrna, Age of Martyrdom",
+    "ka": "სმირნის ეკლესია, მოწამეობის ხანა"
   },
   "dates": {
     "en": "100&ndash;313 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

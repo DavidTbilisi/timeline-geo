@@ -3,7 +3,8 @@
   "id": 1308,
   "period": 11,
   "title": {
-    "en": "Jan Hus (John Huss) Excommunicated"
+    "en": "Jan Hus (John Huss) Excommunicated",
+    "ka": "იან ჰუსის განკვეთა ეკლესიიდან"
   },
   "dates": {
     "en": "1410 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

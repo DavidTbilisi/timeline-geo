@@ -3,7 +3,8 @@
   "id": 614,
   "period": 2,
   "title": {
-    "en": "Ham's Sin and Curse"
+    "en": "Ham's Sin and Curse",
+    "ka": "ქამის ცოდვა და წყევლა"
   },
   "dates": {
     "en": "2297 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ham",
       "title": {
-        "en": "Ham"
+        "en": "Ham",
+        "ka": "ქამი"
       }
     }
   ],

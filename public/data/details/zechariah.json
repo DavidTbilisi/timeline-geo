@@ -3,7 +3,8 @@
   "id": 969,
   "period": 7,
   "title": {
-    "en": "Zechariah"
+    "en": "Zechariah",
+    "ka": "ზაქარია"
   },
   "dates": {
     "en": "776&ndash;752 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jeroboam-ii",
       "title": {
-        "en": "Jeroboam II"
+        "en": "Jeroboam II",
+        "ka": "იერობოამ II"
       }
     }
   ],
