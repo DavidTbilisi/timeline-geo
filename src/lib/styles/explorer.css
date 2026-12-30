@@ -290,7 +290,8 @@
 .tlx-zoom button:disabled { opacity: 0.35; cursor: default; }
 .tlx-chip:disabled { opacity: 0.45; cursor: default; }
 
-.tlx-stage { display: flex; flex: 1 0 320px; min-height: 0; margin-top: 24px; }
+/* as tall as the timeline's rows: the main column scrolls, the canvas only sideways */
+.tlx-stage { display: flex; flex: none; min-height: 320px; margin-top: 24px; }
 
 /* ── Timeline canvas ── */
 .tlx-canvas {
@@ -329,7 +330,10 @@
 .tlx-scroll { flex: 1; min-height: 0; margin: 0 14px; overflow: auto; cursor: grab; scrollbar-width: thin; }
 .tlx-scroll.is-dragging { cursor: grabbing; }
 .tlx-track { display: flex; flex-direction: column; min-width: 100%; min-height: 100%; }
-.tlx-years { position: sticky; top: 0; z-index: 3; flex: none; height: 24px; background: #efe2ca; }
+/* outside the scroller, so it stays in view while the page scrolls (pinned over the main column's top
+   padding); the canvas keeps it level with the track */
+.tlx-years { position: sticky; top: -33px; z-index: 3; flex: none; overflow: hidden; height: 24px; margin: 0 14px; background: #efe2ca; }
+.tlx-years > div { position: relative; }
 .tlx-years span {
   position: absolute;
   top: 0;
@@ -465,9 +469,11 @@
   box-shadow: var(--tlx-shadow);
 }
 .tlx-jump::before { content: ''; width: 9px; height: 9px; border: solid currentColor; border-width: 2px 2px 0 0; }
-.tlx-jump--left { top: 50%; left: 28px; margin-top: -20px; }
+/* the side arrows follow the page down a tall canvas; the negative margin gives them no height in its column */
+.tlx-jump--left, .tlx-jump--right { position: sticky; top: 45vh; flex: none; margin-bottom: -40px; }
+.tlx-jump--left { align-self: flex-start; margin-left: 28px; }
 .tlx-jump--left::before { transform: translateX(2px) rotate(-135deg); }
-.tlx-jump--right { top: 50%; right: 28px; margin-top: -20px; }
+.tlx-jump--right { align-self: flex-end; margin-right: 28px; }
 .tlx-jump--right::before { transform: translateX(-2px) rotate(45deg); }
 .tlx-jump--up { top: 81px; left: 50%; margin-left: -20px; }
 .tlx-jump--up::before { transform: translateY(2px) rotate(-45deg); }
@@ -774,7 +780,8 @@
 .is-fullscreen .tlx-filters-anchor .tlx-chip { width: 92px; }
 .is-fullscreen .tlx-zoom { width: 187px; margin-left: auto; }
 .is-fullscreen .tlx-filters { left: 0; }
-.is-fullscreen .tlx-stage { margin-top: 17px; }
+/* here the canvas fills the screen and scrolls both ways itself */
+.is-fullscreen .tlx-stage { flex: 1 0 320px; min-height: 0; margin-top: 17px; }
 .is-fullscreen .tlx-overview { margin: 20px 48px 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
 .is-fullscreen .tlx-overview > .tlx-label { display: none; }
 .is-fullscreen .tlx-overview-periods { margin-top: 0; }
@@ -811,8 +818,9 @@
   /* element full screen is not available on phones */
   .tlx-chip--fullscreen { display: none; }
   .tlx-filters { position: fixed; top: 96px; right: 16px; left: 16px; width: auto; max-height: calc(100% - 112px); overflow-y: auto; }
-  /* the page scrolls here, not the main column, so the canvas needs a height of its own */
-  .tlx-stage { flex: none; height: min(520px, 72vh); }
+  /* the page scrolls here, not the main column; the details follow the canvas, so it keeps a height of its own */
+  .tlx-stage { height: min(520px, 72vh); }
+  .tlx-years { top: 0; }
 
   /* folding is a desktop affordance: here the details always follow the canvas */
   .tlx-details { display: flex !important; overflow: visible; padding-bottom: 28px; border-top: 1px solid var(--tlx-border); border-left: 0; border-radius: 20px 20px 0 0; box-shadow: 0 -4px 16px #45301f17; }

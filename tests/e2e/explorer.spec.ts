@@ -24,6 +24,19 @@ test.describe('Explorer view', () => {
     await expect(page.locator('[data-testid="explorer-range"]')).not.toBeEmpty()
   })
 
+  test('the canvas is as tall as its rows: the page scrolls and the year row stays in view', async ({ page }) => {
+    // A laptop screen, where a canvas with a height of its own showed a quarter of its rows.
+    await page.setViewportSize({ width: 1440, height: 900 })
+    const scroll = page.locator('.tlx-scroll')
+    expect(await scroll.evaluate((el) => el.scrollHeight - el.clientHeight)).toBe(0)
+    // The period opens at its heading, on the first row of people.
+    await expect(page.locator('.tlx-heading h1')).toBeInViewport()
+    expect(await scroll.evaluate((el) => el.querySelector('.tlx-person')!.getBoundingClientRect().bottom < innerHeight)).toBe(true)
+    await page.locator('.tlx-main').evaluate((el) => el.scrollTo({ top: el.scrollHeight }))
+    await expect(page.locator('.tlx-heading h1')).not.toBeInViewport()
+    await expect(page.locator('.tlx-years')).toBeInViewport()
+  })
+
   test('hovering a person shows their age at the year under the mouse', async ({ page }) => {
     const moses = page.locator('.tlx-person[data-slug="moses"]')
     const age = page.locator('[data-testid="explorer-age"]')

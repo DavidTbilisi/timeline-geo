@@ -91,8 +91,10 @@ function applyFilters(state: ExplorerFilterState) {
 
 // On a phone the period navigation is a drawer, opened from the header.
 const menuOpen = ref(false)
+const main = ref<HTMLElement | null>(null)
 watch(period, (p) => {
   menuOpen.value = false
+  main.value?.scrollTo({ top: 0 }) // a new period starts at its heading
   range.from = range.to = null
   void eventsStore.loadPeriod(p.id)
 }, { immediate: true })
@@ -280,7 +282,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
         @click="folded.sidebar = !folded.sidebar"
       />
 
-      <main class="tlx-main">
+      <main ref="main" class="tlx-main">
         <div class="tlx-heading">
           <div>
             <p class="tlx-label">{{ l(config.title) }}<span>/</span>{{ l(config.eraById[period.era]?.name) }}</p>
@@ -367,6 +369,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
               :selected-slug="selected?.slug ?? null"
               :family-slugs="familySlugs"
               :zoom="zoom"
+              :picked="selected?.slug === pickedSlug"
               @select="select"
               @dating="panel = 'dating'"
             />
