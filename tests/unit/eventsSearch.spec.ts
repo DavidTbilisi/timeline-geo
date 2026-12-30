@@ -16,11 +16,14 @@ const ENTRIES = [
   entry(3, 2, 'Seeking Refuge'),
   entry(4, 1, 'King'),
   entry(5, 1, 'Jacques Lefèvre'),
+  { ...entry(6, 1, 'Agoliath'), title: { en: 'Agoliath', ka: 'აგოლიათე' } },
+  { ...entry(7, 1, 'David and Goliath'), title: { en: 'David and Goliath', ka: 'დავითი და გოლიათი' } },
 ]
 
 async function titles(query: string, nearPeriod?: number) {
   setActivePinia(createPinia())
   setActiveConfig(resolveConfig(minimalConfig({
+    locales: { default: 'en', available: ['en', 'ka'] },
     loaders: { events: async (period) => ENTRIES.filter((e) => e.period === period), detail: async () => null },
   })))
   const store = useEventsStore()
@@ -40,5 +43,9 @@ describe('events store: search', () => {
   it('ignores accents in the query and in the titles', async () => {
     expect(await titles('lefevre')).toEqual(['Jacques Lefèvre'])
     expect(await titles('Lefèvre')).toEqual(['Jacques Lefèvre'])
+  })
+
+  it('ranks a word start before the middle of a word in a title that is not in Latin letters', async () => {
+    expect(await titles('გოლიათ')).toEqual(['David and Goliath', 'Agoliath'])
   })
 })

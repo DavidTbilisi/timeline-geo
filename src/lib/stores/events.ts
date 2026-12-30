@@ -109,9 +109,8 @@ export const useEventsStore = defineStore('events', () => {
     const locales = config.locales.available
     const sortChain = [config.locales.fallback, ...locales]
 
-    const wordBoundary = new RegExp(
-      '\\b' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
-    )
+    // Not \b, which only knows Latin letters: a Georgian title has word starts too.
+    const wordBoundary = new RegExp('(?<![\\p{L}\\p{N}])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u')
 
     function tier(field: string): number {
       if (field === q) return 1
