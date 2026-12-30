@@ -211,6 +211,9 @@ test.describe('Explorer view', () => {
     const ancestors = page.locator('[data-testid="explorer-genealogy-ancestors"] [data-slug]')
     await expect(ancestors.first()).toHaveAttribute('data-slug', 'jesse')
     await expect(ancestors.last()).toHaveAttribute('data-slug', 'adam')
+    // Jacob's dates end with his age, "(147)": the table leaves it to the column beside them.
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '(147)' })).toHaveCount(0)
+    await expect(page.locator('[data-testid="explorer-genealogy-ancestors"] td', { hasText: '147' })).toHaveCount(1)
     await expect(page.locator('.tlx-tree-row [aria-current]')).toHaveText(/David/)
     // Jesse belongs to the period before: the page moves there with him.
     await ancestors.first().click()
