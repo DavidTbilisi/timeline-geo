@@ -3,7 +3,8 @@
   "id": 918,
   "period": 7,
   "title": {
-    "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb"
+    "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb",
+    "ka": "უწვიმობის 3½ წლის დასასრული, ელია გარბის ხორების მთაზე"
   },
   "dates": {
     "en": "866 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elijah",
       "title": {
-        "en": "Elijah"
+        "en": "Elijah",
+        "ka": "ელია"
       }
     }
   ],

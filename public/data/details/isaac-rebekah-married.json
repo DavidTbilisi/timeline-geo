@@ -3,7 +3,8 @@
   "id": 601,
   "period": 3,
   "title": {
-    "en": "Isaac & Rebekah Married"
+    "en": "Isaac & Rebekah Married",
+    "ka": "ისაკისა და რებეკას ქორწინება"
   },
   "dates": {
     "en": "1806 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "isaac",
       "title": {
-        "en": "Isaac"
+        "en": "Isaac",
+        "ka": "ისაკი"
       }
     }
   ],

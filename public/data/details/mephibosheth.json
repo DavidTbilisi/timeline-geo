@@ -3,7 +3,8 @@
   "id": 813,
   "period": 6,
   "title": {
-    "en": "Mephibosheth"
+    "en": "Mephibosheth",
+    "ka": "მეფიბოშეთი"
   },
   "dates": {
     "en": "1015&ndash;969 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jonathan",
       "title": {
-        "en": "Jonathan"
+        "en": "Jonathan",
+        "ka": "იონათანი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 774,
   "period": 5,
   "title": {
-    "en": "Samson"
+    "en": "Samson",
+    "ka": "სამსონი"
   },
   "dates": {
     "en": "1119&ndash;1079 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "philistine-oppression-begins",
       "title": {
-        "en": "Philistine Oppression"
+        "en": "Philistine Oppression",
+        "ka": "ფილისტიმელთა ჩაგვრა"
       }
     }
   ],

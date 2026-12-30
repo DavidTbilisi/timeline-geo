@@ -3,7 +3,8 @@
   "id": 1232,
   "period": 10,
   "title": {
-    "en": "Death of Paul"
+    "en": "Death of Paul",
+    "ka": "პავლეს სიკვდილი"
   },
   "dates": {
     "en": "67 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

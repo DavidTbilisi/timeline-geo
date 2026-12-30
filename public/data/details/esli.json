@@ -3,7 +3,8 @@
   "id": 564,
   "period": 8,
   "title": {
-    "en": "Esli"
+    "en": "Esli",
+    "ka": "ესლი"
   },
   "dates": {
     "en": "295&ndash;215 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "nagge-or-naggai",
       "title": {
-        "en": "Nagge (or Naggai)"
+        "en": "Nagge (or Naggai)",
+        "ka": "ნაგე (ან ნაგაი)"
       }
     },
     {
       "slug": "naum-or-nahum",
       "title": {
-        "en": "Naum (or Nahum)"
+        "en": "Naum (or Nahum)",
+        "ka": "ნაუმი"
       }
     }
   ],

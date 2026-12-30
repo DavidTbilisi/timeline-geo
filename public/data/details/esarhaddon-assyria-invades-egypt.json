@@ -3,7 +3,8 @@
   "id": 421,
   "period": 7,
   "title": {
-    "en": "Esarhaddon Assyria Invades Egypt"
+    "en": "Esarhaddon Assyria Invades Egypt",
+    "ka": "ასურეთის მეფე ასარჰადონი იჭრება ეგვიპტეში"
   },
   "dates": {
     "en": "675 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "esarhaddon",
       "title": {
-        "en": "Esarhaddon"
+        "en": "Esarhaddon",
+        "ka": "ასარჰადონი"
       }
     }
   ],

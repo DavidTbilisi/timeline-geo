@@ -3,7 +3,8 @@
   "id": 762,
   "period": 5,
   "title": {
-    "en": "Gideon"
+    "en": "Gideon",
+    "ka": "გედეონი"
   },
   "dates": {
     "en": "1252&ndash;1152 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "shechem-destroyed",
       "title": {
-        "en": "Shechem Destroyed"
+        "en": "Shechem Destroyed",
+        "ka": "შექემის განადგურება"
       }
     }
   ],

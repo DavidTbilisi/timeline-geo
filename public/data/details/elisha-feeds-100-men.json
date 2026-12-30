@@ -3,7 +3,8 @@
   "id": 939,
   "period": 7,
   "title": {
-    "en": "Elisha Feeds 100 Men"
+    "en": "Elisha Feeds 100 Men",
+    "ka": "ელისე აპურებს 100 კაცს"
   },
   "dates": {
     "en": "847 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

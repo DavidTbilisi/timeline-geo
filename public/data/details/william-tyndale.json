@@ -3,7 +3,8 @@
   "id": 1331,
   "period": 11,
   "title": {
-    "en": "William Tyndale "
+    "en": "William Tyndale ",
+    "ka": "უილიამ ტინდეილი"
   },
   "dates": {
     "en": "1492&ndash;1536 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

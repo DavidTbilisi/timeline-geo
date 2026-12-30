@@ -3,7 +3,8 @@
   "id": 477,
   "period": 8,
   "title": {
-    "en": "Evil-Merodach"
+    "en": "Evil-Merodach",
+    "ka": "ევილ-მეროდაქი"
   },
   "dates": {
     "en": "600&ndash;560 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

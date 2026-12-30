@@ -3,7 +3,8 @@
   "id": 720,
   "period": 4,
   "title": {
-    "en": "Joseph and End of 7 Year Drought"
+    "en": "Joseph and End of 7 Year Drought",
+    "ka": "იოსები და შვიდწლიანი გვალვის დასასრული"
   },
   "dates": {
     "en": "1651 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

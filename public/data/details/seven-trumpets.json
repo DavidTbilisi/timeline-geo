@@ -3,10 +3,12 @@
   "id": 1287,
   "period": 10,
   "title": {
-    "en": "Seven Trumpets"
+    "en": "Seven Trumpets",
+    "ka": "შვიდი საყვირი"
   },
   "dates": {
-    "en": "70&ndash;Future"
+    "en": "70&ndash;Future",
+    "ka": "70–მომავალი"
   },
   "description": {
     "en": "God is aware of every injustice committed against His people. Revelation 8 and 9 present seven trumpets blown by seven angels who announce judgments that fall on those who have attacked the children of the Lord (see 6:10)."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

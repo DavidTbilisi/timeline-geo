@@ -3,7 +3,8 @@
   "id": 472,
   "period": 8,
   "title": {
-    "en": "Ezekiel Taken Captive"
+    "en": "Ezekiel Taken Captive",
+    "ka": "ეზეკიელი ტყვედ მიჰყავთ"
   },
   "dates": {
     "en": "597 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ezekiel",
       "title": {
-        "en": "Ezekiel"
+        "en": "Ezekiel",
+        "ka": "ეზეკიელი"
       }
     }
   ],

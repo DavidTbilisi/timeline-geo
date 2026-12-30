@@ -3,7 +3,8 @@
   "id": 823,
   "period": 6,
   "title": {
-    "en": "David Conquers Jerusalem from Jebusites"
+    "en": "David Conquers Jerusalem from Jebusites",
+    "ka": "დავითი იებუსელებისგან იღებს იერუსალიმს"
   },
   "dates": {
     "en": "1003 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 804,
   "period": 6,
   "title": {
-    "en": "David Goes to Ahimelech, Priest at Nob"
+    "en": "David Goes to Ahimelech, Priest at Nob",
+    "ka": "დავითი მიდის ნობში, მღვდელ ახიმელექთან"
   },
   "dates": {
     "en": "1020 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

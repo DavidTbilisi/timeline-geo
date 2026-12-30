@@ -3,7 +3,8 @@
   "id": 662,
   "period": 1,
   "title": {
-    "en": "Cain"
+    "en": "Cain",
+    "ka": "კაენი"
   },
   "dates": {
     "en": "3900&ndash;3200 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "adam",
       "title": {
-        "en": "Adam"
+        "en": "Adam",
+        "ka": "ადამი"
       }
     },
     {
       "slug": "cain-marked",
       "title": {
-        "en": "Cain Marked"
+        "en": "Cain Marked",
+        "ka": "კაენის ნიშანი"
       }
     }
   ],

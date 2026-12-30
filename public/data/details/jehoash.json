@@ -3,7 +3,8 @@
   "id": 952,
   "period": 7,
   "title": {
-    "en": "Jehoash"
+    "en": "Jehoash",
+    "ka": "იეჰოაში"
   },
   "dates": {
     "en": "825&ndash;782 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jehoahaz",
       "title": {
-        "en": "Jehoahaz"
+        "en": "Jehoahaz",
+        "ka": "იეჰოახაზი"
       }
     }
   ],

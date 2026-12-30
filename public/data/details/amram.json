@@ -3,7 +3,8 @@
   "id": 737,
   "period": 4,
   "title": {
-    "en": "Amram"
+    "en": "Amram",
+    "ka": "ამრამი"
   },
   "dates": {
     "en": "1582&ndash;1445 <span>BC</span>"
@@ -15,19 +16,22 @@
     {
       "slug": "miriam",
       "title": {
-        "en": "Miriam"
+        "en": "Miriam",
+        "ka": "მირიამი"
       }
     },
     {
       "slug": "aaron",
       "title": {
-        "en": "Aaron"
+        "en": "Aaron",
+        "ka": "აარონი"
       }
     },
     {
       "slug": "moses",
       "title": {
-        "en": "Moses"
+        "en": "Moses",
+        "ka": "მოსე"
       }
     }
   ],

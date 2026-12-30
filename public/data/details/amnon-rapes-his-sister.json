@@ -3,7 +3,8 @@
   "id": 840,
   "period": 6,
   "title": {
-    "en": "Amnon Rapes His Sister"
+    "en": "Amnon Rapes His Sister",
+    "ka": "ამნონი აუპატიურებს თავის დას"
   },
   "dates": {
     "en": "989 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "amnon",
       "title": {
-        "en": "Amnon"
+        "en": "Amnon",
+        "ka": "ამნონი"
       }
     }
   ],

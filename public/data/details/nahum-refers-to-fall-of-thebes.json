@@ -3,7 +3,8 @@
   "id": 426,
   "period": 7,
   "title": {
-    "en": "Nahum Refers to Fall of Thebes"
+    "en": "Nahum Refers to Fall of Thebes",
+    "ka": "ნაუმი ახსენებს თებეს დაცემას"
   },
   "dates": {
     "en": "663 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nahum",
       "title": {
-        "en": "Nahum"
+        "en": "Nahum",
+        "ka": "ნაუმი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 642,
   "period": 3,
   "title": {
-    "en": "Lot"
+    "en": "Lot",
+    "ka": "ლოტი"
   },
   "dates": {
     "en": "1925&ndash;1825 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "haran",
       "title": {
-        "en": "Haran"
+        "en": "Haran",
+        "ka": "არანი"
       }
     },
     {
       "slug": "lot-moves-to-sodom",
       "title": {
-        "en": "Lot Moves to Sodom"
+        "en": "Lot Moves to Sodom",
+        "ka": "ლოტი სოდომში გადადის"
       }
     },
     {
       "slug": "lot-and-daughters-dwell-in-a-cave",
       "title": {
-        "en": "Lot and Daughters Dwell in a Cave"
+        "en": "Lot and Daughters Dwell in a Cave",
+        "ka": "ლოტი და მისი ასულები გამოქვაბულში ცხოვრობენ"
       }
     }
   ],

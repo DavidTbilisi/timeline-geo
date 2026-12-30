@@ -3,7 +3,8 @@
   "id": 1382,
   "period": 12,
   "title": {
-    "en": "Thirty Years' War "
+    "en": "Thirty Years' War ",
+    "ka": "ოცდაათწლიანი ომი"
   },
   "dates": {
     "en": "1618&ndash;1648 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

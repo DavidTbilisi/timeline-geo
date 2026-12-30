@@ -3,7 +3,8 @@
   "id": 1011,
   "period": 7,
   "title": {
-    "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers"
+    "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers",
+    "ka": "მზე 10 საფეხურით უკან იხევს, ეზეკია იკურნება"
   },
   "dates": {
     "en": "702 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "hezekiah",
       "title": {
-        "en": "Hezekiah"
+        "en": "Hezekiah",
+        "ka": "ეზეკია"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 934,
   "period": 7,
   "title": {
-    "en": "Elisha Warns Shunammite Woman of 7 Year Famine"
+    "en": "Elisha Warns Shunammite Woman of 7 Year Famine",
+    "ka": "ელისე აფრთხილებს შუნემელ ქალს შვიდწლიან შიმშილობაზე"
   },
   "dates": {
     "en": "839 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

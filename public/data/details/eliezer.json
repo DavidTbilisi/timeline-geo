@@ -3,7 +3,8 @@
   "id": 1008,
   "period": 7,
   "title": {
-    "en": "Eliezer"
+    "en": "Eliezer",
+    "ka": "ელიეზერი"
   },
   "dates": {
     "en": "729&ndash;647 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "jorim",
       "title": {
-        "en": "Jorim"
+        "en": "Jorim",
+        "ka": "იორიმი"
       }
     },
     {
       "slug": "jose",
       "title": {
-        "en": "Jose"
+        "en": "Jose",
+        "ka": "იოსე"
       }
     }
   ],

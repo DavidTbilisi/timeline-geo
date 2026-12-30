@@ -11,7 +11,8 @@
       "terah"
     ],
     "title": {
-      "en": "Abraham"
+      "en": "Abraham",
+      "ka": "აბრაამი"
     },
     "dates": {
       "en": "1946–1771 BC (175)"
@@ -37,7 +38,8 @@
       "terah"
     ],
     "title": {
-      "en": "Sarah"
+      "en": "Sarah",
+      "ka": "სარა"
     },
     "dates": {
       "en": "1936–1809 BC (~127)"
@@ -63,7 +65,8 @@
       "haran"
     ],
     "title": {
-      "en": "Lot"
+      "en": "Lot",
+      "ka": "ლოტი"
     },
     "dates": {
       "en": "1925–1825 BC (~100)"
@@ -85,7 +88,8 @@
     "end": -1809,
     "type": "minor",
     "title": {
-      "en": "Marriage of Abraham and Sarah"
+      "en": "Marriage of Abraham and Sarah",
+      "ka": "აბრაამისა და სარას ქორწინება"
     },
     "dates": {
       "en": "1915–1809 BC"
@@ -106,7 +110,8 @@
     "end": -1850,
     "type": "minor",
     "title": {
-      "en": "Marriage of Nahor and Milcah"
+      "en": "Marriage of Nahor and Milcah",
+      "ka": "ნაქორისა და მილქას ქორწინება"
     },
     "dates": {
       "en": "1906–1850 BC"
@@ -127,7 +132,8 @@
     "end": -1896,
     "type": "minor",
     "title": {
-      "en": "Terah Leaves Ur for City of Haran"
+      "en": "Terah Leaves Ur for City of Haran",
+      "ka": "თარა ტოვებს ურს და მიდის ქალაქ ხარანში"
     },
     "dates": {
       "en": "1896 BC"
@@ -148,7 +154,8 @@
     "end": -1871,
     "type": "minor",
     "title": {
-      "en": "Abram Called and Departs Haran"
+      "en": "Abram Called and Departs Haran",
+      "ka": "აბრამის მოწოდება და ხარანიდან წასვლა"
     },
     "dates": {
       "en": "1871 BC"
@@ -169,7 +176,8 @@
     "end": -1871,
     "type": "minor",
     "title": {
-      "en": "Famine in the Land"
+      "en": "Famine in the Land",
+      "ka": "შიმშილობა ქვეყანაში"
     },
     "dates": {
       "en": "1871 BC"
@@ -190,7 +198,8 @@
     "end": -1871,
     "type": "minor",
     "title": {
-      "en": "Sarah and Egyptian King"
+      "en": "Sarah and Egyptian King",
+      "ka": "სარა და ეგვიპტის მეფე"
     },
     "dates": {
       "en": "1871 BC"
@@ -211,7 +220,8 @@
     "end": -1867,
     "type": "minor",
     "title": {
-      "en": "Lot Moves to Sodom"
+      "en": "Lot Moves to Sodom",
+      "ka": "ლოტი სოდომში გადადის"
     },
     "dates": {
       "en": "1867 BC"
@@ -232,7 +242,8 @@
     "end": -1866,
     "type": "minor",
     "title": {
-      "en": "Abram Delivers Sodom from Four Kings"
+      "en": "Abram Delivers Sodom from Four Kings",
+      "ka": "აბრამი იხსნის სოდომს ოთხი მეფისგან"
     },
     "dates": {
       "en": "1866 BC"
@@ -253,7 +264,8 @@
     "end": -1866,
     "type": "minor",
     "title": {
-      "en": "Abram Blessed by Melchizedek"
+      "en": "Abram Blessed by Melchizedek",
+      "ka": "მელქისედეკი აკურთხებს აბრამს"
     },
     "dates": {
       "en": "1866 BC"
@@ -274,7 +286,8 @@
     "end": -1865,
     "type": "minor",
     "title": {
-      "en": "God's Covenant with Abram / Smoking Furnace"
+      "en": "God's Covenant with Abram / Smoking Furnace",
+      "ka": "ღვთის აღთქმა აბრამთან / მბოლავი ღუმელი"
     },
     "dates": {
       "en": "1865 BC"
@@ -296,7 +309,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Laban"
+      "en": "Laban",
+      "ka": "ლაბანი"
     },
     "dates": {
       "en": "1860–1760 BC"
@@ -321,7 +335,8 @@
       "abraham"
     ],
     "title": {
-      "en": "Ishmael"
+      "en": "Ishmael",
+      "ka": "ისმაელი"
     },
     "dates": {
       "en": "1860–1723 BC (~137)"
@@ -343,7 +358,8 @@
     "end": -1852,
     "type": "minor",
     "title": {
-      "en": "Abram becomes Abraham, Covenant of Circumcision"
+      "en": "Abram becomes Abraham, Covenant of Circumcision",
+      "ka": "აბრამი ხდება აბრაამი, წინადაცვეთის აღთქმა"
     },
     "dates": {
       "en": "1852 BC"
@@ -369,7 +385,8 @@
       "sarah"
     ],
     "title": {
-      "en": "Isaac"
+      "en": "Isaac",
+      "ka": "ისაკი"
     },
     "dates": {
       "en": "1846–1666 BC (180)"
@@ -391,7 +408,8 @@
     "end": -1845,
     "type": "minor",
     "title": {
-      "en": "Lot and Daughters Dwell in a Cave"
+      "en": "Lot and Daughters Dwell in a Cave",
+      "ka": "ლოტი და მისი ასულები გამოქვაბულში ცხოვრობენ"
     },
     "dates": {
       "en": "1845 BC"
@@ -412,7 +430,8 @@
     "end": -1845,
     "type": "minor",
     "title": {
-      "en": "Sodom Destroyed"
+      "en": "Sodom Destroyed",
+      "ka": "სოდომის განადგურება"
     },
     "dates": {
       "en": "1845 BC"
@@ -433,7 +452,8 @@
     "end": -1843,
     "type": "minor",
     "title": {
-      "en": "Ishmael Mocks Isaac"
+      "en": "Ishmael Mocks Isaac",
+      "ka": "ისმაელი დასცინის ისაკს"
     },
     "dates": {
       "en": "1843 BC"
@@ -454,7 +474,8 @@
     "end": -1826,
     "type": "minor",
     "title": {
-      "en": "Abraham's Call to Sacrifice Isaac"
+      "en": "Abraham's Call to Sacrifice Isaac",
+      "ka": "აბრაამის მოწოდება ისაკის შესაწირად"
     },
     "dates": {
       "en": "1826 BC"
@@ -476,7 +497,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Rebekah"
+      "en": "Rebekah",
+      "ka": "რებეკა"
     },
     "dates": {
       "en": "1825 BC"
@@ -497,7 +519,8 @@
     "end": -1806,
     "type": "minor",
     "title": {
-      "en": "Isaac & Rebekah Married"
+      "en": "Isaac & Rebekah Married",
+      "ka": "ისაკისა და რებეკას ქორწინება"
     },
     "dates": {
       "en": "1806 BC"
@@ -523,7 +546,8 @@
       "rebekah"
     ],
     "title": {
-      "en": "Jacob"
+      "en": "Jacob",
+      "ka": "იაკობი"
     },
     "dates": {
       "en": "1786–1639 BC (147)"
@@ -550,7 +574,8 @@
       "isaac"
     ],
     "title": {
-      "en": "Esau"
+      "en": "Esau",
+      "ka": "ესავი"
     },
     "dates": {
       "en": "1786–1650 BC"
@@ -573,7 +598,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Esau Sells Birthright to Jacob"
+      "en": "Esau Sells Birthright to Jacob",
+      "ka": "ესავი პირმშოობას მიჰყიდის იაკობს"
     },
     "dates": {
       "en": "1755 BC"
@@ -595,7 +621,8 @@
     "end": -1748,
     "type": "major",
     "title": {
-      "en": "Famine in the Land"
+      "en": "Famine in the Land",
+      "ka": "შიმშილობა ქვეყანაში"
     },
     "dates": {
       "en": "1748 BC"
@@ -617,7 +644,8 @@
     "end": -1746,
     "type": "minor",
     "title": {
-      "en": "Esau Marries Two Wives"
+      "en": "Esau Marries Two Wives",
+      "ka": "ესავი ორ ცოლს ირთავს"
     },
     "dates": {
       "en": "1746 BC"
@@ -642,7 +670,8 @@
       "laban"
     ],
     "title": {
-      "en": "Leah"
+      "en": "Leah",
+      "ka": "ლეა"
     },
     "dates": {
       "en": "1726–1660 BC"
@@ -667,7 +696,8 @@
       "laban"
     ],
     "title": {
-      "en": "Rachel"
+      "en": "Rachel",
+      "ka": "რახელი"
     },
     "dates": {
       "en": "1724–1680 BC"
@@ -689,7 +719,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Zilpah"
+      "en": "Zilpah",
+      "ka": "ზილფა"
     },
     "dates": {
       "en": "1722–1665 BC"
@@ -711,7 +742,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Bilhah"
+      "en": "Bilhah",
+      "ka": "ბილჰა"
     },
     "dates": {
       "en": "1719–1659 BC"
@@ -732,7 +764,8 @@
     "end": -1709,
     "type": "minor",
     "title": {
-      "en": "Jacob Fled Canaan, Jacob's Ladder"
+      "en": "Jacob Fled Canaan, Jacob's Ladder",
+      "ka": "იაკობი გარბის ქანაანიდან, იაკობის კიბე"
     },
     "dates": {
       "en": "1709 BC"
@@ -753,7 +786,8 @@
     "end": -1709,
     "type": "minor",
     "title": {
-      "en": "Esau Marries Third Wife"
+      "en": "Esau Marries Third Wife",
+      "ka": "ესავი მესამე ცოლს ირთავს"
     },
     "dates": {
       "en": "1709 BC"
@@ -774,7 +808,8 @@
     "end": -1702,
     "type": "minor",
     "title": {
-      "en": "Jacob Finishes First 7 Years for Laban"
+      "en": "Jacob Finishes First 7 Years for Laban",
+      "ka": "იაკობი ასრულებს პირველ 7 წელს ლაბანთან"
     },
     "dates": {
       "en": "1702 BC"
@@ -795,7 +830,8 @@
     "end": -1702,
     "type": "minor",
     "title": {
-      "en": "Jacob Marries Leah and Rachel"
+      "en": "Jacob Marries Leah and Rachel",
+      "ka": "იაკობი ირთავს ლეას და რახელს"
     },
     "dates": {
       "en": "1702 BC"
@@ -821,7 +857,8 @@
       "leah"
     ],
     "title": {
-      "en": "Reuben"
+      "en": "Reuben",
+      "ka": "რეუბენი"
     },
     "dates": {
       "en": "1701–1611 BC"
@@ -847,7 +884,8 @@
       "leah"
     ],
     "title": {
-      "en": "Simeon"
+      "en": "Simeon",
+      "ka": "სიმეონი"
     },
     "dates": {
       "en": "1700–1610 BC"
@@ -873,7 +911,8 @@
       "leah"
     ],
     "title": {
-      "en": "Levi"
+      "en": "Levi",
+      "ka": "ლევი"
     },
     "dates": {
       "en": "1699–1562 BC"
@@ -899,7 +938,8 @@
       "bilhah"
     ],
     "title": {
-      "en": "Dan"
+      "en": "Dan",
+      "ka": "დანი"
     },
     "dates": {
       "en": "1699–1599 BC"
@@ -925,7 +965,8 @@
       "zilpah"
     ],
     "title": {
-      "en": "Gad"
+      "en": "Gad",
+      "ka": "გადი"
     },
     "dates": {
       "en": "1699–1595 BC"
@@ -951,7 +992,8 @@
       "leah"
     ],
     "title": {
-      "en": "Judah"
+      "en": "Judah",
+      "ka": "იუდა"
     },
     "dates": {
       "en": "1698–1598 BC"
@@ -977,7 +1019,8 @@
       "bilhah"
     ],
     "title": {
-      "en": "Naphtali"
+      "en": "Naphtali",
+      "ka": "ნაფთალი"
     },
     "dates": {
       "en": "1698–1600 BC"
@@ -1003,7 +1046,8 @@
       "zilpah"
     ],
     "title": {
-      "en": "Asher"
+      "en": "Asher",
+      "ka": "აშერი"
     },
     "dates": {
       "en": "1698–1596 BC"
@@ -1029,7 +1073,8 @@
       "leah"
     ],
     "title": {
-      "en": "Issachar"
+      "en": "Issachar",
+      "ka": "ისაქარი"
     },
     "dates": {
       "en": "1697–1594 BC"
@@ -1055,7 +1100,8 @@
       "leah"
     ],
     "title": {
-      "en": "Zebulun"
+      "en": "Zebulun",
+      "ka": "ზებულუნი"
     },
     "dates": {
       "en": "1696–1597 BC"
@@ -1076,7 +1122,8 @@
     "end": -1695,
     "type": "minor",
     "title": {
-      "en": "Jacob Finishes Next 7 Years for Laban"
+      "en": "Jacob Finishes Next 7 Years for Laban",
+      "ka": "იაკობი ასრულებს მომდევნო 7 წელს ლაბანთან"
     },
     "dates": {
       "en": "1695 BC"
@@ -1102,7 +1149,8 @@
       "leah"
     ],
     "title": {
-      "en": "Dinah"
+      "en": "Dinah",
+      "ka": "დინა"
     },
     "dates": {
       "en": "1695–1585 BC"
@@ -1128,7 +1176,8 @@
       "rachel"
     ],
     "title": {
-      "en": "Joseph"
+      "en": "Joseph",
+      "ka": "იოსები"
     },
     "dates": {
       "en": "1695–1585 BC (110)"
@@ -1150,7 +1199,8 @@
     "end": -1689,
     "type": "minor",
     "title": {
-      "en": "Jacob Leaves Haran"
+      "en": "Jacob Leaves Haran",
+      "ka": "იაკობი ტოვებს ხარანს"
     },
     "dates": {
       "en": "1689 BC"
@@ -1171,7 +1221,8 @@
     "end": -1689,
     "type": "minor",
     "title": {
-      "en": "Jacob Wrestles Angel"
+      "en": "Jacob Wrestles Angel",
+      "ka": "იაკობი ერკინება ანგელოზს"
     },
     "dates": {
       "en": "1689 BC"
@@ -1192,7 +1243,8 @@
     "end": -1680,
     "type": "minor",
     "title": {
-      "en": "The Dinah Incident"
+      "en": "The Dinah Incident",
+      "ka": "დინას ამბავი"
     },
     "dates": {
       "en": "1680 BC"
@@ -1218,7 +1270,8 @@
       "rachel"
     ],
     "title": {
-      "en": "Benjamin"
+      "en": "Benjamin",
+      "ka": "ბენიამინი"
     },
     "dates": {
       "en": "1680 BC"
@@ -1239,7 +1292,8 @@
     "end": -1680,
     "type": "minor",
     "title": {
-      "en": "Reuben Lays with Bilhah"
+      "en": "Reuben Lays with Bilhah",
+      "ka": "რეუბენი წვება ბილჰასთან"
     },
     "dates": {
       "en": "1680 BC"
@@ -1260,7 +1314,8 @@
     "end": -1679,
     "type": "minor",
     "title": {
-      "en": "Jacob Comes to Hebron"
+      "en": "Jacob Comes to Hebron",
+      "ka": "იაკობი მოდის ხებრონში"
     },
     "dates": {
       "en": "1679 BC"
@@ -1281,7 +1336,8 @@
     "end": -1678,
     "type": "minor",
     "title": {
-      "en": "Joseph's Dreams"
+      "en": "Joseph's Dreams",
+      "ka": "იოსების სიზმრები"
     },
     "dates": {
       "en": "1678 BC"
@@ -1302,7 +1358,8 @@
     "end": -1678,
     "type": "minor",
     "title": {
-      "en": "Joseph Taken to Egypt"
+      "en": "Joseph Taken to Egypt",
+      "ka": "იოსები მიჰყავთ ეგვიპტეში"
     },
     "dates": {
       "en": "1678 BC"
@@ -1323,7 +1380,8 @@
     "end": -1677,
     "type": "minor",
     "title": {
-      "en": "Judah Leaves, Marries a Canaanite"
+      "en": "Judah Leaves, Marries a Canaanite",
+      "ka": "იუდა მიდის და ქანაანელ ქალს ირთავს"
     },
     "dates": {
       "en": "1678–1677 BC"
@@ -1344,7 +1402,8 @@
     "end": -1668,
     "type": "minor",
     "title": {
-      "en": "Potiphar's Wife Incident"
+      "en": "Potiphar's Wife Incident",
+      "ka": "ფოტიფარის ცოლის ამბავი"
     },
     "dates": {
       "en": "1668 BC"
@@ -1365,7 +1424,8 @@
     "end": -1665,
     "type": "minor",
     "title": {
-      "en": "Joseph Cast into Prison"
+      "en": "Joseph Cast into Prison",
+      "ka": "იოსებს საპყრობილეში აგდებენ"
     },
     "dates": {
       "en": "1668–1665 BC"
@@ -1386,7 +1446,8 @@
     "end": -1666,
     "type": "minor",
     "title": {
-      "en": "Joseph - Butler and Baker Cast into Prison"
+      "en": "Joseph - Butler and Baker Cast into Prison",
+      "ka": "იოსები — მწდე და მეპურე საპყრობილეში"
     },
     "dates": {
       "en": "1666 BC"
@@ -1408,7 +1469,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Joseph Interprets Pharaoh's Dream & Freed"
+      "en": "Joseph Interprets Pharaoh's Dream & Freed",
+      "ka": "იოსები ხსნის ფარაონის სიზმარს და თავისუფლდება"
     },
     "dates": {
       "en": "1665 BC"
@@ -1434,7 +1496,8 @@
       "joseph"
     ],
     "title": {
-      "en": "Manasseh"
+      "en": "Manasseh",
+      "ka": "მანასე"
     },
     "dates": {
       "en": "1663–1573 BC"
@@ -1459,7 +1522,8 @@
       "joseph"
     ],
     "title": {
-      "en": "Ephraim"
+      "en": "Ephraim",
+      "ka": "ეფრემი"
     },
     "dates": {
       "en": "1660–1570 BC"
@@ -1480,7 +1544,8 @@
     "end": -1659,
     "type": "minor",
     "title": {
-      "en": "Judah Impregnates Tamar"
+      "en": "Judah Impregnates Tamar",
+      "ka": "თამარი ორსულდება იუდასგან"
     },
     "dates": {
       "en": "1659 BC"
@@ -1505,7 +1570,8 @@
       "judah"
     ],
     "title": {
-      "en": "Pharez (or Perez)"
+      "en": "Pharez (or Perez)",
+      "ka": "ფარეზი (ან ფერეცი)"
     },
     "dates": {
       "en": "1658–1568 BC"
@@ -1526,7 +1592,8 @@
     "end": -1658,
     "type": "minor",
     "title": {
-      "en": "7 Year Drought, Joseph's Brothers Come to Egypt"
+      "en": "7 Year Drought, Joseph's Brothers Come to Egypt",
+      "ka": "შვიდწლიანი გვალვა, იოსების ძმები მოდიან ეგვიპტეში"
     },
     "dates": {
       "en": "1658 BC"
@@ -1548,7 +1615,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Jacob and Family Come to Egypt"
+      "en": "Jacob and Family Come to Egypt",
+      "ka": "იაკობი და მისი ოჯახი მოდიან ეგვიპტეში"
     },
     "dates": {
       "en": "1656 BC"

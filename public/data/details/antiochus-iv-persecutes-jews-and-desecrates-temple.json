@@ -3,7 +3,8 @@
   "id": 572,
   "period": 8,
   "title": {
-    "en": "Antiochus IV Persecutes Jews and Desecrates Temple"
+    "en": "Antiochus IV Persecutes Jews and Desecrates Temple",
+    "ka": "ანტიოქოს IV დევნის იუდეველებს და ბილწავს ტაძარს"
   },
   "dates": {
     "en": "168 <span>BC</span>"
@@ -24,7 +25,8 @@
     {
       "slug": "maccabees-restore-temple-religious-freedom-hanukkah",
       "title": {
-        "en": "Maccabees Restore Temple"
+        "en": "Maccabees Restore Temple",
+        "ka": "მაკაბელები აღადგენენ ტაძარს"
       }
     }
   ],

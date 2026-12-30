@@ -3,7 +3,8 @@
   "id": 982,
   "period": 7,
   "title": {
-    "en": "Ahaz"
+    "en": "Ahaz",
+    "ka": "ახაზი"
   },
   "dates": {
     "en": "755&ndash;715 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "jotham",
       "title": {
-        "en": "Jotham"
+        "en": "Jotham",
+        "ka": "იოთამი"
       }
     },
     {
       "slug": "hezekiah",
       "title": {
-        "en": "Hezekiah"
+        "en": "Hezekiah",
+        "ka": "ეზეკია"
       }
     },
     {
       "slug": "immanuel",
       "title": {
-        "en": "Immanuel"
+        "en": "Immanuel",
+        "ka": "ემანუელი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 704,
   "period": 3,
   "title": {
-    "en": "Dinah"
+    "en": "Dinah",
+    "ka": "დინა"
   },
   "dates": {
     "en": "1695&ndash;1585 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

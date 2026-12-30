@@ -3,7 +3,8 @@
   "id": 447,
   "period": 7,
   "title": {
-    "en": "Josiah Consecrates Himself to God"
+    "en": "Josiah Consecrates Himself to God",
+    "ka": "იოშია თავს უძღვნის ღმერთს"
   },
   "dates": {
     "en": "633 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "josiah",
       "title": {
-        "en": "Josiah"
+        "en": "Josiah",
+        "ka": "იოშია"
       }
     }
   ],

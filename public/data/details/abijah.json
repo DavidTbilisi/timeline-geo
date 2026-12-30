@@ -3,7 +3,8 @@
   "id": 868,
   "period": 7,
   "title": {
-    "en": "Abijah"
+    "en": "Abijah",
+    "ka": "აბია"
   },
   "dates": {
     "en": "913&ndash;911 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "rehoboam",
       "title": {
-        "en": "Rehoboam"
+        "en": "Rehoboam",
+        "ka": "რობოამი"
       }
     },
     {
       "slug": "asa",
       "title": {
-        "en": "Asa"
+        "en": "Asa",
+        "ka": "ასა"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 635,
   "period": 2,
   "title": {
-    "en": "Haran"
+    "en": "Haran",
+    "ka": "არანი"
   },
   "dates": {
     "en": "1949&ndash;1879 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "terah",
       "title": {
-        "en": "Terah"
+        "en": "Terah",
+        "ka": "თარა"
       }
     },
     {
       "slug": "lot",
       "title": {
-        "en": "Lot"
+        "en": "Lot",
+        "ka": "ლოტი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 535,
   "period": 8,
   "title": {
-    "en": "Nehemiah"
+    "en": "Nehemiah",
+    "ka": "ნეემია"
   },
   "dates": {
     "en": "473&ndash;403 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "nehemiah-starts-to-build-walls-of-jerusalem",
       "title": {
-        "en": "Nehemiah Starts to Build Walls of Jerusalem"
+        "en": "Nehemiah Starts to Build Walls of Jerusalem",
+        "ka": "ნეემია იწყებს იერუსალიმის გალავნის შენებას"
       }
     },
     {
       "slug": "nehemiahs-1st-term",
       "title": {
-        "en": "Nehemiah's 1st Term"
+        "en": "Nehemiah's 1st Term",
+        "ka": "ნეემიას პირველი ვადა"
       }
     },
     {
       "slug": "nehemiah-walls-rebuilt",
       "title": {
-        "en": "Nehemiah, Walls Rebuilt"
+        "en": "Nehemiah, Walls Rebuilt",
+        "ka": "ნეემია, გალავანი აღდგენილია"
       }
     },
     {
       "slug": "nehemiah-returns-to-babylon",
       "title": {
-        "en": "Nehemiah Returns to Babylon"
+        "en": "Nehemiah Returns to Babylon",
+        "ka": "ნეემია ბრუნდება ბაბილონში"
       }
     }
   ],

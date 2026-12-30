@@ -3,7 +3,8 @@
   "id": 941,
   "period": 7,
   "title": {
-    "en": "Elisha and Miracle of the Floating Ax Head"
+    "en": "Elisha and Miracle of the Floating Ax Head",
+    "ka": "ელისე და ამოტივტივებული ცულის სასწაული"
   },
   "dates": {
     "en": "846 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

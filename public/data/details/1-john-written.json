@@ -3,7 +3,8 @@
   "id": 1233,
   "period": 10,
   "title": {
-    "en": "1 John Written"
+    "en": "1 John Written",
+    "ka": "იოანეს 1-ლი წერილის დაწერა"
   },
   "dates": {
     "en": "90 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "john",
       "title": {
-        "en": "John"
+        "en": "John",
+        "ka": "იოანე"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 866,
   "period": 6,
   "title": {
-    "en": "Arrival of Queen of Sheba"
+    "en": "Arrival of Queen of Sheba",
+    "ka": "საბას დედოფლის სტუმრობა"
   },
   "dates": {
     "en": "945 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     }
   ],

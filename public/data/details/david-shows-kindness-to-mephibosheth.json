@@ -3,7 +3,8 @@
   "id": 828,
   "period": 6,
   "title": {
-    "en": "David Shows Kindness to Mephibosheth"
+    "en": "David Shows Kindness to Mephibosheth",
+    "ka": "დავითი წყალობას უწევს მეფიბოშეთს"
   },
   "dates": {
     "en": "997 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

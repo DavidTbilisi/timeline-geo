@@ -3,7 +3,8 @@
   "id": 1218,
   "period": 10,
   "title": {
-    "en": "Romans Written"
+    "en": "Romans Written",
+    "ka": "რომაელთა მიმართ წერილის დაწერა"
   },
   "dates": {
     "en": "57&ndash;58 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

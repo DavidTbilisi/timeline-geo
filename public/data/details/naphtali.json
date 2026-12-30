@@ -3,7 +3,8 @@
   "id": 698,
   "period": 3,
   "title": {
-    "en": "Naphtali"
+    "en": "Naphtali",
+    "ka": "ნაფთალი"
   },
   "dates": {
     "en": "1698&ndash;1600 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

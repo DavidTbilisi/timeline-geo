@@ -3,7 +3,8 @@
   "id": 578,
   "period": 8,
   "title": {
-    "en": "Melchi (or Melki)"
+    "en": "Melchi (or Melki)",
+    "ka": "მელქი"
   },
   "dates": {
     "en": "132&ndash;70 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "janna-or-jannai",
       "title": {
-        "en": "Janna (or Jannai)"
+        "en": "Janna (or Jannai)",
+        "ka": "იანა (ან იანაი)"
       }
     },
     {
       "slug": "levi-son-of-melchi",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     }
   ],

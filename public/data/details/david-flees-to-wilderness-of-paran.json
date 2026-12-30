@@ -3,7 +3,8 @@
   "id": 814,
   "period": 6,
   "title": {
-    "en": "David Flees to Wilderness of Paran"
+    "en": "David Flees to Wilderness of Paran",
+    "ka": "დავითი გარბის ფარანის უდაბნოში"
   },
   "dates": {
     "en": "1015 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

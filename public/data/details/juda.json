@@ -3,7 +3,8 @@
   "id": 951,
   "period": 7,
   "title": {
-    "en": "Juda"
+    "en": "Juda",
+    "ka": "იუდა"
   },
   "dates": {
     "en": "827&ndash;747 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "joseph-son-of-jonan",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     },
     {
       "slug": "simeon-son-of-juda",
       "title": {
-        "en": "Simeon"
+        "en": "Simeon",
+        "ka": "სიმეონი"
       }
     }
   ],

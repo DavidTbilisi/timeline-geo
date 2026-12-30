@@ -3,10 +3,12 @@
   "id": 1246,
   "period": 13,
   "title": {
-    "en": "Three Angels' Messages Proclaimed"
+    "en": "Three Angels' Messages Proclaimed",
+    "ka": "სამი ანგელოზის უწყების გაცხადება"
   },
   "dates": {
-    "en": "1844&ndash;Future"
+    "en": "1844&ndash;Future",
+    "ka": "1844–მომავალი"
   },
   "description": {
     "en": "The three angel&#39;s messages of Revelation 14 are end&#8212;time messages that are to be given before Christ comes. The proclamation of these messages began in 1844 and will continue until Christ comes."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

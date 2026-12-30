@@ -3,7 +3,8 @@
   "id": 772,
   "period": 5,
   "title": {
-    "en": "Samuel"
+    "en": "Samuel",
+    "ka": "სამუელი"
   },
   "dates": {
     "en": "1129&ndash;1017 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "prophetic-call-of-samuel",
       "title": {
-        "en": "Prophetic Call of Samuel"
+        "en": "Prophetic Call of Samuel",
+        "ka": "სამუელის წინასწარმეტყველური მოწოდება"
       }
     },
     {
       "slug": "samuel-judges-israel",
       "title": {
-        "en": "Samuel Judges Israel"
+        "en": "Samuel Judges Israel",
+        "ka": "სამუელი განსჯის ისრაელს"
       }
     }
   ],

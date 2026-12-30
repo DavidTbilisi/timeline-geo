@@ -3,7 +3,8 @@
   "id": 786,
   "period": 6,
   "title": {
-    "en": "Deliverance of Jabesh, Israel Unified"
+    "en": "Deliverance of Jabesh, Israel Unified",
+    "ka": "იაბეშის ხსნა, ისრაელის გაერთიანება"
   },
   "dates": {
     "en": "1010 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "saul",
       "title": {
-        "en": "Saul"
+        "en": "Saul",
+        "ka": "საული"
       }
     }
   ],

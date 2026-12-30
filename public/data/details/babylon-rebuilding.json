@@ -3,7 +3,8 @@
   "id": 420,
   "period": 7,
   "title": {
-    "en": "Babylon Rebuilding"
+    "en": "Babylon Rebuilding",
+    "ka": "ბაბილონის აღდგენა"
   },
   "dates": {
     "en": "681&ndash;676 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "sennacherib-razes-babylon",
       "title": {
-        "en": "Sennacherib Razes Babylon"
+        "en": "Sennacherib Razes Babylon",
+        "ka": "სინაქერიბი ანგრევს ბაბილონს"
       }
     }
   ],

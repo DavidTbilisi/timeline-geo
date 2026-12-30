@@ -3,7 +3,8 @@
   "id": 672,
   "period": 1,
   "title": {
-    "en": "Enoch's Prophetic Ministry"
+    "en": "Enoch's Prophetic Ministry",
+    "ka": "ენოქის წინასწარმეტყველური მსახურება"
   },
   "dates": {
     "en": "3267&ndash;2967 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "enoch",
       "title": {
-        "en": "Enoch"
+        "en": "Enoch",
+        "ka": "ენოქი"
       }
     }
   ],

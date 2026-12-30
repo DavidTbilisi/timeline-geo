@@ -3,7 +3,8 @@
   "id": 728,
   "period": 4,
   "title": {
-    "en": "Naasson (or Nahshon)"
+    "en": "Naasson (or Nahshon)",
+    "ka": "ნაასონი (ან ნახშონი)"
   },
   "dates": {
     "en": "1383&ndash;1273 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "aminadab-or-amminidab",
       "title": {
-        "en": "Aminadab (or Amminidab)"
+        "en": "Aminadab (or Amminidab)",
+        "ka": "ამინადაბი"
       }
     },
     {
       "slug": "salmon",
       "title": {
-        "en": "Salmon"
+        "en": "Salmon",
+        "ka": "სალმონი"
       }
     }
   ],

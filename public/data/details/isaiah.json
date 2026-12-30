@@ -3,7 +3,8 @@
   "id": 981,
   "period": 7,
   "title": {
-    "en": "Isaiah"
+    "en": "Isaiah",
+    "ka": "ესაია"
   },
   "dates": {
     "en": "766&ndash;686 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "isaiah-prophecy-concerning-cyrus-ii",
       "title": {
-        "en": "Isaiah Prophecy Concerning Cyrus II"
+        "en": "Isaiah Prophecy Concerning Cyrus II",
+        "ka": "ესაიას წინასწარმეტყველება კიროს II-ზე"
       }
     }
   ],

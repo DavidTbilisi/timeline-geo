@@ -3,7 +3,8 @@
   "id": 1375,
   "period": 12,
   "title": {
-    "en": "Jacobus Arminius "
+    "en": "Jacobus Arminius ",
+    "ka": "იაკობ არმინიუსი"
   },
   "dates": {
     "en": "1560&ndash;1609 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

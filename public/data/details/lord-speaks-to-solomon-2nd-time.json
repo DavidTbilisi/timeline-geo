@@ -3,7 +3,8 @@
   "id": 862,
   "period": 6,
   "title": {
-    "en": "Lord Speaks to Solomon 2nd Time"
+    "en": "Lord Speaks to Solomon 2nd Time",
+    "ka": "უფალი მეორედ ელაპარაკება სოლომონს"
   },
   "dates": {
     "en": "959 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     }
   ],

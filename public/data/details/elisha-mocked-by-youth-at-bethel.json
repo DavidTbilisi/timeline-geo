@@ -3,7 +3,8 @@
   "id": 928,
   "period": 7,
   "title": {
-    "en": "Elisha Mocked by Youth at Bethel"
+    "en": "Elisha Mocked by Youth at Bethel",
+    "ka": "ყმაწვილები დასცინიან ელისეს ბეთელში"
   },
   "dates": {
     "en": "850 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

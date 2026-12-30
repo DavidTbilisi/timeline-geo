@@ -3,7 +3,8 @@
   "id": 740,
   "period": 4,
   "title": {
-    "en": "Miriam"
+    "en": "Miriam",
+    "ka": "მირიამი"
   },
   "dates": {
     "en": "1531&ndash;1405 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "amram",
       "title": {
-        "en": "Amram"
+        "en": "Amram",
+        "ka": "ამრამი"
       }
     }
   ],

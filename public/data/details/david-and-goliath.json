@@ -3,7 +3,8 @@
   "id": 795,
   "period": 6,
   "title": {
-    "en": "David and Goliath"
+    "en": "David and Goliath",
+    "ka": "დავითი და გოლიათი"
   },
   "dates": {
     "en": "1025 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

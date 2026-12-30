@@ -3,7 +3,8 @@
   "id": 667,
   "period": 1,
   "title": {
-    "en": "Cainan"
+    "en": "Cainan",
+    "ka": "კაინანი"
   },
   "dates": {
     "en": "3629&ndash;2719 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "enos",
       "title": {
-        "en": "Enos"
+        "en": "Enos",
+        "ka": "ენოსი"
       }
     },
     {
       "slug": "mahalaleel",
       "title": {
-        "en": "Mahalaleel"
+        "en": "Mahalaleel",
+        "ka": "მალელეილი"
       }
     }
   ],

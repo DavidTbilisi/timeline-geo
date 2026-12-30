@@ -3,7 +3,8 @@
   "id": 838,
   "period": 6,
   "title": {
-    "en": "Solomon"
+    "en": "Solomon",
+    "ka": "სოლომონი"
   },
   "dates": {
     "en": "989&ndash;931 <span>BC</span>"
@@ -18,49 +19,57 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     },
     {
       "slug": "rehoboam",
       "title": {
-        "en": "Rehoboam"
+        "en": "Rehoboam",
+        "ka": "რობოამი"
       }
     },
     {
       "slug": "solomon-marries-daughter-of-pharaoh",
       "title": {
-        "en": "Solomon Marries Daughter of Pharaoh"
+        "en": "Solomon Marries Daughter of Pharaoh",
+        "ka": "სოლომონი ირთავს ფარაონის ასულს"
       }
     },
     {
       "slug": "solomon-receives-wisdom",
       "title": {
-        "en": "Solomon Receives Wisdom"
+        "en": "Solomon Receives Wisdom",
+        "ka": "სოლომონი იღებს სიბრძნეს"
       }
     },
     {
       "slug": "lord-speaks-to-solomon-2nd-time",
       "title": {
-        "en": "Lord Speaks to Solomon 2nd Time"
+        "en": "Lord Speaks to Solomon 2nd Time",
+        "ka": "უფალი მეორედ ელაპარაკება სოლომონს"
       }
     },
     {
       "slug": "solomon-completes-his-palace",
       "title": {
-        "en": "Solomon Completes His Palace"
+        "en": "Solomon Completes His Palace",
+        "ka": "სოლომონი ასრულებს თავის სასახლეს"
       }
     },
     {
       "slug": "solomon-works-on-millo-and-building-up-cities",
       "title": {
-        "en": "Solomon Fortifies Cities"
+        "en": "Solomon Fortifies Cities",
+        "ka": "სოლომონი ამაგრებს ქალაქებს"
       }
     },
     {
       "slug": "arrival-of-queen-of-sheba",
       "title": {
-        "en": "Arrival of Queen of Sheba"
+        "en": "Arrival of Queen of Sheba",
+        "ka": "საბას დედოფლის სტუმრობა"
       }
     }
   ],

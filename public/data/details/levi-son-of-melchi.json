@@ -3,7 +3,8 @@
   "id": 579,
   "period": 8,
   "title": {
-    "en": "Levi"
+    "en": "Levi",
+    "ka": "ლევი"
   },
   "dates": {
     "en": "105&ndash;50 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "melchi-or-melki",
       "title": {
-        "en": "Melchi (or Melki)"
+        "en": "Melchi (or Melki)",
+        "ka": "მელქი"
       }
     },
     {
       "slug": "matthat-father-of-heli",
       "title": {
-        "en": "Matthat"
+        "en": "Matthat",
+        "ka": "მატათი"
       }
     }
   ],

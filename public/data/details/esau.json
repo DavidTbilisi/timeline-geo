@@ -3,7 +3,8 @@
   "id": 602,
   "period": 3,
   "title": {
-    "en": "Esau"
+    "en": "Esau",
+    "ka": "ესავი"
   },
   "dates": {
     "en": "1786&ndash;1650 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "isaac",
       "title": {
-        "en": "Isaac"
+        "en": "Isaac",
+        "ka": "ისაკი"
       }
     },
     {
       "slug": "esau-sells-birthright-to-jacob",
       "title": {
-        "en": "Esau Sells Birthright to Jacob"
+        "en": "Esau Sells Birthright to Jacob",
+        "ka": "ესავი პირმშოობას მიჰყიდის იაკობს"
       }
     },
     {
       "slug": "esau-marries-two-wives",
       "title": {
-        "en": "Esau Marries Two Wives"
+        "en": "Esau Marries Two Wives",
+        "ka": "ესავი ორ ცოლს ირთავს"
       }
     },
     {
       "slug": "esau-marries-third-wife",
       "title": {
-        "en": "Esau Marries Third Wife"
+        "en": "Esau Marries Third Wife",
+        "ka": "ესავი მესამე ცოლს ირთავს"
       }
     }
   ],

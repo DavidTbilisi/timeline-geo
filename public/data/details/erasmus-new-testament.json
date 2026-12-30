@@ -3,7 +3,8 @@
   "id": 1338,
   "period": 11,
   "title": {
-    "en": "Erasmus' New Testament "
+    "en": "Erasmus' New Testament ",
+    "ka": "ერაზმის ახალი აღთქმა"
   },
   "dates": {
     "en": "1516 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 925,
   "period": 7,
   "title": {
-    "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad"
+    "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad",
+    "ka": "აქაბი ბენ-ჰადადთან კავშირში ებრძვის ასურელებს კარკართან"
   },
   "dates": {
     "en": "853 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

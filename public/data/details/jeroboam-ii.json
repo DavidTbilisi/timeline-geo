@@ -3,7 +3,8 @@
   "id": 958,
   "period": 7,
   "title": {
-    "en": "Jeroboam II"
+    "en": "Jeroboam II",
+    "ka": "იერობოამ II"
   },
   "dates": {
     "en": "820&ndash;753 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "joash-or-jehoash",
       "title": {
-        "en": "Joash (or Jehoash)"
+        "en": "Joash (or Jehoash)",
+        "ka": "იოაში (ან იეჰოაში)"
       }
     },
     {
       "slug": "zechariah",
       "title": {
-        "en": "Zechariah"
+        "en": "Zechariah",
+        "ka": "ზაქარია"
       }
     }
   ],

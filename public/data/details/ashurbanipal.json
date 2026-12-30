@@ -3,7 +3,8 @@
   "id": 414,
   "period": 7,
   "title": {
-    "en": "Ashurbanipal"
+    "en": "Ashurbanipal",
+    "ka": "აშურბანიპალი"
   },
   "dates": {
     "en": "690&ndash;633 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "esarhaddon",
       "title": {
-        "en": "Esarhaddon"
+        "en": "Esarhaddon",
+        "ka": "ასარჰადონი"
       }
     },
     {
       "slug": "ashurbanipal-defeats-elam",
       "title": {
-        "en": "Ashurbanipal Defeats Elam"
+        "en": "Ashurbanipal Defeats Elam",
+        "ka": "აშურბანიპალი ამარცხებს ელამს"
       }
     }
   ],

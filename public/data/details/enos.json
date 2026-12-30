@@ -3,7 +3,8 @@
   "id": 666,
   "period": 1,
   "title": {
-    "en": "Enos"
+    "en": "Enos",
+    "ka": "ენოსი"
   },
   "dates": {
     "en": "3719&ndash;2814 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "seth",
       "title": {
-        "en": "Seth"
+        "en": "Seth",
+        "ka": "სეთი"
       }
     },
     {
       "slug": "cainan",
       "title": {
-        "en": "Cainan"
+        "en": "Cainan",
+        "ka": "კაინანი"
       }
     }
   ],

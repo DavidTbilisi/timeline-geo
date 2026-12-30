@@ -3,7 +3,8 @@
   "id": 718,
   "period": 3,
   "title": {
-    "en": "Pharez (or Perez)"
+    "en": "Pharez (or Perez)",
+    "ka": "ფარეზი (ან ფერეცი)"
   },
   "dates": {
     "en": "1658&ndash;1568 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "judah",
       "title": {
-        "en": "Judah"
+        "en": "Judah",
+        "ka": "იუდა"
       }
     },
     {
       "slug": "esrom-or-hezron",
       "title": {
-        "en": "Esrom (or Hezron)"
+        "en": "Esrom (or Hezron)",
+        "ka": "ესრომი (ან ხეცრონი)"
       }
     }
   ],

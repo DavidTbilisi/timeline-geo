@@ -3,7 +3,8 @@
   "id": 860,
   "period": 6,
   "title": {
-    "en": "Menan"
+    "en": "Menan",
+    "ka": "მაინანი"
   },
   "dates": {
     "en": "937&ndash;857 <span>BC</span>"
@@ -21,7 +22,8 @@
     {
       "slug": "melea",
       "title": {
-        "en": "Melea"
+        "en": "Melea",
+        "ka": "მელეა"
       }
     }
   ],

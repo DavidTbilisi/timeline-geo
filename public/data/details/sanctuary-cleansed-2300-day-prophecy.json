@@ -3,7 +3,8 @@
   "id": 1283,
   "period": 8,
   "title": {
-    "en": "2300 Day Prophecy"
+    "en": "2300 Day Prophecy",
+    "ka": "2300 დღის წინასწარმეტყველება"
   },
   "dates": {
     "en": "457 <span>BC</span>&ndash;1844 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-8-ram-goat-and-little-horn",
       "title": {
-        "en": "Daniel 8 - Ram, Goat and Little Horn"
+        "en": "Daniel 8 - Ram, Goat and Little Horn",
+        "ka": "დანიელი 8 — ვერძი, ვაცი და პატარა რქა"
       }
     }
   ],

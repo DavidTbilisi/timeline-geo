@@ -3,7 +3,8 @@
   "id": 792,
   "period": 6,
   "title": {
-    "en": "David Slays His Lions"
+    "en": "David Slays His Lions",
+    "ka": "დავითი კლავს ლომებს"
   },
   "dates": {
     "en": "1027 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

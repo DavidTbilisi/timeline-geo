@@ -3,7 +3,8 @@
   "id": 649,
   "period": 3,
   "title": {
-    "en": "Famine in the Land"
+    "en": "Famine in the Land",
+    "ka": "შიმშილობა ქვეყანაში"
   },
   "dates": {
     "en": "1871 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

@@ -3,10 +3,12 @@
   "id": 1290,
   "period": 8,
   "title": {
-    "en": " Daniel 11 - King of the North/South"
+    "en": " Daniel 11 - King of the North/South",
+    "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
   },
   "dates": {
-    "en": "539 <span>BC</span>&ndash;Future"
+    "en": "539 <span>BC</span>&ndash;Future",
+    "ka": "539 ძვ.წ.–მომავალი"
   },
   "description": {
     "en": "Daniel 11 is a fascinating but challenging chapter in Scripture to understand. Battles between earthly powers are described, but ultimately God is ruler over all. In the end (12:4) Michael (Christ) stands up and puts an end to evil."
@@ -18,349 +20,407 @@
     {
       "slug": "daniels-babylon-prophecies",
       "title": {
-        "en": "Daniel's Babylon Prophecies"
+        "en": "Daniel's Babylon Prophecies",
+        "ka": "დანიელის წინასწარმეტყველებები ბაბილონზე"
       }
     },
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     },
     {
       "slug": "daniels-divided-europe-prophecies",
       "title": {
-        "en": "Daniel's Divided Europe Prophecies"
+        "en": "Daniel's Divided Europe Prophecies",
+        "ka": "დანიელის წინასწარმეტყველებები დაყოფილ ევროპაზე"
       }
     },
     {
       "slug": "peter-waldo-establishes-waldenses-church",
       "title": {
-        "en": "Peter Waldo Establishes “Waldenses” Church"
+        "en": "Peter Waldo Establishes “Waldenses” Church",
+        "ka": "პეტრე ვალდო აარსებს „ვალდენსთა“ ეკლესიას"
       }
     },
     {
       "slug": "king-alfonso-the-wise",
       "title": {
-        "en": "King Alfonso the Wise "
+        "en": "King Alfonso the Wise ",
+        "ka": "მეფე ალფონსო ბრძენი"
       }
     },
     {
       "slug": "the-great-papal-schism",
       "title": {
-        "en": "The Great Papal Schism "
+        "en": "The Great Papal Schism ",
+        "ka": "პაპობის დიდი განხეთქილება"
       }
     },
     {
       "slug": "jerome-of-prague",
       "title": {
-        "en": "Jerome of Prague "
+        "en": "Jerome of Prague ",
+        "ka": "იერონიმე პრაღელი"
       }
     },
     {
       "slug": "the-lollards",
       "title": {
-        "en": "The Lollards "
+        "en": "The Lollards ",
+        "ka": "ლოლარდები"
       }
     },
     {
       "slug": "jan-hus-john-huss-excommunicated",
       "title": {
-        "en": "Jan Hus (John Huss) Excommunicated"
+        "en": "Jan Hus (John Huss) Excommunicated",
+        "ka": "იან ჰუსის განკვეთა ეკლესიიდან"
       }
     },
     {
       "slug": "council-of-constance",
       "title": {
-        "en": "Council of Constance "
+        "en": "Council of Constance ",
+        "ka": "კონსტანცის კრება"
       }
     },
     {
       "slug": "council-of-basel",
       "title": {
-        "en": "Council of Basel "
+        "en": "Council of Basel ",
+        "ka": "ბაზელის კრება"
       }
     },
     {
       "slug": "jacques-lefevre",
       "title": {
-        "en": "Jacques Lefèvre "
+        "en": "Jacques Lefèvre ",
+        "ka": "ჟაკ ლეფევრი"
       }
     },
     {
       "slug": "gutenberg-bible",
       "title": {
-        "en": "Gutenberg Bible "
+        "en": "Gutenberg Bible ",
+        "ka": "გუტენბერგის ბიბლია"
       }
     },
     {
       "slug": "desiderius-erasmus",
       "title": {
-        "en": "Desiderius Erasmus  "
+        "en": "Desiderius Erasmus  ",
+        "ka": "ერაზმ როტერდამელი"
       }
     },
     {
       "slug": "guillaume-briconnet",
       "title": {
-        "en": "Guillaume Briconnet "
+        "en": "Guillaume Briconnet ",
+        "ka": "გიიომ ბრისონე"
       }
     },
     {
       "slug": "pope-leo-x",
       "title": {
-        "en": "Pope Leo X "
+        "en": "Pope Leo X ",
+        "ka": "პაპი ლეო X"
       }
     },
     {
       "slug": "thomas-more",
       "title": {
-        "en": "Thomas More "
+        "en": "Thomas More ",
+        "ka": "თომას მორი"
       }
     },
     {
       "slug": "martin-luther",
       "title": {
-        "en": "Martin Luther "
+        "en": "Martin Luther ",
+        "ka": "მარტინ ლუთერი"
       }
     },
     {
       "slug": "ulrich-zwingli",
       "title": {
-        "en": "Ulrich Zwingli "
+        "en": "Ulrich Zwingli ",
+        "ka": "ულრიხ ცვინგლი"
       }
     },
     {
       "slug": "hugh-latimer",
       "title": {
-        "en": "Hugh Latimer "
+        "en": "Hugh Latimer ",
+        "ka": "ჰიუ ლატიმერი"
       }
     },
     {
       "slug": "thomas-cranmer",
       "title": {
-        "en": "Thomas Cranmer "
+        "en": "Thomas Cranmer ",
+        "ka": "თომას კრანმერი"
       }
     },
     {
       "slug": "william-farel",
       "title": {
-        "en": "William Farel "
+        "en": "William Farel ",
+        "ka": "გიიომ ფარელი"
       }
     },
     {
       "slug": "william-tyndale",
       "title": {
-        "en": "William Tyndale "
+        "en": "William Tyndale ",
+        "ka": "უილიამ ტინდეილი"
       }
     },
     {
       "slug": "olaf-petri",
       "title": {
-        "en": "Olaf Petri "
+        "en": "Olaf Petri ",
+        "ka": "ოლაუს პეტრი"
       }
     },
     {
       "slug": "hans-tausen",
       "title": {
-        "en": "Hans Tausen "
+        "en": "Hans Tausen ",
+        "ka": "ჰანს ტაუსენი"
       }
     },
     {
       "slug": "menno-simons",
       "title": {
-        "en": "Menno Simons "
+        "en": "Menno Simons ",
+        "ka": "მენო სიმონსი"
       }
     },
     {
       "slug": "philip-melanchthon",
       "title": {
-        "en": "Philipp Melanchthon "
+        "en": "Philipp Melanchthon ",
+        "ka": "ფილიპ მელანხთონი"
       }
     },
     {
       "slug": "laurentius-petri",
       "title": {
-        "en": "Laurentius Petri "
+        "en": "Laurentius Petri ",
+        "ka": "ლაურენტიუს პეტრი"
       }
     },
     {
       "slug": "john-calvin",
       "title": {
-        "en": "John Calvin "
+        "en": "John Calvin ",
+        "ka": "ჟან კალვინი"
       }
     },
     {
       "slug": "luther-travels-to-rome",
       "title": {
-        "en": "Luther Travels to Rome "
+        "en": "Luther Travels to Rome ",
+        "ka": "ლუთერი მიემგზავრება რომში"
       }
     },
     {
       "slug": "luther-begins-lecturing-at-wittenburg",
       "title": {
-        "en": "Luther Begins Lecturing at Wittenburg "
+        "en": "Luther Begins Lecturing at Wittenburg ",
+        "ka": "ლუთერი იწყებს ლექციების კითხვას ვიტენბერგში"
       }
     },
     {
       "slug": "john-knox",
       "title": {
-        "en": "John Knox "
+        "en": "John Knox ",
+        "ka": "ჯონ ნოქსი"
       }
     },
     {
       "slug": "erasmus-new-testament",
       "title": {
-        "en": "Erasmus' New Testament "
+        "en": "Erasmus' New Testament ",
+        "ka": "ერაზმის ახალი აღთქმა"
       }
     },
     {
       "slug": "leipzig-debate",
       "title": {
-        "en": "Leipzig Debate "
+        "en": "Leipzig Debate ",
+        "ka": "ლაიფციგის დისპუტი"
       }
     },
     {
       "slug": "zwingli-begins-his-ministry",
       "title": {
-        "en": "Zwingli Begins His Ministry "
+        "en": "Zwingli Begins His Ministry ",
+        "ka": "ცვინგლი იწყებს მსახურებას"
       }
     },
     {
       "slug": "exsurge-domine",
       "title": {
-        "en": "Exsurge Domine "
+        "en": "Exsurge Domine ",
+        "ka": "ბულა „Exsurge Domine“"
       }
     },
     {
       "slug": "luthers-new-testament",
       "title": {
-        "en": "Luther's New Testament "
+        "en": "Luther's New Testament ",
+        "ka": "ლუთერის ახალი აღთქმა"
       }
     },
     {
       "slug": "the-anabaptist-movement",
       "title": {
-        "en": "The Anabaptist Movement "
+        "en": "The Anabaptist Movement ",
+        "ka": "ანაბაპტისტური მოძრაობა"
       }
     },
     {
       "slug": "the-zurich-disputations",
       "title": {
-        "en": "The Zurich Disputations "
+        "en": "The Zurich Disputations ",
+        "ka": "ციურიხის დისპუტები"
       }
     },
     {
       "slug": "the-peasants-revolt",
       "title": {
-        "en": "The Peasant's Revolt "
+        "en": "The Peasant's Revolt ",
+        "ka": "გლეხთა აჯანყება"
       }
     },
     {
       "slug": "luther-marries-katherine-von-bora",
       "title": {
-        "en": "Luther Marries Katherine von Bora "
+        "en": "Luther Marries Katherine von Bora ",
+        "ka": "ლუთერი ქორწინდება კატარინა ფონ ბორაზე"
       }
     },
     {
       "slug": "sack-of-rome",
       "title": {
-        "en": "Sack of Rome "
+        "en": "Sack of Rome ",
+        "ka": "რომის აოხრება"
       }
     },
     {
       "slug": "marburg-colloquy",
       "title": {
-        "en": "Marburg Colloquy "
+        "en": "Marburg Colloquy ",
+        "ka": "მარბურგის დისპუტი"
       }
     },
     {
       "slug": "diet-of-augsburg",
       "title": {
-        "en": "Diet of Augsburg "
+        "en": "Diet of Augsburg ",
+        "ka": "აუგსბურგის რაიხსტაგი"
       }
     },
     {
       "slug": "thomas-cranmer-appointed-archbishop-of-canterbury",
       "title": {
-        "en": "Thomas Cranmer Appointed Archbishop of Canterbury "
+        "en": "Thomas Cranmer Appointed Archbishop of Canterbury ",
+        "ka": "თომას კრანმერი ინიშნება კენტერბერიის არქიეპისკოპოსად"
       }
     },
     {
       "slug": "henry-viii-acknowledged-as-head-of-the-english-church",
       "title": {
-        "en": "Henry VIII Accepted as Head of the English Church "
+        "en": "Henry VIII Accepted as Head of the English Church ",
+        "ka": "ჰენრი VIII აღიარებულია ინგლისის ეკლესიის მეთაურად"
       }
     },
     {
       "slug": "first-full-english-bible-published",
       "title": {
-        "en": "First Full English Bible Published "
+        "en": "First Full English Bible Published ",
+        "ka": "გამოდის პირველი სრული ინგლისური ბიბლია"
       }
     },
     {
       "slug": "dissolution-of-english-monasteries",
       "title": {
-        "en": "Dissolution of English Monasteries "
+        "en": "Dissolution of English Monasteries ",
+        "ka": "ინგლისის მონასტრების გაუქმება"
       }
     },
     {
       "slug": "implementation-of-lutheran-reformation-in-denmark",
       "title": {
-        "en": "Implementation of Lutheran Reformation in Denmark "
+        "en": "Implementation of Lutheran Reformation in Denmark ",
+        "ka": "ლუთერული რეფორმაციის გატარება დანიაში"
       }
     },
     {
       "slug": "calvin-sent-away-from-geneva",
       "title": {
-        "en": "Calvin Sent Away from Geneva "
+        "en": "Calvin Sent Away from Geneva ",
+        "ka": "კალვინს აძევებენ ჟენევიდან"
       }
     },
     {
       "slug": "the-act-of-six-articles",
       "title": {
-        "en": "The Act of Six Articles "
+        "en": "The Act of Six Articles ",
+        "ka": "ექვსი მუხლის აქტი"
       }
     },
     {
       "slug": "publication-of-the-great-bible-in-england",
       "title": {
-        "en": "Publication of the \"Great Bible\" in England "
+        "en": "Publication of the \"Great Bible\" in England ",
+        "ka": "„დიდი ბიბლიის“ გამოცემა ინგლისში"
       }
     },
     {
       "slug": "the-jesuits",
       "title": {
-        "en": "The Jesuits "
+        "en": "The Jesuits ",
+        "ka": "იეზუიტები"
       }
     },
     {
       "slug": "diet-of-regensburg",
       "title": {
-        "en": "Diet of Regensburg "
+        "en": "Diet of Regensburg ",
+        "ka": "რეგენსბურგის რაიხსტაგი"
       }
     },
     {
       "slug": "calvins-ecclesiastical-ordinances-established",
       "title": {
-        "en": "Calvin's Ecclesiastical Ordinances Established "
+        "en": "Calvin's Ecclesiastical Ordinances Established ",
+        "ka": "მტკიცდება კალვინის საეკლესიო წესდებები"
       }
     },
     {
       "slug": "the-roman-inquisition",
       "title": {
-        "en": "The Roman Inquisition "
+        "en": "The Roman Inquisition ",
+        "ka": "რომის ინკვიზიცია"
       }
     },
     {
       "slug": "the-council-of-trent",
       "title": {
-        "en": "The Council of Trent "
+        "en": "The Council of Trent ",
+        "ka": "ტრიდენტის კრება"
       }
     },
     {
       "slug": "king-edward-vi",
       "title": {
-        "en": "King Edward VI "
+        "en": "King Edward VI ",
+        "ka": "მეფე ედუარდ VI"
       }
     },
     {
@@ -372,85 +432,99 @@
     {
       "slug": "peace-of-augsburg",
       "title": {
-        "en": "Peace of Augsburg "
+        "en": "Peace of Augsburg ",
+        "ka": "აუგსბურგის ზავი"
       }
     },
     {
       "slug": "geneva-academy",
       "title": {
-        "en": "Geneva Academy "
+        "en": "Geneva Academy ",
+        "ka": "ჟენევის აკადემია"
       }
     },
     {
       "slug": "the-index-of-prohibited-books",
       "title": {
-        "en": "The Index of Prohibited Books "
+        "en": "The Index of Prohibited Books ",
+        "ka": "აკრძალულ წიგნთა ინდექსი"
       }
     },
     {
       "slug": "jacobus-arminius",
       "title": {
-        "en": "Jacobus Arminius "
+        "en": "Jacobus Arminius ",
+        "ka": "იაკობ არმინიუსი"
       }
     },
     {
       "slug": "wars-of-religion-in-france",
       "title": {
-        "en": "Wars of Religion in France "
+        "en": "Wars of Religion in France ",
+        "ka": "რელიგიური ომები საფრანგეთში"
       }
     },
     {
       "slug": "the-heidelberg-catechism",
       "title": {
-        "en": "The Heidelberg Catechism  "
+        "en": "The Heidelberg Catechism  ",
+        "ka": "ჰაიდელბერგის კატეხიზმო"
       }
     },
     {
       "slug": "elizabeth-i-excommunicated",
       "title": {
-        "en": "Elizabeth I Excommunicated "
+        "en": "Elizabeth I Excommunicated ",
+        "ka": "ელისაბედ I-ის განკვეთა ეკლესიიდან"
       }
     },
     {
       "slug": "st-bartholomews-day-massacre",
       "title": {
-        "en": "St. Bartholomew's Day Massacre "
+        "en": "St. Bartholomew's Day Massacre ",
+        "ka": "ბართლომეს ღამე"
       }
     },
     {
       "slug": "the-book-of-concord",
       "title": {
-        "en": "The Book of Concord "
+        "en": "The Book of Concord ",
+        "ka": "თანხმობის წიგნი"
       }
     },
     {
       "slug": "synod-of-dort",
       "title": {
-        "en": "Synod of Dort "
+        "en": "Synod of Dort ",
+        "ka": "დორდრეხტის სინოდი"
       }
     },
     {
       "slug": "thirty-years-war",
       "title": {
-        "en": "Thirty Years' War "
+        "en": "Thirty Years' War ",
+        "ka": "ოცდაათწლიანი ომი"
       }
     },
     {
       "slug": "john-bunyan",
       "title": {
-        "en": "John Bunyan"
+        "en": "John Bunyan",
+        "ka": "ჯონ ბანიანი"
       }
     },
     {
       "slug": "the-english-civil-war",
       "title": {
-        "en": "The English Civil War "
+        "en": "The English Civil War ",
+        "ka": "ინგლისის სამოქალაქო ომი"
       }
     },
     {
       "slug": "the-treaty-of-westphalia",
       "title": {
-        "en": "The Treaty of Westphalia "
+        "en": "The Treaty of Westphalia ",
+        "ka": "ვესტფალიის ზავი"
       }
     }
   ],

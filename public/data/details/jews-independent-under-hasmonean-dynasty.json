@@ -3,7 +3,8 @@
   "id": 577,
   "period": 8,
   "title": {
-    "en": "Jews Independent under Hasmonean Dynasty"
+    "en": "Jews Independent under Hasmonean Dynasty",
+    "ka": "იუდეველთა დამოუკიდებლობა ჰასმონელთა დინასტიის დროს"
   },
   "dates": {
     "en": "164&ndash;63 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "maccabees-restore-temple-religious-freedom-hanukkah",
       "title": {
-        "en": "Maccabees Restore Temple"
+        "en": "Maccabees Restore Temple",
+        "ka": "მაკაბელები აღადგენენ ტაძარს"
       }
     }
   ],

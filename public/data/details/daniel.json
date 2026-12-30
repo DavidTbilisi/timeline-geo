@@ -3,7 +3,8 @@
   "id": 455,
   "period": 7,
   "title": {
-    "en": "Daniel"
+    "en": "Daniel",
+    "ka": "დანიელი"
   },
   "dates": {
     "en": "622&ndash;530 <span>BC</span>"
@@ -18,37 +19,43 @@
     {
       "slug": "daniel-7-four-great-beasts",
       "title": {
-        "en": "Daniel 7 - Four Great Beasts"
+        "en": "Daniel 7 - Four Great Beasts",
+        "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
       }
     },
     {
       "slug": "daniel-1-daniel-captive",
       "title": {
-        "en": "Daniel 1, Daniel Captive"
+        "en": "Daniel 1, Daniel Captive",
+        "ka": "დანიელი 1 — დანიელი ტყვეობაში"
       }
     },
     {
       "slug": "daniel-3-golden-image",
       "title": {
-        "en": "Daniel 3, Golden Image"
+        "en": "Daniel 3, Golden Image",
+        "ka": "დანიელი 3 — ოქროს კერპი"
       }
     },
     {
       "slug": "daniel-4-begin-7-yrs-of-beast",
       "title": {
-        "en": "Nebuchadnezzar Dreams of Tree & Humiliated"
+        "en": "Nebuchadnezzar Dreams of Tree & Humiliated",
+        "ka": "ნაბუქოდონოსორის სიზმარი ხეზე და მისი დამდაბლება"
       }
     },
     {
       "slug": "daniel-8-ram-goat-and-little-horn",
       "title": {
-        "en": "Daniel 8 - Ram, Goat and Little Horn"
+        "en": "Daniel 8 - Ram, Goat and Little Horn",
+        "ka": "დანიელი 8 — ვერძი, ვაცი და პატარა რქა"
       }
     },
     {
       "slug": "daniel-9-prayer-concerning-70-years",
       "title": {
-        "en": "Daniel 9, Prayer Concerning 70 Years"
+        "en": "Daniel 9, Prayer Concerning 70 Years",
+        "ka": "დანიელი 9 — ლოცვა 70 წლის შესახებ"
       }
     }
   ],

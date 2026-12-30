@@ -3,10 +3,12 @@
   "id": 1254,
   "period": 13,
   "title": {
-    "en": "Fall of Babylon and Loud Cry"
+    "en": "Fall of Babylon and Loud Cry",
+    "ka": "ბაბილონის დაცემა და ხმამაღალი ძახილი"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "Babylon symbolizes an apostate church and is predicted to fall in Revelation 14:8. In Revelation 18 the fall of &#34;the great harlot&#34; is put forth, including the phrase &#34;in one hour your judgment has come.&#34; She will destroy God&#39;s saints no more."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

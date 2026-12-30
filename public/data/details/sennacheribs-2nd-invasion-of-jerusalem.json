@@ -3,7 +3,8 @@
   "id": 416,
   "period": 7,
   "title": {
-    "en": "Sennacherib's 2nd Invasion of Jerusalem"
+    "en": "Sennacherib's 2nd Invasion of Jerusalem",
+    "ka": "სინაქერიბის მეორე ლაშქრობა იერუსალიმზე"
   },
   "dates": {
     "en": "689 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "sennacherib",
       "title": {
-        "en": "Sennacherib"
+        "en": "Sennacherib",
+        "ka": "სინაქერიბი"
       }
     }
   ],

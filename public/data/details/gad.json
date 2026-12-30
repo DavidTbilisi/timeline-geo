@@ -3,7 +3,8 @@
   "id": 699,
   "period": 3,
   "title": {
-    "en": "Gad"
+    "en": "Gad",
+    "ka": "გადი"
   },
   "dates": {
     "en": "1699&ndash;1595 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

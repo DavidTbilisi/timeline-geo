@@ -3,7 +3,8 @@
   "id": 851,
   "period": 6,
   "title": {
-    "en": "Rebellion of Adonijah, 4th Judgment"
+    "en": "Rebellion of Adonijah, 4th Judgment",
+    "ka": "ადონიას ამბოხი, მეოთხე სასჯელი"
   },
   "dates": {
     "en": "971 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

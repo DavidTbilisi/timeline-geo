@@ -3,7 +3,8 @@
   "id": 710,
   "period": 3,
   "title": {
-    "en": "Jacob Comes to Hebron"
+    "en": "Jacob Comes to Hebron",
+    "ka": "იაკობი მოდის ხებრონში"
   },
   "dates": {
     "en": "1679 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

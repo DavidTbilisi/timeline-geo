@@ -3,7 +3,8 @@
   "id": 865,
   "period": 6,
   "title": {
-    "en": "Solomon Fortifies Cities"
+    "en": "Solomon Fortifies Cities",
+    "ka": "სოლომონი ამაგრებს ქალაქებს"
   },
   "dates": {
     "en": "945&ndash;931 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "solomon",
       "title": {
-        "en": "Solomon"
+        "en": "Solomon",
+        "ka": "სოლომონი"
       }
     }
   ],

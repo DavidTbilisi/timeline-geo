@@ -3,7 +3,8 @@
   "id": 607,
   "period": 3,
   "title": {
-    "en": "Abram becomes Abraham, Covenant of Circumcision"
+    "en": "Abram becomes Abraham, Covenant of Circumcision",
+    "ka": "აბრამი ხდება აბრაამი, წინადაცვეთის აღთქმა"
   },
   "dates": {
     "en": "1852 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

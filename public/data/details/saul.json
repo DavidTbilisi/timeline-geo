@@ -3,7 +3,8 @@
   "id": 781,
   "period": 6,
   "title": {
-    "en": "Saul"
+    "en": "Saul",
+    "ka": "საული"
   },
   "dates": {
     "en": "1082&ndash;1010 <span>BC</span>"
@@ -18,31 +19,36 @@
     {
       "slug": "jonathan",
       "title": {
-        "en": "Jonathan"
+        "en": "Jonathan",
+        "ka": "იონათანი"
       }
     },
     {
       "slug": "ishbosheth",
       "title": {
-        "en": "Ishbosheth"
+        "en": "Ishbosheth",
+        "ka": "იშბოშეთი"
       }
     },
     {
       "slug": "rejection-of-saul",
       "title": {
-        "en": "Rejection of Saul"
+        "en": "Rejection of Saul",
+        "ka": "საულის უარყოფა"
       }
     },
     {
       "slug": "sauls-hatred-against-david-begins",
       "title": {
-        "en": "Saul's Hatred Against David Begins"
+        "en": "Saul's Hatred Against David Begins",
+        "ka": "იწყება საულის სიძულვილი დავითისადმი"
       }
     },
     {
       "slug": "deliverance-of-jabesh-israel-unified",
       "title": {
-        "en": "Deliverance of Jabesh, Israel Unified"
+        "en": "Deliverance of Jabesh, Israel Unified",
+        "ka": "იაბეშის ხსნა, ისრაელის გაერთიანება"
       }
     }
   ],

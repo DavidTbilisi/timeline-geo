@@ -3,7 +3,8 @@
   "id": 955,
   "period": 7,
   "title": {
-    "en": "Jonah to Ninevah"
+    "en": "Jonah to Ninevah",
+    "ka": "იონა მიდის ნინევეში"
   },
   "dates": {
     "en": "790 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jonah",
       "title": {
-        "en": "Jonah"
+        "en": "Jonah",
+        "ka": "იონა"
       }
     }
   ],

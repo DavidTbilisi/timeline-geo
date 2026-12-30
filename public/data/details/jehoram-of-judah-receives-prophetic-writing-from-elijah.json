@@ -3,7 +3,8 @@
   "id": 940,
   "period": 7,
   "title": {
-    "en": "Jehoram of Judah Receives Letter from Elijah"
+    "en": "Jehoram of Judah Receives Letter from Elijah",
+    "ka": "იუდას მეფე იეჰორამი იღებს წერილს ელიასგან"
   },
   "dates": {
     "en": "851 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "elijah",
       "title": {
-        "en": "Elijah"
+        "en": "Elijah",
+        "ka": "ელია"
       }
     }
   ],

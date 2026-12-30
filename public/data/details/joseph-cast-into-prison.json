@@ -3,7 +3,8 @@
   "id": 713,
   "period": 3,
   "title": {
-    "en": "Joseph Cast into Prison"
+    "en": "Joseph Cast into Prison",
+    "ka": "იოსებს საპყრობილეში აგდებენ"
   },
   "dates": {
     "en": "1668&ndash;1665 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

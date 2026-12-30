@@ -3,7 +3,8 @@
   "id": 587,
   "period": 9,
   "title": {
-    "en": "Heli"
+    "en": "Heli",
+    "ka": "ელი"
   },
   "dates": {
     "en": "55 <span>BC</span>&ndash;10 <span>AD</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "matthat-father-of-heli",
       "title": {
-        "en": "Matthat"
+        "en": "Matthat",
+        "ka": "მატათი"
       }
     },
     {
       "slug": "joseph-husband-of-mary",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 878,
   "period": 7,
   "title": {
-    "en": "Solomon's Temple Sacked by Shishak"
+    "en": "Solomon's Temple Sacked by Shishak",
+    "ka": "შიშაკი ძარცვავს სოლომონის ტაძარს"
   },
   "dates": {
     "en": "926 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "rehoboam",
       "title": {
-        "en": "Rehoboam"
+        "en": "Rehoboam",
+        "ka": "რობოამი"
       }
     }
   ],

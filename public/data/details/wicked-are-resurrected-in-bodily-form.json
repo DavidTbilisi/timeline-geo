@@ -3,10 +3,12 @@
   "id": 1259,
   "period": 13,
   "title": {
-    "en": "Wicked are Resurrected in Bodily Form "
+    "en": "Wicked are Resurrected in Bodily Form ",
+    "ka": "ბოროტეულთა აღდგომა სხეულში"
   },
   "dates": {
-    "en": "<span class=\"small\">After Millenium</span>"
+    "en": "<span class=\"small\">After Millenium</span>",
+    "ka": "ათასწლეულის შემდეგ"
   },
   "description": {
     "en": "At the end of the millennium when Christ and His people return to the earth, the wicked are resurrected. This is the great white throne judgment where the wicked are judged. It gives Satan one last opportunity to deceive."
@@ -18,7 +20,8 @@
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     }
   ],

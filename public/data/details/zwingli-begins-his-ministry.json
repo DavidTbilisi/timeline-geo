@@ -3,7 +3,8 @@
   "id": 1341,
   "period": 12,
   "title": {
-    "en": "Zwingli Begins His Ministry "
+    "en": "Zwingli Begins His Ministry ",
+    "ka": "ცვინგლი იწყებს მსახურებას"
   },
   "dates": {
     "en": "1519 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

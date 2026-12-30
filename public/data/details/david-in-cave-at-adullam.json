@@ -3,7 +3,8 @@
   "id": 806,
   "period": 6,
   "title": {
-    "en": "David in Cave at Adullam"
+    "en": "David in Cave at Adullam",
+    "ka": "დავითი ადულამის გამოქვაბულში"
   },
   "dates": {
     "en": "1018 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

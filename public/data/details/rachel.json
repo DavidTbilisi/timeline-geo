@@ -3,7 +3,8 @@
   "id": 684,
   "period": 3,
   "title": {
-    "en": "Rachel"
+    "en": "Rachel",
+    "ka": "რახელი"
   },
   "dates": {
     "en": "1724&ndash;1680 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "laban",
       "title": {
-        "en": "Laban"
+        "en": "Laban",
+        "ka": "ლაბანი"
       }
     }
   ],

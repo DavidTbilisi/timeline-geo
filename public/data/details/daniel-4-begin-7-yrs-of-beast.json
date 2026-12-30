@@ -3,7 +3,8 @@
   "id": 485,
   "period": 8,
   "title": {
-    "en": "Nebuchadnezzar Dreams of Tree & Humiliated"
+    "en": "Nebuchadnezzar Dreams of Tree & Humiliated",
+    "ka": "ნაბუქოდონოსორის სიზმარი ხეზე და მისი დამდაბლება"
   },
   "dates": {
     "en": "570 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel",
       "title": {
-        "en": "Daniel"
+        "en": "Daniel",
+        "ka": "დანიელი"
       }
     }
   ],

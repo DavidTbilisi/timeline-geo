@@ -3,7 +3,8 @@
   "id": 611,
   "period": 3,
   "title": {
-    "en": "Ishmael"
+    "en": "Ishmael",
+    "ka": "ისმაელი"
   },
   "dates": {
     "en": "1860&ndash;1723 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     },
     {
       "slug": "ishmael-mocks-isaac",
       "title": {
-        "en": "Ishmael Mocks Isaac"
+        "en": "Ishmael Mocks Isaac",
+        "ka": "ისმაელი დასცინის ისაკს"
       }
     }
   ],

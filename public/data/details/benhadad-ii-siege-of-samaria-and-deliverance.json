@@ -3,7 +3,8 @@
   "id": 945,
   "period": 7,
   "title": {
-    "en": "Benhadad II Siege of Samaria and Deliverance"
+    "en": "Benhadad II Siege of Samaria and Deliverance",
+    "ka": "ბენ-ჰადად II-ის მიერ სამარიის ალყა და ხსნა"
   },
   "dates": {
     "en": "845 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

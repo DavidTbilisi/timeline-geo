@@ -3,7 +3,8 @@
   "id": 612,
   "period": 3,
   "title": {
-    "en": "Isaac"
+    "en": "Isaac",
+    "ka": "ისაკი"
   },
   "dates": {
     "en": "1846&ndash;1666 <span>BC</span>"
@@ -18,31 +19,36 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     },
     {
       "slug": "isaac-rebekah-married",
       "title": {
-        "en": "Isaac & Rebekah Married"
+        "en": "Isaac & Rebekah Married",
+        "ka": "ისაკისა და რებეკას ქორწინება"
       }
     },
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     },
     {
       "slug": "esau",
       "title": {
-        "en": "Esau"
+        "en": "Esau",
+        "ka": "ესავი"
       }
     },
     {
       "slug": "famine-in-the-land-isaac",
       "title": {
-        "en": "Famine in the Land"
+        "en": "Famine in the Land",
+        "ka": "შიმშილობა ქვეყანაში"
       }
     }
   ],

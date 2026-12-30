@@ -3,7 +3,8 @@
   "id": 627,
   "period": 2,
   "title": {
-    "en": "Serug"
+    "en": "Serug",
+    "ka": "სერუქი"
   },
   "dates": {
     "en": "2135&ndash;1905 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "reu",
       "title": {
-        "en": "Reu"
+        "en": "Reu",
+        "ka": "რაგავი"
       }
     },
     {
       "slug": "nahor",
       "title": {
-        "en": "Nahor"
+        "en": "Nahor",
+        "ka": "ნაქორი"
       }
     }
   ],

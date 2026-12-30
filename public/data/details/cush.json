@@ -3,7 +3,8 @@
   "id": 616,
   "period": 2,
   "title": {
-    "en": "Cush"
+    "en": "Cush",
+    "ka": "ქუში"
   },
   "dates": {
     "en": "2295&ndash;1898 <span>BC</span>"
@@ -18,19 +19,22 @@
     {
       "slug": "ham",
       "title": {
-        "en": "Ham"
+        "en": "Ham",
+        "ka": "ქამი"
       }
     },
     {
       "slug": "nimrod",
       "title": {
-        "en": "Nimrod"
+        "en": "Nimrod",
+        "ka": "ნებროთი"
       }
     },
     {
       "slug": "nimrod-founded-babylon",
       "title": {
-        "en": "Nimrod Founded Babylon"
+        "en": "Nimrod Founded Babylon",
+        "ka": "ნებროთი აარსებს ბაბილონს"
       }
     }
   ],

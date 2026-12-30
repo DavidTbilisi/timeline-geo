@@ -3,7 +3,8 @@
   "id": 972,
   "period": 7,
   "title": {
-    "en": "Jotham"
+    "en": "Jotham",
+    "ka": "იოთამი"
   },
   "dates": {
     "en": "773&ndash;732 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "uzziah",
       "title": {
-        "en": "Uzziah"
+        "en": "Uzziah",
+        "ka": "უზია"
       }
     },
     {
       "slug": "ahaz",
       "title": {
-        "en": "Ahaz"
+        "en": "Ahaz",
+        "ka": "ახაზი"
       }
     }
   ],

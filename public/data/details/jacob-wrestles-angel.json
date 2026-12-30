@@ -3,7 +3,8 @@
   "id": 706,
   "period": 3,
   "title": {
-    "en": "Jacob Wrestles Angel"
+    "en": "Jacob Wrestles Angel",
+    "ka": "იაკობი ერკინება ანგელოზს"
   },
   "dates": {
     "en": "1689 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1012,
   "period": 7,
   "title": {
-    "en": "Assyria Conquers World, Sennacherib Invades Judah"
+    "en": "Assyria Conquers World, Sennacherib Invades Judah",
+    "ka": "ასურეთი იპყრობს ქვეყნებს, სინაქერიბი იჭრება იუდაში"
   },
   "dates": {
     "en": "701 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "sennacherib",
       "title": {
-        "en": "Sennacherib"
+        "en": "Sennacherib",
+        "ka": "სინაქერიბი"
       }
     }
   ],

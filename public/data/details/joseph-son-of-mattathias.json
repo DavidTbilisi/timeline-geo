@@ -3,7 +3,8 @@
   "id": 569,
   "period": 8,
   "title": {
-    "en": "Joseph"
+    "en": "Joseph",
+    "ka": "იოსები"
   },
   "dates": {
     "en": "180&ndash;120 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "mattathias-son-of-amos",
       "title": {
-        "en": "Mattathias"
+        "en": "Mattathias",
+        "ka": "მატათია"
       }
     },
     {
       "slug": "janna-or-jannai",
       "title": {
-        "en": "Janna (or Jannai)"
+        "en": "Janna (or Jannai)",
+        "ka": "იანა (ან იანაი)"
       }
     }
   ],

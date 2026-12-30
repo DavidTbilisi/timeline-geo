@@ -3,7 +3,8 @@
   "id": 978,
   "period": 7,
   "title": {
-    "en": "Matthat"
+    "en": "Matthat",
+    "ka": "მატათი"
   },
   "dates": {
     "en": "767&ndash;687 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "levi-son-of-simeon",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     },
     {
       "slug": "jorim",
       "title": {
-        "en": "Jorim"
+        "en": "Jorim",
+        "ka": "იორიმი"
       }
     }
   ],

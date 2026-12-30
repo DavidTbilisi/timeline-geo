@@ -3,7 +3,8 @@
   "id": 912,
   "period": 7,
   "title": {
-    "en": "Obadiah Hides the Prophets of God"
+    "en": "Obadiah Hides the Prophets of God",
+    "ka": "აბდია მალავს ღვთის წინასწარმეტყველებს"
   },
   "dates": {
     "en": "870 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

@@ -3,10 +3,12 @@
   "id": 1256,
   "period": 13,
   "title": {
-    "en": "Resurrection and Translation of the Saints"
+    "en": "Resurrection and Translation of the Saints",
+    "ka": "წმინდანთა აღდგომა და ზეცად ატაცება"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "When Christ returns for the second time to this earth, the righteous dead will be resurrected and, along with the righteous living, will be translated to heaven. The Bible teaches the wicked living at that time will be destroyed."
@@ -18,7 +20,8 @@
     {
       "slug": "christs-everlasting-kingdom",
       "title": {
-        "en": "Christ's Everlasting Kingdom"
+        "en": "Christ's Everlasting Kingdom",
+        "ka": "ქრისტეს საუკუნო სამეფო"
       }
     }
   ],

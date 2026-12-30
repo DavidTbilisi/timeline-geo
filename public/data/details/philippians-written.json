@@ -3,7 +3,8 @@
   "id": 1224,
   "period": 10,
   "title": {
-    "en": "Philippians Written"
+    "en": "Philippians Written",
+    "ka": "ფილიპელთა მიმართ წერილის დაწერა"
   },
   "dates": {
     "en": "62 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

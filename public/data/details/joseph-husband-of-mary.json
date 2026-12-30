@@ -3,7 +3,8 @@
   "id": 591,
   "period": 9,
   "title": {
-    "en": "Joseph"
+    "en": "Joseph",
+    "ka": "იოსები"
   },
   "dates": {
     "en": "30 <span>BC</span>&ndash;20 <span>AD</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "heli",
       "title": {
-        "en": "Heli"
+        "en": "Heli",
+        "ka": "ელი"
       }
     },
     {
       "slug": "jesus",
       "title": {
-        "en": "Jesus"
+        "en": "Jesus",
+        "ka": "იესო"
       }
     }
   ],

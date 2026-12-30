@@ -3,7 +3,8 @@
   "id": 962,
   "period": 7,
   "title": {
-    "en": "Uzziah Azariah, Prosperous Time"
+    "en": "Uzziah Azariah, Prosperous Time",
+    "ka": "უზია (აზარია), კეთილდღეობის ხანა"
   },
   "dates": {
     "en": "790&ndash;770 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "uzziah",
       "title": {
-        "en": "Uzziah"
+        "en": "Uzziah",
+        "ka": "უზია"
       }
     }
   ],

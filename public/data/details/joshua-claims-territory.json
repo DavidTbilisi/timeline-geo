@@ -3,7 +3,8 @@
   "id": 751,
   "period": 5,
   "title": {
-    "en": "Joshua Claims Territory"
+    "en": "Joshua Claims Territory",
+    "ka": "იესო ნავეს ძე იკავებს მიწებს"
   },
   "dates": {
     "en": "1399 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joshua",
       "title": {
-        "en": "Joshua"
+        "en": "Joshua",
+        "ka": "იესო ნავეს ძე"
       }
     }
   ],

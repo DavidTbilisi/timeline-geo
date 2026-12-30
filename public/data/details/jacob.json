@@ -3,7 +3,8 @@
   "id": 1015,
   "period": 3,
   "title": {
-    "en": "Jacob"
+    "en": "Jacob",
+    "ka": "იაკობი"
   },
   "dates": {
     "en": "1786&ndash;1639 <span>BC</span>"
@@ -18,127 +19,148 @@
     {
       "slug": "isaac",
       "title": {
-        "en": "Isaac"
+        "en": "Isaac",
+        "ka": "ისაკი"
       }
     },
     {
       "slug": "jacob-fled-canaan-jacobs-ladder",
       "title": {
-        "en": "Jacob Fled Canaan, Jacob's Ladder"
+        "en": "Jacob Fled Canaan, Jacob's Ladder",
+        "ka": "იაკობი გარბის ქანაანიდან, იაკობის კიბე"
       }
     },
     {
       "slug": "jacob-finishes-first-7-years-for-laban",
       "title": {
-        "en": "Jacob Finishes First 7 Years for Laban"
+        "en": "Jacob Finishes First 7 Years for Laban",
+        "ka": "იაკობი ასრულებს პირველ 7 წელს ლაბანთან"
       }
     },
     {
       "slug": "jacob-marries-leah-and-rachel",
       "title": {
-        "en": "Jacob Marries Leah and Rachel"
+        "en": "Jacob Marries Leah and Rachel",
+        "ka": "იაკობი ირთავს ლეას და რახელს"
       }
     },
     {
       "slug": "reuben",
       "title": {
-        "en": "Reuben"
+        "en": "Reuben",
+        "ka": "რეუბენი"
       }
     },
     {
       "slug": "simeon",
       "title": {
-        "en": "Simeon"
+        "en": "Simeon",
+        "ka": "სიმეონი"
       }
     },
     {
       "slug": "levi",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     },
     {
       "slug": "dan",
       "title": {
-        "en": "Dan "
+        "en": "Dan ",
+        "ka": "დანი"
       }
     },
     {
       "slug": "gad",
       "title": {
-        "en": "Gad"
+        "en": "Gad",
+        "ka": "გადი"
       }
     },
     {
       "slug": "naphtali",
       "title": {
-        "en": "Naphtali"
+        "en": "Naphtali",
+        "ka": "ნაფთალი"
       }
     },
     {
       "slug": "asher",
       "title": {
-        "en": "Asher"
+        "en": "Asher",
+        "ka": "აშერი"
       }
     },
     {
       "slug": "judah",
       "title": {
-        "en": "Judah"
+        "en": "Judah",
+        "ka": "იუდა"
       }
     },
     {
       "slug": "issachar",
       "title": {
-        "en": "Issachar"
+        "en": "Issachar",
+        "ka": "ისაქარი"
       }
     },
     {
       "slug": "zebulun",
       "title": {
-        "en": "Zebulun"
+        "en": "Zebulun",
+        "ka": "ზებულუნი"
       }
     },
     {
       "slug": "jacob-finishes-next-7-years-for-laban",
       "title": {
-        "en": "Jacob Finishes Next 7 Years for Laban"
+        "en": "Jacob Finishes Next 7 Years for Laban",
+        "ka": "იაკობი ასრულებს მომდევნო 7 წელს ლაბანთან"
       }
     },
     {
       "slug": "dinah",
       "title": {
-        "en": "Dinah"
+        "en": "Dinah",
+        "ka": "დინა"
       }
     },
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     },
     {
       "slug": "jacob-leaves-haran",
       "title": {
-        "en": "Jacob Leaves Haran"
+        "en": "Jacob Leaves Haran",
+        "ka": "იაკობი ტოვებს ხარანს"
       }
     },
     {
       "slug": "jacob-wrestles-angel",
       "title": {
-        "en": "Jacob Wrestles Angel"
+        "en": "Jacob Wrestles Angel",
+        "ka": "იაკობი ერკინება ანგელოზს"
       }
     },
     {
       "slug": "benjamin",
       "title": {
-        "en": "Benjamin"
+        "en": "Benjamin",
+        "ka": "ბენიამინი"
       }
     },
     {
       "slug": "jacob-comes-to-hebron",
       "title": {
-        "en": "Jacob Comes to Hebron"
+        "en": "Jacob Comes to Hebron",
+        "ka": "იაკობი მოდის ხებრონში"
       }
     }
   ],

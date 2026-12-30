@@ -3,7 +3,8 @@
   "id": 891,
   "period": 7,
   "title": {
-    "en": "Palestine Invaded by Zerah"
+    "en": "Palestine Invaded by Zerah",
+    "ka": "ზერახი იჭრება პალესტინაში"
   },
   "dates": {
     "en": "900 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "asa",
       "title": {
-        "en": "Asa"
+        "en": "Asa",
+        "ka": "ასა"
       }
     }
   ],

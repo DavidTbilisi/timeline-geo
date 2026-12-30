@@ -3,7 +3,8 @@
   "id": 842,
   "period": 6,
   "title": {
-    "en": "Absalom Murders Amnon, 2nd Judgment"
+    "en": "Absalom Murders Amnon, 2nd Judgment",
+    "ka": "აბესალომი კლავს ამნონს, მეორე სასჯელი"
   },
   "dates": {
     "en": "987 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "absalom",
       "title": {
-        "en": "Absalom"
+        "en": "Absalom",
+        "ka": "აბესალომი"
       }
     }
   ],

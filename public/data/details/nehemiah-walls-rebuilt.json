@@ -3,7 +3,8 @@
   "id": 546,
   "period": 8,
   "title": {
-    "en": "Nehemiah, Walls Rebuilt"
+    "en": "Nehemiah, Walls Rebuilt",
+    "ka": "ნეემია, გალავანი აღდგენილია"
   },
   "dates": {
     "en": "444 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nehemiah",
       "title": {
-        "en": "Nehemiah"
+        "en": "Nehemiah",
+        "ka": "ნეემია"
       }
     }
   ],

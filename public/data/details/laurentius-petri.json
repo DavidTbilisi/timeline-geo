@@ -3,7 +3,8 @@
   "id": 1333,
   "period": 11,
   "title": {
-    "en": "Laurentius Petri "
+    "en": "Laurentius Petri ",
+    "ka": "ლაურენტიუს პეტრი"
   },
   "dates": {
     "en": "1499&ndash;1573 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

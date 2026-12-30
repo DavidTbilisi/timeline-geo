@@ -3,7 +3,8 @@
   "id": 622,
   "period": 2,
   "title": {
-    "en": "Tower of Babel, Division of Earth"
+    "en": "Tower of Babel, Division of Earth",
+    "ka": "ბაბილონის გოდოლი, ქვეყნის დაყოფა"
   },
   "dates": {
     "en": "2197 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "migration-to-plain-of-shinar",
       "title": {
-        "en": "Migration to Plain of Shinar"
+        "en": "Migration to Plain of Shinar",
+        "ka": "გადასახლება სენაარის ველზე"
       }
     }
   ],

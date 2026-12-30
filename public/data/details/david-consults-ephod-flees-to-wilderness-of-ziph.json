@@ -3,7 +3,8 @@
   "id": 808,
   "period": 6,
   "title": {
-    "en": "David Consults Ephod, Flees to Wilderness of Ziph"
+    "en": "David Consults Ephod, Flees to Wilderness of Ziph",
+    "ka": "დავითი ეკითხება ეფოდს, გარბის ზიფის უდაბნოში"
   },
   "dates": {
     "en": "1017 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

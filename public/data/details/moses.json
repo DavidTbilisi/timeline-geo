@@ -3,7 +3,8 @@
   "id": 1014,
   "period": 4,
   "title": {
-    "en": "Moses"
+    "en": "Moses",
+    "ka": "მოსე"
   },
   "dates": {
     "en": "1526&ndash;1406 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "amram",
       "title": {
-        "en": "Amram"
+        "en": "Amram",
+        "ka": "ამრამი"
       }
     },
     {
       "slug": "moses-begins-military-training",
       "title": {
-        "en": "Moses Begins Military Training "
+        "en": "Moses Begins Military Training ",
+        "ka": "მოსე იწყებს სამხედრო წვრთნას"
       }
     },
     {
       "slug": "moses-flees",
       "title": {
-        "en": "Moses Flees"
+        "en": "Moses Flees",
+        "ka": "მოსეს გაქცევა"
       }
     },
     {
       "slug": "moses-prophetic-call",
       "title": {
-        "en": "Moses' Prophetic Call"
+        "en": "Moses' Prophetic Call",
+        "ka": "მოსეს წინასწარმეტყველური მოწოდება"
       }
     },
     {

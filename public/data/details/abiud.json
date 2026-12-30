@@ -3,7 +3,8 @@
   "id": 544,
   "period": 8,
   "title": {
-    "en": "Abiud"
+    "en": "Abiud",
+    "ka": "აბიუდი"
   },
   "dates": {
     "en": "475&ndash;400 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "eliakim",
       "title": {
-        "en": "Eliakim"
+        "en": "Eliakim",
+        "ka": "ელიაკიმი"
       }
     }
   ],

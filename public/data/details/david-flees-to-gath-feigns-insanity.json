@@ -3,7 +3,8 @@
   "id": 805,
   "period": 6,
   "title": {
-    "en": "David Flees to Gath, Feigns Insanity"
+    "en": "David Flees to Gath, Feigns Insanity",
+    "ka": "დავითი გარბის გათში და თავს იგიჟიანებს"
   },
   "dates": {
     "en": "1019 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

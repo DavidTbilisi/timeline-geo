@@ -3,7 +3,8 @@
   "id": 1288,
   "period": 11,
   "title": {
-    "en": "1260 Day Prophecy"
+    "en": "1260 Day Prophecy",
+    "ka": "1260 დღის წინასწარმეტყველება"
   },
   "dates": {
     "en": "538&ndash;1798 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 844,
   "period": 6,
   "title": {
-    "en": "Absalom Reconciled to David"
+    "en": "Absalom Reconciled to David",
+    "ka": "აბესალომი ურიგდება დავითს"
   },
   "dates": {
     "en": "982 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "absalom",
       "title": {
-        "en": "Absalom"
+        "en": "Absalom",
+        "ka": "აბესალომი"
       }
     }
   ],

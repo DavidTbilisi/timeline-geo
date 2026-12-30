@@ -3,7 +3,8 @@
   "id": 991,
   "period": 7,
   "title": {
-    "en": "Jorim"
+    "en": "Jorim",
+    "ka": "იორიმი"
   },
   "dates": {
     "en": "747&ndash;667 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "matthat-father-of-jorum",
       "title": {
-        "en": "Matthat"
+        "en": "Matthat",
+        "ka": "მატათი"
       }
     },
     {
       "slug": "eliezer",
       "title": {
-        "en": "Eliezer"
+        "en": "Eliezer",
+        "ka": "ელიეზერი"
       }
     }
   ],

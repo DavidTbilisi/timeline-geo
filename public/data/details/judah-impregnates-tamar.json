@@ -3,7 +3,8 @@
   "id": 717,
   "period": 3,
   "title": {
-    "en": "Judah Impregnates Tamar "
+    "en": "Judah Impregnates Tamar ",
+    "ka": "თამარი ორსულდება იუდასგან"
   },
   "dates": {
     "en": "1659 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "judah",
       "title": {
-        "en": "Judah"
+        "en": "Judah",
+        "ka": "იუდა"
       }
     }
   ],

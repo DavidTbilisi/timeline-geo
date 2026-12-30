@@ -3,7 +3,8 @@
   "id": 790,
   "period": 6,
   "title": {
-    "en": "Rejection of Saul"
+    "en": "Rejection of Saul",
+    "ka": "საულის უარყოფა"
   },
   "dates": {
     "en": "1029 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "saul",
       "title": {
-        "en": "Saul"
+        "en": "Saul",
+        "ka": "საული"
       }
     }
   ],

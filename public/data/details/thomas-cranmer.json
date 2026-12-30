@@ -3,7 +3,8 @@
   "id": 1326,
   "period": 11,
   "title": {
-    "en": "Thomas Cranmer "
+    "en": "Thomas Cranmer ",
+    "ka": "თომას კრანმერი"
   },
   "dates": {
     "en": "1489&ndash;1556 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

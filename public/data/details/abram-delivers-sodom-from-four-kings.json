@@ -3,7 +3,8 @@
   "id": 655,
   "period": 3,
   "title": {
-    "en": "Abram Delivers Sodom from Four Kings"
+    "en": "Abram Delivers Sodom from Four Kings",
+    "ka": "აბრამი იხსნის სოდომს ოთხი მეფისგან"
   },
   "dates": {
     "en": "1866 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

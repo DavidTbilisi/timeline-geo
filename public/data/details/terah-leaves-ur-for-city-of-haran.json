@@ -3,7 +3,8 @@
   "id": 647,
   "period": 3,
   "title": {
-    "en": "Terah Leaves Ur for City of Haran"
+    "en": "Terah Leaves Ur for City of Haran",
+    "ka": "თარა ტოვებს ურს და მიდის ქალაქ ხარანში"
   },
   "dates": {
     "en": "1896 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "terah",
       "title": {
-        "en": "Terah"
+        "en": "Terah",
+        "ka": "თარა"
       }
     }
   ],

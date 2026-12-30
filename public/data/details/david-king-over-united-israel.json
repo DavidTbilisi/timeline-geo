@@ -3,7 +3,8 @@
   "id": 822,
   "period": 6,
   "title": {
-    "en": "David King over United Israel"
+    "en": "David King over United Israel",
+    "ka": "დავითი — გაერთიანებული ისრაელის მეფე"
   },
   "dates": {
     "en": "1003&ndash;970 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

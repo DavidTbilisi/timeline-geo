@@ -3,7 +3,8 @@
   "id": 507,
   "period": 8,
   "title": {
-    "en": "Daniel 9, Prayer Concerning 70 Years"
+    "en": "Daniel 9, Prayer Concerning 70 Years",
+    "ka": "დანიელი 9 — ლოცვა 70 წლის შესახებ"
   },
   "dates": {
     "en": "538 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel",
       "title": {
-        "en": "Daniel"
+        "en": "Daniel",
+        "ka": "დანიელი"
       }
     }
   ],

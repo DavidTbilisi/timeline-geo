@@ -3,7 +3,8 @@
   "id": 605,
   "period": 3,
   "title": {
-    "en": "Joseph Interprets Pharaoh's Dream & Freed"
+    "en": "Joseph Interprets Pharaoh's Dream & Freed",
+    "ka": "იოსები ხსნის ფარაონის სიზმარს და თავისუფლდება"
   },
   "dates": {
     "en": "1665 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

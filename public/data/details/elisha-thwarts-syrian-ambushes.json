@@ -3,7 +3,8 @@
   "id": 942,
   "period": 7,
   "title": {
-    "en": "Elisha Thwarts Syrian Ambushes"
+    "en": "Elisha Thwarts Syrian Ambushes",
+    "ka": "ელისე ამხელს სირიელთა ჩასაფრებებს"
   },
   "dates": {
     "en": "845 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

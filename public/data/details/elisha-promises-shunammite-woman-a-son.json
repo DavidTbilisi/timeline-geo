@@ -3,7 +3,8 @@
   "id": 930,
   "period": 7,
   "title": {
-    "en": "Elisha Promises Shunammite Woman a Son"
+    "en": "Elisha Promises Shunammite Woman a Son",
+    "ka": "ელისე შუნემელ ქალს ვაჟს ჰპირდება"
   },
   "dates": {
     "en": "847 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

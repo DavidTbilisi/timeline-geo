@@ -3,7 +3,8 @@
   "id": 457,
   "period": 7,
   "title": {
-    "en": "Cosam"
+    "en": "Cosam",
+    "ka": "კოსამი"
   },
   "dates": {
     "en": "663&ndash;567 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "elmodam-or-elmadam",
       "title": {
-        "en": "Elmodam (or Elmadam)"
+        "en": "Elmodam (or Elmadam)",
+        "ka": "ელმოდამი (ან ელმადამი)"
       }
     },
     {
       "slug": "addi",
       "title": {
-        "en": "Addi"
+        "en": "Addi",
+        "ka": "ადი"
       }
     }
   ],

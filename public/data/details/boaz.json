@@ -3,7 +3,8 @@
   "id": 754,
   "period": 5,
   "title": {
-    "en": "Boaz"
+    "en": "Boaz",
+    "ka": "ბოოზი"
   },
   "dates": {
     "en": "1273&ndash;1193 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "salmon",
       "title": {
-        "en": "Salmon"
+        "en": "Salmon",
+        "ka": "სალმონი"
       }
     },
     {
       "slug": "obed",
       "title": {
-        "en": "Obed"
+        "en": "Obed",
+        "ka": "იობედი"
       }
     }
   ],

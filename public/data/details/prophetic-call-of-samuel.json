@@ -3,7 +3,8 @@
   "id": 775,
   "period": 5,
   "title": {
-    "en": "Prophetic Call of Samuel"
+    "en": "Prophetic Call of Samuel",
+    "ka": "სამუელის წინასწარმეტყველური მოწოდება"
   },
   "dates": {
     "en": "1143 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "samuel",
       "title": {
-        "en": "Samuel"
+        "en": "Samuel",
+        "ka": "სამუელი"
       }
     }
   ],

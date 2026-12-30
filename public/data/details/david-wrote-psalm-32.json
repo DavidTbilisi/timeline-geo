@@ -3,7 +3,8 @@
   "id": 839,
   "period": 6,
   "title": {
-    "en": "David Wrote Psalm 32"
+    "en": "David Wrote Psalm 32",
+    "ka": "დავითი წერს 32-ე ფსალმუნს"
   },
   "dates": {
     "en": "991 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

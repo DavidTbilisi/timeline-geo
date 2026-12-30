@@ -3,10 +3,12 @@
   "id": 1285,
   "period": 13,
   "title": {
-    "en": "Millennium"
+    "en": "Millennium",
+    "ka": "ათასწლეული"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "The Bible teaches that Jesus is coming soon. But what happens next? Where do the saved (righteous) people go? What about the lost people? And what happens to the earth? Revelation 20 discusses a 1,000 year period of time after Christ comes."
@@ -18,37 +20,43 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     },
     {
       "slug": "imprisonment-of-satan-on-earth-judgment-by-saints-in-heaven",
       "title": {
-        "en": "Imprisonment of Satan on Earth / Judgment by Saints in Heaven "
+        "en": "Imprisonment of Satan on Earth / Judgment by Saints in Heaven ",
+        "ka": "სატანის შებორკვა დედამიწაზე / წმინდანთა სამსჯავრო ზეცაში"
       }
     },
     {
       "slug": "new-jerusalem-descends-from-heaven-to-earth",
       "title": {
-        "en": "New Jerusalem Descends from Heaven to Earth "
+        "en": "New Jerusalem Descends from Heaven to Earth ",
+        "ka": "ახალი იერუსალიმი ჩამოდის ზეციდან დედამიწაზე"
       }
     },
     {
       "slug": "wicked-are-resurrected-in-bodily-form",
       "title": {
-        "en": "Wicked are Resurrected in Bodily Form "
+        "en": "Wicked are Resurrected in Bodily Form ",
+        "ka": "ბოროტეულთა აღდგომა სხეულში"
       }
     },
     {
       "slug": "wicked-are-destroyed-forever",
       "title": {
-        "en": "Wicked are Destroyed Forever "
+        "en": "Wicked are Destroyed Forever ",
+        "ka": "ბოროტეულთა სამუდამო განადგურება"
       }
     },
     {
       "slug": "paradise-restored",
       "title": {
-        "en": "Paradise Restored "
+        "en": "Paradise Restored ",
+        "ka": "სამოთხის აღდგენა"
       }
     }
   ],

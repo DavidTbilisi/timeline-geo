@@ -3,7 +3,8 @@
   "id": 604,
   "period": 3,
   "title": {
-    "en": "Joseph Taken to Egypt"
+    "en": "Joseph Taken to Egypt",
+    "ka": "იოსები მიჰყავთ ეგვიპტეში"
   },
   "dates": {
     "en": "1678 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

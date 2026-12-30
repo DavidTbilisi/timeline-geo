@@ -3,10 +3,12 @@
   "id": 1293,
   "period": 9,
   "title": {
-    "en": "Prophecies of the End of Time"
+    "en": "Prophecies of the End of Time",
+    "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
   },
   "dates": {
-    "en": "34&ndash;Future"
+    "en": "34&ndash;Future",
+    "ka": "34–მომავალი"
   },
   "description": {
     "en": "The Bible foretells events that will take place before Christ&#39;s return. Most of these prophecies are found in Daniel and Revelation, but also in Matthew 24, Mark 13, and Luke 21."
@@ -18,145 +20,169 @@
     {
       "slug": "daniel-2-nebuchadnezzars-dream",
       "title": {
-        "en": "Daniel 2 - Nebuchadnezzar's Dream"
+        "en": "Daniel 2 - Nebuchadnezzar's Dream",
+        "ka": "დანიელი 2 — ნაბუქოდონოსორის სიზმარი"
       }
     },
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     },
     {
       "slug": "church-of-ephesus-apostolic-church-age",
       "title": {
-        "en": "Church of Ephesus, Apostolic Church Age"
+        "en": "Church of Ephesus, Apostolic Church Age",
+        "ka": "ეფესოს ეკლესია, სამოციქულო ეკლესიის ხანა"
       }
     },
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     },
     {
       "slug": "seven-trumpets",
       "title": {
-        "en": "Seven Trumpets"
+        "en": "Seven Trumpets",
+        "ka": "შვიდი საყვირი"
       }
     },
     {
       "slug": "church-of-smyrna-age-of-martyrdom",
       "title": {
-        "en": "Church of Smyrna, Age of Martyrdom"
+        "en": "Church of Smyrna, Age of Martyrdom",
+        "ka": "სმირნის ეკლესია, მოწამეობის ხანა"
       }
     },
     {
       "slug": "church-of-pergamos-age-of-popularity",
       "title": {
-        "en": "Church of Pergamos, Age of Popularity"
+        "en": "Church of Pergamos, Age of Popularity",
+        "ka": "პერგამონის ეკლესია, პოპულარობის ხანა"
       }
     },
     {
       "slug": "1290-and-1335-day-prophecies",
       "title": {
-        "en": "1290 and 1335 Day Prophecies"
+        "en": "1290 and 1335 Day Prophecies",
+        "ka": "1290 და 1335 დღის წინასწარმეტყველებები"
       }
     },
     {
       "slug": "1260-day-prophecy",
       "title": {
-        "en": "1260 Day Prophecy"
+        "en": "1260 Day Prophecy",
+        "ka": "1260 დღის წინასწარმეტყველება"
       }
     },
     {
       "slug": "the-two-beasts-of-revelation-13",
       "title": {
-        "en": "The Two Beasts of Revelation 13"
+        "en": "The Two Beasts of Revelation 13",
+        "ka": "გამოცხადების მე-13 თავის ორი მხეცი"
       }
     },
     {
       "slug": "church-of-thyatira-age-of-adversity",
       "title": {
-        "en": "Church of Thyatira, Age of Adversity"
+        "en": "Church of Thyatira, Age of Adversity",
+        "ka": "თიატირის ეკლესია, გაჭირვების ხანა"
       }
     },
     {
       "slug": "church-of-sardis-reformation-age",
       "title": {
-        "en": "Church of Sardis, Reformation Age"
+        "en": "Church of Sardis, Reformation Age",
+        "ka": "სარდეს ეკლესია, რეფორმაციის ხანა"
       }
     },
     {
       "slug": "church-of-philadelphia-great-enlightenment-age",
       "title": {
-        "en": "Church of Philadelphia, Great Enlightenment Age"
+        "en": "Church of Philadelphia, Great Enlightenment Age",
+        "ka": "ფილადელფიის ეკლესია, დიდი განმანათლებლობის ხანა"
       }
     },
     {
       "slug": "beast-rises-from-the-earth",
       "title": {
-        "en": "Beast Rises from the Earth"
+        "en": "Beast Rises from the Earth",
+        "ka": "მხეცი ამოდის მიწიდან"
       }
     },
     {
       "slug": "deadly-wound-healed",
       "title": {
-        "en": "The Deadly Wound"
+        "en": "The Deadly Wound",
+        "ka": "სასიკვდილო ჭრილობა"
       }
     },
     {
       "slug": "church-of-laodicea-age-of-judgment",
       "title": {
-        "en": "Church of Laodicea, Age of Judgment"
+        "en": "Church of Laodicea, Age of Judgment",
+        "ka": "ლაოდიკიის ეკლესია, სამსჯავროს ხანა"
       }
     },
     {
       "slug": "three-angels-messages-proclaimed-to-all-the-earth",
       "title": {
-        "en": "Three Angels' Messages Proclaimed"
+        "en": "Three Angels' Messages Proclaimed",
+        "ka": "სამი ანგელოზის უწყების გაცხადება"
       }
     },
     {
       "slug": "close-of-probation",
       "title": {
-        "en": "Close of Probation "
+        "en": "Close of Probation ",
+        "ka": "წყალობის ჟამის დასასრული"
       }
     },
     {
       "slug": "global-persecution-by-sea-earth-beasts",
       "title": {
-        "en": "Global Persecution by Sea & Earth Beasts"
+        "en": "Global Persecution by Sea & Earth Beasts",
+        "ka": "საყოველთაო დევნა ზღვისა და მიწის მხეცების მიერ"
       }
     },
     {
       "slug": "seven-last-plagues",
       "title": {
-        "en": "Seven Last Plagues "
+        "en": "Seven Last Plagues ",
+        "ka": "შვიდი უკანასკნელი სასჯელი"
       }
     },
     {
       "slug": "battle-of-armageddon",
       "title": {
-        "en": "Battle of Armageddon "
+        "en": "Battle of Armageddon ",
+        "ka": "არმაგედონის ბრძოლა"
       }
     },
     {
       "slug": "fall-of-babylon-and-loud-cry",
       "title": {
-        "en": "Fall of Babylon and Loud Cry"
+        "en": "Fall of Babylon and Loud Cry",
+        "ka": "ბაბილონის დაცემა და ხმამაღალი ძახილი"
       }
     },
     {
       "slug": "millennium",
       "title": {
-        "en": "Millennium"
+        "en": "Millennium",
+        "ka": "ათასწლეული"
       }
     },
     {
       "slug": "seven-seals",
       "title": {
-        "en": "Seven Seals"
+        "en": "Seven Seals",
+        "ka": "შვიდი ბეჭედი"
       }
     }
   ],

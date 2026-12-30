@@ -3,7 +3,8 @@
   "id": 536,
   "period": 8,
   "title": {
-    "en": "Rhesa"
+    "en": "Rhesa",
+    "ka": "რესა"
   },
   "dates": {
     "en": "470&ndash;390 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "joanna-or-joanan",
       "title": {
-        "en": "Joanna (or Joanan)"
+        "en": "Joanna (or Joanan)",
+        "ka": "იოანა (ან იოანანი)"
       }
     }
   ],

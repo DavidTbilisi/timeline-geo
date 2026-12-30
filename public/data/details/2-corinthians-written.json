@@ -3,7 +3,8 @@
   "id": 1217,
   "period": 10,
   "title": {
-    "en": "2 Corinthians Written"
+    "en": "2 Corinthians Written",
+    "ka": "კორინთელთა მიმართ მე-2 წერილის დაწერა"
   },
   "dates": {
     "en": "57 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

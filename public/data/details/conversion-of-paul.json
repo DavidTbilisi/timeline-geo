@@ -3,7 +3,8 @@
   "id": 1201,
   "period": 10,
   "title": {
-    "en": "Conversion of Paul"
+    "en": "Conversion of Paul",
+    "ka": "პავლეს მოქცევა"
   },
   "dates": {
     "en": "35 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

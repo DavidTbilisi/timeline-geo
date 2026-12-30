@@ -3,7 +3,8 @@
   "id": 722,
   "period": 4,
   "title": {
-    "en": "Esrom (or Hezron)"
+    "en": "Esrom (or Hezron)",
+    "ka": "ესრომი (ან ხეცრონი)"
   },
   "dates": {
     "en": "1588&ndash;1498 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "pharez-or-perez",
       "title": {
-        "en": "Pharez (or Perez)"
+        "en": "Pharez (or Perez)",
+        "ka": "ფარეზი (ან ფერეცი)"
       }
     },
     {
       "slug": "aram-or-ram",
       "title": {
-        "en": "Aram (or Ram)"
+        "en": "Aram (or Ram)",
+        "ka": "არამი (ან რამი)"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1226,
   "period": 10,
   "title": {
-    "en": "Paul Travels in Crete, Asia Minor, and Macedonia"
+    "en": "Paul Travels in Crete, Asia Minor, and Macedonia",
+    "ka": "პავლე მოგზაურობს კრეტაზე, მცირე აზიასა და მაკედონიაში"
   },
   "dates": {
     "en": "63&ndash;67 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 1212,
   "period": 10,
   "title": {
-    "en": "1 Thessalonians Written"
+    "en": "1 Thessalonians Written",
+    "ka": "თესალონიკელთა მიმართ 1-ლი წერილის დაწერა"
   },
   "dates": {
     "en": "51 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

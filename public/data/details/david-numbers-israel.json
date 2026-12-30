@@ -3,7 +3,8 @@
   "id": 848,
   "period": 6,
   "title": {
-    "en": "David Numbers Israel"
+    "en": "David Numbers Israel",
+    "ka": "დავითი აღრიცხავს ისრაელს"
   },
   "dates": {
     "en": "974 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

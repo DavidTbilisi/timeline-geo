@@ -3,7 +3,8 @@
   "id": 415,
   "period": 7,
   "title": {
-    "en": "Sennacherib Razes Babylon"
+    "en": "Sennacherib Razes Babylon",
+    "ka": "სინაქერიბი ანგრევს ბაბილონს"
   },
   "dates": {
     "en": "689 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "sennacherib",
       "title": {
-        "en": "Sennacherib"
+        "en": "Sennacherib",
+        "ka": "სინაქერიბი"
       }
     },
     {
       "slug": "babylon-rebuilding",
       "title": {
-        "en": "Babylon Rebuilding"
+        "en": "Babylon Rebuilding",
+        "ka": "ბაბილონის აღდგენა"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 923,
   "period": 7,
   "title": {
-    "en": "Micaiah Prophesies Defeat of Ahab"
+    "en": "Micaiah Prophesies Defeat of Ahab",
+    "ka": "მიქაია წინასწარმეტყველებს აქაბის დამარცხებას"
   },
   "dates": {
     "en": "853 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ahab",
       "title": {
-        "en": "Ahab"
+        "en": "Ahab",
+        "ka": "აქაბი"
       }
     }
   ],

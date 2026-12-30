@@ -3,7 +3,8 @@
   "id": 643,
   "period": 3,
   "title": {
-    "en": "Marriage of Abraham and Sarah"
+    "en": "Marriage of Abraham and Sarah",
+    "ka": "აბრაამისა და სარას ქორწინება"
   },
   "dates": {
     "en": "1915&ndash;1809 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

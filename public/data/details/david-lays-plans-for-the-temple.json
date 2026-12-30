@@ -3,7 +3,8 @@
   "id": 827,
   "period": 6,
   "title": {
-    "en": "David Lays Plans for the Temple"
+    "en": "David Lays Plans for the Temple",
+    "ka": "დავითი გეგმავს ტაძრის აშენებას"
   },
   "dates": {
     "en": "997 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

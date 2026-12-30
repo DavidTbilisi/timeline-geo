@@ -3,7 +3,8 @@
   "id": 1230,
   "period": 10,
   "title": {
-    "en": "2 Peter Written"
+    "en": "2 Peter Written",
+    "ka": "პეტრეს მე-2 წერილის დაწერა"
   },
   "dates": {
     "en": "65 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "peter",
       "title": {
-        "en": "Peter"
+        "en": "Peter",
+        "ka": "პეტრე"
       }
     }
   ],

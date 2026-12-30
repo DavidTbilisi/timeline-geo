@@ -3,7 +3,8 @@
   "id": 648,
   "period": 3,
   "title": {
-    "en": "Abram Called and Departs Haran"
+    "en": "Abram Called and Departs Haran",
+    "ka": "აბრამის მოწოდება და ხარანიდან წასვლა"
   },
   "dates": {
     "en": "1871 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

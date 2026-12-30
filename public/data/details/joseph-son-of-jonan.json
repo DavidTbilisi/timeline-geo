@@ -3,7 +3,8 @@
   "id": 920,
   "period": 7,
   "title": {
-    "en": "Joseph"
+    "en": "Joseph",
+    "ka": "იოსები"
   },
   "dates": {
     "en": "847&ndash;767 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "jonan-or-jonam",
       "title": {
-        "en": "Jonan (or Jonam)"
+        "en": "Jonan (or Jonam)",
+        "ka": "იონანი (ან იონამი)"
       }
     },
     {
       "slug": "juda",
       "title": {
-        "en": "Juda"
+        "en": "Juda",
+        "ka": "იუდა"
       }
     }
   ],

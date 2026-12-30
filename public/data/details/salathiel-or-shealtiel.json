@@ -3,7 +3,8 @@
   "id": 517,
   "period": 8,
   "title": {
-    "en": "Salathiel (or Shealtiel)"
+    "en": "Salathiel (or Shealtiel)",
+    "ka": "სალათიელი (ან შეალთიელი)"
   },
   "dates": {
     "en": "600&ndash;519 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "neri",
       "title": {
-        "en": "Neri"
+        "en": "Neri",
+        "ka": "ნერი"
       }
     }
   ],

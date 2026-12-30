@@ -3,7 +3,8 @@
   "id": 628,
   "period": 2,
   "title": {
-    "en": "Nahor"
+    "en": "Nahor",
+    "ka": "ნაქორი"
   },
   "dates": {
     "en": "2105&ndash;1957 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "serug",
       "title": {
-        "en": "Serug"
+        "en": "Serug",
+        "ka": "სერუქი"
       }
     },
     {
       "slug": "terah",
       "title": {
-        "en": "Terah"
+        "en": "Terah",
+        "ka": "თარა"
       }
     }
   ],

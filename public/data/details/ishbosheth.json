@@ -3,7 +3,8 @@
   "id": 784,
   "period": 6,
   "title": {
-    "en": "Ishbosheth"
+    "en": "Ishbosheth",
+    "ka": "იშბოშეთი"
   },
   "dates": {
     "en": "1050&ndash;1010 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "saul",
       "title": {
-        "en": "Saul"
+        "en": "Saul",
+        "ka": "საული"
       }
     }
   ],

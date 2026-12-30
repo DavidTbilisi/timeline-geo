@@ -3,7 +3,8 @@
   "id": 702,
   "period": 3,
   "title": {
-    "en": "Issachar"
+    "en": "Issachar",
+    "ka": "ისაქარი"
   },
   "dates": {
     "en": "1697&ndash;1594 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

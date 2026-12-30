@@ -3,7 +3,8 @@
   "id": 465,
   "period": 8,
   "title": {
-    "en": "Judah Falls, Aug 15"
+    "en": "Judah Falls, Aug 15",
+    "ka": "იუდას დაცემა, 15 აგვისტო"
   },
   "dates": {
     "en": "586 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

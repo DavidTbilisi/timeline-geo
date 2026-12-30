@@ -3,7 +3,8 @@
   "id": 663,
   "period": 1,
   "title": {
-    "en": "Abel"
+    "en": "Abel",
+    "ka": "აბელი"
   },
   "dates": {
     "en": "3897&ndash;3825 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "adam",
       "title": {
-        "en": "Adam"
+        "en": "Adam",
+        "ka": "ადამი"
       }
     }
   ],

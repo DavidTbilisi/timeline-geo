@@ -3,7 +3,8 @@
   "id": 584,
   "period": 9,
   "title": {
-    "en": "Herod the Great"
+    "en": "Herod the Great",
+    "ka": "ჰეროდე დიდი"
   },
   "dates": {
     "en": "73&ndash;4 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "herod-antipas",
       "title": {
-        "en": "Herod Antipas"
+        "en": "Herod Antipas",
+        "ka": "ჰეროდე ანტიპა"
       }
     }
   ],

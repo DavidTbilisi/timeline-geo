@@ -3,7 +3,8 @@
   "id": 656,
   "period": 3,
   "title": {
-    "en": "Abram Blessed by Melchizedek"
+    "en": "Abram Blessed by Melchizedek",
+    "ka": "მელქისედეკი აკურთხებს აბრამს"
   },
   "dates": {
     "en": "1866 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "abraham",
       "title": {
-        "en": "Abraham"
+        "en": "Abraham",
+        "ka": "აბრაამი"
       }
     }
   ],

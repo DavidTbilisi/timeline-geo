@@ -3,7 +3,8 @@
   "id": 471,
   "period": 8,
   "title": {
-    "en": "2nd Invasion of Jerusalem by Babylon"
+    "en": "2nd Invasion of Jerusalem by Babylon",
+    "ka": "ბაბილონის მეორე ლაშქრობა იერუსალიმზე"
   },
   "dates": {
     "en": "597 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "nebuchadnezzar-ii",
       "title": {
-        "en": "Nebuchadnezzar II"
+        "en": "Nebuchadnezzar II",
+        "ka": "ნაბუქოდონოსორ II"
       }
     }
   ],

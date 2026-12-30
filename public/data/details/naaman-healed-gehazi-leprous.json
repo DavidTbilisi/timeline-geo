@@ -3,7 +3,8 @@
   "id": 938,
   "period": 7,
   "title": {
-    "en": "Naaman Healed, Gehazi Leprous"
+    "en": "Naaman Healed, Gehazi Leprous",
+    "ka": "ნაამანი იკურნება, გეხაზი კეთროვანდება"
   },
   "dates": {
     "en": "830 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

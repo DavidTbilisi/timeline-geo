@@ -3,10 +3,12 @@
   "id": 1286,
   "period": 13,
   "title": {
-    "en": "Seven Seals"
+    "en": "Seven Seals",
+    "ka": "შვიდი ბეჭედი"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "Like the seven churches in Revelation 2 and 3, here is a cosmic view of the great battle between good and evil, between Christ and Satan. As Jesus breaks open the seven seals holding a scroll shut, dramatic events take place."
@@ -18,7 +20,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 652,
   "period": 3,
   "title": {
-    "en": "Lot and Daughters Dwell in a Cave"
+    "en": "Lot and Daughters Dwell in a Cave",
+    "ka": "ლოტი და მისი ასულები გამოქვაბულში ცხოვრობენ"
   },
   "dates": {
     "en": "1845 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "lot",
       "title": {
-        "en": "Lot"
+        "en": "Lot",
+        "ka": "ლოტი"
       }
     }
   ],

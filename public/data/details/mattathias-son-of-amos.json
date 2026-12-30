@@ -3,7 +3,8 @@
   "id": 568,
   "period": 8,
   "title": {
-    "en": "Mattathias"
+    "en": "Mattathias",
+    "ka": "მატათია"
   },
   "dates": {
     "en": "205&ndash;125 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "amos",
       "title": {
-        "en": "Amos"
+        "en": "Amos",
+        "ka": "ამოსი"
       }
     },
     {
       "slug": "joseph-son-of-mattathias",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

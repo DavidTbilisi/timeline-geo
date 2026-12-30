@@ -3,7 +3,8 @@
   "id": 1243,
   "period": 13,
   "title": {
-    "en": "Church of Laodicea, Age of Judgment"
+    "en": "Church of Laodicea, Age of Judgment",
+    "ka": "ლაოდიკიის ეკლესია, სამსჯავროს ხანა"
   },
   "dates": {
     "en": "1844 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

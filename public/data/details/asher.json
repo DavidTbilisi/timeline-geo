@@ -3,7 +3,8 @@
   "id": 701,
   "period": 3,
   "title": {
-    "en": "Asher"
+    "en": "Asher",
+    "ka": "აშერი"
   },
   "dates": {
     "en": "1698&ndash;1596 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

@@ -3,7 +3,8 @@
   "id": 765,
   "period": 5,
   "title": {
-    "en": "Obed"
+    "en": "Obed",
+    "ka": "იობედი"
   },
   "dates": {
     "en": "1203&ndash;1123 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "boaz",
       "title": {
-        "en": "Boaz"
+        "en": "Boaz",
+        "ka": "ბოოზი"
       }
     },
     {
       "slug": "jesse",
       "title": {
-        "en": "Jesse"
+        "en": "Jesse",
+        "ka": "იესე"
       }
     }
   ],

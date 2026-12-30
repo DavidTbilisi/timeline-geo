@@ -3,7 +3,8 @@
   "id": 693,
   "period": 3,
   "title": {
-    "en": "Simeon"
+    "en": "Simeon",
+    "ka": "სიმეონი"
   },
   "dates": {
     "en": "1700&ndash;1610 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jacob",
       "title": {
-        "en": "Jacob"
+        "en": "Jacob",
+        "ka": "იაკობი"
       }
     }
   ],

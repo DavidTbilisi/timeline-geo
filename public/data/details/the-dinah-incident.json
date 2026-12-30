@@ -3,7 +3,8 @@
   "id": 707,
   "period": 3,
   "title": {
-    "en": "The Dinah Incident"
+    "en": "The Dinah Incident",
+    "ka": "დინას ამბავი"
   },
   "dates": {
     "en": "1680 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "levi",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     }
   ],

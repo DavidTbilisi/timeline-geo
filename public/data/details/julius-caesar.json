@@ -3,7 +3,8 @@
   "id": 580,
   "period": 9,
   "title": {
-    "en": "Julius Caesar"
+    "en": "Julius Caesar",
+    "ka": "იულიუს კეისარი"
   },
   "dates": {
     "en": "100&ndash;44 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "augustus-caesar",
       "title": {
-        "en": "Augustus Caesar"
+        "en": "Augustus Caesar",
+        "ka": "ავგუსტუს კეისარი"
       }
     }
   ],

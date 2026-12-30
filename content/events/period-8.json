@@ -8,7 +8,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Ezekiel's Wife"
+      "en": "Ezekiel's Wife",
+      "ka": "ეზეკიელის ცოლი"
     },
     "dates": {
       "en": "620–588 BC"
@@ -33,7 +34,8 @@
       "melchi"
     ],
     "title": {
-      "en": "Neri"
+      "en": "Neri",
+      "ka": "ნერი"
     },
     "dates": {
       "en": "620–530 BC"
@@ -58,7 +60,8 @@
       "jehoiakim"
     ],
     "title": {
-      "en": "Jehoiachin"
+      "en": "Jehoiachin",
+      "ka": "იეჰოიაქინი"
     },
     "dates": {
       "en": "616–597 BC"
@@ -79,10 +82,12 @@
     "end": 2020,
     "type": "minor",
     "title": {
-      "en": "Daniel 2 - Nebuchadnezzar's Dream"
+      "en": "Daniel 2 - Nebuchadnezzar's Dream",
+      "ka": "დანიელი 2 — ნაბუქოდონოსორის სიზმარი"
     },
     "dates": {
-      "en": "606 BC–Future"
+      "en": "606 BC–Future",
+      "ka": "606 ძვ.წ.–მომავალი"
     },
     "layout": {
       "row": 14,
@@ -100,7 +105,8 @@
     "end": 476,
     "type": "minor",
     "title": {
-      "en": "Daniel 7 - Four Great Beasts"
+      "en": "Daniel 7 - Four Great Beasts",
+      "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
     },
     "dates": {
       "en": "606 BC–476 AD"
@@ -121,7 +127,8 @@
     "end": -605,
     "type": "minor",
     "title": {
-      "en": "Daniel 1, Daniel Captive"
+      "en": "Daniel 1, Daniel Captive",
+      "ka": "დანიელი 1 — დანიელი ტყვეობაში"
     },
     "dates": {
       "en": "605 BC"
@@ -146,7 +153,8 @@
       "nebuchadnezzar-ii"
     ],
     "title": {
-      "en": "Evil-Merodach"
+      "en": "Evil-Merodach",
+      "ka": "ევილ-მეროდაქი"
     },
     "dates": {
       "en": "600–560 BC"
@@ -168,7 +176,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Salathiel (or Shealtiel)"
+      "en": "Salathiel (or Shealtiel)",
+      "ka": "სალათიელი (ან შეალთიელი)"
     },
     "dates": {
       "en": "600–519 BC"
@@ -189,7 +198,8 @@
     "end": -597,
     "type": "minor",
     "title": {
-      "en": "2nd Invasion of Jerusalem by Babylon"
+      "en": "2nd Invasion of Jerusalem by Babylon",
+      "ka": "ბაბილონის მეორე ლაშქრობა იერუსალიმზე"
     },
     "dates": {
       "en": "597 BC"
@@ -210,7 +220,8 @@
     "end": -597,
     "type": "minor",
     "title": {
-      "en": "Ezekiel Taken Captive"
+      "en": "Ezekiel Taken Captive",
+      "ka": "ეზეკიელი ტყვედ მიჰყავთ"
     },
     "dates": {
       "en": "597 BC"
@@ -231,7 +242,8 @@
     "end": -594,
     "type": "minor",
     "title": {
-      "en": "Daniel 3, Golden Image"
+      "en": "Daniel 3, Golden Image",
+      "ka": "დანიელი 3 — ოქროს კერპი"
     },
     "dates": {
       "en": "594 BC"
@@ -252,7 +264,8 @@
     "end": -588,
     "type": "minor",
     "title": {
-      "en": "Jerusalem's Final Siege Begins Jan 15"
+      "en": "Jerusalem's Final Siege Begins Jan 15",
+      "ka": "იწყება იერუსალიმის უკანასკნელი ალყა, 15 იანვარი"
     },
     "dates": {
       "en": "588 BC"
@@ -273,7 +286,8 @@
     "end": -586,
     "type": "minor",
     "title": {
-      "en": "Judah Falls, Aug 15"
+      "en": "Judah Falls, Aug 15",
+      "ka": "იუდას დაცემა, 15 აგვისტო"
     },
     "dates": {
       "en": "586 BC"
@@ -294,7 +308,8 @@
     "end": -586,
     "type": "minor",
     "title": {
-      "en": "Fall of Jerusalem July 19"
+      "en": "Fall of Jerusalem July 19",
+      "ka": "იერუსალიმის დაცემა, 19 ივლისი"
     },
     "dates": {
       "en": "586 BC"
@@ -316,7 +331,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Belshazzar"
+      "en": "Belshazzar",
+      "ka": "ბელშაცარი"
     },
     "dates": {
       "en": "580–539 BC (~41)"
@@ -339,7 +355,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Cambyses"
+      "en": "Cambyses",
+      "ka": "კამბისე"
     },
     "dates": {
       "en": "570–522 BC"
@@ -360,7 +377,8 @@
     "end": -570,
     "type": "minor",
     "title": {
-      "en": "Nebuchadnezzar Dreams of Tree & Humiliated"
+      "en": "Nebuchadnezzar Dreams of Tree & Humiliated",
+      "ka": "ნაბუქოდონოსორის სიზმარი ხეზე და მისი დამდაბლება"
     },
     "dates": {
       "en": "570 BC"
@@ -381,7 +399,8 @@
     "end": -563,
     "type": "minor",
     "title": {
-      "en": "Nebuchadnezzar's Sanity Returns"
+      "en": "Nebuchadnezzar's Sanity Returns",
+      "ka": "ნაბუქოდონოსორს გონება უბრუნდება"
     },
     "dates": {
       "en": "563 BC"
@@ -402,7 +421,8 @@
     "end": -560,
     "type": "minor",
     "title": {
-      "en": "Jehoiachin Released from Prison"
+      "en": "Jehoiachin Released from Prison",
+      "ka": "იეჰოიაქინს ათავისუფლებენ საპყრობილიდან"
     },
     "dates": {
       "en": "560 BC"
@@ -423,7 +443,8 @@
     "end": -559,
     "type": "minor",
     "title": {
-      "en": "Cyrus II Unites Persia"
+      "en": "Cyrus II Unites Persia",
+      "ka": "კიროს II აერთიანებს სპარსეთს"
     },
     "dates": {
       "en": "559 BC"
@@ -445,7 +466,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Cambyses II"
+      "en": "Cambyses II",
+      "ka": "კამბისე II"
     },
     "dates": {
       "en": "553–522 BC"
@@ -466,7 +488,8 @@
     "end": -539,
     "type": "minor",
     "title": {
-      "en": "Belshazzar King - Babylon Waning"
+      "en": "Belshazzar King - Babylon Waning",
+      "ka": "მეფე ბელშაცარი — ბაბილონის დაისი"
     },
     "dates": {
       "en": "553–539 BC"
@@ -487,7 +510,8 @@
     "end": -539,
     "type": "minor",
     "title": {
-      "en": "Cyrus II Conquers Babylon Oct 29"
+      "en": "Cyrus II Conquers Babylon Oct 29",
+      "ka": "კიროს II იპყრობს ბაბილონს, 29 ოქტომბერი"
     },
     "dates": {
       "en": "539 BC"
@@ -508,10 +532,12 @@
     "end": 2020,
     "type": "minor",
     "title": {
-      "en": "Daniel 8 - Ram, Goat and Little Horn"
+      "en": "Daniel 8 - Ram, Goat and Little Horn",
+      "ka": "დანიელი 8 — ვერძი, ვაცი და პატარა რქა"
     },
     "dates": {
-      "en": "539 BC–Future"
+      "en": "539 BC–Future",
+      "ka": "539 ძვ.წ.–მომავალი"
     },
     "layout": {
       "row": 10,
@@ -529,10 +555,12 @@
     "end": 2020,
     "type": "minor",
     "title": {
-      "en": "Daniel 11 - King of the North/South"
+      "en": "Daniel 11 - King of the North/South",
+      "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
     },
     "dates": {
-      "en": "539 BC–Future"
+      "en": "539 BC–Future",
+      "ka": "539 ძვ.წ.–მომავალი"
     },
     "layout": {
       "row": 9,
@@ -550,7 +578,8 @@
     "end": -538,
     "type": "minor",
     "title": {
-      "en": "Daniel 9, Prayer Concerning 70 Years"
+      "en": "Daniel 9, Prayer Concerning 70 Years",
+      "ka": "დანიელი 9 — ლოცვა 70 წლის შესახებ"
     },
     "dates": {
       "en": "538 BC"
@@ -571,7 +600,8 @@
     "end": -537,
     "type": "minor",
     "title": {
-      "en": "Cyrus II First Decree, Resettlement Begins"
+      "en": "Cyrus II First Decree, Resettlement Begins",
+      "ka": "კიროს II-ის პირველი ბრძანებულება, იწყება დაბრუნება"
     },
     "dates": {
       "en": "537 BC"
@@ -592,7 +622,8 @@
     "end": -444,
     "type": "major",
     "title": {
-      "en": "Jerusalem Rebuilt"
+      "en": "Jerusalem Rebuilt",
+      "ka": "იერუსალიმის აღდგენა"
     },
     "dates": {
       "en": "536–444 BC (~92)"
@@ -614,7 +645,8 @@
     "end": -520,
     "type": "minor",
     "title": {
-      "en": "Jerusalem Temple Resume Building"
+      "en": "Jerusalem Temple Resume Building",
+      "ka": "იერუსალიმის ტაძრის მშენებლობა ახლდება"
     },
     "dates": {
       "en": "520 BC"
@@ -636,7 +668,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Xerxes I"
+      "en": "Xerxes I",
+      "ka": "ქსერქსე I"
     },
     "dates": {
       "en": "519–465 BC (~54)"
@@ -659,7 +692,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Esther"
+      "en": "Esther",
+      "ka": "ესთერი"
     },
     "dates": {
       "en": "491–401 BC (~90)"
@@ -682,7 +716,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Artaxerxes I"
+      "en": "Artaxerxes I",
+      "ka": "არტაქსერქსე I"
     },
     "dates": {
       "en": "490–423 BC (~67)"
@@ -704,7 +739,8 @@
     "end": -483,
     "type": "minor",
     "title": {
-      "en": "Queen Vashti  Falls into Disfavor"
+      "en": "Queen Vashti  Falls into Disfavor",
+      "ka": "დედოფალი ვაშთი კარგავს მეფის წყალობას"
     },
     "dates": {
       "en": "483 BC"
@@ -726,7 +762,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Abiud"
+      "en": "Abiud",
+      "ka": "აბიუდი"
     },
     "dates": {
       "en": "475–400 BC"
@@ -747,7 +784,8 @@
     "end": -474,
     "type": "minor",
     "title": {
-      "en": "Haman's Death Decree April 474"
+      "en": "Haman's Death Decree April 474",
+      "ka": "ჰამანის სასიკვდილო ბრძანებულება, ძვ. წ. 474 წლის აპრილი"
     },
     "dates": {
       "en": "474 BC"
@@ -768,7 +806,8 @@
     "end": -474,
     "type": "minor",
     "title": {
-      "en": "Jews Delivered, Mordecai Elevated"
+      "en": "Jews Delivered, Mordecai Elevated",
+      "ka": "იუდეველთა ხსნა, მორდექაის აღზევება"
     },
     "dates": {
       "en": "474 BC"
@@ -790,7 +829,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Nehemiah"
+      "en": "Nehemiah",
+      "ka": "ნეემია"
     },
     "dates": {
       "en": "473–403 BC (~70)"
@@ -813,7 +853,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Rhesa"
+      "en": "Rhesa",
+      "ka": "რესა"
     },
     "dates": {
       "en": "470–390 BC"
@@ -838,7 +879,8 @@
       "artaxerxes-i"
     ],
     "title": {
-      "en": "Darius II"
+      "en": "Darius II",
+      "ka": "დარიოს II"
     },
     "dates": {
       "en": "457–405 BC"
@@ -859,7 +901,8 @@
     "end": -457,
     "type": "minor",
     "title": {
-      "en": "Artaxerxes I Decree"
+      "en": "Artaxerxes I Decree",
+      "ka": "არტაქსერქსე I-ის ბრძანებულება"
     },
     "dates": {
       "en": "457 BC"
@@ -880,7 +923,8 @@
     "end": 1844,
     "type": "major",
     "title": {
-      "en": "2300 Day Prophecy"
+      "en": "2300 Day Prophecy",
+      "ka": "2300 დღის წინასწარმეტყველება"
     },
     "dates": {
       "en": "457 BC–1844 AD"
@@ -903,7 +947,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "The Seventy-Weeks Prophecy"
+      "en": "The Seventy-Weeks Prophecy",
+      "ka": "სამოცდაათი შვიდეულის წინასწარმეტყველება"
     },
     "dates": {
       "en": "457 BC–34 AD (490)"
@@ -929,7 +974,8 @@
       "abiud"
     ],
     "title": {
-      "en": "Eliakim"
+      "en": "Eliakim",
+      "ka": "ელიაკიმი"
     },
     "dates": {
       "en": "455–392 BC"
@@ -954,7 +1000,8 @@
       "rhesa"
     ],
     "title": {
-      "en": "Joanna (or Joanan)"
+      "en": "Joanna (or Joanan)",
+      "ka": "იოანა (ან იოანანი)"
     },
     "dates": {
       "en": "450–370 BC"
@@ -979,7 +1026,8 @@
       "darius-ii"
     ],
     "title": {
-      "en": "Artaxerxes II"
+      "en": "Artaxerxes II",
+      "ka": "არტაქსერქსე II"
     },
     "dates": {
       "en": "445–359 BC (~86)"
@@ -1001,7 +1049,8 @@
     "end": -444,
     "type": "minor",
     "title": {
-      "en": "Nehemiah Starts to Build Walls of Jerusalem"
+      "en": "Nehemiah Starts to Build Walls of Jerusalem",
+      "ka": "ნეემია იწყებს იერუსალიმის გალავნის შენებას"
     },
     "dates": {
       "en": "444 BC"
@@ -1022,7 +1071,8 @@
     "end": -432,
     "type": "minor",
     "title": {
-      "en": "Nehemiah's 1st Term"
+      "en": "Nehemiah's 1st Term",
+      "ka": "ნეემიას პირველი ვადა"
     },
     "dates": {
       "en": "444–432 BC"
@@ -1043,7 +1093,8 @@
     "end": -444,
     "type": "minor",
     "title": {
-      "en": "Ezra, Public Reading of the Law"
+      "en": "Ezra, Public Reading of the Law",
+      "ka": "ეზრა საჯაროდ კითხულობს რჯულს"
     },
     "dates": {
       "en": "444 BC"
@@ -1064,7 +1115,8 @@
     "end": -444,
     "type": "minor",
     "title": {
-      "en": "Nehemiah, Walls Rebuilt"
+      "en": "Nehemiah, Walls Rebuilt",
+      "ka": "ნეემია, გალავანი აღდგენილია"
     },
     "dates": {
       "en": "444 BC"
@@ -1089,7 +1141,8 @@
       "eliakim"
     ],
     "title": {
-      "en": "Azor"
+      "en": "Azor",
+      "ka": "აზორი"
     },
     "dates": {
       "en": "435–341 BC"
@@ -1110,7 +1163,8 @@
     "end": -432,
     "type": "minor",
     "title": {
-      "en": "Nehemiah Returns to Babylon"
+      "en": "Nehemiah Returns to Babylon",
+      "ka": "ნეემია ბრუნდება ბაბილონში"
     },
     "dates": {
       "en": "432 BC"
@@ -1132,7 +1186,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Juda (or Joda)"
+      "en": "Juda (or Joda)",
+      "ka": "იუდა (ან იოდა)"
     },
     "dates": {
       "en": "430–380 BC"
@@ -1157,7 +1212,8 @@
       "artaxerxes-ii"
     ],
     "title": {
-      "en": "Artaxerxes III"
+      "en": "Artaxerxes III",
+      "ka": "არტაქსერქსე III"
     },
     "dates": {
       "en": "400–338 BC (~62)"
@@ -1183,7 +1239,8 @@
       "juda-or-joda"
     ],
     "title": {
-      "en": "Joseph (or Josech)"
+      "en": "Joseph (or Josech)",
+      "ka": "იოსები (ან იოსექი)"
     },
     "dates": {
       "en": "400–312 BC"
@@ -1205,7 +1262,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Semei"
+      "en": "Semei",
+      "ka": "სემეი"
     },
     "dates": {
       "en": "380–300 BC"
@@ -1230,7 +1288,8 @@
       "semei"
     ],
     "title": {
-      "en": "Mattathias"
+      "en": "Mattathias",
+      "ka": "მატათია"
     },
     "dates": {
       "en": "360–300 BC"
@@ -1253,7 +1312,8 @@
     "kind": "person",
     "size": "small",
     "title": {
-      "en": "Alexander the Great"
+      "en": "Alexander the Great",
+      "ka": "ალექსანდრე მაკედონელი"
     },
     "dates": {
       "en": "356–323 BC (~33)"
@@ -1279,7 +1339,8 @@
       "mattathias-son-of-semei"
     ],
     "title": {
-      "en": "Maath"
+      "en": "Maath",
+      "ka": "მაათი"
     },
     "dates": {
       "en": "340–280 BC"
@@ -1300,7 +1361,8 @@
     "end": -331,
     "type": "minor",
     "title": {
-      "en": "Arbela, Battle of - Decisive Victory over Persia"
+      "en": "Arbela, Battle of - Decisive Victory over Persia",
+      "ka": "არბელას ბრძოლა — გადამწყვეტი გამარჯვება სპარსეთზე"
     },
     "dates": {
       "en": "331 BC"
@@ -1325,7 +1387,8 @@
       "maath"
     ],
     "title": {
-      "en": "Nagge (or Naggai)"
+      "en": "Nagge (or Naggai)",
+      "ka": "ნაგე (ან ნაგაი)"
     },
     "dates": {
       "en": "320–270 BC"
@@ -1350,7 +1413,8 @@
       "nagge-or-naggai"
     ],
     "title": {
-      "en": "Esli"
+      "en": "Esli",
+      "ka": "ესლი"
     },
     "dates": {
       "en": "295–215 BC"
@@ -1375,7 +1439,8 @@
       "esli"
     ],
     "title": {
-      "en": "Naum (or Nahum)"
+      "en": "Naum (or Nahum)",
+      "ka": "ნაუმი"
     },
     "dates": {
       "en": "260–180 BC"
@@ -1400,7 +1465,8 @@
       "naum-or-nahum"
     ],
     "title": {
-      "en": "Amos"
+      "en": "Amos",
+      "ka": "ამოსი"
     },
     "dates": {
       "en": "230–170 BC"
@@ -1425,7 +1491,8 @@
       "amos"
     ],
     "title": {
-      "en": "Mattathias"
+      "en": "Mattathias",
+      "ka": "მატათია"
     },
     "dates": {
       "en": "205–125 BC"
@@ -1450,7 +1517,8 @@
       "mattathias-son-of-amos"
     ],
     "title": {
-      "en": "Joseph"
+      "en": "Joseph",
+      "ka": "იოსები"
     },
     "dates": {
       "en": "180–120 BC"
@@ -1471,7 +1539,8 @@
     "end": -168,
     "type": "minor",
     "title": {
-      "en": "Antiochus IV Persecutes Jews and Desecrates Temple"
+      "en": "Antiochus IV Persecutes Jews and Desecrates Temple",
+      "ka": "ანტიოქოს IV დევნის იუდეველებს და ბილწავს ტაძარს"
     },
     "dates": {
       "en": "168 BC"
@@ -1492,7 +1561,8 @@
     "end": -165,
     "type": "minor",
     "title": {
-      "en": "Maccabees Restore Temple"
+      "en": "Maccabees Restore Temple",
+      "ka": "მაკაბელები აღადგენენ ტაძარს"
     },
     "dates": {
       "en": "165 BC"
@@ -1513,7 +1583,8 @@
     "end": -63,
     "type": "minor",
     "title": {
-      "en": "Jews Independent under Hasmonean Dynasty"
+      "en": "Jews Independent under Hasmonean Dynasty",
+      "ka": "იუდეველთა დამოუკიდებლობა ჰასმონელთა დინასტიის დროს"
     },
     "dates": {
       "en": "164–63 BC"
@@ -1538,7 +1609,8 @@
       "joseph-son-of-mattathias"
     ],
     "title": {
-      "en": "Janna (or Jannai)"
+      "en": "Janna (or Jannai)",
+      "ka": "იანა (ან იანაი)"
     },
     "dates": {
       "en": "155–96 BC"
@@ -1563,7 +1635,8 @@
       "janna-or-jannai"
     ],
     "title": {
-      "en": "Melchi (or Melki)"
+      "en": "Melchi (or Melki)",
+      "ka": "მელქი"
     },
     "dates": {
       "en": "132–70 BC"
@@ -1588,7 +1661,8 @@
       "melchi-or-melki"
     ],
     "title": {
-      "en": "Levi"
+      "en": "Levi",
+      "ka": "ლევი"
     },
     "dates": {
       "en": "105–50 BC"
@@ -1610,7 +1684,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Daniel's Babylon Prophecies"
+      "en": "Daniel's Babylon Prophecies",
+      "ka": "დანიელის წინასწარმეტყველებები ბაბილონზე"
     },
     "dates": {
       "en": "605–539 BC (~66)"
@@ -1633,7 +1708,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Daniel's Medo-Persia Prophecies"
+      "en": "Daniel's Medo-Persia Prophecies",
+      "ka": "დანიელის წინასწარმეტყველებები მიდია-სპარსეთზე"
     },
     "dates": {
       "en": "539–331 BC (~208)"
@@ -1656,7 +1732,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Daniel's Greece Prophecies"
+      "en": "Daniel's Greece Prophecies",
+      "ka": "დანიელის წინასწარმეტყველებები საბერძნეთზე"
     },
     "dates": {
       "en": "323–168 BC (~155)"
@@ -1679,7 +1756,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Daniel's Rome Prophecies"
+      "en": "Daniel's Rome Prophecies",
+      "ka": "დანიელის წინასწარმეტყველებები რომზე"
     },
     "dates": {
       "en": "168 BC–476 AD"

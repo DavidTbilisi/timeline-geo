@@ -3,7 +3,8 @@
   "id": 787,
   "period": 6,
   "title": {
-    "en": "Jonathan and Armorbearer Attack"
+    "en": "Jonathan and Armorbearer Attack",
+    "ka": "იონათანისა და მისი მეაბჯრის თავდასხმა"
   },
   "dates": {
     "en": "1042 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "jonathan",
       "title": {
-        "en": "Jonathan"
+        "en": "Jonathan",
+        "ka": "იონათანი"
       }
     }
   ],

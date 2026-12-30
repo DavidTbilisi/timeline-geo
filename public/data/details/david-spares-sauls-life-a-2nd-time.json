@@ -3,7 +3,8 @@
   "id": 816,
   "period": 6,
   "title": {
-    "en": "David Spares Saul's Life a 2nd Time"
+    "en": "David Spares Saul's Life a 2nd Time",
+    "ka": "დავითი მეორედ ინდობს საულის სიცოცხლეს"
   },
   "dates": {
     "en": "1014 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

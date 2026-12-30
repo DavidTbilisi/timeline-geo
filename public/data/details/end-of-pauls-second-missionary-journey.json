@@ -3,7 +3,8 @@
   "id": 1214,
   "period": 10,
   "title": {
-    "en": "End of Paul's Second Missionary Journey"
+    "en": "End of Paul's Second Missionary Journey",
+    "ka": "პავლეს მეორე მისიონერული მოგზაურობის დასასრული"
   },
   "dates": {
     "en": "52 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

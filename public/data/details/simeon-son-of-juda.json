@@ -3,7 +3,8 @@
   "id": 956,
   "period": 7,
   "title": {
-    "en": "Simeon"
+    "en": "Simeon",
+    "ka": "სიმეონი"
   },
   "dates": {
     "en": "807&ndash;827 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "juda",
       "title": {
-        "en": "Juda"
+        "en": "Juda",
+        "ka": "იუდა"
       }
     },
     {
       "slug": "levi-son-of-simeon",
       "title": {
-        "en": "Levi"
+        "en": "Levi",
+        "ka": "ლევი"
       }
     }
   ],

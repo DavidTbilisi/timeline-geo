@@ -3,7 +3,8 @@
   "id": 719,
   "period": 3,
   "title": {
-    "en": "7 Year Drought, Joseph's Brothers Come to Egypt"
+    "en": "7 Year Drought, Joseph's Brothers Come to Egypt",
+    "ka": "შვიდწლიანი გვალვა, იოსების ძმები მოდიან ეგვიპტეში"
   },
   "dates": {
     "en": "1658 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

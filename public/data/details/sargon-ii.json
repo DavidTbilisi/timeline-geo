@@ -3,7 +3,8 @@
   "id": 979,
   "period": 7,
   "title": {
-    "en": "Sargon II"
+    "en": "Sargon II",
+    "ka": "სარგონ II"
   },
   "dates": {
     "en": "758&ndash;705 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "sennacherib",
       "title": {
-        "en": "Sennacherib"
+        "en": "Sennacherib",
+        "ka": "სინაქერიბი"
       }
     }
   ],

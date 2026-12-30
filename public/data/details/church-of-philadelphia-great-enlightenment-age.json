@@ -3,7 +3,8 @@
   "id": 1242,
   "period": 12,
   "title": {
-    "en": "Church of Philadelphia, Great Enlightenment Age"
+    "en": "Church of Philadelphia, Great Enlightenment Age",
+    "ka": "ფილადელფიის ეკლესია, დიდი განმანათლებლობის ხანა"
   },
   "dates": {
     "en": "1755&ndash;1844 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "prophecies-of-the-end-of-time",
       "title": {
-        "en": "Prophecies of the End of Time"
+        "en": "Prophecies of the End of Time",
+        "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
       }
     }
   ],

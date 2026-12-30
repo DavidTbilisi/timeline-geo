@@ -3,7 +3,8 @@
   "id": 926,
   "period": 7,
   "title": {
-    "en": "Ahaziah of Israel Tries to Intimidate Elijah"
+    "en": "Ahaziah of Israel Tries to Intimidate Elijah",
+    "ka": "ისრაელის მეფე ახაზია ცდილობს ელიას დაშინებას"
   },
   "dates": {
     "en": "853 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elijah",
       "title": {
-        "en": "Elijah"
+        "en": "Elijah",
+        "ka": "ელია"
       }
     }
   ],

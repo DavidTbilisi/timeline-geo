@@ -3,7 +3,8 @@
   "id": 619,
   "period": 2,
   "title": {
-    "en": "Nimrod"
+    "en": "Nimrod",
+    "ka": "ნებროთი"
   },
   "dates": {
     "en": "2268&ndash;1868 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "cush",
       "title": {
-        "en": "Cush"
+        "en": "Cush",
+        "ka": "ქუში"
       }
     },
     {
       "slug": "nimrod-founded-nineveh",
       "title": {
-        "en": "Nimrod Founded Nineveh"
+        "en": "Nimrod Founded Nineveh",
+        "ka": "ნებროთი აარსებს ნინევეს"
       }
     }
   ],

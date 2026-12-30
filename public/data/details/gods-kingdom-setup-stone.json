@@ -3,10 +3,12 @@
   "id": 1267,
   "period": 13,
   "title": {
-    "en": "God's Kingdom Setup - Stone"
+    "en": "God's Kingdom Setup - Stone",
+    "ka": "ღვთის სამეფოს დამყარება — ქვა"
   },
   "dates": {
-    "en": "Future"
+    "en": "Future",
+    "ka": "მომავალი"
   },
   "description": {
     "en": "The image in Nebuchadnezzar&#39;s dream that represented kingdoms is destroyed by a stone that becomes a mountain and fills the whole earth. The stone is cut out of a mountain without hands (i.e. God&#39;s kingdom that will rule forever)."
@@ -18,7 +20,8 @@
     {
       "slug": "daniel-2-nebuchadnezzars-dream",
       "title": {
-        "en": "Daniel 2 - Nebuchadnezzar's Dream"
+        "en": "Daniel 2 - Nebuchadnezzar's Dream",
+        "ka": "დანიელი 2 — ნაბუქოდონოსორის სიზმარი"
       }
     }
   ],

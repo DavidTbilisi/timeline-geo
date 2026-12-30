@@ -3,7 +3,8 @@
   "id": 1349,
   "period": 12,
   "title": {
-    "en": "The Peasant's Revolt "
+    "en": "The Peasant's Revolt ",
+    "ka": "გლეხთა აჯანყება"
   },
   "dates": {
     "en": "1524&ndash;1525 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-11-king-of-the-northsouth",
       "title": {
-        "en": " Daniel 11 - King of the North/South"
+        "en": " Daniel 11 - King of the North/South",
+        "ka": "დანიელი 11 — ჩრდილოეთისა და სამხრეთის მეფეები"
       }
     }
   ],

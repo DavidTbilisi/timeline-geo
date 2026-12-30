@@ -3,7 +3,8 @@
   "id": 715,
   "period": 3,
   "title": {
-    "en": "Manasseh"
+    "en": "Manasseh",
+    "ka": "მანასე"
   },
   "dates": {
     "en": "1663&ndash;1573 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

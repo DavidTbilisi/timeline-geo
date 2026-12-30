@@ -3,7 +3,8 @@
   "id": 676,
   "period": 2,
   "title": {
-    "en": "Japheth"
+    "en": "Japheth",
+    "ka": "იაფეთი"
   },
   "dates": {
     "en": "2398&ndash;1798 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "noah",
       "title": {
-        "en": "Noah"
+        "en": "Noah",
+        "ka": "ნოე"
       }
     }
   ],

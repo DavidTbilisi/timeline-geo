@@ -3,7 +3,8 @@
   "id": 618,
   "period": 2,
   "title": {
-    "en": "Salah"
+    "en": "Salah",
+    "ka": "სალა"
   },
   "dates": {
     "en": "2261&ndash;1828 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "arphaxad",
       "title": {
-        "en": "Arphaxad"
+        "en": "Arphaxad",
+        "ka": "არფაქსადი"
       }
     },
     {
       "slug": "eber",
       "title": {
-        "en": "Eber"
+        "en": "Eber",
+        "ka": "ებერი"
       }
     }
   ],

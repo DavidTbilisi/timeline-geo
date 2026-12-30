@@ -3,7 +3,8 @@
   "id": 452,
   "period": 7,
   "title": {
-    "en": "Josiah Finds Law, Keeps Passover"
+    "en": "Josiah Finds Law, Keeps Passover",
+    "ka": "იოშია პოულობს რჯულის წიგნს, აღნიშნავს პასექს"
   },
   "dates": {
     "en": "622 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "josiah",
       "title": {
-        "en": "Josiah"
+        "en": "Josiah",
+        "ka": "იოშია"
       }
     }
   ],

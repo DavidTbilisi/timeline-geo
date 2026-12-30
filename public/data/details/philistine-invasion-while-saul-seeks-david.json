@@ -3,7 +3,8 @@
   "id": 812,
   "period": 6,
   "title": {
-    "en": "Philistine Invasion While Saul Seeks David"
+    "en": "Philistine Invasion While Saul Seeks David",
+    "ka": "ფილისტიმელთა შემოსევა, სანამ საული დავითს დაეძებს"
   },
   "dates": {
     "en": "1017 <span>BC</span>"
@@ -15,7 +16,8 @@
     {
       "slug": "david",
       "title": {
-        "en": "David"
+        "en": "David",
+        "ka": "დავითი"
       }
     }
   ],

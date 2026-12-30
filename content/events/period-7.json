@@ -7,7 +7,8 @@
     "end": -930,
     "type": "minor",
     "title": {
-      "en": "Division of Israel"
+      "en": "Division of Israel",
+      "ka": "ისრაელის გაყოფა"
     },
     "dates": {
       "en": "931 BC"
@@ -28,7 +29,8 @@
     "end": -930,
     "type": "minor",
     "title": {
-      "en": "Unknown Prophet Curses Jeroboam's Altar"
+      "en": "Unknown Prophet Curses Jeroboam's Altar",
+      "ka": "უცნობი წინასწარმეტყველი წყევლის იერობოამის სამსხვერპლოს"
     },
     "dates": {
       "en": "930 BC"
@@ -49,7 +51,8 @@
     "end": -928,
     "type": "minor",
     "title": {
-      "en": "Rehoboam Forsakes Righteousness"
+      "en": "Rehoboam Forsakes Righteousness",
+      "ka": "რობოამი ტოვებს სიმართლეს"
     },
     "dates": {
       "en": "928 BC"
@@ -70,7 +73,8 @@
     "end": -926,
     "type": "minor",
     "title": {
-      "en": "Solomon's Temple Sacked by Shishak"
+      "en": "Solomon's Temple Sacked by Shishak",
+      "ka": "შიშაკი ძარცვავს სოლომონის ტაძარს"
     },
     "dates": {
       "en": "926 BC"
@@ -92,7 +96,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Ahab"
+      "en": "Ahab",
+      "ka": "აქაბი"
     },
     "dates": {
       "en": "918–853 BC (~65)"
@@ -114,7 +119,8 @@
     "end": -915,
     "type": "minor",
     "title": {
-      "en": "Jeroboam I's Child Dies"
+      "en": "Jeroboam I's Child Dies",
+      "ka": "კვდება იერობოამ I-ის შვილი"
     },
     "dates": {
       "en": "915 BC"
@@ -139,7 +145,8 @@
       "rehoboam"
     ],
     "title": {
-      "en": "Abijah"
+      "en": "Abijah",
+      "ka": "აბია"
     },
     "dates": {
       "en": "913–911 BC"
@@ -164,7 +171,8 @@
       "baasha"
     ],
     "title": {
-      "en": "Elah"
+      "en": "Elah",
+      "ka": "ელა"
     },
     "dates": {
       "en": "912–885 BC"
@@ -189,7 +197,8 @@
       "menan"
     ],
     "title": {
-      "en": "Melea"
+      "en": "Melea",
+      "ka": "მელეა"
     },
     "dates": {
       "en": "907–827 BC"
@@ -214,7 +223,8 @@
       "asa"
     ],
     "title": {
-      "en": "Jehoshaphat"
+      "en": "Jehoshaphat",
+      "ka": "იოშაფატი"
     },
     "dates": {
       "en": "907–848 BC"
@@ -236,7 +246,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Elijah"
+      "en": "Elijah",
+      "ka": "ელია"
     },
     "dates": {
       "en": "904–850 BC (~54)"
@@ -258,7 +269,8 @@
     "end": -900,
     "type": "minor",
     "title": {
-      "en": "Palestine Invaded by Zerah"
+      "en": "Palestine Invaded by Zerah",
+      "ka": "ზერახი იჭრება პალესტინაში"
     },
     "dates": {
       "en": "900 BC"
@@ -280,7 +292,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Benhadad II"
+      "en": "Benhadad II",
+      "ka": "ბენ-ჰადად II"
     },
     "dates": {
       "en": "900–841 BC"
@@ -305,7 +318,8 @@
       "ahab"
     ],
     "title": {
-      "en": "Athaliah"
+      "en": "Athaliah",
+      "ka": "ათალია"
     },
     "dates": {
       "en": "898–835 BC"
@@ -327,7 +341,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Shalmaneser III"
+      "en": "Shalmaneser III",
+      "ka": "სალმანასარ III"
     },
     "dates": {
       "en": "894–824 BC"
@@ -352,7 +367,8 @@
       "melea"
     ],
     "title": {
-      "en": "Eliakim"
+      "en": "Eliakim",
+      "ka": "ელიაკიმი"
     },
     "dates": {
       "en": "887–807 BC"
@@ -374,7 +390,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Elisha"
+      "en": "Elisha",
+      "ka": "ელისე"
     },
     "dates": {
       "en": "885–798 BC (~87)"
@@ -396,7 +413,8 @@
     "end": -879,
     "type": "minor",
     "title": {
-      "en": "Omri Builds Samaria"
+      "en": "Omri Builds Samaria",
+      "ka": "ომრი აშენებს სამარიას"
     },
     "dates": {
       "en": "879 BC"
@@ -421,7 +439,8 @@
       "ahab"
     ],
     "title": {
-      "en": "Ahaziah"
+      "en": "Ahaziah",
+      "ka": "ახაზია"
     },
     "dates": {
       "en": "878–852 BC"
@@ -442,7 +461,8 @@
     "end": -877,
     "type": "minor",
     "title": {
-      "en": "Omri Subdues Moabites"
+      "en": "Omri Subdues Moabites",
+      "ka": "ომრი იმორჩილებს მოაბელებს"
     },
     "dates": {
       "en": "877 BC"
@@ -467,7 +487,8 @@
       "ahab"
     ],
     "title": {
-      "en": "Joram"
+      "en": "Joram",
+      "ka": "იორამი"
     },
     "dates": {
       "en": "877–840 BC"
@@ -488,7 +509,8 @@
     "end": -872,
     "type": "minor",
     "title": {
-      "en": "Asa Contracts Disease in His Feet"
+      "en": "Asa Contracts Disease in His Feet",
+      "ka": "ასა ფეხებით ავადდება"
     },
     "dates": {
       "en": "872 BC"
@@ -510,7 +532,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Obadiah Hides the Prophets of God"
+      "en": "Obadiah Hides the Prophets of God",
+      "ka": "აბდია მალავს ღვთის წინასწარმეტყველებს"
     },
     "dates": {
       "en": "870 BC"
@@ -532,7 +555,8 @@
     "end": -869,
     "type": "minor",
     "title": {
-      "en": "Jehoshaphat Sends Levites Out to Teach the Law"
+      "en": "Jehoshaphat Sends Levites Out to Teach the Law",
+      "ka": "იოშაფატი ლევიანებს რჯულის სასწავლებლად აგზავნის"
     },
     "dates": {
       "en": "869 BC"
@@ -553,7 +577,8 @@
     "end": -866,
     "type": "minor",
     "title": {
-      "en": "Three and One Half Years of No Rain"
+      "en": "Three and One Half Years of No Rain",
+      "ka": "სამწელიწადნახევარი უწვიმოდ"
     },
     "dates": {
       "en": "869–866 BC"
@@ -578,7 +603,8 @@
       "eliakim-son-of-melea"
     ],
     "title": {
-      "en": "Jonan (or Jonam)"
+      "en": "Jonan (or Jonam)",
+      "ka": "იონანი (ან იონამი)"
     },
     "dates": {
       "en": "878–876 BC"
@@ -600,7 +626,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb"
+      "en": "End 3 1/2 Years of No Rain, Elijah Runs to Horeb",
+      "ka": "უწვიმობის 3½ წლის დასასრული, ელია გარბის ხორების მთაზე"
     },
     "dates": {
       "en": "866 BC"
@@ -623,7 +650,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Gehazi"
+      "en": "Gehazi",
+      "ka": "გეხაზი"
     },
     "dates": {
       "en": "864–800 BC"
@@ -648,7 +676,8 @@
       "athaliah"
     ],
     "title": {
-      "en": "Ahaziah"
+      "en": "Ahaziah",
+      "ka": "ახაზია"
     },
     "dates": {
       "en": "863–841 BC"
@@ -670,7 +699,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Ahab and Naboth's Vineyard"
+      "en": "Ahab and Naboth's Vineyard",
+      "ka": "აქაბი და ნაბოთის ვენახი"
     },
     "dates": {
       "en": "855 BC"
@@ -692,7 +722,8 @@
     "end": -853,
     "type": "minor",
     "title": {
-      "en": "Ahab Defeats Benhadad I of Syria"
+      "en": "Ahab Defeats Benhadad I of Syria",
+      "ka": "აქაბი ამარცხებს სირიის მეფე ბენ-ჰადად I-ს"
     },
     "dates": {
       "en": "853 BC"
@@ -713,7 +744,8 @@
     "end": -853,
     "type": "minor",
     "title": {
-      "en": "Micaiah Prophesies Defeat of Ahab"
+      "en": "Micaiah Prophesies Defeat of Ahab",
+      "ka": "მიქაია წინასწარმეტყველებს აქაბის დამარცხებას"
     },
     "dates": {
       "en": "853 BC"
@@ -734,7 +766,8 @@
     "end": -853,
     "type": "minor",
     "title": {
-      "en": "Ahab Battles with Jehoshaphat Against Syrians"
+      "en": "Ahab Battles with Jehoshaphat Against Syrians",
+      "ka": "აქაბი და იოშაფატი ებრძვიან სირიელებს"
     },
     "dates": {
       "en": "853 BC"
@@ -755,7 +788,8 @@
     "end": -853,
     "type": "minor",
     "title": {
-      "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad"
+      "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad",
+      "ka": "აქაბი ბენ-ჰადადთან კავშირში ებრძვის ასურელებს კარკართან"
     },
     "dates": {
       "en": "853 BC"
@@ -776,7 +810,8 @@
     "end": -853,
     "type": "minor",
     "title": {
-      "en": "Ahaziah of Israel Tries to Intimidate Elijah"
+      "en": "Ahaziah of Israel Tries to Intimidate Elijah",
+      "ka": "ისრაელის მეფე ახაზია ცდილობს ელიას დაშინებას"
     },
     "dates": {
       "en": "853 BC"
@@ -797,7 +832,8 @@
     "end": -851,
     "type": "minor",
     "title": {
-      "en": "Jehoram of Judah Receives Letter from Elijah"
+      "en": "Jehoram of Judah Receives Letter from Elijah",
+      "ka": "იუდას მეფე იეჰორამი იღებს წერილს ელიასგან"
     },
     "dates": {
       "en": "851 BC"
@@ -818,7 +854,8 @@
     "end": -850,
     "type": "minor",
     "title": {
-      "en": "Elisha Mocked by Youth at Bethel"
+      "en": "Elisha Mocked by Youth at Bethel",
+      "ka": "ყმაწვილები დასცინიან ელისეს ბეთელში"
     },
     "dates": {
       "en": "850 BC"
@@ -840,7 +877,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Jehoahaz"
+      "en": "Jehoahaz",
+      "ka": "იეჰოახაზი"
     },
     "dates": {
       "en": "850–798 BC"
@@ -862,7 +900,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Elisha and the Widow's Oil"
+      "en": "Elisha and the Widow's Oil",
+      "ka": "ელისე და ქვრივის ზეთი"
     },
     "dates": {
       "en": "849 BC"
@@ -884,7 +923,8 @@
     "end": -848,
     "type": "minor",
     "title": {
-      "en": "Elisha Purifies the Pot of Stew"
+      "en": "Elisha Purifies the Pot of Stew",
+      "ka": "ელისე აუვნებლებს შეჭამანდს"
     },
     "dates": {
       "en": "848 BC"
@@ -909,7 +949,8 @@
       "jonan-or-jonam"
     ],
     "title": {
-      "en": "Joseph"
+      "en": "Joseph",
+      "ka": "იოსები"
     },
     "dates": {
       "en": "847–767 BC"
@@ -930,7 +971,8 @@
     "end": -847,
     "type": "minor",
     "title": {
-      "en": "Elisha Promises Shunammite Woman a Son"
+      "en": "Elisha Promises Shunammite Woman a Son",
+      "ka": "ელისე შუნემელ ქალს ვაჟს ჰპირდება"
     },
     "dates": {
       "en": "847 BC"
@@ -951,7 +993,8 @@
     "end": -847,
     "type": "minor",
     "title": {
-      "en": "Elisha Feeds 100 Men"
+      "en": "Elisha Feeds 100 Men",
+      "ka": "ელისე აპურებს 100 კაცს"
     },
     "dates": {
       "en": "847 BC"
@@ -973,7 +1016,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Elisha and Miracle of the Floating Ax Head"
+      "en": "Elisha and Miracle of the Floating Ax Head",
+      "ka": "ელისე და ამოტივტივებული ცულის სასწაული"
     },
     "dates": {
       "en": "846 BC"
@@ -996,7 +1040,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Elisha Thwarts Syrian Ambushes"
+      "en": "Elisha Thwarts Syrian Ambushes",
+      "ka": "ელისე ამხელს სირიელთა ჩასაფრებებს"
     },
     "dates": {
       "en": "845 BC"
@@ -1018,7 +1063,8 @@
     "end": -845,
     "type": "minor",
     "title": {
-      "en": "Benhadad II Siege of Samaria and Deliverance"
+      "en": "Benhadad II Siege of Samaria and Deliverance",
+      "ka": "ბენ-ჰადად II-ის მიერ სამარიის ალყა და ხსნა"
     },
     "dates": {
       "en": "845 BC"
@@ -1039,7 +1085,8 @@
     "end": -843,
     "type": "minor",
     "title": {
-      "en": "Jehoram of Judah Struck with Bowel Disease"
+      "en": "Jehoram of Judah Struck with Bowel Disease",
+      "ka": "იუდას მეფე იეჰორამს ნაწლავების სენი ეყრება"
     },
     "dates": {
       "en": "843 BC"
@@ -1064,7 +1111,8 @@
       "ahaziah-6th-king"
     ],
     "title": {
-      "en": "Joash (or Jehoash)"
+      "en": "Joash (or Jehoash)",
+      "ka": "იოაში (ან იეჰოაში)"
     },
     "dates": {
       "en": "842–796 BC (~46)"
@@ -1086,7 +1134,8 @@
     "end": -841,
     "type": "minor",
     "title": {
-      "en": "Shalmaneser III Defeats Hazael"
+      "en": "Shalmaneser III Defeats Hazael",
+      "ka": "სალმანასარ III ამარცხებს ხაზაელს"
     },
     "dates": {
       "en": "841 BC"
@@ -1107,7 +1156,8 @@
     "end": -839,
     "type": "minor",
     "title": {
-      "en": "Elisha Warns Shunammite Woman of 7 Year Famine"
+      "en": "Elisha Warns Shunammite Woman of 7 Year Famine",
+      "ka": "ელისე აფრთხილებს შუნემელ ქალს შვიდწლიან შიმშილობაზე"
     },
     "dates": {
       "en": "839 BC"
@@ -1129,7 +1179,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Shunammite Woman's Land Restored"
+      "en": "Shunammite Woman's Land Restored",
+      "ka": "შუნემელ ქალს მიწას უბრუნებენ"
     },
     "dates": {
       "en": "832 BC"
@@ -1152,7 +1203,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Naaman Healed, Gehazi Leprous"
+      "en": "Naaman Healed, Gehazi Leprous",
+      "ka": "ნაამანი იკურნება, გეხაზი კეთროვანდება"
     },
     "dates": {
       "en": "830 BC"
@@ -1178,7 +1230,8 @@
       "joseph-son-of-jonan"
     ],
     "title": {
-      "en": "Juda"
+      "en": "Juda",
+      "ka": "იუდა"
     },
     "dates": {
       "en": "827–747 BC"
@@ -1203,7 +1256,8 @@
       "jehoahaz"
     ],
     "title": {
-      "en": "Jehoash"
+      "en": "Jehoash",
+      "ka": "იეჰოაში"
     },
     "dates": {
       "en": "825–782 BC (~43)"
@@ -1226,7 +1280,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Jonah"
+      "en": "Jonah",
+      "ka": "იონა"
     },
     "dates": {
       "en": "823–720 BC (~103)"
@@ -1252,7 +1307,8 @@
       "joash-or-jehoash"
     ],
     "title": {
-      "en": "Amaziah"
+      "en": "Amaziah",
+      "ka": "ამაცია"
     },
     "dates": {
       "en": "821–767 BC"
@@ -1277,7 +1333,8 @@
       "jehoash"
     ],
     "title": {
-      "en": "Jeroboam II"
+      "en": "Jeroboam II",
+      "ka": "იერობოამ II"
     },
     "dates": {
       "en": "820–753 BC (~67)"
@@ -1303,7 +1360,8 @@
       "amaziah"
     ],
     "title": {
-      "en": "Uzziah"
+      "en": "Uzziah",
+      "ka": "უზია"
     },
     "dates": {
       "en": "808–739 BC (~69)"
@@ -1329,7 +1387,8 @@
       "juda"
     ],
     "title": {
-      "en": "Simeon"
+      "en": "Simeon",
+      "ka": "სიმეონი"
     },
     "dates": {
       "en": "807–827 BC"
@@ -1350,7 +1409,8 @@
     "end": -790,
     "type": "major",
     "title": {
-      "en": "Jonah to Ninevah"
+      "en": "Jonah to Ninevah",
+      "ka": "იონა მიდის ნინევეში"
     },
     "dates": {
       "en": "790 BC"
@@ -1373,7 +1433,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Uzziah Azariah, Prosperous Time"
+      "en": "Uzziah Azariah, Prosperous Time",
+      "ka": "უზია (აზარია), კეთილდღეობის ხანა"
     },
     "dates": {
       "en": "790–770 BC (~20)"
@@ -1399,7 +1460,8 @@
       "simeon-son-of-juda"
     ],
     "title": {
-      "en": "Levi"
+      "en": "Levi",
+      "ka": "ლევი"
     },
     "dates": {
       "en": "787–707 BC (~80)"
@@ -1424,7 +1486,8 @@
       "jeroboam-ii"
     ],
     "title": {
-      "en": "Zechariah"
+      "en": "Zechariah",
+      "ka": "ზაქარია"
     },
     "dates": {
       "en": "776–752 BC (~24)"
@@ -1450,7 +1513,8 @@
       "uzziah"
     ],
     "title": {
-      "en": "Jotham"
+      "en": "Jotham",
+      "ka": "იოთამი"
     },
     "dates": {
       "en": "773–732 BC"
@@ -1472,7 +1536,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Shalmaneser V"
+      "en": "Shalmaneser V",
+      "ka": "სალმანასარ V"
     },
     "dates": {
       "en": "772–722 BC"
@@ -1494,7 +1559,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Pekahiah"
+      "en": "Pekahiah",
+      "ka": "ფეკახია"
     },
     "dates": {
       "en": "767–740 BC"
@@ -1519,7 +1585,8 @@
       "levi-son-of-simeon"
     ],
     "title": {
-      "en": "Matthat"
+      "en": "Matthat",
+      "ka": "მატათი"
     },
     "dates": {
       "en": "767–687 BC"
@@ -1541,7 +1608,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Isaiah"
+      "en": "Isaiah",
+      "ka": "ესაია"
     },
     "dates": {
       "en": "766–686 BC (~80)"
@@ -1564,7 +1632,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Sargon II"
+      "en": "Sargon II",
+      "ka": "სარგონ II"
     },
     "dates": {
       "en": "758–705 BC"
@@ -1585,7 +1654,8 @@
     "end": -757,
     "type": "major",
     "title": {
-      "en": "Great Earthquake"
+      "en": "Great Earthquake",
+      "ka": "დიდი მიწისძვრა"
     },
     "dates": {
       "en": "757 BC"
@@ -1611,7 +1681,8 @@
       "jotham"
     ],
     "title": {
-      "en": "Ahaz"
+      "en": "Ahaz",
+      "ka": "ახაზი"
     },
     "dates": {
       "en": "755–715 BC"
@@ -1636,7 +1707,8 @@
       "matthat-father-of-jorum"
     ],
     "title": {
-      "en": "Jorim"
+      "en": "Jorim",
+      "ka": "იორიმი"
     },
     "dates": {
       "en": "747–667 BC"
@@ -1661,7 +1733,8 @@
       "ahaz"
     ],
     "title": {
-      "en": "Hezekiah"
+      "en": "Hezekiah",
+      "ka": "ეზეკია"
     },
     "dates": {
       "en": "741–686 BC (~55)"
@@ -1687,7 +1760,8 @@
       "sargon-ii"
     ],
     "title": {
-      "en": "Sennacherib"
+      "en": "Sennacherib",
+      "ka": "სინაქერიბი"
     },
     "dates": {
       "en": "735–681 BC (~54)"
@@ -1709,7 +1783,8 @@
     "end": -734,
     "type": "minor",
     "title": {
-      "en": "Immanuel"
+      "en": "Immanuel",
+      "ka": "ემანუელი"
     },
     "dates": {
       "en": "734 BC"
@@ -1730,7 +1805,8 @@
     "end": -539,
     "type": "minor",
     "title": {
-      "en": "Babylon taken by Chaldeans"
+      "en": "Babylon taken by Chaldeans",
+      "ka": "ქალდეველები იღებენ ბაბილონს"
     },
     "dates": {
       "en": "732–539 BC"
@@ -1755,7 +1831,8 @@
       "jorim"
     ],
     "title": {
-      "en": "Eliezer"
+      "en": "Eliezer",
+      "ka": "ელიეზერი"
     },
     "dates": {
       "en": "729–647 BC"
@@ -1776,7 +1853,8 @@
     "end": -727,
     "type": "minor",
     "title": {
-      "en": "Reformation-Passover Celebrated in Judah"
+      "en": "Reformation-Passover Celebrated in Judah",
+      "ka": "რეფორმა და პასექის აღნიშვნა იუდაში"
     },
     "dates": {
       "en": "727 BC"
@@ -1797,7 +1875,8 @@
     "end": -722,
     "type": "minor",
     "title": {
-      "en": "Second Invasion of Israel from Assyria"
+      "en": "Second Invasion of Israel from Assyria",
+      "ka": "ასურეთის მეორე შეჭრა ისრაელში"
     },
     "dates": {
       "en": "725–722 BC"
@@ -1818,7 +1897,8 @@
     "end": -725,
     "type": "minor",
     "title": {
-      "en": "Assyria Invades Northern Kingdom"
+      "en": "Assyria Invades Northern Kingdom",
+      "ka": "ასურეთი იჭრება ჩრდილოეთ სამეფოში"
     },
     "dates": {
       "en": "725 BC"
@@ -1839,7 +1919,8 @@
     "end": -722,
     "type": "minor",
     "title": {
-      "en": "Fall of Samaria"
+      "en": "Fall of Samaria",
+      "ka": "სამარიის დაცემა"
     },
     "dates": {
       "en": "722 BC"
@@ -1861,7 +1942,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Hilkiah"
+      "en": "Hilkiah",
+      "ka": "ხილკია"
     },
     "dates": {
       "en": "720–610 BC (~110)"
@@ -1887,7 +1969,8 @@
       "eliezer"
     ],
     "title": {
-      "en": "Jose"
+      "en": "Jose",
+      "ka": "იოსე"
     },
     "dates": {
       "en": "712–627 BC"
@@ -1912,7 +1995,8 @@
       "sennacherib"
     ],
     "title": {
-      "en": "Esarhaddon"
+      "en": "Esarhaddon",
+      "ka": "ასარჰადონი"
     },
     "dates": {
       "en": "711–669 BC"
@@ -1934,7 +2018,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Invasion of Philistines"
+      "en": "Invasion of Philistines",
+      "ka": "ფილისტიმელთა შემოსევა"
     },
     "dates": {
       "en": "710 BC"
@@ -1960,7 +2045,8 @@
       "hezekiah"
     ],
     "title": {
-      "en": "Manasseh"
+      "en": "Manasseh",
+      "ka": "მანასე"
     },
     "dates": {
       "en": "709–642 BC (~67)"
@@ -1982,7 +2068,8 @@
     "end": -702,
     "type": "minor",
     "title": {
-      "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers"
+      "en": "Sun Goes Back 10 Degrees, Hezekiah Recovers",
+      "ka": "მზე 10 საფეხურით უკან იხევს, ეზეკია იკურნება"
     },
     "dates": {
       "en": "702 BC"
@@ -2003,7 +2090,8 @@
     "end": -701,
     "type": "minor",
     "title": {
-      "en": "Assyria Conquers World, Sennacherib Invades Judah"
+      "en": "Assyria Conquers World, Sennacherib Invades Judah",
+      "ka": "ასურეთი იპყრობს ქვეყნებს, სინაქერიბი იჭრება იუდაში"
     },
     "dates": {
       "en": "701 BC"
@@ -2024,7 +2112,8 @@
     "end": -697,
     "type": "minor",
     "title": {
-      "en": "Isaiah Prophecy Concerning Cyrus II"
+      "en": "Isaiah Prophecy Concerning Cyrus II",
+      "ka": "ესაიას წინასწარმეტყველება კიროს II-ზე"
     },
     "dates": {
       "en": "697 BC"
@@ -2049,7 +2138,8 @@
       "jose"
     ],
     "title": {
-      "en": "Er"
+      "en": "Er",
+      "ka": "ერი"
     },
     "dates": {
       "en": "695–607 BC"
@@ -2074,7 +2164,8 @@
       "esarhaddon"
     ],
     "title": {
-      "en": "Ashurbanipal"
+      "en": "Ashurbanipal",
+      "ka": "აშურბანიპალი"
     },
     "dates": {
       "en": "690–633 BC"
@@ -2095,7 +2186,8 @@
     "end": -609,
     "type": "minor",
     "title": {
-      "en": "Zephaniah Calls for Reform"
+      "en": "Zephaniah Calls for Reform",
+      "ka": "სოფონია რეფორმისკენ მოუწოდებს"
     },
     "dates": {
       "en": "690–609 BC"
@@ -2116,7 +2208,8 @@
     "end": -689,
     "type": "minor",
     "title": {
-      "en": "Sennacherib Razes Babylon"
+      "en": "Sennacherib Razes Babylon",
+      "ka": "სინაქერიბი ანგრევს ბაბილონს"
     },
     "dates": {
       "en": "689 BC"
@@ -2138,7 +2231,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Sennacherib's 2nd Invasion of Jerusalem"
+      "en": "Sennacherib's 2nd Invasion of Jerusalem",
+      "ka": "სინაქერიბის მეორე ლაშქრობა იერუსალიმზე"
     },
     "dates": {
       "en": "689 BC"
@@ -2161,7 +2255,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Nahum"
+      "en": "Nahum",
+      "ka": "ნაუმი"
     },
     "dates": {
       "en": "683–610 BC (~73)"
@@ -2183,7 +2278,8 @@
     "end": -676,
     "type": "major",
     "title": {
-      "en": "Babylon Rebuilding"
+      "en": "Babylon Rebuilding",
+      "ka": "ბაბილონის აღდგენა"
     },
     "dates": {
       "en": "681–676 BC"
@@ -2209,7 +2305,8 @@
       "er"
     ],
     "title": {
-      "en": "Elmodam (or Elmadam)"
+      "en": "Elmodam (or Elmadam)",
+      "ka": "ელმოდამი (ან ელმადამი)"
     },
     "dates": {
       "en": "679–587 BC"
@@ -2230,7 +2327,8 @@
     "end": -675,
     "type": "minor",
     "title": {
-      "en": "Esarhaddon Assyria Invades Egypt"
+      "en": "Esarhaddon Assyria Invades Egypt",
+      "ka": "ასურეთის მეფე ასარჰადონი იჭრება ეგვიპტეში"
     },
     "dates": {
       "en": "675 BC"
@@ -2255,7 +2353,8 @@
       "manasseh-king-of-judah"
     ],
     "title": {
-      "en": "Amon"
+      "en": "Amon",
+      "ka": "ამონი"
     },
     "dates": {
       "en": "665–641 BC"
@@ -2276,7 +2375,8 @@
     "end": -663,
     "type": "minor",
     "title": {
-      "en": "Nahum Refers to Fall of Thebes"
+      "en": "Nahum Refers to Fall of Thebes",
+      "ka": "ნაუმი ახსენებს თებეს დაცემას"
     },
     "dates": {
       "en": "663 BC"
@@ -2301,7 +2401,8 @@
       "elmodam-or-elmadam"
     ],
     "title": {
-      "en": "Cosam"
+      "en": "Cosam",
+      "ka": "კოსამი"
     },
     "dates": {
       "en": "663–567 BC"
@@ -2322,7 +2423,8 @@
     "end": -662,
     "type": "minor",
     "title": {
-      "en": "Nahum Predicts Fall of Ninevah"
+      "en": "Nahum Predicts Fall of Ninevah",
+      "ka": "ნაუმი წინასწარმეტყველებს ნინევეს დაცემას"
     },
     "dates": {
       "en": "662 BC"
@@ -2347,7 +2449,8 @@
       "amon"
     ],
     "title": {
-      "en": "Josiah"
+      "en": "Josiah",
+      "ka": "იოშია"
     },
     "dates": {
       "en": "649–609 BC (~40)"
@@ -2373,7 +2476,8 @@
       "cosam"
     ],
     "title": {
-      "en": "Addi"
+      "en": "Addi",
+      "ka": "ადი"
     },
     "dates": {
       "en": "647–547 BC"
@@ -2394,7 +2498,8 @@
     "end": -645,
     "type": "minor",
     "title": {
-      "en": "Ashurbanipal Defeats Elam"
+      "en": "Ashurbanipal Defeats Elam",
+      "ka": "აშურბანიპალი ამარცხებს ელამს"
     },
     "dates": {
       "en": "645 BC"
@@ -2416,7 +2521,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Jeremiah"
+      "en": "Jeremiah",
+      "ka": "იერემია"
     },
     "dates": {
       "en": "643–570 BC (~73)"
@@ -2442,7 +2548,8 @@
       "addi"
     ],
     "title": {
-      "en": "Melchi"
+      "en": "Melchi",
+      "ka": "მელქი"
     },
     "dates": {
       "en": "635–537 BC"
@@ -2467,7 +2574,8 @@
       "josiah"
     ],
     "title": {
-      "en": "Jehoiakim"
+      "en": "Jehoiakim",
+      "ka": "იეჰოიაკიმი"
     },
     "dates": {
       "en": "634–598 BC"
@@ -2489,7 +2597,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Josiah Consecrates Himself to God"
+      "en": "Josiah Consecrates Himself to God",
+      "ka": "იოშია თავს უძღვნის ღმერთს"
     },
     "dates": {
       "en": "633 BC"
@@ -2512,7 +2621,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Nebuchadnezzar II"
+      "en": "Nebuchadnezzar II",
+      "ka": "ნაბუქოდონოსორ II"
     },
     "dates": {
       "en": "632–562 BC (~70)"
@@ -2538,7 +2648,8 @@
       "josiah"
     ],
     "title": {
-      "en": "Jehoahaz"
+      "en": "Jehoahaz",
+      "ka": "იეჰოახაზი"
     },
     "dates": {
       "en": "632–609 BC (~23)"
@@ -2561,7 +2672,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Ezekiel"
+      "en": "Ezekiel",
+      "ka": "ეზეკიელი"
     },
     "dates": {
       "en": "622–571 BC (~51)"
@@ -2584,7 +2696,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Josiah Finds Law, Keeps Passover"
+      "en": "Josiah Finds Law, Keeps Passover",
+      "ka": "იოშია პოულობს რჯულის წიგნს, აღნიშნავს პასექს"
     },
     "dates": {
       "en": "622 BC (~0)"
@@ -2607,7 +2720,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Daniel"
+      "en": "Daniel",
+      "ka": "დანიელი"
     },
     "dates": {
       "en": "622–530 BC (~92)"

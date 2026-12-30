@@ -3,7 +3,8 @@
   "id": 1208,
   "period": 10,
   "title": {
-    "en": "Paul's First Missionary Journey Ending in Antioch"
+    "en": "Paul's First Missionary Journey Ending in Antioch",
+    "ka": "პავლეს პირველი მისიონერული მოგზაურობა, სრულდება ანტიოქიაში"
   },
   "dates": {
     "en": "47&ndash;49 <span>AD</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "paul",
       "title": {
-        "en": "Paul"
+        "en": "Paul",
+        "ka": "პავლე"
       }
     }
   ],

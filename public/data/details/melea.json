@@ -3,7 +3,8 @@
   "id": 876,
   "period": 7,
   "title": {
-    "en": "Melea"
+    "en": "Melea",
+    "ka": "მელეა"
   },
   "dates": {
     "en": "907&ndash;827 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "menan",
       "title": {
-        "en": "Menan"
+        "en": "Menan",
+        "ka": "მაინანი"
       }
     },
     {
       "slug": "eliakim-son-of-melea",
       "title": {
-        "en": "Eliakim"
+        "en": "Eliakim",
+        "ka": "ელიაკიმი"
       }
     }
   ],

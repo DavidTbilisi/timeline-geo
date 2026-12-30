@@ -3,7 +3,8 @@
   "id": 475,
   "period": 8,
   "title": {
-    "en": "Ezekiel's Wife"
+    "en": "Ezekiel's Wife",
+    "ka": "ეზეკიელის ცოლი"
   },
   "dates": {
     "en": "620&ndash;588 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ezekiel",
       "title": {
-        "en": "Ezekiel"
+        "en": "Ezekiel",
+        "ka": "ეზეკიელი"
       }
     }
   ],

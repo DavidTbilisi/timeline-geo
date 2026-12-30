@@ -3,7 +3,8 @@
   "id": 439,
   "period": 7,
   "title": {
-    "en": "Ashurbanipal Defeats Elam"
+    "en": "Ashurbanipal Defeats Elam",
+    "ka": "აშურბანიპალი ამარცხებს ელამს"
   },
   "dates": {
     "en": "645 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "ashurbanipal",
       "title": {
-        "en": "Ashurbanipal"
+        "en": "Ashurbanipal",
+        "ka": "აშურბანიპალი"
       }
     }
   ],

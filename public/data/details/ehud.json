@@ -3,7 +3,8 @@
   "id": 755,
   "period": 5,
   "title": {
-    "en": "Ehud"
+    "en": "Ehud",
+    "ka": "ეჰუდი"
   },
   "dates": {
     "en": "1318&ndash;1217 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "40-years-peace-ends-moabite-oppression-begins",
       "title": {
-        "en": "Ehud Slays King Eglon"
+        "en": "Ehud Slays King Eglon",
+        "ka": "ეჰუდი კლავს მეფე ეგლონს"
       }
     }
   ],

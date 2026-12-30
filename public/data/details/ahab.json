@@ -3,7 +3,8 @@
   "id": 890,
   "period": 7,
   "title": {
-    "en": "Ahab"
+    "en": "Ahab",
+    "ka": "აქაბი"
   },
   "dates": {
     "en": "918&ndash;853 <span>BC</span>"
@@ -24,49 +25,57 @@
     {
       "slug": "athaliah",
       "title": {
-        "en": "Athaliah"
+        "en": "Athaliah",
+        "ka": "ათალია"
       }
     },
     {
       "slug": "ahaziah-9th-king",
       "title": {
-        "en": "Ahaziah"
+        "en": "Ahaziah",
+        "ka": "ახაზია"
       }
     },
     {
       "slug": "obadiah-hides-the-prophets-of-god",
       "title": {
-        "en": "Obadiah Hides the Prophets of God"
+        "en": "Obadiah Hides the Prophets of God",
+        "ka": "აბდია მალავს ღვთის წინასწარმეტყველებს"
       }
     },
     {
       "slug": "ahab-and-naboths-vineyard",
       "title": {
-        "en": "Ahab and Naboth's Vineyard"
+        "en": "Ahab and Naboth's Vineyard",
+        "ka": "აქაბი და ნაბოთის ვენახი"
       }
     },
     {
       "slug": "ahab-defeats-benhadad-i-of-syria",
       "title": {
-        "en": "Ahab Defeats Benhadad I of Syria"
+        "en": "Ahab Defeats Benhadad I of Syria",
+        "ka": "აქაბი ამარცხებს სირიის მეფე ბენ-ჰადად I-ს"
       }
     },
     {
       "slug": "micaiah-prophesies-defeat-of-ahab",
       "title": {
-        "en": "Micaiah Prophesies Defeat of Ahab"
+        "en": "Micaiah Prophesies Defeat of Ahab",
+        "ka": "მიქაია წინასწარმეტყველებს აქაბის დამარცხებას"
       }
     },
     {
       "slug": "ahab-battles-with-jehoshaphat-against-syrians",
       "title": {
-        "en": "Ahab Battles with Jehoshaphat Against Syrians"
+        "en": "Ahab Battles with Jehoshaphat Against Syrians",
+        "ka": "აქაბი და იოშაფატი ებრძვიან სირიელებს"
       }
     },
     {
       "slug": "ahab-battles-assyrians-at-qarqar-allied-w-benhadad",
       "title": {
-        "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad"
+        "en": "Ahab Battles Assyrians at Qarqar allied w Ben-hadad",
+        "ka": "აქაბი ბენ-ჰადადთან კავშირში ებრძვის ასურელებს კარკართან"
       }
     }
   ],

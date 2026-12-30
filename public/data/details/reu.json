@@ -3,7 +3,8 @@
   "id": 626,
   "period": 2,
   "title": {
-    "en": "Reu"
+    "en": "Reu",
+    "ka": "რაგავი"
   },
   "dates": {
     "en": "2167&ndash;1928 <span>BC</span>"
@@ -18,13 +19,15 @@
     {
       "slug": "peleg",
       "title": {
-        "en": "Peleg"
+        "en": "Peleg",
+        "ka": "ფალეგი"
       }
     },
     {
       "slug": "serug",
       "title": {
-        "en": "Serug"
+        "en": "Serug",
+        "ka": "სერუქი"
       }
     }
   ],

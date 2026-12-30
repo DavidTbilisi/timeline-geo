@@ -3,7 +3,8 @@
   "id": 714,
   "period": 3,
   "title": {
-    "en": "Joseph - Butler and Baker Cast into Prison"
+    "en": "Joseph - Butler and Baker Cast into Prison",
+    "ka": "იოსები — მწდე და მეპურე საპყრობილეში"
   },
   "dates": {
     "en": "1666 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "joseph",
       "title": {
-        "en": "Joseph"
+        "en": "Joseph",
+        "ka": "იოსები"
       }
     }
   ],

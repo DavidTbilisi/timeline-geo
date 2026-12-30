@@ -8,7 +8,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Julius Caesar"
+      "en": "Julius Caesar",
+      "ka": "იულიუს კეისარი"
     },
     "dates": {
       "en": "100–44 BC (55)"
@@ -31,7 +32,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Simeon"
+      "en": "Simeon",
+      "ka": "სიმეონი"
     },
     "dates": {
       "en": "90 BC–3 AD (~93)"
@@ -54,7 +56,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Anna"
+      "en": "Anna",
+      "ka": "ანა"
     },
     "dates": {
       "en": "89 BC–7 AD"
@@ -80,7 +83,8 @@
       "levi-son-of-melchi"
     ],
     "title": {
-      "en": "Matthat"
+      "en": "Matthat",
+      "ka": "მატათი"
     },
     "dates": {
       "en": "83–10 BC"
@@ -102,7 +106,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Herod the Great"
+      "en": "Herod the Great",
+      "ka": "ჰეროდე დიდი"
     },
     "dates": {
       "en": "73–4 BC (~69)"
@@ -124,7 +129,8 @@
     "end": -64,
     "type": "minor",
     "title": {
-      "en": "Syria Seleucid Kingdom  Annexed by Rome"
+      "en": "Syria Seleucid Kingdom  Annexed by Rome",
+      "ka": "რომი იერთებს სირიას, სელევკიდების სამეფოს"
     },
     "dates": {
       "en": "64 BC"
@@ -145,7 +151,8 @@
     "end": -64,
     "type": "minor",
     "title": {
-      "en": "Pompey Destroys Jerusalem"
+      "en": "Pompey Destroys Jerusalem",
+      "ka": "პომპეუსი ანგრევს იერუსალიმს"
     },
     "dates": {
       "en": "64 BC"
@@ -167,7 +174,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Augustus Caesar"
+      "en": "Augustus Caesar",
+      "ka": "ავგუსტუს კეისარი"
     },
     "dates": {
       "en": "63 BC–14 AD (~77)"
@@ -193,7 +201,8 @@
       "matthat-father-of-heli"
     ],
     "title": {
-      "en": "Heli"
+      "en": "Heli",
+      "ka": "ელი"
     },
     "dates": {
       "en": "55 BC–10 AD"
@@ -218,7 +227,8 @@
       "heli"
     ],
     "title": {
-      "en": "Joseph"
+      "en": "Joseph",
+      "ka": "იოსები"
     },
     "dates": {
       "en": "30 BC–20 AD (~50)"
@@ -240,7 +250,8 @@
     "end": -30,
     "type": "minor",
     "title": {
-      "en": "Egypt Made a Roman Province"
+      "en": "Egypt Made a Roman Province",
+      "ka": "ეგვიპტე რომის პროვინცია ხდება"
     },
     "dates": {
       "en": "30 BC"
@@ -265,7 +276,8 @@
       "herod-the-great"
     ],
     "title": {
-      "en": "Herod Antipas"
+      "en": "Herod Antipas",
+      "ka": "ჰეროდე ანტიპა"
     },
     "dates": {
       "en": "20 BC–50 AD (~70)"
@@ -288,7 +300,8 @@
     "type": "major",
     "kind": "person",
     "title": {
-      "en": "Jesus"
+      "en": "Jesus",
+      "ka": "იესო"
     },
     "dates": {
       "en": "4 BC–31 AD (~35)"
@@ -311,7 +324,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Peter"
+      "en": "Peter",
+      "ka": "პეტრე"
     },
     "dates": {
       "en": "1 BC–65 AD"
@@ -333,7 +347,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "John"
+      "en": "John",
+      "ka": "იოანე"
     },
     "dates": {
       "en": "11–99 AD"
@@ -355,7 +370,8 @@
     "type": "minor",
     "kind": "person",
     "title": {
-      "en": "Paul"
+      "en": "Paul",
+      "ka": "პავლე"
     },
     "dates": {
       "en": "14–67 AD"
@@ -377,7 +393,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "John the Baptist's Ministry"
+      "en": "John the Baptist's Ministry",
+      "ka": "იოანე ნათლისმცემლის მსახურება"
     },
     "dates": {
       "en": "25–27 AD"
@@ -399,7 +416,8 @@
     "end": 27,
     "type": "minor",
     "title": {
-      "en": "Baptism of Christ"
+      "en": "Baptism of Christ",
+      "ka": "ქრისტეს ნათლობა"
     },
     "dates": {
       "en": "27 AD"
@@ -421,7 +439,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Christ's Early Ministry"
+      "en": "Christ's Early Ministry",
+      "ka": "ქრისტეს ადრეული მსახურება"
     },
     "dates": {
       "en": "27–28 AD"
@@ -443,7 +462,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Rejection by Sanhedrin"
+      "en": "Rejection by Sanhedrin",
+      "ka": "უარყოფა სინედრიონის მიერ"
     },
     "dates": {
       "en": "29 AD"
@@ -464,7 +484,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Demoniac in the Synagogue"
+      "en": "Demoniac in the Synagogue",
+      "ka": "ეშმაკეული სინაგოგაში"
     },
     "dates": {
       "en": "29 AD"
@@ -485,7 +506,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Peter's Mother-in-law Healed"
+      "en": "Peter's Mother-in-law Healed",
+      "ka": "პეტრეს სიდედრის განკურნება"
     },
     "dates": {
       "en": "29 AD"
@@ -506,7 +528,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "The First Leper Healed"
+      "en": "The First Leper Healed",
+      "ka": "პირველი კეთროვნის განკურნება"
     },
     "dates": {
       "en": "29 AD"
@@ -527,7 +550,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Call of Levi Matthew"
+      "en": "Call of Levi Matthew",
+      "ka": "ლევი მათეს მოწოდება"
     },
     "dates": {
       "en": "29 AD"
@@ -548,7 +572,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Man with a Withered Hand"
+      "en": "Man with a Withered Hand",
+      "ka": "ხელგამხმარი კაცი"
     },
     "dates": {
       "en": "29 AD"
@@ -569,7 +594,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Appointment of the Twelve Disciples"
+      "en": "Appointment of the Twelve Disciples",
+      "ka": "თორმეტი მოწაფის დადგენა"
     },
     "dates": {
       "en": "29 AD"
@@ -590,7 +616,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Sermon on the Mount"
+      "en": "Sermon on the Mount",
+      "ka": "მთაზე ქადაგება"
     },
     "dates": {
       "en": "29 AD"
@@ -611,7 +638,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "The Centurion's Servant Healed"
+      "en": "The Centurion's Servant Healed",
+      "ka": "ასისთავის მსახურის განკურნება"
     },
     "dates": {
       "en": "29 AD"
@@ -632,7 +660,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Two Blind Men Healed"
+      "en": "Two Blind Men Healed",
+      "ka": "ორი ბრმის განკურნება"
     },
     "dates": {
       "en": "29 AD"
@@ -653,7 +682,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "A Mute Demoniac is Healed"
+      "en": "A Mute Demoniac is Healed",
+      "ka": "მუნჯი ეშმაკეულის განკურნება"
     },
     "dates": {
       "en": "29 AD"
@@ -674,7 +704,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "The Storm on the Lake"
+      "en": "The Storm on the Lake",
+      "ka": "ქარიშხალი ტბაზე"
     },
     "dates": {
       "en": "29 AD"
@@ -695,7 +726,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "Demoniacs of Gadara"
+      "en": "Demoniacs of Gadara",
+      "ka": "გადარელი ეშმაკეულები"
     },
     "dates": {
       "en": "29 AD"
@@ -716,7 +748,8 @@
     "end": 29,
     "type": "minor",
     "title": {
-      "en": "The Inquiry by John's Disciples"
+      "en": "The Inquiry by John's Disciples",
+      "ka": "იოანეს მოწაფეების შეკითხვა"
     },
     "dates": {
       "en": "29 AD"
@@ -737,7 +770,8 @@
     "end": 30,
     "type": "minor",
     "title": {
-      "en": "John the Baptist Imprisoned"
+      "en": "John the Baptist Imprisoned",
+      "ka": "იოანე ნათლისმცემლის დაპატიმრება"
     },
     "dates": {
       "en": "30 AD"
@@ -758,7 +792,8 @@
     "end": 30,
     "type": "minor",
     "title": {
-      "en": "Martyrdom of John the Baptist"
+      "en": "Martyrdom of John the Baptist",
+      "ka": "იოანე ნათლისმცემლის მოწამეობრივი სიკვდილი"
     },
     "dates": {
       "en": "30 AD"
@@ -779,7 +814,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Jesus Foretells His Death"
+      "en": "Jesus Foretells His Death",
+      "ka": "იესო წინასწარ ამბობს თავის სიკვდილს"
     },
     "dates": {
       "en": "31 AD"
@@ -800,7 +836,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Zacchaeus"
+      "en": "Zacchaeus",
+      "ka": "ზაქე"
     },
     "dates": {
       "en": "31 AD"
@@ -821,7 +858,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "The Triumphal Entry"
+      "en": "The Triumphal Entry",
+      "ka": "დიდებით შესვლა იერუსალიმში"
     },
     "dates": {
       "en": "31 AD"
@@ -842,7 +880,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Celebration of the Passover"
+      "en": "Celebration of the Passover",
+      "ka": "პასექის აღნიშვნა"
     },
     "dates": {
       "en": "31 AD"
@@ -863,7 +902,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Washing the Disciples' Feet"
+      "en": "Washing the Disciples' Feet",
+      "ka": "მოწაფეებისთვის ფეხების დაბანა"
     },
     "dates": {
       "en": "31 AD"
@@ -884,7 +924,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "The Betrayer Revealed"
+      "en": "The Betrayer Revealed",
+      "ka": "გამცემის გამჟღავნება"
     },
     "dates": {
       "en": "31 AD"
@@ -905,7 +946,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Night Trial before Sanhedrin"
+      "en": "Night Trial before Sanhedrin",
+      "ka": "ღამის სამსჯავრო სინედრიონის წინაშე"
     },
     "dates": {
       "en": "31 AD"
@@ -926,7 +968,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Day Trial before Sanhedrin"
+      "en": "Day Trial before Sanhedrin",
+      "ka": "დღის სამსჯავრო სინედრიონის წინაშე"
     },
     "dates": {
       "en": "31 AD"
@@ -947,7 +990,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Judas' Confession and Suicide"
+      "en": "Judas' Confession and Suicide",
+      "ka": "იუდას აღიარება და თვითმკვლელობა"
     },
     "dates": {
       "en": "31 AD"
@@ -968,7 +1012,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "First Trial before Pilate"
+      "en": "First Trial before Pilate",
+      "ka": "პირველი სამსჯავრო პილატეს წინაშე"
     },
     "dates": {
       "en": "31 AD"
@@ -989,7 +1034,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "Second Trial before Pilate"
+      "en": "Second Trial before Pilate",
+      "ka": "მეორე სამსჯავრო პილატეს წინაშე"
     },
     "dates": {
       "en": "31 AD"
@@ -1010,7 +1056,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "The Crucifixion"
+      "en": "The Crucifixion",
+      "ka": "ჯვარცმა"
     },
     "dates": {
       "en": "31 AD"
@@ -1031,7 +1078,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "The Resurrection"
+      "en": "The Resurrection",
+      "ka": "აღდგომა"
     },
     "dates": {
       "en": "31 AD"
@@ -1052,7 +1100,8 @@
     "end": 31,
     "type": "minor",
     "title": {
-      "en": "The Ascension"
+      "en": "The Ascension",
+      "ka": "ამაღლება"
     },
     "dates": {
       "en": "31 AD"
@@ -1073,7 +1122,8 @@
     "end": 34,
     "type": "major",
     "title": {
-      "en": "Stoning of Stephen"
+      "en": "Stoning of Stephen",
+      "ka": "სტეფანეს ჩაქოლვა"
     },
     "dates": {
       "en": "34 AD"
@@ -1096,10 +1146,12 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Prophecies of the End of Time"
+      "en": "Prophecies of the End of Time",
+      "ka": "წინასწარმეტყველებები აღსასრულის ჟამზე"
     },
     "dates": {
-      "en": "34–Future"
+      "en": "34–Future",
+      "ka": "34–მომავალი"
     },
     "image": "media/images/t/91726832_11_sm_2-27-2013 11-45-33 AM.jpg",
     "layout": {
@@ -1119,7 +1171,8 @@
     "type": "major",
     "size": "small",
     "title": {
-      "en": "Church of Ephesus, Apostolic Church Age"
+      "en": "Church of Ephesus, Apostolic Church Age",
+      "ka": "ეფესოს ეკლესია, სამოციქულო ეკლესიის ხანა"
     },
     "dates": {
       "en": "31–100 AD"

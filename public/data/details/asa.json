@@ -3,7 +3,8 @@
   "id": 869,
   "period": 6,
   "title": {
-    "en": "Asa"
+    "en": "Asa",
+    "ka": "ასა"
   },
   "dates": {
     "en": "936&ndash;870 <span>BC</span>"
@@ -18,25 +19,29 @@
     {
       "slug": "abijah",
       "title": {
-        "en": "Abijah"
+        "en": "Abijah",
+        "ka": "აბია"
       }
     },
     {
       "slug": "jehoshaphat",
       "title": {
-        "en": "Jehoshaphat"
+        "en": "Jehoshaphat",
+        "ka": "იოშაფატი"
       }
     },
     {
       "slug": "palestine-invaded-by-zerah",
       "title": {
-        "en": "Palestine Invaded by Zerah"
+        "en": "Palestine Invaded by Zerah",
+        "ka": "ზერახი იჭრება პალესტინაში"
       }
     },
     {
       "slug": "asa-contracts-disease-in-his-feet",
       "title": {
-        "en": "Asa Contracts Disease in His Feet"
+        "en": "Asa Contracts Disease in His Feet",
+        "ka": "ასა ფეხებით ავადდება"
       }
     }
   ],

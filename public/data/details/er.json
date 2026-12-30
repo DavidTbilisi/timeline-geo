@@ -3,7 +3,8 @@
   "id": 425,
   "period": 7,
   "title": {
-    "en": "Er"
+    "en": "Er",
+    "ka": "ერი"
   },
   "dates": {
     "en": "695&ndash;607 <span>BC</span>"
@@ -15,13 +16,15 @@
     {
       "slug": "jose",
       "title": {
-        "en": "Jose"
+        "en": "Jose",
+        "ka": "იოსე"
       }
     },
     {
       "slug": "elmodam-or-elmadam",
       "title": {
-        "en": "Elmodam (or Elmadam)"
+        "en": "Elmodam (or Elmadam)",
+        "ka": "ელმოდამი (ან ელმადამი)"
       }
     }
   ],

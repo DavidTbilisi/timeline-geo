@@ -3,7 +3,8 @@
   "id": 931,
   "period": 7,
   "title": {
-    "en": "Elisha and the Widow's Oil"
+    "en": "Elisha and the Widow's Oil",
+    "ka": "ელისე და ქვრივის ზეთი"
   },
   "dates": {
     "en": "849 <span>BC</span>"
@@ -18,7 +19,8 @@
     {
       "slug": "elisha",
       "title": {
-        "en": "Elisha"
+        "en": "Elisha",
+        "ka": "ელისე"
       }
     }
   ],

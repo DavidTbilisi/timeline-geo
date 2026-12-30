@@ -3,7 +3,8 @@
   "id": 1275,
   "period": 13,
   "title": {
-    "en": "The Judgment"
+    "en": "The Judgment",
+    "ka": "სამსჯავრო"
   },
   "dates": {
     "en": "1844&ndash;"
@@ -18,7 +19,8 @@
     {
       "slug": "daniel-7-four-great-beasts",
       "title": {
-        "en": "Daniel 7 - Four Great Beasts"
+        "en": "Daniel 7 - Four Great Beasts",
+        "ka": "დანიელი 7 — ოთხი დიდი მხეცი"
       }
     }
   ],
