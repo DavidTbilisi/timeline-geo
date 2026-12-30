@@ -294,6 +294,9 @@ test.describe('Explorer view', () => {
   })
 
   test('the sidebar navigates between periods and stays in the Explorer', async ({ page }) => {
+    // Each period shows the years it spans; the last one is open-ended.
+    await expect(page.locator('.tlx-nav-item[href$="/explore/united-kingdom"] small')).toHaveText(/^1100–930 /)
+    await expect(page.locator('.tlx-nav-item small').last()).toHaveText(/^1840 .*–$/)
     await page.click('.tlx-nav-item[href$="/explore/the-judges"]')
     await expect(page).toHaveURL(/\/explore\/the-judges$/)
     await expect(page.locator('.tlx-nav-item.router-link-exact-active')).toHaveAttribute('href', /the-judges$/)

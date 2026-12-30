@@ -184,21 +184,24 @@
 .tlx-sidebar > .tlx-label, .tlx-sidebar > h2, .tlx-sidebar > p, .tlx-sidebar-foot { padding-inline: 24px; }
 .tlx-sidebar h2 { margin-top: 13px; color: #f8f1e7; font-size: 18px; line-height: 24px; }
 .tlx-sidebar > p:not(.tlx-label) { margin-top: 6px; color: var(--tlx-dark-muted); font-size: 12px; line-height: 15px; }
-.tlx-sidebar nav { display: flex; flex-direction: column; gap: 5px; margin-top: 47px; }
+.tlx-sidebar nav { display: flex; flex-direction: column; gap: 3px; margin-top: 47px; }
 .tlx-nav-item {
   position: relative;
   flex: none;
   overflow: hidden;
-  height: 38px;
+  height: 42px;
   margin: 0 24px;
-  padding: 0 14px;
+  padding: 6px 14px 0;
   border-radius: 8px;
   font-size: 13px;
   font-weight: 500;
-  line-height: 38px;
+  line-height: 17px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+/* the years the period spans, under its name */
+.tlx-nav-item small { display: block; overflow: hidden; color: var(--tlx-dark-muted); font-size: 10px; line-height: 13px; text-overflow: ellipsis; }
+.tlx-nav-item.router-link-exact-active small { color: inherit; opacity: 0.8; }
 .tlx-nav-item:hover { background: #ffffff0f; }
 .tlx-nav-item.router-link-exact-active {
   margin: 0 16px;
@@ -209,7 +212,7 @@
 .tlx-nav-item.router-link-exact-active::before {
   content: '';
   position: absolute;
-  top: 7px;
+  top: 9px;
   left: 0;
   width: 3px;
   height: 24px;
