@@ -10,10 +10,8 @@
     "en": "1519 <span>AD</span>"
   },
   "description": {
-    "en": "Zwingli began his ministry in January 1519 in Zurich, Switzerland."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Ulrich Zwingli becomes people's priest at the Grossmünster in Zurich. Setting aside the fixed cycle of readings, he preaches straight through the Gospel of Matthew, and his sermons start the reform of the city's church.",
+    "ka": "ულრიხ ცვინგლი ციურიხის გროსმიუნსტერის ტაძრის მრევლის მღვდელი ხდება. იგი თავს ანებებს დადგენილ საკითხავთა რიგს და მათეს სახარებას თავიდან ბოლომდე თანმიმდევრულად ქადაგებს; ამ ქადაგებებით იწყება ქალაქის ეკლესიის რეფორმა."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Ulrich-Zwingli-1_2-26-2013 3-57-30 PM.jpg",
-      "caption": "Huldrych Zwingli as depicted by Hans Asper in an oil portrait from 1531 located at the The Winterthur Museum of Art."
-    },
-    {
-      "file": "115811519_2-26-2013 3-57-30 PM.jpg",
-      "caption": "Zurich at dusk."
-    }
-  ],
+  "images": [],
   "videos": []
 }

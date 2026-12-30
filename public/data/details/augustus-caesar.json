@@ -10,10 +10,8 @@
     "en": "63 <span>BC</span>&ndash;14 <span>AD</span>"
   },
   "description": {
-    "en": "Augustus is the first Emperor of Rome, ruling from 27 BC until his death in 14 AD."
-  },
-  "article": {
-    "en": "Augustus 23 is considered the first emperor of the Roman Empire, which he ruled alone from 27 BC until his death in 14 AD. Born Gaius Octavius Thurinus, he was adopted posthumously by his great&#8212;uncle Gaius Julius Caesar in 44 BC via his last will and testament, and between then and 27 BC was officially named Gaius Julius Caesar. In 27 BC the Senate awarded him the honorific Augustus &#34;the revered one&#34;, and thus consequently he was Gaius Julius Caesar Augustus."
+    "en": "Augustus, born Octavian, is the great-nephew and adopted heir of Julius Caesar and becomes the first Roman emperor after defeating his rivals. Luke places the birth of Jesus in his reign, at the time of a census he decrees (Luke 2:1).",
+    "ka": "ავგუსტუს კეისარი, დაბადებით ოქტავიანე, იულიუს კეისრის დის შვილიშვილი და ნაშვილები მემკვიდრეა; მეტოქეების დამარცხების შემდეგ იგი რომის პირველი იმპერატორი ხდება. ლუკას მიხედვით, იესო მისი მმართველობისას იბადება, იმ დროს, როცა ავგუსტუსი აღწერას ბრძანებს (ლუკა 2:1)."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Augustus Caesar_3-20-2013 4-27-25 PM.jpg",
-      "caption": "Bust of Caesar Augustus from antiquity."
-    },
-    {
-      "file": "386px-Roman_-_Portrait_of_Emperor_Augustus_-_Walters_2321_8-8-2013 1-57-52 PM.jpg",
-      "caption": "Bust of Caesar Augustus, Artist: Unknown, 27 BC- AD 14"
-    }
-  ],
+  "images": [],
   "videos": []
 }

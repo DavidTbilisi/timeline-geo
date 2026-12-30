@@ -13,8 +13,6 @@
     "typecheck": "vue-tsc --noEmit -p tsconfig.app.json && vue-tsc --noEmit -p tsconfig.node.json && vue-tsc --noEmit -p tsconfig.lib.json && vue-tsc --noEmit -p tsconfig.example.json",
     "check:boundaries": "node scripts/check-lib-boundaries.mjs",
     "preview": "vite preview",
-    "fetch:details": "node scripts/bible/fetchDetails.mjs",
-    "fetch:images": "node scripts/bible/fetchImages.mjs",
     "fetch:fonts": "node scripts/bible/fetchFonts.mjs",
     "translate:export": "node scripts/translate.mjs --export",
     "translate:import": "node scripts/translate.mjs --import",

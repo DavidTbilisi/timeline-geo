@@ -33,14 +33,13 @@ test.describe('Event Detail Panel', () => {
     await expect(periodLabel).toBeVisible()
   })
 
-  test('detail panel has at least four tabs (article, scriptures, related, images)', async ({ page }) => {
+  test('detail panel has the article, scriptures and related tabs', async ({ page }) => {
     await page.locator('.tl-event').first().click()
     await expect(page.locator('.detail-overlay')).toBeVisible()
 
     await expect(page.locator('[data-testid="tab-article"]')).toBeVisible()
     await expect(page.locator('[data-testid="tab-scriptures"]')).toBeVisible()
     await expect(page.locator('[data-testid="tab-related"]')).toBeVisible()
-    await expect(page.locator('[data-testid="tab-images"]')).toBeVisible()
   })
 
   test('switching tabs works', async ({ page }) => {
@@ -82,6 +81,12 @@ test.describe('Event Detail Panel', () => {
   // (entities like &#34; / &ndash;, tags like <span>BC</span>). Ensure they
   // are rendered as HTML, not displayed as literal text.
   test('detail header dates and description decode HTML entities (issue #37)', async ({ page }) => {
+    // The dataset's own descriptions are plain text now, so this one is given entities.
+    await page.route('**/data/details/adam.json', async (route) => {
+      const response = await route.fetch()
+      const description = { en: 'Name means &#34;red&#34; or &#34;man.&#34;' }
+      await route.fulfill({ response, json: { ...(await response.json()), description } })
+    })
     await page.goto('/event/adam')
     const overlay = page.locator('.detail-overlay')
     await expect(overlay).toBeVisible({ timeout: 5000 })
@@ -101,8 +106,7 @@ test.describe('Event Detail Panel', () => {
     await expect(description).toBeVisible()
     const descText = await description.textContent()
     expect(descText ?? '').not.toMatch(/&#?\w+;/)
-    // adam.json description starts with `Name means "red" or "man."` — verify
-    // the &#34; entities decoded to actual quotes.
+    // Verify the &#34; entities decoded to actual quotes.
     expect(descText ?? '').toContain('"red"')
   })
 

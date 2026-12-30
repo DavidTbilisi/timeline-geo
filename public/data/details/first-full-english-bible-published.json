@@ -10,10 +10,8 @@
     "en": "1535 <span>AD</span>"
   },
   "description": {
-    "en": "Known as the Tyndale Bible, it was the first translated from the original languages (Hebrew, Greek) into English."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Miles Coverdale publishes the first complete printed Bible in English. He builds on William Tyndale's New Testament and Pentateuch and translates the remaining books from German and Latin versions, giving English readers the whole of Scripture in one volume.",
+    "ka": "მაილს კოვერდეილი გამოსცემს პირველ სრულ ნაბეჭდ ბიბლიას ინგლისურ ენაზე. იგი ეყრდნობა უილიამ ტინდეილის ახალ აღთქმასა და ხუთწიგნეულს, დანარჩენ წიგნებს კი გერმანული და ლათინური თარგმანებიდან თარგმნის; ინგლისელი მკითხველი პირველად იღებს მთელ წმინდა წერილს ერთ ტომად."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Tyndale_Bible_-_Gospel_of_John_2-26-2013 2-52-00 PM.jpg",
-      "caption": "First page of the Gospel of Saint John, from the 1526 Peter Schoeffer printing of William Tyndale&#39;s English translation of the Bible."
-    }
-  ],
+  "images": [],
   "videos": []
 }

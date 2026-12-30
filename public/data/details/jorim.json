@@ -10,7 +10,8 @@
     "en": "747&ndash;667 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;Yahweh is exalted.&#34; He is the son of Matthat in Luke&#39;s genealogy, a Judahite, and an ancestor of Christ."
+    "en": "Jorim is an ancestor of Jesus recorded only by Luke, who places him between his father Matthat and his son Eliezer. Neither the Old Testament nor any other passage adds anything about his life (Luke 3:29).",
+    "ka": "იორიმი იესოს წინაპარია, რომელსაც მხოლოდ ლუკა იხსენიებს, როგორც მატათის ძესა და ელიეზერის მამას. მისი ცხოვრების შესახებ არც ძველი აღთქმა და არც ბიბლიის სხვა რომელიმე ადგილი არაფერს გვეუბნება (ლუკა 3:29)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

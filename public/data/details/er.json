@@ -10,7 +10,8 @@
     "en": "695&ndash;607 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;watchful.&#34; He is the son of Jose, a Judahite who appears in Luke&#39;s genealogy of Jesus Christ."
+    "en": "Er, son of Jose, is one of the otherwise unknown ancestors of Jesus in Luke's genealogy, listed as the father of Elmodam. He is a different man from Er the son of Judah in Genesis (Luke 3:28-29).",
+    "ka": "ერი, იოსეს ძე, იესოს ერთ-ერთი წინაპარია ლუკას სახარების საგვარტომო ნუსხაში, სხვა წყაროებით უცნობი; იქ ის ელმოდამის მამად არის დასახელებული. ის სხვა კაცია და არა დაბადების წიგნში ნახსენები ერი, იუდას ძე (ლუკა 3:28-29)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

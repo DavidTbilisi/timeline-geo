@@ -10,10 +10,8 @@
     "en": "306&ndash;337 <span>AD</span>"
   },
   "description": {
-    "en": "Constantine legalized Christianity across Rome during his reign as emperor."
-  },
-  "article": {
-    "en": "Flavius Valerius Aurelius Constantinus Augustus, known as Constantine the Great, Constantine I and Saint Constantine, served as Emperor of Rome from 306 until 337 A.D. He is credited with bringing religious toleration to the Empire in 313.<BR />"
+    "en": "Constantine is proclaimed emperor by his troops in Britain in 306 and defeats his rivals one by one until he rules the whole Roman Empire. He favours the Christian church, calls the Council of Nicaea and founds Constantinople as a new capital.",
+    "ka": "306 წელს ბრიტანეთში ჯარი კონსტანტინეს იმპერატორად აცხადებს; იგი მეტოქეებს სათითაოდ ამარცხებს და ბოლოს მთელ რომის იმპერიას მართავს. კონსტანტინე მფარველობს ქრისტიანულ ეკლესიას, იწვევს ნიკეის კრებას და ახალ დედაქალაქად კონსტანტინოპოლს აარსებს."
   },
   "related": [
     {
@@ -23,11 +21,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-lwjas0188_8-7-2013 9-42-50 AM.jpg",
-      "caption": "Arch of Constantine and Colosseum, Roma, Italy"
-    }
-  ],
+  "images": [],
   "videos": []
 }

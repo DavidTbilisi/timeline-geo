@@ -10,10 +10,8 @@
     "en": "29 <span>AD</span>"
   },
   "description": {
-    "en": "Just as Moses gave the law that God gave to him from a mountain, so Christ also gives the law with even more depth and explanation to the people."
-  },
-  "article": {
-    "en": "The appointment of the Twelve constituted the first step in the organization of the Christian church. Christ was King in this new kingdom of divine grace, the Twelve were its charter citizens, or subjects (see Mark 3:14). On the very day the Twelve became charter subjects of the kingdom the King gave His inaugural address, in which He set forth the conditions of citizenship, proclaimed the law of the kingdom, and delineated its objectives. The Sermon on the Mount is thus at once Christ&#39;s inaugural address as King of the kingdom of grace and also the constitution of the kingdom. Soon after the formal establishment of the kingdom and the proclamation of its constitution came the second tour through Galilee, during which Jesus gave a vivid and complete demonstration of the ways in which the kingdom, its principles, and its power can be of benefit to men.<BR /><BR />The mountain on which Christ delivered the Sermon on the Mount has been called the &#34;Sinai of the New Testament,&#34; inasmuch as it holds the same relationship to the Christian church as Mt. Sinai did to the Jewish nation. It was on Sinai that God proclaimed the divine law. It was on the unknown mountain of Galilee that Jesus reaffirmed the divine law, explaining its true meaning in greater detail and applying its precepts to the problems of daily life."
+    "en": "Jesus sits down on a mountainside and teaches his disciples and the crowds. Beginning with the Beatitudes, he explains the deeper meaning of the law and calls his hearers to love their enemies and to be perfect as the Father is (Matthew 5:1-48; Luke 6:17-49).",
+    "ka": "იესო მთის ფერდობზე ჯდება და მოწაფეებსა და ხალხს ასწავლის. ნეტარებებით იწყებს, რჯულის სიღრმისეულ აზრს განმარტავს და მსმენელებს მოუწოდებს, უყვარდეთ მტრები და სრულყოფილნი იყვნენ, როგორც ზეციერი მამაა (მათე 5:1-48; ლუკა 6:17-49)."
   },
   "related": [
     {
@@ -23,24 +21,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Bloch-SermonOnTheMount_3-20-2013 9-33-20 AM.jpg",
-      "caption": "The Sermon on the Mount painting by Carl Heindrich Bloch."
-    },
-    {
-      "file": "The_Sermon_on_the_Mount_010_8-1-2013 11-34-44 AM.jpg",
-      "caption": "&#34;The Sermon of the Beatitudes&#34; James Tissot"
-    },
-    {
-      "file": "Oil Lamp_3-20-2013 9-36-48 AM.jpg",
-      "caption": "&#34;You are the light of the world. A city that is set on a hill cannot be hidden. Nor do they light a lamp and put it under a basket, but on a lampstand, and it gives light to all who are in the house. Let your light so shine before men, that they may see your good works and glorify your Father in heaven.&#34; (Matthew 5:14-16)"
-    },
-    {
-      "file": "Salt_3-20-2013 9-36-48 AM.jpg",
-      "caption": " &#34;You are the salt of the earth; but if the salt loses its flavor, how shall it be seasoned? It is then good for nothing but to be thrown out and trampled underfoot by men.&#34; (Matthew 5:13)"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

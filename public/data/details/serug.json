@@ -10,10 +10,8 @@
     "en": "2135&ndash;1905 <span>BC</span>"
   },
   "description": {
-    "en": "Name possibly means &#34;branch.&#34; He is the son of Reu, father of Nahor, and great grandfather of Abraham. He lived 230 years. Also &#34;Saruch&#34; (Luke 3:35)."
-  },
-  "article": {
-    "en": "Son of Reu, and father of Nahor in the ancestral line of Abraham (Gen 11:20&#8212;23 1 Chr 1:26 Lk 3:35). The city of Sarugi near Haran is believed to have been named after him."
+    "en": "The son of Reu and father of Nahor, and so the great-grandfather of Abraham. Nothing is recorded about him beyond the genealogy, which gives him 230 years of life (Genesis 11:20-23).",
+    "ka": "რაგავის ძე და ნაქორის მამა, ანუ აბრაამის პაპის მამა. საგვარტომო ნუსხის გარდა მასზე არაფერია ცნობილი; ნუსხის მიხედვით, იგი 230 წელს ცოცხლობს (დაბადება 11:20-23)."
   },
   "related": [
     {
@@ -31,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Serug_7-31-2013 12-34-46 PM.jpg",
-      "caption": "Serug son of Reu. Published: Guillaume Rouille, Source:  &#34;Promptuarii Iconum Insigniorum &#34;, c. 1553"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

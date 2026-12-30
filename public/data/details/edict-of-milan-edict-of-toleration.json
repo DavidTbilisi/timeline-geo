@@ -10,10 +10,8 @@
     "en": "313 <span>AD</span>"
   },
   "description": {
-    "en": "Constantine and his co&#8212;emperor legalized Christianity across Rome in 313AD."
-  },
-  "article": {
-    "en": "Roman co&#8212;emperors Constantine and Licinius met in Milan in 313A.D. to secure their alliance through Licinius&#39; marriage to Constantia, Constantine&#39;s half&#8212;sister. It was here that the men crafted the Edict of Milan, sometimes referred to as the Edict of Toleration. This edict granted tolerance to all religions in the Empire, including Christianity, which had been heavily persecuted for the previous decade. The Christian religion was given legal recognition for the first time, and Christians were granted full restoration for the property seized during the persecutions. The edict uses the Latin phrase summa divintas, a general term referring to divinity, rather than specific religious names or terms."
+    "en": "Meeting at Milan, the emperors Constantine and Licinius agree to grant Christians and all others freedom to follow the religion they choose and to return confiscated church property. The agreement ends the period of state persecution of Christians in the Roman Empire.",
+    "ka": "მილანში შეხვედრისას იმპერატორები კონსტანტინე და ლიცინიუსი თანხმდებიან, რომ ქრისტიანებსაც და ყველა სხვასაც მიეცეს სარწმუნოების თავისუფალი არჩევის უფლება, ეკლესიას კი ჩამორთმეული ქონება დაუბრუნდეს. ამით რომის იმპერიაში სრულდება ქრისტიანთა სახელმწიფო დევნის ხანა."
   },
   "related": [
     {
@@ -23,15 +21,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-prcas2439_8-7-2013 9-46-04 AM.jpg",
-      "caption": "Face of the Emperor Constantine in the hall of Capitoline Museum, Rome, Italy. Dated around 313-324 AD."
-    },
-    {
-      "file": "iStock_000004215098XSmall_2-26-2013 6-11-04 PM.jpg",
-      "caption": "Statue of Roman Emperor Constantine the Great (AD 274 - 337) outside York Minster, Yorkshire, England. Proclaimed Roman Emperor in York AD 306."
-    }
-  ],
+  "images": [],
   "videos": []
 }

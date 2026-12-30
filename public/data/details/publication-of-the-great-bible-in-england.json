@@ -10,10 +10,8 @@
     "en": "1539 <span>AD</span>"
   },
   "description": {
-    "en": "Also known as the Cranmer Bible, the first authorized Bible in English to be read aloud during church service."
-  },
-  "article": {
-    "en": "The translation work of this Bible was overseen by Miles Coverdale and was essentially a revised version of the &#34;Matthew Bible,&#34; which was the work of John Rogers. The Matthew Bible was the best compilation of the translations by William Tyndale.<BR /><BR />During the process and preparation of the Great Bible, Thomas Cromwell supported Coverdale. And in September 1538, Cromwell declared on behalf of the king that every church in England should have an English Bible.<BR />"
+    "en": "The Great Bible, prepared by Miles Coverdale under Thomas Cromwell's direction, is the first English Bible authorized by the king. Henry VIII orders a copy to be placed in every parish church so that people can read it.",
+    "ka": "„დიდი ბიბლია“, რომელსაც მაილს კოვერდეილი თომას კრომველის ხელმძღვანელობით ამზადებს, მეფის მიერ ნებადართული პირველი ინგლისური ბიბლიაა. ჰენრი VIII ბრძანებს, რომ მისი თითო ცალი ყველა სამრევლო ეკლესიაში დაიდოს, რათა ხალხმა იკითხოს."
   },
   "related": [
     {
@@ -24,19 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Myles_Coverdale_2-26-2013 2-31-27 PM.jpg",
-      "caption": "From: The Letters of the Martyrs : collected and published in 1564; Miles Coverdale; London : J.F. Shaw; 1837"
-    },
-    {
-      "file": "GoodSalt-prcas0612_8-6-2013 5-49-04 PM.jpg",
-      "caption": "William Tyndale"
-    },
-    {
-      "file": "John_Rogers_-_Willem_van_de_Passe_2-26-2013 2-31-27 PM.jpg",
-      "caption": "Engraving of John Rogers (c. 1500 - 1555), possibly by Willem van de Passe."
-    }
-  ],
+  "images": [],
   "videos": []
 }

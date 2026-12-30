@@ -10,7 +10,8 @@
     "en": "230&ndash;170 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;burden&#34; or &#34;burden bearer.&#34; He is the son of Nahum (or Naum) and father of Mattathias as listed in Luke&#39;s genealogy of Jesus Christ."
+    "en": "Amos is an ancestor of Jesus named in Luke's genealogy, the son of Naum and the father of Mattathias (Luke 3:25). He is not the prophet Amos of the eighth century BC, and the Bible says nothing more about him.",
+    "ka": "ამოსი იესოს წინაპარია, რომელიც ლუკას საგვარტომო ნუსხაშია დასახელებული: ნაუმის ძე და მატათიას მამა (ლუკა 3:25). იგი არ არის ძვ. წ. VIII საუკუნის წინასწარმეტყველი ამოსი და ბიბლია მის შესახებ სხვას არაფერს ამბობს."
   },
   "related": [
     {
@@ -28,16 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Amos-prophet.jpg",
-      "caption": "Prophet Amos, Russian icon from first quarter of 18th cen."
-    },
-    {
-      "file": "tissot-Amos_7-31-2013 9-28-02 AM.jpg",
-      "caption": "Amos. Artist: James Jacques Joseph Tissot, c. 1902"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

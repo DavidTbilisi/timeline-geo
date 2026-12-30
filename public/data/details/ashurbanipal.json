@@ -10,7 +10,8 @@
     "en": "690&ndash;633 <span>BC</span>"
   },
   "description": {
-    "en": "The son of Esarhaddon, a great ruler of the kingdom of Assyria in its last glory years, best known for his great library of thousands of clay tablets in Nineveh which gives the best information on Assyrian history. They are now in the British Museum."
+    "en": "Ashurbanipal, son of Esarhaddon, is the last great king of Assyria. He sacks Thebes in Egypt, crushes Elam and a revolt in Babylon, and gathers a vast library of tablets at Nineveh. Many identify him with the Osnappar who resettled foreigners in Samaria (Ezra 4:10).",
+    "ka": "აშურბანიპალი, ასარჰადონის ძე, ასურეთის უკანასკნელი დიდი მეფეა. ის იღებს და ძარცვავს ეგვიპტის თებეს, ამარცხებს ელამს, ახშობს ბაბილონის აჯანყებას და ნინევეში თიხის ფირფიტების უზარმაზარ ბიბლიოთეკას აგროვებს. ბევრი მას აიგივებს ოსნაფართან, რომელმაც სამარიაში უცხო ხალხები ჩაასახლა (ეზრა 4:10)."
   },
   "related": [
     {
@@ -28,15 +29,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "435px-The_famous_library_of_king_Ashur_bani_pal_at_nineveh_8-27-2013 3-06-48 PM.jpg",
-      "caption": "The famous library of Ashurbanipal in Nineveh"
-    },
-    {
-      "file": "Kinadshburn_8-27-2013 3-06-48 PM.JPG",
-      "caption": "Ashurbanipal on a chariot during a lion hunt. Neo-Assyrian relief depicting a lion hunt (British Museum), Artaxiad"
-    }
-  ],
+  "images": [],
   "videos": []
 }

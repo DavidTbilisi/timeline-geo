@@ -10,10 +10,8 @@
     "en": "168 <span>BC</span>"
   },
   "description": {
-    "en": "Antiochus IV Epiphanes set out to obliterate every trace of the Jewish religion and in the year 168 b.c. plundered the Temple, suspended its services, and desecrated the altar of burnt offering."
-  },
-  "article": {
-    "en": "Antiochus IV Epiphanes set out to obliterate every trace of the Jewish religion and in the year 168 b.c. plundered the Temple, suspended its services, and desecrated the altar of burnt offering by erecting an idol altar upon it whereon he caused swine to be offered. This state of affairs continued for at least three full years, until Judas Maccabeus rallied his fellow Jews and repulsed the forces of Antiochus.<BR />"
+    "en": "The Seleucid king Antiochus IV Epiphanes plunders Jerusalem, bans circumcision, Sabbath-keeping and possession of the Law, and sets up a pagan altar in the temple where swine are sacrificed. The persecution provokes the revolt led by the priest Mattathias and his sons.",
+    "ka": "სელევკიდების მეფე ანტიოქოს IV ეპიფანე ძარცვავს იერუსალიმს, კრძალავს წინადაცვეთას, შაბათის დაცვასა და რჯულის წიგნების ქონას, ტაძარში კი წარმართულ სამსხვერპლოს დგამს, რომელზეც ღორებს სწირავენ. ეს დევნა იწვევს აჯანყებას, რომელსაც მღვდელი მატათია და მისი ძეები მეთაურობენ."
   },
   "related": [
     {
@@ -30,11 +28,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AntiochusIVEpiphanes_8-28-2013 2-06-51 PM.jpg",
-      "caption": "Coin of Antiochus IV Epiphanes. Greek inscription reads &#39;Antiochus, image of God, bearer of victory&#39;"
-    }
-  ],
+  "images": [],
   "videos": []
 }

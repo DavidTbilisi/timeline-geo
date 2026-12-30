@@ -10,7 +10,8 @@
     "en": "689 <span>BC</span>"
   },
   "description": {
-    "en": "This Assyrian king succeeds his father Sargon II and rules for 25 years. He tires of Babylon rebelling and ruthlessly destroys the city."
+    "en": "After repeated Babylonian revolts, Sennacherib of Assyria captures Babylon and destroys it, pulling down temples and walls and turning canals over the ruins. The city lies waste until his son Esarhaddon rebuilds it. The event is known from Assyrian records, not from the Bible.",
+    "ka": "ბაბილონის არაერთი აჯანყების შემდეგ ასურეთის მეფე სინაქერიბი ქალაქს იღებს და ანგრევს: ამხობს ტაძრებსა და გალავანს, ნანგრევებს კი არხების წყლით ფარავს. ქალაქი გაპარტახებული რჩება, სანამ მისი ძე ასარჰადონი არ აღადგენს. ეს ამბავი ბიბლიიდან კი არა, ასურული ჩანაწერებიდან არის ცნობილი."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "i33-sennacherib-besieged-judah_8-6-2013 4-08-41 PM.jpg",
-      "caption": "Sennachirb&#39;s Army"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

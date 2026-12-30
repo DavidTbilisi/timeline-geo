@@ -10,10 +10,8 @@
     "en": "31 <span>AD</span>"
   },
   "description": {
-    "en": "While celebrating the Passover with His disciples, Jesus predicts that one of them will betray Him. They wonder who it is and ask Christ. He tells them it is the one who dips bread in the dish when He does. Judas is the betrayer."
-  },
-  "article": {
-    "en": "According to the record this is the first time Jesus clearly announced that one of the Twelve was to be His betrayer. All were startled, but none as yet suspected Judas. The latter, however, now began to realize that Jesus read his dark secret as an open book. Jesus&#39; five statements revealing the conspirator were spoken in the following progressive order: (1) The words, &#34;Ye are not all clean&#34; (John 13:11), were uttered during the course of the foot washing. (2) The next statement, &#34;He that eateth bread with me hath lifted up his heel against me&#34; (John 13:18), was made as the disciples again took their places at the table. (3) The announcement of Matt. 26:21, &#34;One of you shall betray me,&#34; followed a few moments later. (4) The words, &#34;He that dippeth his hand with me in the dish, the same shall betray me&#34; (v. 23), probably came at some point during the Lord&#39;s Supper. (5) The final acknowledgment, &#34;Thou hast said&#34; (v. 25), came at the close of the Lord&#39;s Supper and prompted Judas to leave the room forthwith."
+    "en": "At the supper Jesus says that one of the twelve will betray him, and the troubled disciples each ask whether he means them. He hands a piece of bread to Judas Iscariot, who at once goes out into the night (John 13:21-30; Matthew 26:21-25).",
+    "ka": "სერობაზე იესო ამბობს, რომ თორმეტიდან ერთი გასცემს მას; შეშფოთებული მოწაფეები სათითაოდ ეკითხებიან, ხომ არ გულისხმობს მათ. იგი პურის ლუკმას აწვდის იუდა ისკარიოტელს, რომელიც მაშინვე გადის ღამის წყვდიადში (იოანე 13:21-30; მათე 26:21-25)."
   },
   "related": [
     {
@@ -23,24 +21,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-prcas1012_8-7-2013 9-26-24 AM.jpg",
-      "caption": "Judas, at the last supper, realizing Jesus knows his plan."
-    },
-    {
-      "file": "judas1_3-6-2013 12-35-14 PM.jpg",
-      "caption": "Verona - Captivity of Christ or Arresto di Gesu by N. Giolfino (1476 - 1555) from Avanzi Chapel in San Bernardino church."
-    },
-    {
-      "file": "Passover matza, tb042000100_3-6-2013 12-35-14 PM.jpg",
-      "caption": "Matza, the bread that is eaten during the Passover."
-    },
-    {
-      "file": "judas_3-6-2013 12-35-14 PM.jpg",
-      "caption": "The statue sculpted by Ignazio Jacometti (1854) represents Judas kissing Jesus Christ as a sign of betrayal."
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

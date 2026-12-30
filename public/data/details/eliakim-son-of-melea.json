@@ -10,7 +10,8 @@
     "en": "887&ndash;807 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;whom God will raise up.&#34; He is the son of Melea (Luke 3:30) and probably grandson of Nathan, thus an ancestor of Jesus Christ."
+    "en": "Eliakim appears only in Luke's genealogy of Jesus, where he is the son of Melea and the father of Jonan. No other detail of his life has been preserved (Luke 3:30-31).",
+    "ka": "ელიაკიმი მხოლოდ ლუკას სახარებაში, იესოს საგვარტომო ნუსხაში გვხვდება: ის მელეას ძე და იონანის მამაა. მისი ცხოვრების შესახებ სხვა ცნობა არ შემონახულა (ლუკა 3:30-31)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

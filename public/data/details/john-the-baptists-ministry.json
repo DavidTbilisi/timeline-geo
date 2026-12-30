@@ -10,10 +10,8 @@
     "en": "25&ndash;27 <span>AD</span>"
   },
   "description": {
-    "en": "John the Baptist was a forerunner of Christ, preparing the way for Jesus&#39; ministry. He was rugged in appearance and character and spoke the truth in a straightforward manner. His ministry reached its height when Jesus was baptized."
-  },
-  "article": {
-    "en": "John was about six months older than Jesus, and it is reasonable to think that his ministry began about six months prior to that of Christ. Thus John may have begun in the spring of the same year, perhaps about the Passover season. Great throngs would be approaching or leaving Jerusalem in the vicinity of the very spot where John was preaching. The apt illustrations John used in his preaching imply that the time of the (spring) harvest was not far away.<BR /><BR />&#34;In those days&#34; the Jews living in Palestine, particularly in Judea, were on the verge of revolution. Since the assignment of Roman procurators to govern Judea in a.d. 6, upon the banishment of Archelaus by Augustus, the presence of Roman officers and soldiers, the exercise of Roman authority, and the resulting influx of heathen customs had resulted in one uprising after another. Thousands of the bravest men of Israel had paid for their patriotism with their blood. Conditions were such that the people longed for a strong leader to deliver them from the cruel bondage of Rome.<BR /><BR />John the Baptist. Jesus said of John that &#34;among those that are born of women there is not a greater prophet&#34; (Luke 7:28). He was &#34;more than a prophet&#34; (see on Matt. 11:9). John&#39;s influence with the people eventually became so great that Herod Antipas at first hesitated to harm him (Matt. 14:1, 5 Mark 11:32), and the Jewish leaders did not dare speak openly against him (Matt. 21:26 Luke 20:6). Josephus gives a vivid account of John the Baptist that closely parallels that of the Gospels (Antiquities xviii. 5. 2).<BR /><BR />Wilderness of Judaea. This expression generally refers to the rugged, barren hills between the Dead Sea and the crest of the central mountain range of Palestine, a region of little rainfall and few inhabitants. John had spent much of his time as a youth and young man in the wilderness (Luke 1:80). His parents had probably lived in or near Hebron, not far from the western borders of this &#34;wilderness.&#34; In New Testament times the term wilderness was used to refer to both the rugged hills west of the Dead Sea and the lower part of the Jordan valley. According to Luke 3:3, John went from place to place, up and down the Jordan valley. Between Jericho and the Dead Sea the wilderness of Judea met that of the Jordan. John&#39;s ministry apparently began in this vicinity.<BR /><BR />John not only proclaims the establishment of the &#34;kingdom of heaven&#34; (v. 2) but announces the imminent arrival of its king. The figure of speech employed represents the preparations to be made in advance of the announced coming of the king. When an Oriental monarch intended to visit parts of his realm he would dispatch messengers to each district to be visited, announcing his anticipated visit and summoning the inhabitants to prepare for his arrival. The local inhabitants of each district were expected to &#34;prepare&#34; the highway over which he would travel, inasmuch as little was ordinarily done to maintain roads. In some Oriental lands it is still customary to repair the roads over which the king or some other celebrity is about to travel."
+    "en": "John the Baptist preaches repentance in the wilderness of Judea and baptizes in the Jordan those who confess their sins. He tells the crowds that he is only preparing the way for one greater than himself (Matthew 3:1-12; John 1:15-36).",
+    "ka": "იოანე ნათლისმცემელი იუდეის უდაბნოში სინანულს ქადაგებს და იორდანეში ნათლავს მათ, ვინც ცოდვებს აღიარებს. ხალხს ეუბნება, რომ მხოლოდ გზას უმზადებს მას, ვინც მასზე დიდია (მათე 3:1-12; იოანე 1:15-36)."
   },
   "related": [
     {
@@ -24,36 +22,8 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-prcas0793_8-28-2013 2-48-58 PM.jpg",
-      "caption": "The birth of John the Baptist"
-    },
-    {
-      "file": "GoodSalt-stdas0068_8-28-2013 2-48-58 PM.jpg",
-      "caption": "The ministry of John the Baptist"
-    },
-    {
-      "file": "GoodSalt-stdas0069_8-28-2013 2-48-58 PM.jpg",
-      "caption": "John the Baptist baptizing Jesus"
-    },
-    {
-      "file": "GoodSalt-prcas1431_8-28-2013 2-48-58 PM.jpg",
-      "caption": "John the Baptist in prison"
-    }
-  ],
-  "videos": [
-    {
-      "title": "John the Baptist Part 1: Spirit & Power of Elijah",
-      "caption": "The first of a two part series on John the Baptist, known by Jesus as the greatest prophet in all the Scriptures. There is a parallel in the lives of Elijah and John the Baptist. The most central point of John&#39;s life was pointing to Jesus, the Lamb of God. So are we to point people to Jesus.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2543.mp4"
-    },
-    {
-      "title": "John the Baptist Part 2: A Voice in the Wilderness",
-      "caption": "The second in a two part series on the life of John the Baptist. Many parallels between the life of John and Elijah. Like John, the most important thing you can possess is truth.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2544.mp4"
-    }
-  ],
+  "images": [],
+  "videos": [],
   "extensions": {
     "scriptures": [
       {

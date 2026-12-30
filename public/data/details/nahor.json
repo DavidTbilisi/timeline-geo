@@ -10,7 +10,8 @@
     "en": "2105&ndash;1957 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;snorting.&#34; Son of Serug and the father of Terah. Nahor was the grandfather of Abraham and lived for 148 years. A city was probably founded by or named after him (Gen. 24:10)."
+    "en": "The son of Serug, father of Terah and grandfather of Abraham. The genealogy of Genesis 11 gives him 148 years, the shortest life in the line from Shem to Terah. One of Terah's sons bears the same name (Genesis 11:22-25).",
+    "ka": "სერუქის ძე, თარას მამა და აბრაამის პაპა. დაბადების მე-11 თავის ნუსხის მიხედვით, იგი 148 წელს ცოცხლობს — ეს ყველაზე ხანმოკლე სიცოცხლეა სემიდან თარამდე. იმავე სახელს ატარებს თარას ერთ-ერთი ძეც (დაბადება 11:22-25)."
   },
   "related": [
     {
@@ -28,12 +29,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Nahor.jpg",
-      "caption": "Illustration of Nahor in 1553 published by Guillaume Rouille"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

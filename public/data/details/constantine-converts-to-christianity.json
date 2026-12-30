@@ -10,10 +10,8 @@
     "en": "312 <span>AD</span>"
   },
   "description": {
-    "en": "Constantine attributed his conversion to Christianity to a vision supposedly from God following a military victory."
-  },
-  "article": {
-    "en": "Emperor Constantine the Great had a powerful experience at the Battle of Milvian Bridge in 312A.D. Before battle commenced, he is said to have looked toward the sun and seen a cross made of light above it, along with words in Greek meaning &#34;By this, win!&#34; He subsequently ordered his troops to place the Christian symbol Chi&#8212;Rho on their shields, and the army went on to victory.<BR />"
+    "en": "Before the battle of the Milvian Bridge against Maxentius, Constantine is said by Christian writers of his day to see a sign of Christ and fight under it. After his victory he supports the church, though he is baptized only shortly before his death.",
+    "ka": "მილვიუსის ხიდთან მაქსენციუსთან ბრძოლის წინ კონსტანტინე, მისი დროის ქრისტიანი მწერლების ცნობით, ქრისტეს ნიშანს ხედავს და ამ ნიშნით იბრძვის. გამარჯვების შემდეგ იგი ეკლესიას მხარს უჭერს, თუმცა მხოლოდ სიკვდილის წინ ინათლება."
   },
   "related": [
     {
@@ -23,15 +21,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-pppas0006_8-7-2013 9-43-49 AM.jpg",
-      "caption": "Conversion of Constantine"
-    },
-    {
-      "file": "Constantine's_conversion_8-1-2013 3-13-29 PM.jpg",
-      "caption": "Conversion of Constantine, Jacopo Vignali"
-    }
-  ],
+  "images": [],
   "videos": []
 }

@@ -10,10 +10,8 @@
     "en": "1533 <span>AD</span>"
   },
   "description": {
-    "en": "Cranmer was appointed Archbishop of Canterbury in 1533, thanks to the influence of Henry VIII and the family of Anne Boleyn."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Henry VIII chooses Thomas Cranmer as archbishop of Canterbury, and the pope confirms him. Within months Cranmer declares the king's marriage to Catherine of Aragon void and upholds his marriage to Anne Boleyn, opening the way to the break with Rome.",
+    "ka": "ჰენრი VIII თომას კრანმერს კენტერბერიის არქიეპისკოპოსად ირჩევს და პაპი მას ამტკიცებს. რამდენიმე თვეში კრანმერი მეფის ქორწინებას ეკატერინე არაგონელთან ბათილად აცხადებს, ანა ბოლეინთან ქორწინებას კი კანონიერად ცნობს, რაც რომთან გაწყვეტას უხსნის გზას."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Thomas_Cranmer_2-26-2013 3-01-14 PM.png",
-      "caption": "Portrait of Cranmer after Henry VIII&#39;s death by an unknown artist. It was said that his beard signified his mourning of the king and his rejection of the old Church, Artist Unknown"
-    }
-  ],
+  "images": [],
   "videos": []
 }

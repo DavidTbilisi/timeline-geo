@@ -10,7 +10,8 @@
     "en": "712&ndash;627 <span>BC</span>"
   },
   "description": {
-    "en": "Name means &#34;Yahweh is salvation.&#34; He is a Judahite, the son of Eliezer, listed in Luke&#39;s genealogy of Jesus Christ. Jose is also spelled &#34;Jesus&#34; or &#34;Joshua.&#34;"
+    "en": "Jose, called Joshua or Jesus in other translations, is listed in Luke's genealogy as the son of Eliezer and the father of Er, in the line leading to Jesus. No account of his life survives (Luke 3:28-29).",
+    "ka": "იოსე, რომელსაც სხვა თარგმანებში იესო ჰქვია, ლუკას სახარების საგვარტომო ნუსხაში ელიეზერის ძედ და ერის მამად არის დასახელებული იესომდე მიმავალ შტოში. მისი ცხოვრების შესახებ ცნობები არ შემონახულა (ლუკა 3:28-29)."
   },
   "related": [
     {
@@ -28,11 +29,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": []
 }

@@ -10,10 +10,8 @@
     "en": "1547&ndash;1553 <span>AD</span>"
   },
   "description": {
-    "en": "Became King of England at the age of nine. During his reign Protestantism grew, but he died in 1553, paving the way for Queen Mary."
-  },
-  "article": {
-    "en": "Edward VI became king on January 28, 1547; he was only nine years old. Because of his young age, his coronation was modeled after that of Josiah in the Old Testament. Edward VI was tutored by Protestant teachers and read his Bible every day. During his reign, various reforms were brought about through the influence of Thomas Cranmer and others.<BR /><BR />King Edward VI&#39;s reign was very brief. He died July 6, 1553, at the age of 15 and was succeeded by Queen Mary I, also known as &#34;Bloody Mary.&#34; Queen Mary devoted her reign to the restoration of Catholicism, which significantly stunted the English Reformation.<BR />"
+    "en": "Edward VI, the son of Henry VIII, becomes king of England at the age of nine. Under his regents the English church turns firmly Protestant and the Book of Common Prayer is introduced, but he dies at fifteen.",
+    "ka": "მეფე ედუარდ VI, ჰენრი VIII-ის ვაჟი, ცხრა წლისა ადის ინგლისის ტახტზე. მისი რეგენტების ხელში ინგლისის ეკლესია მტკიცედ პროტესტანტული ხდება და შემოდის „საერთო ლოცვების წიგნი“, მაგრამ მეფე თხუთმეტი წლისა კვდება."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "iStock_000008869749Medium_2-26-2013 2-04-31 PM.jpg",
-      "caption": "Vintage engraving of King Edward the Sixth. Engraving from 1854 photo and color work by D Walker."
-    }
-  ],
+  "images": [],
   "videos": []
 }

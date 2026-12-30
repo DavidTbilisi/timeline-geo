@@ -10,10 +10,8 @@
     "en": "57&ndash;58 <span>AD</span>"
   },
   "description": {
-    "en": "The book of and Romans was written by the Apostle Paul. His letter to the church in Rome is his greatest theological treaty on salvation."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Paul writes to the Christians in Rome, whom he has not yet visited, while planning to carry a collection to Jerusalem and then go on to Spain. The letter sets out his teaching that Jew and Gentile alike are justified by faith (Romans 1:1-17).",
+    "ka": "პავლე წერს რომის ქრისტიანებს, რომლებთანაც ჯერ არ ყოფილა; იგი აპირებს შემწეობა იერუსალიმში ჩაიტანოს, შემდეგ კი ესპანეთისკენ გაემგზავროს. წერილში გადმოცემულია მისი მოძღვრება, რომ იუდეველიც და წარმართიც რწმენით მართლდება (რომაელთა 1:1-17)."
   },
   "related": [
     {
@@ -24,16 +22,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "GoodSalt-lwjas0435_8-7-2013 1-30-40 PM.jpg",
-      "caption": "The epistle of Paul the apostle to the Romans."
-    },
-    {
-      "file": "156361886_2-28-2013 11-29-20 AM.jpg",
-      "caption": "Statue of Paul the Apostle in Vatican."
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

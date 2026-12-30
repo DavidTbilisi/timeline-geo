@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures'
+import { test, expect, withMedia } from './fixtures'
 
 test.describe('Performance: lazy-loading attributes', () => {
   test('event item thumbnails have loading="lazy"', async ({ page }) => {
@@ -20,9 +20,8 @@ test.describe('Performance: lazy-loading attributes', () => {
   })
 
   test('detail image gallery images have loading="lazy"', async ({ page }) => {
-    await page.goto('/period/first-generation')
-    await page.waitForSelector('.tl-event.major', { timeout: 10000 })
-    await page.locator('.tl-event.major').first().click({ timeout: 5000 })
+    await withMedia(page, 'adam', { images: 2 })
+    await page.goto('/event/adam')
     await page.waitForSelector('.detail-overlay', { timeout: 10000 })
 
     // DetailImages mounts only when the Images tab is active (v-if="activeTab === 'images'").

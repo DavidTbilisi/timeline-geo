@@ -10,7 +10,8 @@
     "en": "937&ndash;857 <span>BC</span>"
   },
   "description": {
-    "en": "He is the son of Mattathah, or Mattatha, and father of Melea in Luke&#39;s genealogy of Jesus Christ."
+    "en": "An ancestor of Jesus named in Luke's genealogy, the son of Mattatha and father of Melea, in the line that descends from David through Nathan (Luke 3:31). Nothing else is recorded about him.",
+    "ka": "იესოს წინაპარი, რომელიც ლუკას საგვარტომო ნუსხაში იხსენიება: მატათას ძე და მელეას მამა, დავითის ძის, ნათანის შთამომავალი (ლუკა 3:31). მის შესახებ სხვა არაფერია ჩაწერილი."
   },
   "related": [
     {
@@ -27,12 +28,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "AncestorOfJesusColor.jpg",
-      "caption": "Ancestor of Jesus"
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

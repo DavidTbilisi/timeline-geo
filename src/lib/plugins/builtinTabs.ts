@@ -6,7 +6,7 @@ import type { DetailTabPlugin } from './types'
 
 export const articleTab: DetailTabPlugin = { id: 'article', label: { key: 'detail.tabs.article' }, component: DetailArticle, order: 10 }
 export const relatedTab: DetailTabPlugin = { id: 'related', label: { key: 'detail.tabs.related' }, component: DetailRelated, order: 30 }
-export const imagesTab: DetailTabPlugin = { id: 'images', label: { key: 'detail.tabs.images' }, component: DetailImages, order: 40, flush: true }
+export const imagesTab: DetailTabPlugin = { id: 'images', label: { key: 'detail.tabs.images' }, component: DetailImages, order: 40, flush: true, hasContent: (d) => d.images.length > 0 }
 export const videoTab: DetailTabPlugin = {
   id: 'video',
   label: { key: 'detail.tabs.video' },

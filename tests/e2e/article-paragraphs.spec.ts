@@ -4,11 +4,16 @@ import { test, expect } from './fixtures'
  * Specs for DetailArticle paragraph splitting.
  *
  * DetailArticle.vue splits the raw article string on runs of two or more
- * consecutive <BR /> tags, producing individual <p> elements.  The adam
- * detail JSON has three such paragraphs.
+ * consecutive <BR /> tags, producing individual <p> elements.  The dataset
+ * has no articles (issue #17), so the adam detail gets one for these tests.
  */
 test.describe('DetailArticle paragraph splitting', () => {
   test.beforeEach(async ({ page }) => {
+    await page.route('**/data/details/adam.json', async (route) => {
+      const response = await route.fetch()
+      const article = { en: 'First paragraph.<BR /><BR />Second paragraph.<BR /><BR />Third paragraph.' }
+      await route.fulfill({ response, json: { ...(await response.json()), article } })
+    })
     // Navigate directly to the adam event detail
     await page.goto('/event/adam')
     await expect(page.locator('.detail-overlay')).toBeVisible({ timeout: 10000 })

@@ -32,7 +32,7 @@ Documentation: [getting started](docs/getting-started.md) · [config](docs/confi
 
 The engine and everything else written for this repository are BSD-3-Clause; see [LICENSE](LICENSE).
 
-That covers the **code only**. The Bible dataset under `content/` and `public/data/`, and the artwork under `public/css/img/` and `public/media/`, were taken from timeline.biblehistory.com and are not the author's to license (issue #17). They are not part of the npm package: `files` ships `dist`, `bin`, `schema`, the README and the LICENSE, and nothing else. Anything you build on the engine needs its own content.
+That covers what was written for this repository, which includes the entry descriptions under `public/data/`. The selection of entries, their dates and their layout under `content/`, and the artwork under `public/css/img/`, were taken from timeline.biblehistory.com and are not the author's to license. The scripture text is the King James Version. None of the dataset is part of the npm package: `files` ships `dist`, `bin`, `schema`, the README and the LICENSE, and nothing else. Anything you build on the engine needs its own content.
 
 ## Working on this repository
 
@@ -78,11 +78,9 @@ tests/              unit/ (Vitest), e2e/ (Playwright, Bible app), example/ (Play
 
 ## Bible content pipeline
 
-Content was scraped once from timeline.biblehistory.com and is committed under `content/` (cards) and `public/data/details/` (articles). Images under `public/media/` are gitignored and re-fetched in CI.
+The entries are committed under `content/` (cards) and `public/data/details/` (descriptions, scripture, related entries). The list of entries, their dates and their layout were scraped once from timeline.biblehistory.com; the descriptions are original, in English and Georgian, and the scripture text is the King James Version. Edit them in place or through the CSV round trip below. The entries have no pictures or videos: the Images and Video tabs show for an entry once its detail file lists some.
 
 ```bash
-npm run fetch:details      # scripts/bible/fetchDetails.mjs — re-fetch detail JSON (needs network)
-npm run fetch:images       # scripts/bible/fetchImages.mjs  — mirror images into public/media
 npm run fetch:fonts        # scripts/bible/fetchFonts.mjs   — self-host Noto Georgian
 npm run translate:export -- out.csv --target ka   # CSV (slug,field,source,target) for translators
 npm run translate:import -- out.csv --target ka   # translated CSV back into details + event cards

@@ -10,10 +10,8 @@
     "en": "31 <span>AD</span>"
   },
   "description": {
-    "en": "Jesus dies on the cross on Friday afternoon. Early Sunday morning an angel descends from heaven and rolls back the stone and calls Jesus from the tomb. The soldiers fall as dead to the ground. Christ rises from the dead."
-  },
-  "article": {
-    "en": "The Bible teaches that the resurrection of Christ from the grave is a literal historical fact. The guarded but empty tomb, with the graveclothes left behind in an orderly manner (John 20:6, 7), convinced John of the Resurrection (John 20:8, 9). The theories that Jesus swooned but did not die, that the body was stolen by the disciples, that an empty tomb was mistaken for the one in which Jesus had been placed, or that Joseph of Arimathaea removed the body require more faith to believe than acceptance of the events recorded in the NT. There was, as well, the testimony of the Roman guard (Matt. 28:11f.), the announcement of the angels at the tomb (verses 4&#8212;7), and the testimony of those resurrected with Christ (Matt. 27:52, 53). <BR /><BR />Even stronger evidence is found in the 10 post&#8212;Resurrection appearances of our Lord. Five of these took place on the day of the Resurrection&#8212;to Mary Magdalene (John 20:11&#8212;18), to the other women (Matt. 28:8&#8212;10), to Simon Peter (Luke 24:33&#8212;35 1 Cor. 15:5), to Cleopas and a companion on the way to Emmaus (Luke 24:33&#8212;34), and to the 10 disciples in Jerusalem (John 20:19&#8212;31). Five additional appearances came later&#8212;to the 11 in Jerusalem (John 20:26&#8212;28), to the seven by the Sea of Galilee (John 21:1&#8212;23), to more than 500 on a mountain in Galilee (Matt. 28:16&#8212;20 1 Cor. 15:6), to James (1 Cor. 15:7), and to the 11 in Jerusalem and Bethany (Luke 24:44&#8212;49)."
+    "en": "Early on the first day of the week women come to the tomb and find the stone rolled away; an angel tells them that Jesus has risen. He appears to Mary Magdalene, who carries the news to the disciples (Matthew 28:1-15; John 20:1-18).",
+    "ka": "კვირის პირველ დღეს, განთიადისას, ქალები სამარხთან მიდიან და ხედავენ, რომ ლოდი გადაგორებულია; ანგელოზი ამცნობს მათ, რომ იესო აღდგა. იგი მარიამ მაგდალელს ეცხადება, რომელსაც ეს ამბავი მოწაფეებთან მიაქვს (მათე 28:1-15; იოანე 20:1-18)."
   },
   "related": [
     {
@@ -23,42 +21,8 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "iStock_000008712641XSmall_2-28-2013 4-15-02 PM.jpg",
-      "caption": "Jesus walks out of the tomb in a depiction of the resurrection of Jesus Christ."
-    },
-    {
-      "file": "155228514_2-28-2013 4-15-02 PM.jpg",
-      "caption": "Depiction of Christ&#39;s hand after the resurrection "
-    },
-    {
-      "file": "120759703_2-28-2013 4-15-02 PM.jpg",
-      "caption": "A tomb near Nazareth, Israel dates to the first century. Similar to Christ&#39;s tomb with the stone rolled over the entry."
-    }
-  ],
-  "videos": [
-    {
-      "title": "Days of Destiny, Pt.5: Resurrection",
-      "caption": "A study focusing on the resurrection of Jesus.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/afp/ape05.mp4"
-    },
-    {
-      "title": "Early in the Morning",
-      "caption": "This sermon focuses on the resurrection of Christ with a particular focus on the time of day Jesus--early in the morning. The Bible speaks of things happening then. It is a time to pray and hear clearly the voice of God. Like manna, it should be gathered early in the morning.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg2114.mp4"
-    },
-    {
-      "title": "Advindication Part 2: Was the Sabbath Altered or Abolished?",
-      "caption": "This is the second in a series on common misunderstandings regarding the teachings of the Seventh-day Adventist Church. It is important for us to know what we believe. Some ask, &#34;Wasn&#39;t the Sabbath abolished? Didn&#39;t the apostles keep Sunday? Don&#39;t we keep Sunday to celebrate Christ&#39;s resurrection?&#34; These important questions are discussed in this sermon.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg8497.mp4"
-    },
-    {
-      "title": "Roll Away the Stone",
-      "caption": "There are many different rocks in the Bible. Perhaps one of the most interesting stones was the one that covered the tomb of Jesus. If it could speak, what would it say? This sermon looks at what happened immediately after Jesus died and then later His resurrection on Sunday morning.",
-      "filename": "http://manna.amazingfacts.org/amazingfacts/shows/eg/eg21214.mp4"
-    }
-  ],
+  "images": [],
+  "videos": [],
   "extensions": {
     "scriptures": [
       {

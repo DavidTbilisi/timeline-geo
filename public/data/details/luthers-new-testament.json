@@ -10,10 +10,8 @@
     "en": "1521&ndash;1522 <span>AD</span>"
   },
   "description": {
-    "en": "Luther published his translation of the New Testament into German in 1522."
-  },
-  "article": {
-    "en": "During the time that Luther spent in Wartburg Castle, he wrote sermons. But his most important work was translating the New Testament into German. Although it was an extremely difficult task, he completed his translation in just 11 weeks.<BR /><BR />Luther brought his New Testament to Wittenberg in March 1522, and Philip Melanchthon proofread the texts for errors. The final product was published in September 1522 and was dedicated to Luther&#39;s protector and friend, Frederick, Duke of Saxony.<BR />"
+    "en": "Hidden at Wartburg Castle, Luther translates the New Testament from Greek into German in a matter of weeks. Published in September 1522, it sells quickly, puts Scripture into ordinary people's hands and helps shape the written German language.",
+    "ka": "ვარტბურგის ციხესიმაგრეში დამალული ლუთერი რამდენიმე კვირაში თარგმნის ახალ აღთქმას ბერძნულიდან გერმანულად. 1522 წლის სექტემბერში გამოცემული წიგნი სწრაფად იყიდება, წმინდა წერილს უბრალო ხალხისთვის ხელმისაწვდომს ხდის და გერმანული სალიტერატურო ენის ჩამოყალიბებას უწყობს ხელს."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "92831905_2-26-2013 3-35-13 PM.jpg",
-      "caption": "Portrait of Martin Luther by Lucas Cranach the Elder."
-    },
-    {
-      "file": "89919232_2-26-2013 3-35-13 PM.jpg",
-      "caption": "12th century castle Wartburg in Thuringia, East Germany, the place where Martin Luther translated the bible into German."
-    }
-  ],
+  "images": [],
   "videos": []
 }

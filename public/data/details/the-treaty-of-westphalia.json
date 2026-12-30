@@ -10,10 +10,8 @@
     "en": "1648 <span>AD</span>"
   },
   "description": {
-    "en": "Effectively ended the Thirty Years&#39; War by advocating religious toleration."
-  },
-  "article": {
-    "en": "The Treaty of Westphalia ended the Thirty Years&#39; War in 1648. There was no real winner between the Catholic and Protestant forces. Rather, the Treaty of Westphalia promoted the idea of religious toleration. As a result, Catholicism, Calvinism, and Lutheranism were all legally recognized religions in their respected areas.<BR />"
+    "en": "The treaties signed in Westphalia end the Thirty Years' War. They confirm the Peace of Augsburg and extend it to Calvinists, recognize the independence of the Dutch Republic and the Swiss Confederation, and leave each German state to govern its own affairs.",
+    "ka": "ვესტფალიაში ხელმოწერილი ხელშეკრულებები ოცდაათწლიან ომს ასრულებს. ვესტფალიის ზავი ადასტურებს აუგსბურგის ზავს და მას კალვინისტებზეც ავრცელებს, აღიარებს ნიდერლანდის რესპუბლიკისა და შვეიცარიის კონფედერაციის დამოუკიდებლობას და გერმანულ სახელმწიფოებს საკუთარი საქმეების გაძღოლის უფლებას უტოვებს."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Celebration_of_the_Peace_of_Münster_8-7-2013 9-53-46 AM.jpg",
-      "caption": "The celebration of the Peace of M&#252;nster (a part of the Peace of Westphalia), Bartholomeus van der Helst, 1648"
-    }
-  ],
+  "images": [],
   "videos": []
 }

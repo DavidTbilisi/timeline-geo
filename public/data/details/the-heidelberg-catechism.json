@@ -10,10 +10,8 @@
     "en": "1563 <span>AD</span>"
   },
   "description": {
-    "en": "Written after the Reformed (or Calvinist) tradition of faith and still in use today."
-  },
-  "article": {
-    "en": "Frederick III, the Elector of the Palatinate, commissioned the Heidelberg Catechism in 1563. He had accepted the Reformed faith (Calvinism) in 1561 and ejected all of the Lutheran ministers from his territory. Calvinist ministers were brought in to replace them, and two of them, Kaspar Olevianus and Zacharias Ursinus, wrote the Heidelberg Catechism in 1563. This work became one of the Reformed Catechisms that remains authoritative today."
+    "en": "Elector Frederick III of the Palatinate commissions a catechism for his territory, written chiefly by Zacharias Ursinus at Heidelberg. Its 129 questions and answers, opening with the believer's only comfort in life and death, become a standard confession of Reformed churches.",
+    "ka": "პფალცის კურფიურსტი ფრიდრიხ III თავისი სამფლობელოსთვის კატეხიზმოს უკვეთავს, რომელსაც ჰაიდელბერგში უმთავრესად ზაქარია ურსინუსი წერს. ჰაიდელბერგის კატეხიზმოს 129 კითხვა-პასუხი, რომელიც იმით იწყება, თუ რა არის მორწმუნის ერთადერთი ნუგეში სიცოცხლესა და სიკვდილში, რეფორმირებული ეკლესიების ერთ-ერთ ძირითად აღმსარებლობად იქცევა."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Heidelberger_Katechismus_1563_2-26-2013 12-11-44 PM.jpg",
-      "caption": "Heidelberg Catechism 1563&#39;s edition"
-    }
-  ],
+  "images": [],
   "videos": []
 }

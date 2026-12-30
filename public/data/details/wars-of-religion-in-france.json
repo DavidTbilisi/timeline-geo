@@ -10,10 +10,8 @@
     "en": "1563&ndash;1598 <span>AD</span>"
   },
   "description": {
-    "en": "Wars between Catholics and Huguenots over their differing faiths. Although intermittent, they lasted for more than three decades."
-  },
-  "article": {
-    "en": "As Protestant churches continued to organize and pastors continued to return from Geneva Academy, the religious background of France began to drastically change.<BR /><BR />Between 1550 and 1565, about 1,200 Protestant churches had been formed, which served approximately two million believers. These Protestants, known as Huguenots, were a significant threat to Catholicism in France. Violent outbreaks began to occur in 1562; when the Duke of Guise, a Catholic, was assassinated in March 1563, religious peace was shattered. War between the Catholics and Huguenots continued for more than 30 years in intermittent fashion.<BR />"
+    "en": "France is torn by a series of civil wars between Catholics and the Protestant Huguenots, mixed with rivalry among noble houses. They end when Henry IV, a former Huguenot turned Catholic, grants limited toleration in the Edict of Nantes in 1598.",
+    "ka": "საფრანგეთს ანადგურებს სამოქალაქო ომების წყება კათოლიკეებსა და პროტესტანტ ჰუგენოტებს შორის, რასაც დიდგვაროვან საგვარეულოთა მეტოქეობაც ერთვის. რელიგიური ომები სრულდება, როცა ანრი IV, კათოლიკედ მოქცეული ყოფილი ჰუგენოტი, 1598 წელს ნანტის ედიქტით შეზღუდულ შემწყნარებლობას აწესებს."
   },
   "related": [
     {
@@ -24,15 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Légended'Henri_III_8-7-2013 9-26-43 AM.jpg",
-      "caption": "Assassination of the Duke of Guise, Artist: Unknown"
-    },
-    {
-      "file": "duke-guise_8-7-2013 9-26-43 AM.jpg",
-      "caption": "The Duke of Guise during the day of the barricades, Paul Lehugeur"
-    }
-  ],
+  "images": [],
   "videos": []
 }

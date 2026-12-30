@@ -10,7 +10,8 @@
     "en": "1017 <span>BC</span>"
   },
   "description": {
-    "en": "When Saul discovers David hiding in the Wilderness of Maon, the armies are on opposite sides of a mountain. Saul begins to encircle David&#39;s army when he is interrupted. A messenger says, &#34;Hurry ... the Philistines have invaded the land.&#34; Saul leaves."
+    "en": "Told by the Ziphites where David is hiding, Saul closes in on him in the wilderness of Maon, with only a mountain between them. A messenger reports a Philistine raid, Saul turns back, and David escapes to En Gedi (1 Samuel 23:19-29).",
+    "ka": "ზიფელები საულს ატყობინებენ, სად იმალება დავითი, და საული მაონის უდაბნოში თითქმის ეწევა მას — მათ მხოლოდ მთა ჰყოფს. ამ დროს მაცნეს მოაქვს ამბავი ფილისტიმელთა შემოსევის შესახებ; საული უკან ბრუნდება, დავითი კი ენ-გედში აფარებს თავს (1 სამუელი 23:19-29)."
   },
   "related": [
     {
@@ -21,12 +22,7 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Maon from south, tb032107439_5-1-2013 2-37-19 PM.jpg",
-      "caption": "Wilderness of Maon."
-    }
-  ],
+  "images": [],
   "videos": [],
   "extensions": {
     "scriptures": [

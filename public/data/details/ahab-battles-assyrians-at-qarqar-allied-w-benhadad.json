@@ -10,10 +10,8 @@
     "en": "853 <span>BC</span>"
   },
   "description": {
-    "en": "The battle between the Assyrians and King Ahab in alliance with Benhadad happens at Qarqar on the Orontest in central Syria in Shalmaneser&#39;s 6th year. This very specific date provides an early synchronism between the Bible and secular history."
-  },
-  "article": {
-    "en": "<BR />"
+    "en": "Ahab of Israel joins a coalition led by the king of Damascus, usually identified with Ben-hadad, to stop the Assyrians at Qarqar on the Orontes. The battle is recorded in Shalmaneser III's inscriptions, not in the Bible, and checks Assyria's advance for a time.",
+    "ka": "ისრაელის მეფე აქაბი უერთდება მეფეთა კავშირს, რომელსაც დამასკოს მეფე მეთაურობს (მას ჩვეულებრივ ბენ-ჰადადთან აიგივებენ), რათა ასურელები მდინარე ორონტზე, კარკართან შეაჩერონ. ეს ბრძოლა ბიბლიაში კი არა, სალმანასარ III-ის წარწერებშია აღწერილი; ასურეთის წინსვლა დროებით ფერხდება."
   },
   "related": [
     {
@@ -24,11 +22,6 @@
       }
     }
   ],
-  "images": [
-    {
-      "file": "Ahab_rex_8-27-2013 11-14-36 AM.png",
-      "caption": "King Ahab, Guillaume Rouille, &#34;Promptuarii Iconum Insigniorum&#34;, 1553"
-    }
-  ],
+  "images": [],
   "videos": []
 }
