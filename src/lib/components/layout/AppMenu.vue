@@ -11,9 +11,12 @@ import type { LaidOutEvent } from '../../types'
 import FaqModal from './FaqModal.vue'
 import { TlButton, TlIcon, TlMenuItem, TlMenuPanel, TlSearchField } from '../ui'
 import { log } from '../../utils/log'
+import { htmlToPlainText } from '../../utils/htmlText'
+import { useEventDates } from '../../composables/useEventDates'
 
 const { t, locale } = useI18n()
 const { l } = useLocalized()
+const dateLabel = useEventDates()
 const config = useTimelineConfig()
 const nav = useTimelineNav()
 const eventsStore = useEventsStore()
@@ -185,7 +188,7 @@ const showDropdown = computed(() =>
           v-for="(r, i) in searchResults"
           :key="r.slug"
           :title="l(r.title)"
-          :meta="l(r.dates)"
+          :meta="htmlToPlainText(dateLabel(r))"
           :accent="periodOf(r.period).color"
           :active="i === highlightedIndex"
           @mousedown="goToEvent(r.slug)"
@@ -323,7 +326,7 @@ const showDropdown = computed(() =>
           v-for="(r, i) in searchResults"
           :key="r.slug"
           :title="l(r.title)"
-          :meta="l(r.dates)"
+          :meta="htmlToPlainText(dateLabel(r))"
           :accent="periodOf(r.period).color"
           :active="i === highlightedIndex"
           @mousedown="goToEvent(r.slug)"
