@@ -254,6 +254,16 @@ test.describe('Explorer view', () => {
     await expect(page.locator('.tlx-person[data-slug="moses"].is-selected')).toHaveCount(1)
   })
 
+  test('compare opened without a person offers the period\'s people to start from', async ({ page }) => {
+    // The period opens on an event, so nobody is selected yet.
+    await page.goto('/explore/egypt-to-canaan?view=compare')
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(0)
+    await page.click('[data-testid="explorer-compare"] .tlx-pill[data-slug="moses"]')
+    // Moses becomes the selected person, compared with whoever shared the most years: Miriam.
+    await expect(page.locator('.tlx-compare-row')).toHaveCount(2)
+    await expect(page.locator('[data-testid="explorer-compare-connection"]')).toHaveCount(1)
+  })
+
   test('zooming out past the canvas shows every period, and a period block opens it', async ({ page }) => {
     for (let i = 0; i < 3; i++) await page.click('[data-testid="explorer-zoom-out"]')
     await expect(page.locator('[data-testid="explorer-periods"]')).toHaveCount(1)

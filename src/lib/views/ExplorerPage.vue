@@ -175,11 +175,14 @@ const connection = computed(() => {
   if (a.parents?.includes(b.slug) || b.parents?.includes(a.slug)) return 'parentChild'
   return a.parents?.some((p) => b.parents?.includes(p)) ? 'siblings' : null
 })
-function openCompare() {
+/** Start with whoever shared the most years with the selected person. */
+function pairUp() {
   const a = compareA.value
-  // Start with whoever shared the most years with the selected person.
   const partner = a && lives.value.filter((e) => e !== a).sort((x, y) => overlap(a, y) - overlap(a, x))[0]
   compareSlug.value = partner?.slug ?? null
+}
+function openCompare() {
+  pairUp()
   void show('compare')
 }
 /** Compare from a search result: the person may belong to another period, whose people load after the move. */
@@ -190,6 +193,12 @@ function compareFound() {
   if (e.period === period.value.id) return openCompare()
   compareSlug.value = null
   void router.push({ params: { slug: config.byId[e.period].slug }, query: { view: 'compare' } })
+}
+/** A person picked in the compare view: the one to compare with, or the first one when the view opened without a person. */
+function pickCompared(slug: string) {
+  if (compareA.value) return void (compareSlug.value = slug)
+  pickedSlug.value = slug
+  pairUp()
 }
 function removeCompared(which: 'a' | 'b') {
   // Dropping the selected person leaves the other one selected.
@@ -394,7 +403,7 @@ const years = (p: ResolvedPeriod) => (config.periods[p.index + 1]?.startYear ?? 
           :people="lives"
           :a="compareA"
           :b="compareB"
-          @pick="compareSlug = $event"
+          @pick="pickCompared"
           @remove="removeCompared"
         />
         <ExplorerPeriods v-else-if="view === 'periods'" :period="period" @zoom-in="show('timeline')" />
